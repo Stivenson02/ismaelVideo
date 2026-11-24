@@ -25,7 +25,7 @@ Estudio creativo local para producir Reels narrativos de Ismael con ilustración
 - `public/assets/backgrounds/`, `props/`, `audio/`, `brand/`: biblioteca reutilizable.
 - `public/videos/`: MP4 finales renderizados; no se versionan por defecto.
 - `docs/`: visión, flujo, guías de arte, inventario y guiones.
-- `docs/youtube/`: línea en estudio de YouTube para niños y familia (investigación, formato, personajes, piloto y su índice `YT-###`).
+- `docs/youtube/`: línea de YouTube en definición, "Las historias de la abuela Ana" (formato, personajes, música, investigación y su índice `YT-###`). Sus recursos están aparte, en `public/assets/youtube/`.
 
 ## Uso local
 

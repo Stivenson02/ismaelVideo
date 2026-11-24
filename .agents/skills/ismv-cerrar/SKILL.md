@@ -59,9 +59,10 @@ Crea `docs/deliveries/<HIST-###>-copy-redes.md` con:
 
 ## Testimonios
 
-- El copy cuenta la historia con el alias (o el nombre, si está autorizado), fiel a lo que la persona escribió. Sin promesas ni consejos médicos, y sin datos que la autorización no cubra.
+- El copy cuenta la historia con el alias (o el nombre, si está autorizado), fiel a lo que la persona escribió. Sin promesas ni consejos médicos, y sin datos que la identifiquen a ella ni a terceros.
 - Indica "Testimonio real" y, si aplica, "nombre cambiado para proteger su identidad" y "voz recreada", en Instagram y en YouTube.
-- El gate de publicación exige la autorización escrita, que debe cubrir las dos plataformas, y la revisión previa de la persona cuando se pactó. Si falta, el estado es **publicación pendiente: autorización**.
+- **Versión larga (YouTube, desde 2026-11-20):** se entrega como video normal, no como Short: MP4 largo de publicación (9:16), **título y descripción de YouTube** para video normal (la historia, "Testimonio real", el alias y la aclaración de voz y nombre) y portada; sin caption de Instagram. Los **Ecos** que se saquen de ella se cierran aparte, con el copy de siempre (Instagram y Shorts).
+- **El permiso no bloquea la publicación** (decisión de la persona usuaria, 2026-11-24): si la persona mandó su testimonio, acepta que se publique, en la versión larga y en los Ecos. La persona usuaria está en contacto con ella. No pidas autorización escrita ni constancia, y no pongas un estado «pendiente: autorización».
 
 ## Gate de publicación
 

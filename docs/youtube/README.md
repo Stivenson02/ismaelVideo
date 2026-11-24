@@ -1,44 +1,58 @@
-# Ismael YouTube — niños y familia
+# Ismael YouTube — Las historias de la abuela Ana
 
-Tercera línea de contenido de Ismael, **en estudio desde 2026-11-19**: un programa largo para YouTube (8–12 min por episodio) dirigido a niños de 6 a 10 años, para ver en familia. Un trío fijo de personajes recorre historias de la Biblia a partir de problemas de la vida real.
+Programa de Ismael en construcción: videos largos de YouTube (6–9 min, vertical 9:16) en los que **la abuela Ana** cuenta historias bíblicas y humanas, en formato familiar, a sus nietos Tomi y Simón, con **una sola voz**, música y personajes que actúan según la narración. Es para todo público: enseñar a quien ya no lee y aprende viendo.
 
-Nace de dos cosas:
-- un comercial de Bible Chat que contaba problemas humanos comunes (no testimonios) y los atravesaba con una historia bíblica;
-- la idea de la persona de llegar a los niños por YouTube, como las series de historias bíblicas animadas de su infancia.
+Esta carpeta es **solo de Ana y sus historias**, uno de los dos programas de YouTube de Ismael. Los testimonios (`docs/testimonios/`, el otro programa) y Ecos (los Reels bíblicos, `docs/episodes/`) tienen cada uno su carpeta y no se mezclan.
 
 ## Estado
 
-**Estudio.** Hay investigación, una propuesta de formato, un trío de personajes y un piloto en tratamiento. **Nada está aprobado.** Esta línea no entra al flujo de producción (`docs/FLUJO-DE-TRABAJO.md`) hasta que la persona tome las decisiones de abajo.
+**Sueño en construcción (2026-11-20).** La producción por ahora es de Ecos y de Testimonios; Ana se arma de a poco con la skill `$ismv-ana`, que lleva el tablero [`AVANCE.md`](AVANCE.md). La persona aprobó el 2026-11-20 las recomendaciones de `FORMATO.md` §10; siguen pendientes el diseño de los personajes, la voz, la música y la app. Esta línea no entra al flujo de producción (`docs/FLUJO-DE-TRABAJO.md`) hasta pasar las puertas de `AVANCE.md`.
 
 ## Documentos
 
 | Documento | Qué tiene |
 |---|---|
-| [`INVESTIGACION.md`](INVESTIGACION.md) | Bible Chat, programas bíblicos infantiles en YouTube, referentes seculares y reglas de YouTube para contenido infantil (COPPA, YouTube Kids, contenido inauténtico, IA), con fuentes |
-| [`FORMATO.md`](FORMATO.md) | Tres propuestas de formato y la recomendada ("La carpa de los porqués"): cómo nos diferenciamos de Superlibro, regla del observador, formato de guion, estructura del episodio, dirección visual en borrador, voces, música, costo, fases y reglas de canal |
-| [`PERSONAJES.md`](PERSONAJES.md) | Teoría del triángulo de caracteres y el trío propuesto: Tomi (preguntón inocente), Simón (inteligente) y Vale (fastidiada madura), más la abuela Ana y Matusalén |
-| [`PILOTO.md`](PILOTO.md) | Piloto "¿Dios ve a los chiquitos?" (Zaqueo): escaleta de 8 min, muestra de guion y banco de 12 episodios |
+| [`FORMATO.md`](FORMATO.md) | La idea, lo decidido, qué cambia frente al estudio anterior, tipos de historia, cómo se arma una historia, estructura del episodio, reglas de la voz única, producción, plataforma y decisiones abiertas |
+| [`PERSONAJES.md`](PERSONAJES.md) | Abuela Ana, Tomi (12) y Simón (7): aspecto, caracteres propuestos, gestos sin voz y fichas visuales |
+| [`MUSICA.md`](MUSICA.md) | Qué pistas y sonidos buscar, cómo deben sonar, licencias aceptadas, dónde buscar y registro por pista |
+| [`INVESTIGACION.md`](INVESTIGACION.md) | Investigación del 2026-11-19: Bible Chat, programas bíblicos animados, referentes y reglas de YouTube (pensada para público infantil: revisar para todo público) |
+| [`AVANCE.md`](AVANCE.md) | **Tablero de avance** que lleva la skill `$ismv-ana`: qué hay, qué sigue y de quién depende cada frente |
 | [`INDEX.md`](INDEX.md) | Registro de producciones `YT-###`; el panel lo muestra en la sección **YouTube** |
+| [`archivo-2026-11-19/`](archivo-2026-11-19/) | Estudio anterior (niños de 6 a 10 años, trío de primos, varias voces): formato, personajes y piloto. Solo referencia |
 
-## Decisiones pendientes (de la persona)
+## Carpetas de esta línea
 
-En orden, porque cada una desbloquea la siguiente. Detalle y recomendaciones en [`FORMATO.md` §10](FORMATO.md#10-decisiones-abiertas).
+- `docs/youtube/`: estos documentos y el registro `YT-###`.
+- `public/assets/youtube/`: personajes, fondos, props, música, sonidos y narración (ver su `README.md`).
+- `src/video/youtube/`: composiciones; se crea al producir el primer episodio.
+- `public/videos/yt-###-*.mp4`: renders.
 
-1. **Formato:** A "La carpa de los porqués" (recomendado), B "Historia espejo" o C "Club de preguntas".
-2. **Trío:** aprobar o ajustar nombres, edades y caracteres.
-3. **Título** de la serie.
-4. **Jesús en pantalla** (el piloto lo necesita).
-5. **Voces:** Fish, actores o mixto, después de una prueba de casting.
-6. **Canal:** nuevo canal infantil (recomendado) o dentro del actual.
+## Decidido por la persona
+
+- Narradora: la abuela Ana, con **una sola voz**; los personajes actúan sin voz propia.
+- Personajes: Ana, Tomi (12) y Simón (7).
+- Historias bíblicas y humanas, en formato familiar, para todo público.
+- Pantalla: **9:16 vertical**, el formato de los Reels.
+- Canal: el actual de Ismael, con una lista de reproducción propia.
+- La serie **promociona la app de Ismael**: Ana la muestra en su celular, en la enseñanza y en el cierre (reglas en `FORMATO.md` §8.1).
+- Aprobó todas las recomendaciones de `FORMATO.md` §10 (decisiones 1 a 11).
+- Música: la busca la persona con el brief de `MUSICA.md`.
+- Orden: primero la idea y el formato, después las historias bien armadas.
+
+## Decisiones pendientes
+
+Detalle en [`FORMATO.md` §10](FORMATO.md#10-decisiones-aprobadas-y-abiertas). Por hacer: cerrar el título, probar 2 o 3 voces de Ana, elegir el tema de la historia humana y las decisiones de la app (qué funciones mostrar, pantallas reales, enlace de descarga y cuenta de demostración).
 
 ## Qué sigue después de decidir
 
-1. **Diseño:** prompts de las bases del trío, la abuela, Matusalén y la casa, con el método de [`../technical/ANIMACION-POR-CAPAS.md`](../technical/ANIMACION-POR-CAPAS.md); prueba de voces y maqueta de la canción.
-2. **Adaptar el flujo:** las skills `ismv-*` trabajan hoy con `HIST-###`, Reels verticales y una voz narradora. Para YouTube necesitan códigos `YT-###`, escaleta, guion con diálogo, 16:9 y varias voces. También hace falta un spike de sincronía de labios.
-3. **Piloto `YT-001`** por el flujo completo, y una prueba privada con familias antes de abrir el canal.
+1. **Historias:** armar con el esqueleto de `FORMATO.md` §5 los dos pilotos (Zaqueo y una historia humana).
+2. **Diseño:** prompts de las bases de Ana, Tomi y Simón y de la sala, con el método de [`../technical/ANIMACION-POR-CAPAS.md`](../technical/ANIMACION-POR-CAPAS.md); prueba de voces de Ana; música.
+3. **Adaptar el flujo:** las skills `ismv-*` trabajan hoy con `HIST-###` y Reels verticales; necesitan códigos `YT-###` y episodios largos (siguen en 9:16, como los Reels).
+4. **Piloto `YT-001`** por el flujo completo.
 
-## Reglas que ya aplican mientras sea estudio
+## Reglas que ya aplican
 
-- La fidelidad bíblica es la misma de siempre: citas textuales marcadas, paráfrasis fiel y dramatización declarada.
-- No se generan artes ni voces de esta línea hasta aprobar el diseño.
-- No se tocan los Reels ni sus documentos aprobados por esta línea.
+- Fidelidad bíblica de siempre: citas textuales marcadas, paráfrasis fiel y dramatización declarada.
+- Las historias humanas de Ana se declaran como ficción inspirada en la vida; no son testimonios y no se mezclan con los Testimonios, el otro programa de YouTube.
+- No se generan artes ni voces de esta línea hasta aprobar el formato y el diseño.
+- No se tocan los Reels ni sus documentos aprobados.

@@ -34,4 +34,4 @@
 
 ## Para publicar
 
-Hace falta un render sin la etiqueta "ANIMATIC DE REVISIÓN · VOZ TEMPORAL" (`ismael-004-juda-tamar-publicacion.mp4`). La publicación depende de **confirmar el permiso comercial de la voz Fish**. Estado y copy en `docs/deliveries/HIST-004-copy-redes.md`.
+Hace falta un render sin la etiqueta "ANIMATIC DE REVISIÓN · VOZ TEMPORAL" (`ismael-004-juda-tamar-publicacion.mp4`). El permiso de la voz Fish lo dio por resuelto la persona el 2026-11-20 (riesgo asumido, sin confirmar con el soporte de Fish). Estado y copy en `docs/deliveries/HIST-004-copy-redes.md`.

@@ -2,7 +2,7 @@
 
 **Archivo:** `public/videos/ismael-001-origen-review-02.mp4`  
 **Alcance:** pista de audio y muestras visuales, con confirmación de reproducción por la persona.  
-**Resultado:** revisión humana aprobada para esta versión; derechos de publicación de la voz TTS aún por confirmar.
+**Resultado:** revisión humana aprobada para esta versión; el 2026-11-20 la persona dio por resuelto el permiso de la voz TTS (riesgo asumido, sin confirmar con Fish).
 
 ## Verificaciones
 
@@ -21,6 +21,6 @@ La persona reprodujo el video y confirmó que narración, subtítulos, mezcla y 
 ## Estado
 
 **Revisión humana:** aprobada por la persona para el contenido y el render `review-02`.  
-**Publicación:** pendiente de confirmar permiso comercial de la voz TTS con Fish Audio, regenerarla bajo un permiso válido o sustituirla por una voz autorizada. La aprobación creativa no acredita por sí sola derechos de publicación.
+**Publicación:** el 2026-11-20 la persona dio por resuelto el permiso de la voz TTS (mismo criterio que HIST-004; riesgo asumido, sin confirmar con Fish). Falta una versión sin la etiqueta de animatic.
 
 Fuentes consultadas: [planes y FAQ de Fish Audio](https://fish.audio/es/plan/) y [términos del servicio](https://fish.audio/terms/).

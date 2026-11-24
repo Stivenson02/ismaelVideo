@@ -120,7 +120,7 @@ Cada audio tiene su `.words.json` al lado. Las 10 transcripciones dicen el texto
 
 Hay 35,9 s de habla en total. Con las pausas entre audios, la voz termina en 38,9 s y el Reel dura **43,3 s (1300 cuadros)**, con la enseñanza y el sting. No hace falta aplicar los recortes del guion de voz.
 
-**Las citas tienen voces de personaje** (Tamar y Judá) y la narración es de Joss. Las dos van como cita textual RVR1960, con la referencia en pantalla. Que una voz dramatice no convierte la cita en paráfrasis. **Derechos:** falta registrar el plan y el permiso comercial de las tres voces ([`04-juda-tamar-voz.md`](04-juda-tamar-voz.md), "Registro de la voz"). Hasta entonces la voz sirve para el animatic, no para publicar.
+**Las citas tienen voces de personaje** (Tamar y Judá) y la narración es de Joss. Las dos van como cita textual RVR1960, con la referencia en pantalla. Que una voz dramatice no convierte la cita en paráfrasis. **Derechos:** falta registrar el plan y el permiso comercial de las tres voces ([`04-juda-tamar-voz.md`](04-juda-tamar-voz.md), "Registro de la voz"). (Al 2026-11-19 la voz servía solo para el animatic; el 2026-11-20 la persona dio por resuelto el permiso y se publica con estos audios.)
 
 ## 7. Hoja de animación
 
@@ -245,6 +245,6 @@ Cada audio se recorta 6 cuadros después de su última palabra, para que la cola
 ## 8. Pendientes y riesgos
 
 - **Aprobación:** hecha para el animatic el 2026-11-19, a partir del video de revisión `art-inbox/hist-004/_previews/HIST-004-revision.mp4`. Para el video final se vuelven a revisar las hojas ampliadas.
-- **Voz:** falta registrar el plan de Fish y el permiso comercial de Joss, Yuli y GABRIEL-VO.
+- **Voz:** el 2026-11-20 la persona dio por resuelto el permiso (ver [`04-juda-tamar-voz.md`](04-juda-tamar-voz.md), "Registro de la voz"); el plan de Fish queda por registrar.
 - **Video final:** ampliar las hojas ×2 con un ampliador de IA y volver a procesar. El animatic no lo necesita.
 - **Música y efectos** con licencia, y el sting de ~1 s: siguen pendientes, como en el checklist.

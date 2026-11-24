@@ -2,7 +2,7 @@
 
 **Historia:** Agar: vista y escuchada  
 **Documento fuente:** `docs/episodes/01-origen-de-ismael.md`  
-**Estado:** ejecución completa; `review-02` aprobado por la persona; publicación pendiente de confirmar derechos de voz TTS  
+**Estado:** ejecución completa; `review-02` aprobado por la persona; **terminado (2026-11-20)** por decisión de la persona, con el permiso de la voz TTS dado por resuelto  
 **Objetivo aprobado:** animatic audiovisual de revisión, con voz TTS temporal y firma sonora; no es el video final  
 **Formato aprobado:** 1080 × 1920, 30 fps, 1001 cuadros (~33,37 s): 30,35 s de voz de referencia + 3 s de cierre común.
 
@@ -162,5 +162,5 @@ Tras ver `review-01`, la persona pidió usar `public/assets/concepts/episodes/is
 
 ### Revisión humana — `review-02` (2026-11-11)
 
-La persona reprodujo el video y aprobó narración, subtítulos, mezcla y cierre. La revisión creativa queda aprobada. Antes de publicar, confirmar los derechos comerciales de la voz TTS del plan gratuito de Fish Audio o sustituirla por una narración autorizada. Ver `docs/episodes/01-origen-de-ismael-review-02.md`.
+La persona reprodujo el video y aprobó narración, subtítulos, mezcla y cierre. La revisión creativa queda aprobada. El 2026-11-20 la persona dio por resuelto el permiso de la voz TTS (riesgo asumido, sin confirmar con Fish). Ver `docs/episodes/01-origen-de-ismael-review-02.md`.
 

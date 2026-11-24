@@ -1,0 +1,4 @@
+interface:
+  display_name: "ISMV Ana"
+  short_description: "Lleva de a poco el programa de la abuela Ana: estado, siguiente paso y tablero"
+  default_prompt: "Usa $ismv-ana para ver cómo va el programa de Ana y avanzar el siguiente paso."

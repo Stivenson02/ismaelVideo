@@ -48,7 +48,7 @@ Una pieza que no sale de editar la base no es un cuadro de animación: sirve com
 ## 3. Reglas para generar
 
 1. **Fondo liso de croma.** Personajes y props: verde `#00FF00` uniforme, sin sombra ni degradado ni suelo. Capas de fondo con vegetación verde saturada: magenta `#FF00FF`. El sujeto no lleva el color del fondo (nada verde saturado en ropa ni objetos). Un tablero gris pintado no es transparencia.
-2. **Base primero y aprobada (✋).** Ninguna pose ni expresión se genera antes de aprobar la base.
+2. **Base primero.** Ninguna pose ni expresión se genera antes que su base, porque va adjunta. Con `$ismv-artes` todo el lote se genera de corrido y se aprueba al final (decisión de la persona, 2026-11-23); si la persona rechaza una base, se regeneran también sus hojas.
 3. **Toda variante es una edición de la base** (o de la pose indicada), adjuntándola. Se usa la **plantilla de edición** (sección 4), no la Dirección común: repetir la descripción de estilo invita al generador a redibujar todo.
 4. **Si la herramienta permite seleccionar una zona (pincel, inpainting, relleno generativo), selecciona solo lo que cambia.** Es la mejor garantía de que el resto quede idéntico.
 5. **Un archivo por cuadro y por expresión.** Las hojas en cuadrícula (2 × 3) quedan solo como referencia de actuación; no se usan como piezas registradas.
@@ -87,6 +87,12 @@ Requisitos (una vez): `python -m pip install -r tools/requirements.txt`.
 | `python tools/ismv_prep.py montar <grabación> cortes.txt <salida.mp3> --limpiar` | Corta y une fragmentos de una grabación, p. ej. un testimonio leído en una sola toma, separado en frases (una línea `inicio - fin  # nota` o `pausa 0.4` por fragmento). Usa fundidos cortos, limpieza de ruido opcional y volumen normalizado. Deja `<salida>.cortes.json` con la correspondencia de tiempos. |
 | `python tools/ismv_prep.py voz <audio1> <audio2> …` | Tiempos por palabra y pausas de cada audio de Fish (un audio por frase del guion de voz), en `<audio>.words.json`. Usa faster-whisper con el modelo `small`, local. |
 
+| `python tools/ismv_prep.py boca <audio1>.words.json … --out <bocas.json>` | Cortes de boca (*lip-sync*) para un narrador a cámara, a partir de los tiempos por palabra.
+- Cada letra va a una boca: «a» → `a`; «e», «i» e «y» final → `e`; «o» y «u» → `o`; «f» → `f`; «m», «b», «p» y «v» → base cerrada; las demás → `entre`.
+- Pausas: la boca se cierra.
+- `--adelanto` (1 cuadro por defecto) adelanta la boca a la voz.
+- Escribe `[cuadro, boca]` por audio; la composición los suma al inicio de cada audio. |
+
 **`config.json` opcional en la carpeta del set:**
 
 ```json
@@ -114,6 +120,12 @@ Requisitos (una vez): `python -m pip install -r tools/requirements.txt`.
 - **Cara:** un segundo `FigureLayer` con los mismos `x`, `y`, `k`, `flip` y `breathe` y los parches como `arts`. Como el parche solo contiene el rostro, un fundido de 3–5 cuadros entre expresiones no duplica el cuerpo. El parpadeo es un parche de 2–3 cuadros cada 3–5 s en planos sostenidos.
 - **Fondo:** capas de `*.layers.json` con su profundidad `p` y la cámara de `camera.ts`.
 - El plan del episodio (`ismv-plan`) decide si agrega un ayudante para generar `cuts` a 12 fps y un componente de parche con fundido. Este documento no cambia el código.
+- **Narrador a cámara con boca** (desde HIST-007):
+  - Se apilan cuatro `FigureLayer` con el mismo `x`, `y` y `k`: el cuerpo (base con la boca cerrada), una cara opcional (p. ej. la sonrisa del final), la boca y el parpadeo.
+  - En las capas de parche, un id de `cuts` que no está en `arts` (p. ej. `''`) no dibuja nada. Así la boca vuelve a la base cerrada.
+  - Los cortes de boca salen de `ismv_prep.py boca`.
+  - Las ediciones de boca se procesan con `set` y `regions` limitadas a la boca y la mandíbula, para que la cara no salte si el generador tocó las cejas.
+  - Ejemplo: `aCamara()` en `src/video/testimonios/esteban-dejar-de-senalar/shots.ts`.
 
 ## 7. Límites conocidos
 

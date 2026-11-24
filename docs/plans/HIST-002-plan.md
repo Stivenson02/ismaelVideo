@@ -172,7 +172,7 @@ Ejecutado con `ismv-ejecute HIST-002` (todas las tareas). **Resultado: animatic 
 - `lesson`: se resolvió con la placa `frame-abimelech-closing.png` y cámara (rostro, medio cuerpo, rostro); no se alternaron recortes de variantes.
 - Abimelec dormido: placeholder “ABIMELEC DORMIDO — ARTE PENDIENTE” con cama vacía y haz de luz.
 - Los recortes se miden por silueta; el parecido de rostro entre variantes se revisa a simple vista.
-- Voz Fish de referencia, derechos y portada de Instagram siguen pendientes para publicación.
+- Al 2026-11-17: voz Fish de referencia, derechos y portada de Instagram pendientes para publicación. El 2026-11-20 la persona dio por resuelto el permiso de la voz; la portada sigue pendiente.
 
 **Siguiente paso:** la persona ve el MP4; luego `ismv-revision HIST-002`.
 

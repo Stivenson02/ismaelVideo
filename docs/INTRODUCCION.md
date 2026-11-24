@@ -1,11 +1,13 @@
 # Introducción
 
 ## Qué es Ismael Studio
-Un pequeño taller audiovisual local para contar pasajes e historias bíblicas en videos breves de Instagram. Ismael es la marca de la app; los videos cierran con su logo oficial. El tono busca ser cálido, claro y respetuoso con el texto bíblico.
+Un pequeño taller audiovisual local para contar pasajes e historias bíblicas, y testimonios, en videos de Instagram y YouTube. Ismael es la marca de la app; los videos cierran con su logo oficial. El tono busca ser cálido, claro y respetuoso con el texto bíblico.
 
-Desde 2026-11-19 hay una segunda línea: **testimonios animados**. Son historias reales que las personas escriben, convertidas en un guion en primera persona (casi siempre anónimo) y animadas en estilo 2D moderno con la misma técnica. Guía, autorización y flujo en [`testimonios/README.md`](testimonios/README.md).
+Desde 2026-11-19 hay una segunda línea: **testimonios animados**. Son historias reales que las personas escriben, convertidas en un guion en primera persona (casi siempre anónimo) y animadas en estilo 2D moderno con la misma técnica. Desde 2026-11-20 salen también en **versión larga para YouTube**, con cortes cortos para Reels. Guía y flujo en [`testimonios/README.md`](testimonios/README.md).
 
-Desde 2026-11-19 está **en estudio** una tercera línea: **YouTube para niños y familia**. Es un programa largo (8–12 min, 16:9) para niños de 6 a 10 años, con un trío fijo de personajes que recorre historias bíblicas a partir de problemas de la vida real. Todavía no entra al flujo de producción. Investigación, propuestas y decisiones pendientes en [`youtube/README.md`](youtube/README.md).
+Desde 2026-11-19 hay una tercera línea **en definición**: **YouTube, "Las historias de la abuela Ana"** (redefinida el 2026-11-20). Son videos largos (6–9 min, vertical 9:16) en los que la abuela Ana cuenta historias bíblicas y humanas, en formato familiar, a sus nietos Tomi y Simón, con una sola voz narradora y música, para todo público. Vive en su propia carpeta y todavía no entra al flujo de producción. Formato, personajes, música y decisiones pendientes en [`youtube/README.md`](youtube/README.md).
+
+**Los tres tipos de video (desde 2026-11-20):** (1) **Ecos** (los Reels bíblicos), de 30 a 45 s, con gancho, historia corta y cierre, para Instagram y Shorts; (2) **Testimonios**, un programa de YouTube con testimonios largos que se pueden recortar para Reels (y los que salen cortos van directo); (3) **las historias de la abuela Ana**, otro programa de YouTube con historias bíblicas y humanas en formato familiar, hoy en construcción (por ahora se producen Ecos y Testimonios). Cada uno tiene su carpeta. Detalle en [`FLUJO-DE-TRABAJO.md`](FLUJO-DE-TRABAJO.md).
 
 ## Método visual
 Usamos animación 2D minimalista de recortes, con una atmósfera cinematográfica, misteriosa y emocional. Apilamos fondos, personajes y elementos de primer plano; los paneos, acercamientos y desplazamientos entre capas dan movimiento sin dibujar cada cuadro. El formato vertical define la ventana de cámara, no el tamaño del fondo: los escenarios pueden ser panorámicos y recorrerlos es parte clave de la animación. Los detalles se mantienen simples y legibles en formato vertical.

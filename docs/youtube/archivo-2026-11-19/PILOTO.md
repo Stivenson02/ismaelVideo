@@ -1,5 +1,7 @@
 # Piloto y banco de episodios — Ismael YouTube
 
+> **Archivado el 2026-11-20.** Pertenece al estudio del 2026-11-19 (trío de primos, diálogo de varias voces, público de 6 a 10 años). Las ideas de historias del banco siguen sirviendo como cantera, pero los problemas y los diálogos hay que reescribirlos para la abuela Ana, Tomi y Simón con una sola voz. Vigente: [`../FORMATO.md`](../FORMATO.md).
+
 **Estado:** propuesta en estudio (2026-11-19). Es un tratamiento para discutir el formato, **no un guion aprobado**. No entra al flujo de producción hasta que la persona apruebe el formato, el trío y la historia del piloto.
 **Formato que usa:** propuesta A de [`FORMATO.md`](FORMATO.md), "La carpa de los porqués". Personajes en [`PERSONAJES.md`](PERSONAJES.md).
 

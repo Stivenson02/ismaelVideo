@@ -1,7 +1,7 @@
 # Episodio 01 — Agar: vista y escuchada
 
 **Código de historia:** HIST-001  
-**Estado:** guion y render `review-02` aprobados por la persona; publicación pendiente de confirmar derechos de voz TTS  
+**Estado:** **terminado (2026-11-20)** por decisión de la persona. Guion y render `review-02` aprobados por la persona; permiso de la voz TTS dado por resuelto por la persona (ver la entrega)  
 **Referencia:** Génesis 16:7–14, RVR1960  
 **Formato objetivo:** Reel vertical 1080 × 1920, 30 fps  
 **Duración del animatic aprobado:** 1001 cuadros (~33,37 s): audio de referencia de 30,35 s y cierre fijo de 3 s  
@@ -93,7 +93,7 @@ Si estas historias te ayudan, síguenos para compartir más.
 
 ## Brief de ejecución aprobado — animatic
 
-- **Estado:** ejecución completa y `review-02` aprobado por la persona. Antes de publicar, confirmar permiso de uso comercial para la voz TTS o sustituirla por una voz autorizada.
+- **Estado:** ejecución completa y `review-02` aprobado por la persona. El 2026-11-20 la persona dio por resuelto el permiso de la voz TTS; falta una versión sin etiqueta de animatic para subirlo.
 - **Guion:** aprobado en este documento. `src/video/episodes/ismael-origin/story.ts` conserva texto/estructura anterior; alinearlo palabra por palabra sin reescribir el guion.
 - **Recursos:** Agar y mensajero están disponibles como recortes completos. Usar el fondo compuesto completo de Shur, no las capas que tienen cuadrícula opaca. La imagen de Agar en la fuente y el primer plano son referencias compuestas.
 - **Audio:** usar la voz TTS de 30,35 s como audio temporal en el animatic. Conservar el sting Mixkit original de 4,05 s y crear la copia de hasta 3 s indicada en el plan. No añadir música ni ambientes.

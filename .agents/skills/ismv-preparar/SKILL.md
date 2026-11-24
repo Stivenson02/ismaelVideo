@@ -23,10 +23,9 @@ Actúa como gate entre la preparación editorial/visual y la planificación téc
 - Si es un **testimonio** (`docs/testimonios/`), además verifica:
   - guion aprobado y, si se pactó, confirmado por quien dio el testimonio;
   - documento anonimizado según la tabla de consentimiento;
-  - aviso "Testimonio real" (y "nombre cambiado" / "voz recreada" si aplica) previsto en pantalla;
-  - para `video-final`, autorización escrita que cubra voz, nombre o alias, parecido y plataformas usados.
+  - aviso "Testimonio real" (y "nombre cambiado" / "voz recreada" si aplica) previsto en pantalla.
 
-  Sin autorización escrita, el estado máximo es `ready-for-plan` para animatic.
+  El permiso no se verifica ni limita el objetivo: si la persona mandó su testimonio, acepta que se publique (decisión del 2026-11-24, `docs/testimonios/README.md`).
 - Si el episodio usa animación por capas, exige la preproducción (`<slug>-preproduccion.md`): sets y capas procesados con su `*.set.json`/`*.layers.json`, avisos de QA resueltos o aceptados por la persona, piezas aprobadas y una hoja de animación anclada a la voz medida. Un set con avisos de "no es edición fiel" sin resolver es `needs-review`.
 
 ## Resultado

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ISMV Artes"
+  short_description: "Genera todos los artes desde el documento de prompts"
+  default_prompt: "Usa $ismv-artes para generar de corrido todos los artes de esta historia desde su documento de prompts y pedirme la aprobación al final."

@@ -51,3 +51,8 @@ __pycache__/
 *.webm
 public/videos/*
 !public/videos/.gitkeep
+
+# Música y efectos de terceros (Pixabay, Bensound…): sus licencias prohíben distribuir los archivos sueltos.
+# Viven solo en local; registro y pruebas de licencia en docs/youtube/MUSICA.md y art-inbox/youtube/musica-licencias/.
+/public/assets/audio/music/
+/public/assets/audio/sfx/terceros/

@@ -1,6 +1,6 @@
 # HIST-002 — Una verdad a medias: Abraham, Sara y Abimelec
 
-**Revisión creativa:** aprobada por la persona el 17 de noviembre de 2026 tras ver `review-06` completo. **Estado de publicación:** pendiente de resolver los derechos comerciales de la voz Fish Audio generada en cuenta Free y de preparar/exportar una portada vertical aprobada para Instagram. El render sigue siendo un animatic, no un video final.
+**Revisión creativa:** aprobada por la persona el 17 de noviembre de 2026 tras ver `review-06` completo. **Estado de publicación:** **terminado (2026-11-20)**, por decisión de la persona. La voz Fish (cuenta Free, voz `AUDIO DE TERROR`) se da por resuelta (ver abajo). Para subirlo falta preparar/exportar una portada vertical aprobada para Instagram y una versión sin la etiqueta de animatic; el render sigue siendo un animatic, no un video final.
 
 ## Video
 
@@ -28,7 +28,8 @@ Génesis 20
 
 ## Pendientes antes de publicar
 
-- Confirmar derechos comerciales de la narración Fish Audio generada con cuenta Free o regenerarla bajo condiciones autorizadas; consultar `public/assets/audio/README.md`.
+- Voz: resuelta por la persona el 2026-11-20 (mismo criterio que HIST-004: indica que ya subió de plan la cuenta de Fish y que las voces que usa son públicas). Riesgo asumido; no se confirmó con Fish. Ver `public/assets/audio/README.md`.
+- `review-06` lleva la etiqueta "ANIMATIC DE REVISIÓN · VOZ TEMPORAL" en pantalla; hace falta una versión de publicación sin ella. El plan también registra un plano con el placeholder "ABIMELEC DORMIDO — ARTE PENDIENTE"; confírmalo viendo el MP4.
 - Preparar y aprobar una portada vertical propia del episodio en `public/assets/social/abraham-sara-abimelech/`, usando el símbolo oficial de Ismael.
 - El video final requiere los fondos y elementos por capas pendientes, según `docs/plans/HIST-002-plan.md`.
 

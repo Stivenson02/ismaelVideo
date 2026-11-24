@@ -17,6 +17,7 @@ Evalúa el resultado de una ejecución concreta y entrega hallazgos accionables.
   - que el conflicto quede claro antes del segundo 5;
   - que haya un evento visual cada 2–3 s, sin tramos muertos;
   - que la revelación caiga en el último ~15 %;
+  - que el cierre sea una **frase remate** (reflexión de una frase, dicha por el narrador y en pantalla, con una pausa breve antes) y no un corte seco; no aplica a episodios aprobados antes del 2026-11-20;
   - que el final empalme con el inicio al repetirse;
   - que el sting de ~1 s no rompa el bucle;
   - que se respeten las zonas seguras.
@@ -24,7 +25,7 @@ Evalúa el resultado de una ejecución concreta y entrega hallazgos accionables.
   En episodios anteriores, comprueba que el gancho tenga una acción animada legible, que su puente al relato funcione y que la enseñanza/remate entren con sentido a la placa común.
 - En un **testimonio**, en lugar de fidelidad bíblica revisa:
   - fidelidad al testimonio escrito: ningún hecho, diálogo ni emoción añadidos;
-  - cumplimiento del consentimiento y del anonimato: alias, personaje genérico o parecido autorizado, ningún dato identificable en voz, pantalla ni arte, terceros no identificables;
+  - cumplimiento del anonimato: alias, personaje genérico o parecido pedido por la persona, ningún dato identificable en voz, pantalla ni arte, terceros no identificables (personajes inventados y con cara; la silueta solo para seres santos);
   - aviso "Testimonio real" (y "nombre cambiado" / "voz recreada") legible en pantalla;
   - sobriedad en los momentos duros, sin afirmaciones médicas añadidas;
   - que un versículo en pantalla se presente como referencia del equipo, no como palabras de la persona.

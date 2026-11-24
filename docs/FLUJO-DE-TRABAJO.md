@@ -2,6 +2,16 @@
 
 Este flujo convierte una idea en un Reel bíblico aprobado y reproducible. Las skills propias del proyecto automatizarán cada etapa; **la aprobación editorial y de arte sigue siendo humana**. Ninguna skill debe saltarse un estado pendiente ni inventar una aprobación.
 
+## Tres tipos de video (desde 2026-11-20)
+
+| Tipo | Dónde se publica | Duración | Código y documentos |
+|---|---|---|---|
+| **Ecos** (los Reels bíblicos: gancho, historia corta y cierre) | Instagram (Reels) y YouTube (Shorts) | 30–45 s | `HIST-###`, `docs/episodes/` |
+| **Testimonios** (historias reales, con una sola voz: la de quien cuenta) | **Programa de YouTube**, siempre en versión larga; ya producida y aprobada, de ella se saca un guion base para Ecos (Reels y Shorts) | Larga: de 3 a 8 min (propuesta, la fija el texto). Eco: 45–60 s | `HIST-###`, `docs/testimonios/` |
+| **Las historias de la abuela Ana** (historias bíblicas y humanas, en formato familiar) | **Programa de YouTube** | 6–9 min | `YT-###`, `docs/youtube/` |
+
+YouTube tiene entonces dos programas, Testimonios y Ana (esta última en construcción); Ecos es el tercero y sale como Reels y Shorts. Cada tipo tiene su carpeta y no se mezclan. Este documento describe el flujo completo de Ecos y de los testimonios. Ana es un sueño en construcción que se lleva de a poco con `$ismv-ana` ([`youtube/README.md`](youtube/README.md)).
+
 ## Mapa completo
 
 ```text
@@ -17,8 +27,9 @@ Las skills viven en `.agents/skills/`. Basta con escribir el comando de la tabla
 |---|---|---|---|---|
 | 1. Historia | agente | `$ismv-historia <idea, pasaje o experiencia>` | Idea registrada, contexto y propuesta de historia con código `HIST-###` | Aprobar la historia |
 | 2. Guion | agente | `$ismv-guion HIST-###` | Voz con gancho moderno, texto en pantalla y desglose visual | Aprobar el guion |
-| 3. Recursos | agente | `$ismv-recursos HIST-###` | Checklist, `<slug>-prompts.md` (escenas, capas, props, bases y una hoja de sprites por movimiento) y `<slug>-voz.md` (audios para Fish) | — |
-| 4. Generar | persona | — | Imágenes en `art-inbox/<hist>/…` (o pegadas en el chat), siguiendo el orden del documento de prompts; audios de Fish en `public/assets/audio/narration/` | Aprobar escenas y bases antes de pedir capas y hojas |
+| 3. Recursos | agente | `$ismv-recursos HIST-###` | Checklist, `<slug>-prompts.md` (escenas, capas, props, bases y una hoja de sprites por movimiento, con su «Lista de generación») y `<slug>-voz.md` (audios) | — |
+| 4. Artes | agente (Codex u otro con generador de imágenes) | `$ismv-artes HIST-###` | Todas las imágenes del documento de prompts, generadas de corrido y guardadas en `art-inbox/<hist>/…`, sin aprobaciones en medio; y las pantallas de la app, si las hay, recreadas con la réplica en código (`src/video/brand/app/`) | Aprobar los artes al final del lote o decir cuáles mejorar |
+| 4b. Voz y sonido | persona | — | Audios (Fish o voz propia) en `public/assets/audio/narration/`; música y efectos con licencia | — |
 | 5. Preproducción | agente | `$ismv-preproduccion HIST-###` | Piezas recortadas y alineadas, hojas de QA, video corto de cada gesto, tiempos de voz y hoja de animación cuadro a cuadro | Aprobar los artes o pedir regenerar |
 | 6. Gate | agente | `$ismv-preparar HIST-### animatic` (o `video-final`) | Brief y estado `ready-for-plan` | — |
 | 7. Plan | agente | `$ismv-plan HIST-###` | Plan técnico y storyboard en el panel | Aprobar el plan |
@@ -34,7 +45,7 @@ Historias reales que la persona **escribe**, contadas en primera persona y anima
 
 | Paso | Quién | Qué se escribe | Qué sale | ✋ |
 |---|---|---|---|---|
-| 0. Pedir el testimonio | persona usuaria | — | El texto de la persona (preguntas guía en `testimonios/README.md`) y su autorización | — |
+| 0. Pedir el testimonio | persona usuaria | — | El texto de la persona (preguntas guía en `testimonios/README.md`) | — |
 | 1. Historia | agente | `$ismv-testimonio <texto pegado o ruta>` | Registro `HIST-###`, original guardado en privado (`art-inbox/`), mapa de la historia anonimizado, temas sensibles, enfoque y preguntas pendientes | Aprobar el enfoque |
 | 2. Guion | agente | `$ismv-guion HIST-###` | Narración en primera persona con gancho y orden; "Testimonio real · nombre cambiado · voz recreada" en pantalla | Aprobar el guion; idealmente lo confirma quien dio el testimonio |
 | 3–10 | igual | `$ismv-recursos HIST-###` … `$ismv-cerrar HIST-###` | Igual que arriba, con la dirección visual moderna. El guion de voz lo lee la persona o se genera en Fish | Igual que arriba |
@@ -43,7 +54,8 @@ Diferencias con la línea bíblica:
 - **Anonimato por defecto:** alias, personaje genérico, sin datos que identifiquen. En `docs/` todo va anonimizado y el texto original queda fuera de git.
 - **Fidelidad:** al testimonio escrito, no a un pasaje. Se resume y se ordena, pero no se añaden hechos, diálogos ni emociones.
 - **Voz:** la persona lee el guion aprobado, o voz recreada en Fish, declarada en pantalla y en el copy.
-- **Consentimiento:** el gate de `video-final` y el cierre exigen la autorización escrita con el alcance usado.
+- **Permiso (decisión del 2026-11-24):** si alguien manda su testimonio, es porque acepta que se cuente y se publique (video largo y Ecos). La persona usuaria está en contacto constante con quien lo da y se encarga de esa comunicación. No se pide autorización escrita ni constancia, y el permiso no bloquea ninguna etapa ni la publicación.
+- **Programa de YouTube (desde 2026-11-20):** todo testimonio se produce primero como versión larga para YouTube, **con una sola voz: la de quien cuenta su historia** (decisión del 2026-11-22). Cuando la larga está producida y aprobada, de ella se saca un guion base para los Ecos (Reels y Shorts), con fragmentos exactos de sus audios y planos y su propio cierre. Comparten código `HIST-###` y documento; se aprueban y se cierran por separado.
 
 **Reparto de trabajo (desde 2026-11-19):** el agente entrega el documento de prompts. La persona genera todas las imágenes y la voz. La preproducción las convierte en piezas animables y en una hoja de animación cuadro a cuadro. La ejecución solo ensambla esas piezas en Remotion, con movimiento de personajes, cámara, textos y sonido. Método: [`technical/ANIMACION-POR-CAPAS.md`](technical/ANIMACION-POR-CAPAS.md).
 
@@ -66,14 +78,14 @@ Estructura de retención aprobada por la persona el 2026-11-17, a partir de [`do
 2. **Conflicto (antes del segundo 5):** quién sufre, qué pierde y quién tiene el poder.
 3. **Giros:** cada tramo empieza con *pero / así que / entonces*, no con "y después". Hay un re-gancho cada 5–8 s.
 4. **Revelación (último ~15 %):** paga lo que prometía el gancho. Es el clímax visual y emocional.
-5. **Remate en bucle:** la última frase enlaza con la primera, para que la repetición se sienta continua. La enseñanza cabe en **una línea**, hablada o en pantalla; no es un bloque aparte. **Sin CTA hablado:** la invitación a seguir va en el copy de la publicación (`ismv-cerrar`).
+5. **Frase remate (reflexión de cierre):** desde 2026-11-20 la historia no termina en seco. Cierra con una **reflexión de una sola frase** (unas 8–15 palabras), **dicha por el narrador y escrita en pantalla**, con una pausa breve de silencio antes para que caiga. Dice lo que la historia deja y, si se puede, enlaza con el gancho para que la repetición se sienta continua. Es una aplicación, no una cita bíblica. **Sin CTA hablado:** la invitación a seguir va en el copy de la publicación (`ismv-cerrar`).
 6. **Cierre de marca (~1 s):** sting y símbolo de Ismael integrados sobre el último plano, según `docs/DIRECCION-VISUAL.md`.
 
 **Vocabulario sensible para plataformas:** no usar "morir", "muerte", "matar", "quemar" ni términos de violencia explícita en la voz ni en pantalla. Parafrasear de forma fiel y menos explícita ("quedó viuda", "ordenó castigarla") y anotar la atenuación en las notas editoriales. Las citas textuales que contengan esas palabras se evitan o se recortan.
 
 Ritmo visual: un evento visual cada 2–3 s (corte, movimiento de cámara, gesto con sprite, expresión, capa o texto clave), alternando escalas de plano. Audio: voz sin silencios muertos, ambiente, efectos en los giros y música con licencia.
 
-HIST-001 y HIST-002 se aprobaron con la estructura anterior (gancho cotidiano, enseñanza, CTA y placa de 3 s) y no se rehacen automáticamente.
+HIST-001 y HIST-002 se aprobaron con la estructura anterior (gancho cotidiano, enseñanza, CTA y placa de 3 s) y no se rehacen automáticamente. Tampoco llevan la frase remate dicha por el narrador (desde 2026-11-20); HIST-004 ya cierra con una enseñanza en pantalla, sin voz. Se agrega solo si la persona lo pide.
 
 El documento del episodio separa el **texto narrado** del **desglose visual**. Para cada beat visual anota duración estimada, acción, recursos y transición. La persona revisa el enfoque, el guion y los artes antes de tratarlos como aprobados.
 
@@ -103,7 +115,8 @@ La misma skill no procesa el resto del índice ni salta a otra historia. El plan
 | 1. Idea, historia e investigación | `ismv-historia` | La persona comparte una idea, una experiencia, un pasaje o una Biblia/material de referencia; también puede apuntar a una ficha de `docs/ideas/`. | Conserva la idea original en `docs/ideas/`, investiga contexto, separa texto bíblico de interpretación y propone historia(s), enfoque y enseñanza. La persona elige y aprueba una historia. |
 | 2. Guion | `ismv-guion` | Recibe la historia aprobada, audiencia, duración aproximada y CTA vigente si aplica. | Escribe narración con gancho, historia y enseñanza; define el remate y la opción de invitación. Separa voz de la mini escena del gancho, el desenlace visual y las transiciones. Distingue cita, paráfrasis y aplicación. La persona revisa y aprueba el texto y el enfoque visual. |
 | 3. Recursos | `ismv-recursos` | Recibe guion y escenas aprobados, y consulta `public/assets/`, el catálogo y la dirección visual. | Mapea el gancho cotidiano, la historia bíblica, la enseñanza, el remate y la portada vertical de Instagram a recursos existentes; verifica formato, alfa, dimensiones, cobertura de cámara, consistencia y estado. Entrega el checklist, el **documento de prompts** (`<slug>-prompts.md`) y el **guion de voz** (`<slug>-voz.md`). Los prompts van en orden de creación: escenas y capas, props, bases de diseño y una hoja de sprites por movimiento, con la tabla de entrega (ID → archivo en `art-inbox/`). El guion de voz divide el texto aprobado en audios de una frase. La persona genera los artes y la voz. |
-| 4. Preproducción | `ismv-preproduccion` | Recibe los artes en `art-inbox/<hist>/` (o pegados en el chat) y la narración de Fish. | Con `tools/ismv_prep.py` recorta, registra y estabiliza sets, extrae parches de expresión, prepara capas de fondo y mide la voz por palabra. Muestra hojas de QA y videos cortos de cada gesto. Escribe la hoja de animación cuadro a cuadro en `<slug>-preproduccion.md`. La persona aprueba los artes. |
+| 3b. Artes | `ismv-artes` | Recibe el documento de prompts de `ismv-recursos` (en el repositorio con Codex, o adjunto con la skill en ChatGPT). | Genera de corrido cada imagen de la «Lista de generación», la revisa (croma, sin texto, cuadrícula, personajes con cara), la guarda con su nombre en `art-inbox/<hist>/` y lleva un registro privado. Si el documento pide pantallas de la app, las recrea con la réplica en código y las renderiza con `npx remotion still` (texto bíblico en RV1960 de bolls.life). Al final pide una sola aprobación: si la persona dice que no, regenera las que pida y lo que dependa de ellas. No genera voz ni música (decisión de la persona, 2026-11-23). |
+| 4. Preproducción | `ismv-preproduccion` | Recibe los artes aprobados en `art-inbox/<hist>/` (o pegados en el chat) y la narración. | Con `tools/ismv_prep.py` recorta, registra y estabiliza sets, extrae parches de expresión, prepara capas de fondo y mide la voz por palabra. Muestra hojas de QA y videos cortos de cada gesto. Escribe la hoja de animación cuadro a cuadro en `<slug>-preproduccion.md`. La persona aprueba los artes. |
 | 5. Preparación / gate | `ismv-preparar` | Recibe historia, guion, checklist y preproducción revisados. | Verifica que las aprobaciones y archivos requeridos correspondan al objetivo elegido. Produce un brief de producción y marca `ready-for-plan`, `needs-review` o `blocked`, con razones concretas. |
 | 6. Plan | `ismv-plan` | Solo inicia con brief `ready-for-plan`. | Revisa el código y las decisiones técnicas; convierte la hoja de animación en tareas ordenadas, archivos afectados, dependencias, criterios de aceptación, recursos, riesgos y forma de revisión. Produce un plan `plan-draft`; la persona debe aprobarlo antes de ejecución. |
 | 7. Ejecución | `ismv-ejecute` | Recibe código `HIST-###` o nombre exacto y un plan `plan-approved` para esa historia. | Sigue el plan, actualiza código y documentación, y reporta avance, desvíos y pendientes. No modifica guion o arte aprobados por su cuenta. |
@@ -157,11 +170,13 @@ Mientras solo haya un episodio, su documento puede reunir historia, guion y recu
 
 ## Estado actual del proceso
 
-- HIST-001 ejecutó su plan y la persona aprobó el render `public/videos/ismael-001-origen-review-02.mp4`. Antes de publicar, confirmar los derechos comerciales de la voz Fish o regenerarla en Fish con condiciones autorizadas.
+- HIST-001 ejecutó su plan y la persona aprobó el render `public/videos/ismael-001-origen-review-02.mp4`. El 2026-11-20 la persona dio por resuelto el permiso de la voz Fish; falta una versión sin la etiqueta de animatic para subirlo.
 - `SPIKE-001` completó la investigación de técnicas 2D; el resultado describe la cámara multiplano como base y advierte que los fondos actuales sirven principalmente como referencia o para un animatic controlado.
-- Las nueve skills de etapa `ismv-*` están creadas en `.agents/skills/`; `ismv-producciones` es transversal y las skills oficiales de Remotion siguen intactas como referencia técnica.
+- Las nueve skills de etapa `ismv-*` están creadas en `.agents/skills/`; `ismv-producciones` es transversal, `ismv-ana` lleva de a poco el programa de Ana (fuera del flujo de producción) y las skills oficiales de Remotion siguen intactas como referencia técnica.
 - 2026-11-19: se adoptó la **animación por capas desde una base** (`docs/technical/ANIMACION-POR-CAPAS.md`) y la etapa de preproducción con `tools/ismv_prep.py`. HIST-004 es el primer episodio que la usa; su documento de prompts ya sigue el método. El 2026-11-20 la persona aprobó el animatic de HIST-004 y fijó este formato (fondos multiplano, hojas de sprites a 12 fps, bucle con sting de ~1 s) como **estándar para todos los videos**, publicados en Instagram (Reels) y YouTube (Shorts).
+- 2026-11-20: la persona dio por **terminados** HIST-004, HIST-001 y HIST-002 (permiso de la voz de Fish dado por resuelto por la persona). Para subirlos falta la portada de HIST-004 y de HIST-002, y versiones sin la etiqueta de animatic de HIST-001 y HIST-002. También fijó el **modo narrador**: una sola voz narradora por video, con los personajes visibles pero sin voz propia y las citas dichas por el narrador. HIST-004 conserva sus dos voces de cita ya aprobadas; el modo aplica a las historias nuevas.
+- 2026-11-20: la persona fijó **tres tipos de video** (Reels bíblicos, Testimonios y las historias de la abuela Ana; ver arriba). Los testimonios salen también **largos en YouTube**, con cortes cortos para Reels. Y el cierre de los Reels pasa a ser una **frase remate**: una reflexión de una sola frase, dicha y en pantalla, antes del sting. El equipo de la persona notó que los Reels terminaban en seco. Ana sigue contando historias bíblicas y humanas, en formato familiar. El formato de los Reels bíblicos se llama **Ecos**. Ana es un sueño en construcción (skill `ismv-ana`); por ahora se producen Ecos y Testimonios.
 - `ismv-producciones` es una skill transversal de solo lectura que lista el estado de todas las historias y sus bloqueos.
 - Cada historia usa un código estable registrado en `docs/episodes/INDEX.md`; `HIST-001` identifica el episodio de Agar.
 - El siguiente trabajo metodológico es usar `ismv-historia` con una idea o pasaje real y ajustar la skill si el uso revela un problema concreto.
-- `HIST-001`: plan ejecutado y review-02 aprobado por la persona. La entrega del copy está en `docs/deliveries/HIST-001-copy-redes.md`; antes de publicar, confirmar los derechos comerciales de la voz Fish o regenerarla en Fish con condiciones autorizadas.
+- `HIST-001`: plan ejecutado y review-02 aprobado por la persona. La entrega del copy está en `docs/deliveries/HIST-001-copy-redes.md`; el 2026-11-20 la persona dio por resuelto el permiso de la voz Fish.

@@ -1,14 +1,14 @@
 # HIST-004 — Tamar, Judá y las pruebas que no pudo negar
 
 **Revisión creativa:** aprobada por la persona el 20 de noviembre de 2026, después de ver `review-01` ([informe](../episodes/04-juda-tamar-review-01.md)).
-**Estado de publicación:** **listo para revisión de copy; publicación pendiente: voz.**
-1. **Voz:** los 10 audios se generaron con la **cuenta gratuita** de Fish Audio (confirmado el 2026-11-20).
-   - Las voces son de uso libre, pero los términos de Fish limitan a uso personal y no comercial lo generado sin plan pago. Por eso no son publicables en la cuenta de la marca.
-   - Hay que regenerarlos en un plan pago y volver a renderizar el MP4 de publicación.
-   - Antes de pagar, conviene confirmar con el soporte de Fish que esas voces de la comunidad se pueden usar comercialmente (ver "Pendientes").
+**Estado de publicación:** **terminado (2026-11-20); listo para subir.** La voz ya no bloquea, por decisión de la persona; solo queda aprobar la portada.
+1. **Voz (resuelta por la persona el 2026-11-20):** los 10 audios se generaron el 2026-11-19 con la **cuenta gratuita** de Fish Audio. La persona indica que ya subió de plan la cuenta (plan por registrar) y que Joss, Yuli y GABRIEL-VO son voces públicas, las que usa, así que publica con estos audios sin regenerarlos.
+   - Riesgo que asume la persona: los términos de Fish limitan a uso personal y no comercial lo generado sin plan pago, y no se confirmó con el soporte de Fish.
+   - Si algún día se quiere cerrar ese riesgo: regenerarlos en un plan pago y volver a renderizar el MP4 de publicación.
+   - Opcional: confirmar con el soporte de Fish que esas voces de la comunidad se pueden usar comercialmente.
 2. **Portada:** aprobar la portada propuesta.
 
-El copy, la portada y el montaje no cambian. **No subas todavía** `ismael-004-juda-tamar-publicacion.mp4`: lleva la voz de la cuenta gratuita.
+El copy, la portada y el montaje no cambian. Puedes subir `ismael-004-juda-tamar-publicacion.mp4`.
 
 ## Video de publicación (Instagram Reels y YouTube Shorts)
 
@@ -84,7 +84,7 @@ Judá y Tamar, Juda y Tamar, Tamar y Judá, Tamar y Juda, Génesis 38, Genesis 3
 
 ## Pendientes antes de publicar
 
-1. **Regenerar la voz en un plan pago de Fish:**
+1. **Voz: ya no bloquea (decisión de la persona, 2026-11-20).** Ruta opcional si algún día se quiere cerrar el riesgo, regenerando en un plan pago de Fish:
    - Mismos 10 textos de `docs/episodes/04-juda-tamar-voz.md`, con las mismas voces (Joss, Yuli y GABRIEL-VO) si su licencia permite uso comercial, y los mismos nombres de archivo.
    - Después: medir con `voz`, ajustar en `story.ts` y `shots.ts` los cuadros que se muevan y renderizar de nuevo con `render:juda-tamar-publicacion`.
    - Anotar el plan y la fecha en el "Registro de la voz".

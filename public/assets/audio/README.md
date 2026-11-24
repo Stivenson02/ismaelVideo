@@ -12,6 +12,8 @@ Guardar cada generación descargada como archivo local del episodio. Conservar u
 - Que una voz sea "de uso libre" cubre la voz, no la cuenta: con la cuenta gratuita, el audio sigue siendo no comercial.
 - Los términos piden declarar que el contenido se creó con IA cuando se distribuye, así que el copy de cada video lleva una línea que lo dice.
 - Antes de publicar con voces de la comunidad, confirmarlo con el soporte de Fish.
+- **Decisión de la persona (2026-11-20, HIST-004; extendida ese día a HIST-001 y HIST-002):** indica que ya subió de plan la cuenta de Fish (plan por registrar) y que las voces que usa son públicas, así que da por resuelto el permiso y publica con los audios actuales. Es un riesgo que asume la persona: no se confirmó con el soporte de Fish y los 10 audios se generaron con la cuenta gratuita.
+- **Modo narrador (2026-11-20):** los videos usan **una sola voz narradora**; los personajes no tienen voz propia y las citas las dice el narrador. Así se registra y se licencia una sola voz por video. HIST-004 se dejó como estaba (dos voces de cita ya aprobadas).
 
 Esto no es asesoría legal.
 

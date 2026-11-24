@@ -1,12 +1,14 @@
 # Investigación — YouTube para niños y familia
 
+> **Nota del 2026-11-20:** esta investigación se hizo para un programa infantil (6 a 10 años). La línea ahora es *Las historias de la abuela Ana*, para todo público y con una sola voz. Los datos sobre Bible Chat, los programas bíblicos animados y las reglas de YouTube siguen siendo útiles, pero **§3 (reglas para contenido infantil) hay que revisarla de nuevo** antes de subir el primer video. Formato vigente en [`FORMATO.md`](FORMATO.md).
+
 **Fecha:** 2026-11-19
 **Motivo:**
 - La persona vio un comercial de **Bible Chat** que contaba problemas humanos comunes (no testimonios) y los atravesaba con una historia bíblica.
 - Quiere abrir una línea de **YouTube para niños**: un programa largo con personajes fijos que recorran historias de la Biblia.
 
 **Alcance:** Bible Chat, programas bíblicos infantiles en español e inglés, referentes seculares y reglas de YouTube para contenido infantil.
-**Estado:** estudio. Las propuestas que salen de aquí están en [`FORMATO.md`](FORMATO.md) y no están aprobadas.
+**Estado:** estudio. Las propuestas del estudio anterior están en [`archivo-2026-11-19/FORMATO.md`](archivo-2026-11-19/FORMATO.md); el formato vigente es [`FORMATO.md`](FORMATO.md) y tampoco está aprobado.
 
 ### Cómo leer las fuentes
 
@@ -45,7 +47,7 @@ Las páginas de ayuda de YouTube no muestran fecha de actualización y cambian s
 ### Qué nos sirve
 
 - **No compite con nosotros en niños.** Apunta a adultos con dolor o culpa y produce en masa con IA. Sí confirma que en español funciona **alternar la vida cotidiana con la Biblia**.
-- **Para YouTube niños:** es la base de la propuesta B, "Historia espejo" ([`FORMATO.md` §2](FORMATO.md#2-tres-propuestas-de-formato)): el problema de los niños y la historia bíblica se intercalan y riman.
+- **Para YouTube niños:** es la base de la propuesta B, "Historia espejo" ([`archivo-2026-11-19/FORMATO.md` §2](archivo-2026-11-19/FORMATO.md#2-tres-propuestas-de-formato)): el problema de los niños y la historia bíblica se intercalan y riman.
 - **Para los Reels de adultos (idea, no aplicada):** un **"Reel espejo"**.
   - Los Reels ya abren con un caso moderno y un puente hacia el relato (`docs/FLUJO-DE-TRABAJO.md`).
   - El Reel espejo iría más allá: el caso moderno no se queda en el gancho, sino que **vuelve** en los giros y en el remate, intercalado con el relato. Por ejemplo, la mujer que espera un mensaje que no llega, alternada con Agar en el desierto.
@@ -77,7 +79,7 @@ NT Kids Español, Dibujos Bíblicos, Mi Pequeña Biblia, Dibujos de Fe y otros. 
 1. **El esquema "problema moderno → historia bíblica → regreso al problema"** ya existe en Superlibro y VeggieTales. No se encontró en canales hispanos independientes, así que en español **el espacio para un trío propio con buena producción está libre** [Práctica].
 2. **El preescolar en español lo domina la música** (Biper, 3 Palavrinhas, El Reino Infantil). Un trío narrativo encaja mejor con niños de **6 a 10 años** [Práctica].
 3. **Lo que más se ve son los compilados**, también en el sector bíblico: los "Remix" de Superlibro y los "+ More" de Saddleback [Secundaria].
-4. **Lo que se leería como copia:** niño + niña + robot o mascota tecnológica, un libro o aparato que habla, un portal o una máquina del tiempo. **Observar sin cambiar nada tampoco es nuevo** (Hanna-Barbera). Nuestra diferencia tiene que estar en el dispositivo (imaginación y sin portal), en el mundo (casa de una abuela latinoamericana), en el trío y en el estilo (recortes y sombras). Ver [`FORMATO.md` §3](FORMATO.md#3-cómo-nos-diferenciamos).
+4. **Lo que se leería como copia:** niño + niña + robot o mascota tecnológica, un libro o aparato que habla, un portal o una máquina del tiempo. **Observar sin cambiar nada tampoco es nuevo** (Hanna-Barbera). Nuestra diferencia tiene que estar en el dispositivo (imaginación y sin portal), en el mundo (casa de una abuela latinoamericana), en el trío y en el estilo (recortes y sombras). Ver [`archivo-2026-11-19/FORMATO.md` §3](archivo-2026-11-19/FORMATO.md#3-cómo-nos-diferenciamos).
 
 ### IA en contenido bíblico
 
@@ -181,7 +183,7 @@ NT Kids Español, Dibujos Bíblicos, Mi Pequeña Biblia, Dibujos de Fe y otros. 
 
 ## 5. Implicaciones para Ismael
 
-Llevadas a propuestas concretas en [`FORMATO.md`](FORMATO.md):
+Llevadas a propuestas concretas en el estudio anterior ([`archivo-2026-11-19/FORMATO.md`](archivo-2026-11-19/FORMATO.md)):
 
 1. **Público de 6 a 10 años, para ver en familia.** El preescolar lo domina la música.
 2. **Episodios de 8–12 min** (piloto de 8). Más adelante, compilados de 20–30 min o más.

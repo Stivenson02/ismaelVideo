@@ -157,7 +157,7 @@ No hay disolvencias entre rostros.
 ## 8. Bloqueos y siguiente paso
 
 1. **Arte:** recibido completo el 2026-11-19 (prioridades A, B y C) y procesado en preproducción. La persona aprobó todas las piezas para el animatic el 2026-11-19 (estado `animatic`), aceptando las observaciones de [`04-juda-tamar-preproduccion.md`](04-juda-tamar-preproduccion.md) §3. Para el video final hay que ampliar ×2 las hojas de sprites.
-2. **Voz:** los 10 audios llegaron el 2026-11-19 y ya están medidos. Narra Joss; las citas tienen voz de personaje (Yuli para Tamar, GABRIEL-VO para Judá). Falta registrar el plan y el permiso comercial en [`04-juda-tamar-voz.md`](04-juda-tamar-voz.md).
+2. **Voz:** los 10 audios llegaron el 2026-11-19 y ya están medidos. Narra Joss; las citas tienen voz de personaje (Yuli para Tamar, GABRIEL-VO para Judá). El 2026-11-20 la persona dio por resuelto el permiso comercial; el registro está en [`04-juda-tamar-voz.md`](04-juda-tamar-voz.md).
 3. **Música y efectos:** elegir pistas con licencia comercial y registrarlas en el catálogo.
 4. **Sting de ~1 s:** queda para el plan, igual que el cambio de `IsmaelOutro.tsx`.
 

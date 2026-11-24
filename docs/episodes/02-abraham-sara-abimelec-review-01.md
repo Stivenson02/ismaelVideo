@@ -37,7 +37,7 @@
 
 - Abimelec dormido (`ABIMELEC DORMIDO — ARTE PENDIENTE`), fondos finales por capas y salón con piezas separadas.
 - Portada de Instagram compuesta y exportada a 1080 × 1920.
-- Derechos de la voz Fish (cuenta Free): regenerar o confirmar permiso comercial antes de publicar.
+- Derechos de la voz Fish (cuenta Free): la persona los dio por resueltos el 2026-11-20 (riesgo asumido, sin confirmar con Fish).
 - Ambiente y efectos (A2) sin definir.
 
 ## Acciones propuestas

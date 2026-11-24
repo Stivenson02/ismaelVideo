@@ -2,7 +2,7 @@
 
 **Historia:** Tamar, Judá y las pruebas que no pudo negar
 **Documento fuente:** `docs/episodes/04-juda-tamar.md`. Brief "Preparación para plan" (2026-11-19).
-**Estado:** `plan-approved` por la persona (2026-11-19). Ejecutado: animatic `review-01` renderizado y pendiente de revisión (ver "Registro de ejecución").
+**Estado:** `plan-approved` por la persona (2026-11-19). Ejecutado: animatic `review-01` renderizado y aprobado por la persona (2026-11-20); HIST-004 quedó **terminado** (ver "Aprobación y cierre").
 **Objetivo:** `animatic` audiovisual de revisión, con piezas por capas y sprites aprobados para animatic y voz Fish de referencia. No es video final ni publicable.
 **Formato:** 1080 × 1920, 30 fps, H.264. **1300 cuadros (43,3 s)** = 1270 de escenas con voz y enseñanza + 30 del sting integrado.
 
@@ -300,7 +300,7 @@ Los cambios de arte vuelven a preproducción. La previa del panel (`/historias/H
 
 - Sin verificar: escucha completa con sonido, `lint` y `tsc`. El render compila TypeScript, pero no comprueba tipos.
 - Las figuras se ven blandas a `k` 2,1–2,3 y las hojas necesitan ampliarse ×2 para el video final.
-- Siguen pendientes los derechos de voz, la música y efectos con licencia, y la portada.
+- Al 2026-11-19 seguían pendientes los derechos de voz, la música y efectos con licencia, y la portada (los derechos de voz se dieron por resueltos el 2026-11-20; ver el cierre).
 
 **Siguiente paso:** la persona ve el MP4 y luego `ismv-revision HIST-004`. No se marca `approved`.
 
@@ -314,4 +314,4 @@ Los cambios de arte vuelven a preproducción. La previa del panel (`/historias/H
   - Salida: `public/assets/social/hist-004/instagram-reel-cover.png`, con el script `render:juda-tamar-portada`.
   - Es una propuesta pendiente de aprobación.
 - **Entrega:** `docs/deliveries/HIST-004-copy-redes.md`, con el copy de Instagram y el título y la descripción de YouTube Shorts.
-- **Pendiente para publicar:** la voz es de la cuenta gratuita de Fish (confirmado el 2026-11-20). Hay que regenerar los 10 audios en un plan pago, medir de nuevo, ajustar tiempos y volver a renderizar. Falta también aprobar la portada.
+- **Cierre (2026-11-20):** la persona da HIST-004 por **terminado**. Indica que ya subió de plan la cuenta de Fish (plan por registrar) y que las voces (Joss, Yuli, GABRIEL-VO) son públicas y son las que usa, así que no se regeneran los 10 audios; no se confirmó con el soporte de Fish. Falta solo aprobar la portada.

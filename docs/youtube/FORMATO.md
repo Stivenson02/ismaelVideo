@@ -1,319 +1,198 @@
-# Formato — Ismael YouTube (niños y familia)
+# Formato — Las historias de la abuela Ana (YouTube)
 
-**Estado:** propuesta en estudio (2026-11-19). Recomienda un camino, pero todas las decisiones de §10 son de la persona.
-**Relación:** personajes en [`PERSONAJES.md`](PERSONAJES.md), piloto en [`PILOTO.md`](PILOTO.md), datos y fuentes en [`INVESTIGACION.md`](INVESTIGACION.md).
+**Estado:** en definición (2026-11-20). La dirección la fijó la persona; lo que esté marcado como **propuesta** o en §10 todavía no está aprobado.
+**Relación:** personajes en [`PERSONAJES.md`](PERSONAJES.md), música y sonidos en [`MUSICA.md`](MUSICA.md), investigación previa en [`INVESTIGACION.md`](INVESTIGACION.md) y estudio anterior en [`archivo-2026-11-19/`](archivo-2026-11-19/).
 
 ---
 
-## 1. En una frase
+## 1. La idea en una frase
 
-Un programa de **8 a 12 minutos** para niños de **6 a 10 años**, para ver en familia: tres primos con caracteres muy distintos tienen un problema de la vida real en casa de su abuela, se meten a su carpa de cobijas con una pregunta y, mientras la abuela cuenta, **la historia bíblica cobra vida en la tela de la carpa**. Ellos la miran desde adentro, sin cambiar nada, y vuelven a casa a resolver su problema.
+Videos de YouTube en los que **la abuela Ana**, una señora sabia con muchas vivencias, cuenta una historia a sus nietos Tomi y Simón, como quien lee un libro en voz alta. Hay **una sola voz** (la de Ana), **música** que lleva la emoción y personajes que **actúan** según lo que ella va contando. Las historias son **bíblicas y humanas**, en formato familiar: cualquiera de la casa puede verlas juntos.
 
-Título de trabajo: **"La carpa de los porqués"**.
+El propósito es que la gente aprenda viendo: mucha gente ya no lee, pero sí mira videos. Es para **todo público**: la familia, no solo los niños.
 
-## 2. Tres propuestas de formato
+Es **uno de los dos programas de YouTube** de Ismael, junto a los **Testimonios** ([`../testimonios/README.md`](../testimonios/README.md)); el tercer formato es **Ecos**, los Reels bíblicos ([`../INTRODUCCION.md`](../INTRODUCCION.md)).
 
-| | **A. La carpa de los porqués** (recomendada) | **B. Historia espejo** | **C. Club de preguntas** |
-|---|---|---|---|
-| Idea | Problema en casa → pregunta → entran a la historia como observadores → vuelven y lo resuelven | No entran a la historia. La abuela la cuenta y se **intercala** en paralelo con el problema de los niños; el espectador ve las dos y descubre que riman | Tomi hace una pregunta, Simón responde con una mini historia y Vale remata con un chiste |
-| Inspiración | Programas de aventura con elenco fijo | El comercial de Bible Chat: problemas humanos con una historia bíblica que los atraviesa | Sketches cortos de personajes |
-| Duración | 8–12 min (piloto 8) | 4–6 min | 30–60 s (Short) o 2–3 min |
-| Apego al trío | Alto: los niños viven la aventura con ellos | Medio: el trío vive su problema, pero no entra a la historia | Alto si es constante, con poca profundidad |
-| Fidelidad bíblica | Alta, con la regla del observador (§4) | Muy alta: la historia se cuenta sola | Media: poco tiempo para contexto |
-| Costo | Alto: casa + mundo bíblico + diálogo | Medio: casa + historia, menos escenas compartidas | Bajo: un escenario fijo |
-| Riesgo | Parecerse a Superlibro si no se cuida (§3) | Menos "aventura" para niños pequeños | No basta para sostener un canal de videos largos |
+Título de trabajo: **"Las historias de la abuela Ana"** (por decidir, §10).
 
-**Recomendación:**
-- **A** es el programa principal.
-- **C** son los **Shorts** del canal desde el día uno, una vez aprobados los personajes. Presentan al trío y llevan a los episodios.
-- **B** queda como plan de respaldo si A resulta demasiado costoso. También sirve como idea para los Reels de adultos (ver `INVESTIGACION.md` §1).
+## 2. Lo que ya decidió la persona
 
-## 3. Cómo nos diferenciamos
-
-El formato "niños que viajan a historias bíblicas" ya existe:
-- **Superlibro** (CBN) es el referente más fuerte en Latinoamérica. Un libro mágico lleva al pasado a dos niños y un robot, que hablan con los personajes y vuelven con su problema resuelto.
-- ***The Greatest Adventure*** (Hanna-Barbera, en español *La más grandiosa de las aventuras*) lleva a dos jóvenes arqueólogos y un amigo nómada por un portal en una caverna. Allí observan sin cambiar nada.
-
-Detalle en `INVESTIGACION.md` §2.
-
-Para que lo nuestro sea claramente original:
-
-| Elemento | Superlibro y similares | Ismael |
-|---|---|---|
-| Quién viaja | Hermanos o amigos + robot o mascota parlante | **Tres primos** con el triángulo cabeza, corazón y tierra, más una abuela narradora |
-| Cómo entran | Un libro o máquina **mágica** los transporta | **No hay magia.** La abuela cuenta, la imaginación hace el resto: la luz de su lámpara y la linterna de Tomi vuelven sombras la tela de la carpa |
-| Qué hacen en la historia | Superlibro: hablan con los personajes y participan. Hanna-Barbera: observan | **Solo miran** (§4), pero no viajan: están dentro de la historia que la abuela cuenta, tal como la imaginan |
-| Lugar base | Casa o laboratorio genérico | **Casa de una abuela latinoamericana**: patio, sala y carpa de cobijas |
-| Estilo | Anime o CGI 3D | **Recortes 2D por capas y teatro de sombras**: el ADN visual de Ismael (siluetas, contraluz) llevado a un mundo infantil |
-| Gancho de la marca | — | **Ismael = "Dios oye"**: la abuela escucha la pregunta, Vale aprende a escuchar y cada episodio cierra con "Dios oye" |
-
-No usamos libros que transportan, robots compañeros, portales, máquinas del tiempo ni nombres o diseños de otras series.
-
-Observar sin cambiar nada no es nuevo. Por eso la diferencia está en otra parte:
-- en el **dispositivo**: no hay viaje, hay imaginación mientras alguien cuenta;
-- en el **mundo**: la casa de una abuela latinoamericana;
-- en el **trío**;
-- en el **estilo**: recortes y teatro de sombras.
-
-La entrada a la historia **nunca se anima como un portal** (remolinos, destellos, túneles). Se anima como lo que es: la sombra en la tela se vuelve imagen.
-
-**Variante A2, más barata y todavía más distinta.** El trío no aparece dentro de la historia: la mira desde la carpa, como un teatro de sombras que cobra color, con cortes a sus reacciones y comentarios. Pierde parte de la aventura que pidió la persona ("personajes que naveguen por historias"), pero no necesita poses del trío en escenarios bíblicos. Queda como respaldo si el costo de A1 (entrar como observadores) no da.
-
-## 4. El mundo de "La carpa de los porqués"
-
-### La casa de la abuela Ana
-
-Tres espacios fijos, que se dibujan una sola vez y se reutilizan en todos los episodios:
-1. **El patio:** cerca, un árbol de mango, una manguera y la escalera donde se sienta Vale. Allí empiezan casi todos los problemas.
-2. **La sala:** el sillón de la abuela, su lámpara de pie y la canasta de tejido.
-3. **La carpa:** cobijas sobre dos sillas y una escoba, cojines en el piso. Adentro siempre está Matusalén.
-
-### Cómo se entra a la historia (ritual fijo)
-
-Los niños aman la repetición. Este ritual se repite igual en cada episodio y dura unos 20 s:
-1. Tomi suelta la pregunta del episodio adentro de la carpa.
-2. La abuela, desde su sillón: "Esa pregunta tiene historia." Apaga la luz grande y enciende su lámpara.
-3. Los tres dicen su frase, cada uno con su objeto:
-   - **Tomi** (enciende la linterna): "¡Linterna lista!"
-   - **Simón** (abre la libreta): "Libreta lista."
-   - **Vale** (se baja los audífonos, a regañadientes): "…Oídos listos."
-4. La abuela: "Entonces escuchen."
-5. Las sombras de las manos de Tomi en la tela **se vuelven** la primera imagen de la historia. La tela se abre en color.
-
-La frase de Vale es parte de su arco: al principio de la temporada la dice de mala gana; al final, es la primera en decirla.
-
-### La regla del observador
-
-> **En la historia miramos; en casa actuamos.**
-
-- Dentro de la historia, el trío se ve con un **contorno de luz suave**. Nadie del relato los ve ni los oye.
-- **No tocan, no cambian y no hablan con los personajes bíblicos.** Solo comentan entre ellos.
-- Las palabras de los personajes bíblicos salen del texto (cita o paráfrasis marcada). El trío nunca pone palabras en boca de un personaje bíblico.
-- Si un comentario del trío es incorrecto, la historia o Simón lo corrige dentro del mismo episodio.
-- **Lo que aprenden lo aplican al volver.** La resolución del problema la hacen ellos, en casa.
-
-Esta regla es creativa y editorial a la vez: deja claro dónde termina el relato bíblico y dónde empieza la ficción de la serie, como exige [`../../AGENTS.md`](../../AGENTS.md).
-
-### El teatro de sombras
-
-Una parte de cada historia se cuenta como **teatro de sombras** sobre la tela: el contexto, lo que pasó antes y los pasos de tiempo.
-- Es la firma visual de la serie y conecta con la identidad de Ismael (siluetas y contraluz).
-- Es **mucho más barato**: una silueta no necesita rostro, expresiones ni sincronía de labios.
-- Permite contar momentos duros con sobriedad, como pide la dirección visual.
-
-Los momentos clave (el encuentro, la revelación) van en color completo.
-
-### Matusalén escondido
-
-En cada historia la tortuga aparece escondida una vez. Al final Tomi pregunta "¿Lo encontraron?" y se muestra dónde estaba. Hace participar al niño sin pedirle que comente (los comentarios están desactivados en contenido infantil, §11).
-
-## 5. Formato de guion
-
-Los episodios largos llevan diálogo de varios personajes, así que no sirve el formato de los Reels (una voz narradora más el desglose visual). Se usa un **guion audiovisual** con escenas numeradas.
-
-### Documento del episodio
-
-`docs/youtube/episodios/<YT-###>-<slug>.md`:
-
-```markdown
-# YT-### — <Título>
-
-**Estado:** idea · **Duración objetivo:** 8 min · **Formato:** episodio 16:9
-
-## Ficha
-| Pregunta | Pasaje | De quién es | Idea para el niño | Versículo para guardar |
-
-## Investigación
-Texto bíblico (RVR1960), contexto, qué dice y qué no dice el texto, cuidados para niños.
-
-## Escaleta
-Tabla de bloques con tiempos (ver §6), qué pasa y quién mueve cada escena. ✋ La persona aprueba la escaleta antes del guion.
-
-## Guion
-Escenas en el formato de abajo. ✋ La persona aprueba el guion.
-
-## Notas editoriales
-Citas usadas, paráfrasis, dramatizaciones, atenuaciones, dónde está Matusalén.
-
-## Desglose
-Por escena: planos, fondos, personajes y poses, bocas, sombras y audio.
-```
-
-### Cómo se escribe una escena
-
-```text
-ESC. 7 — HISTORIA. CALLE DE JERICÓ — DÍA            [COLOR]
-
-Una multitud llena la calle. El trío, con su contorno de luz,
-entre la gente. Nadie los nota.
-
-ABUELA ANA (V.O.)                                     [PARÁFRASIS]
-Había en Jericó un hombre muy rico, jefe de los cobradores
-de impuestos. Se llamaba Zaqueo.
-
-SIMÓN
-(susurra, aunque nadie lo oye)
-Dato: los publicanos cobraban para Roma.
-Y muchos cobraban de más.
-
-TOMI
-(de puntas, saltando)
-¡No veo nada!
-
-ZAQUEO, bajito, salta detrás de la multitud. Tampoco ve.
-
-JESÚS                                                 [CITA Lc 19:5]
-Zaqueo, date prisa, desciende, porque hoy es necesario
-que pose yo en tu casa.
-
-TOMI
-(a cámara)                                            [PAUSA 2 s]
-¿Y si dijera tu nombre?
-```
-
-Marcas obligatorias:
-
-| Marca | Cuándo |
+| Tema | Decisión (2026-11-20) |
 |---|---|
-| `[CITA Libro c:v]` | Palabras textuales de la Biblia (RVR1960 salvo otra decisión). No se modifican |
-| `[PARÁFRASIS]` | La abuela narra el relato con palabras sencillas, fiel al texto |
-| `[DRAMATIZACIÓN]` | Detalle que el texto no dice pero la escena necesita (gestos, ambiente, gente). Nunca un diálogo nuevo de un personaje bíblico |
-| `[SOMBRAS]` / `[COLOR]` | Si la escena va en teatro de sombras o en color completo |
-| `[PAUSA n s]` | Pausa participativa: un personaje pregunta a cámara y espera |
-| `(V.O.)` | Voz en off: la abuela narrando |
-| `[CANCIÓN]` / `[SFX]` | Música y efectos que el guion necesita |
+| Narradora | La abuela Ana: sabia, con muchas vivencias, conoce muchas historias |
+| Voz | **Una sola**, la de Ana. Ella cuenta, describe y dice lo que dicen los personajes ("se cuenta, se habla, se actúa, se dice") |
+| Personajes | Ana, Tomi (12 años, el mayor) y Simón (7 años, el menor). Detalle en [`PERSONAJES.md`](PERSONAJES.md) |
+| Historias | **Bíblicas** (por ejemplo Zaqueo) y **humanas**, en formato familiar |
+| Público | Todo público; enseñar a quien no lee |
+| Música | La busca la persona; este estudio le dice qué pistas ([`MUSICA.md`](MUSICA.md)) |
+| Diseño de personajes | Cartoon animado, con el mismo método que los Reels (capas y hojas de sprites) |
+| Carpeta | Propia, separada de los Reels y de los testimonios (§9) |
+| Pantalla | **9:16 vertical**, el formato de los Reels (y el de los videos de Bible Chat) |
+| Canal | El actual de Ismael, con una lista de reproducción propia |
+| Promoción | **La serie promociona la app de Ismael:** Ana la muestra en su celular, en la enseñanza y en el cierre (§8.1) |
+| Orden de trabajo | Primero la idea y el formato; después las historias, ya bien armadas |
 
-Regla de escritura de diálogo: frases cortas, una idea por línea y **máximo dos personajes hablando por escena**, con el tercero reaccionando (`PERSONAJES.md` §2).
+## 3. Qué cambia frente al estudio del 2026-11-19
 
-## 6. Estructura del episodio y marca
-
-Piloto de 8 min. Los tiempos son una guía, no una regla.
-
-| Bloque | Tiempo | Qué hace |
+| | Estudio anterior (archivado) | Ahora |
 |---|---|---|
-| 1. Apertura en frío | 0:00–0:40 | El problema arranca en los primeros segundos, con humor. Nada de logo, saludo ni presentación antes |
-| 2. Cabecera | 15 s | Canción de entrada con el título. Siempre igual |
-| 3. El problema crece | ~1 min | El defecto de un personaje complica todo. Termina con **la pregunta** |
-| 4. Entrada | ~20 s | Ritual fijo (§4) |
-| 5. La historia | 3–4 min | La abuela narra. Mezcla de sombras y color. Un giro cada 30–40 s, una pausa participativa y el momento clave en color con silencio y música |
-| 6. Regreso | ~15 s | La historia vuelve a ser sombra sobre la tela |
-| 7. Resolución | ~1 min | Ellos aplican lo que vieron. Imagen final que **rima** con la historia |
-| 8. Para guardar | ~20 s | Versículo en la libreta de Simón y "¿Encontraron a Matusalén?" |
-| 9. Cierre | ~10 s | La abuela apaga la lámpara: "…Dios oye." Logo y sonido de Ismael |
+| Público | Niños de 6 a 10 años | Todo público |
+| Personajes | Trío de primos (Tomi 6, Simón 10, Vale 12), abuela y tortuga | Abuela Ana y dos hermanos: Tomi (12) y Simón (7) |
+| Voces | 4 o 5, con diálogo | Una sola |
+| Dispositivo | La carpa de cobijas; sombras que se vuelven historia | Ana lee o cuenta un libro; las páginas se abren en escenas (propuesta) |
+| Historias | Solo bíblicas, a partir de un problema de niños | Bíblicas y humanas |
+| Sincronía de labios | Hacía falta (spike técnico) | No hace falta |
+| Canal | Canal nuevo infantil | El actual de Ismael, con una lista de reproducción propia |
 
-**La marca.** Ismael aparece en el cierre, con el símbolo y el sonido de marca de [`../DIRECCION-VISUAL.md`](../DIRECCION-VISUAL.md), en una versión horizontal. Los personajes nunca hablan de la app ni piden descargarla. YouTube penaliza el contenido infantil muy promocional (`INVESTIGACION.md` §3). La invitación a la app va en la descripción, dirigida a los papás.
+La parte que sigue sirviendo del estudio anterior: el método de capas y sprites, el teatro de sombras como recurso para momentos duros y las ideas de historias del banco.
 
-**Compilaciones.** Cuando haya 3 o más episodios: compilaciones de 20–30 min por tema o por personaje. No cuestan producción nueva y son lo que más se ve en TV.
+## 4. Dos tipos de historia
 
-**Shorts: "Las preguntas de Tomi".** Verticales 1080 × 1920, 30–60 s, marcados como contenido infantil:
-- Tomi pregunta, Simón responde, Vale remata.
-- 1–2 por episodio, salidos del mismo material o escritos aparte.
-- **Nunca en serie automática**: la política de contenido inauténtico castiga lo hecho con plantilla (`INVESTIGACION.md` §3).
-- Reutilizan el flujo actual de los Reels.
+El formato es familiar: cualquiera de la casa puede verlas juntos.
 
-## 7. Dirección visual (borrador)
+### Bíblicas
+- Son como los Reels, pero más largas: Ana narra el pasaje con más contexto, más escenas y su enseñanza.
+- Siguen las reglas de siempre: fidelidad al texto, cita textual marcada, paráfrasis fiel y dramatización declarada.
+- Se preparan con `ismv-historia`, como los Reels: pasaje, qué afirma el texto y qué es interpretación.
 
-Todavía no está en [`../DIRECCION-VISUAL.md`](../DIRECCION-VISUAL.md). Se pasa allá cuando la persona apruebe el diseño de personajes. Se mantiene la técnica (recortes 2D por capas, hojas de sprites desde una base, croma verde, cámara multiplano) y cambia el tono.
+### Humanas
+- Son **vivencias de Ana**: lo que vio, le contaron o le pasó ("cuando yo era joven…"). Hablan de problemas reales y comunes: una promesa rota, la vergüenza, la envidia, perdonar, esperar.
+- Son **ficción inspirada en la vida**. Se declaran así en la descripción y no se presentan como hechos reales ni como testimonio.
+- **No se mezclan con los Testimonios**, el otro programa de YouTube: allí hablan personas reales, que mandaron su testimonio para que se publique.
+- Recomendación: cada historia humana cierra con un **puente bíblico** ("esto lo dice la Biblia"), marcado como aplicación y no como cita de la historia. Así mantienen la marca Ismael.
 
-| Mundo | Tono | Paleta y forma |
+Los dos tipos cierran con la **frase remate** (reflexión de una frase, dicha y en pantalla), como los Reels.
+
+## 5. Cómo se arma una historia
+
+El episodio se decide por la historia, no por la animación. Esqueleto de seis pasos:
+
+1. **Gancho.** Un problema humano o una pregunta, en una o dos frases.
+2. **Contexto.** Quién, dónde y qué estaba en juego. Lo justo para entender.
+3. **Conflicto.** Qué se complica y por qué importa.
+4. **Giro.** El momento que cambia todo. Aquí la música y el silencio hacen su parte.
+5. **Desenlace.** Qué pasó después, sin apurarlo.
+6. **Lo que aprendimos.** Ana lo dice sin sermón: una frase y un versículo o principio, marcado como aplicación.
+
+Una historia está bien armada si:
+- se resume en una frase;
+- cada escena empuja hacia el giro;
+- hay una verdad que alguien se puede llevar a su vida;
+- no añade hechos que el texto o la persona no cuentan;
+- se distingue lo que dice la Biblia, lo que cuenta Ana y lo que es dramatización.
+
+## 6. Estructura del episodio (propuesta, 6–9 min)
+
+| Bloque | Tiempo aprox. | Qué pasa |
 |---|---|---|
-| **Casa de la abuela** | Cálido, luminoso, cómico | 2D moderno de contornos limpios (cercano al estilo de testimonios, pero más brillante y amable). Formas redondeadas. Luz de tarde |
-| **Teatro de sombras** | Misterio suave, nunca miedo | Siluetas negras o marrón oscuro sobre tela iluminada en ámbar. Bordes con textura de tela |
-| **La historia en color** | Cinematográfico pero amable | El estilo bíblico de Ismael, más claro y colorido, con menos sombra profunda. Para Preescolar y Menores (5–8), YouTube Kids no admite miedo ni tristeza extremos |
+| Gancho | 0:00–0:25 | Una imagen fuerte de la historia y una pregunta de Ana en voz en off. Sin presentaciones |
+| Cabecera | 0:25–0:40 | Tema de la serie (10–15 s), título y marca Ismael discreta |
+| El hogar | 0:40–1:15 | Ana, Tomi y Simón. Ana abre el libro; los niños se acomodan, Simón agarrado de la mano de Tomi. Ana dice por qué cuenta esta historia hoy |
+| La historia | 1:15–7:00 | Tres a cinco actos. Entre actos, una página que pasa y un corte corto al hogar: los niños reaccionan y Ana les responde |
+| Lo que aprendimos | 7:00–7:45 | Ana cierra la enseñanza (§5, paso 6) |
+| Cierre | 7:45–8:15 | Ana cierra el libro, música de cierre y sting de marca de Ismael |
 
-Borrador de base común para prompts infantiles (no aprobado):
+Los tiempos son una guía. Cada episodio es una historia distinta; lo que se repite es la cabecera, el hogar y el cierre.
 
-> Dirección común infantil = Animación 2D de recortes para niños, ilustración plana con contornos limpios y sombreado suave, formas redondeadas y amables, personajes expresivos de ojos grandes, capas separables. Luz cálida y colores vivos pero suaves, ambiente alegre y acogedor. Detalle sencillo, siluetas claras, composición horizontal 16:9 legible en TV y en celular. Sin realismo fotográfico, sin 3D, sin anime, sin texto, sin letras, sin logotipos. Mantener coherencia visual con las imágenes de referencia.
+## 7. Una sola voz: reglas
 
-Cambios técnicos frente a los Reels:
-- Lienzo **1920 × 1080 (16:9)**. Los fondos panorámicos ya son la norma del estudio, así que encajan bien.
-- Zonas seguras de TV: título y acción dentro del 90 % central.
-- Miniatura de 1280 × 720 con la cara de un personaje y una emoción clara, sin texto exagerado ni promesas falsas.
-- **Sincronía de labios:** 4 bocas por personaje y ángulo, que cambian según la voz. Hace falta un spike técnico: derivar la apertura de boca de los `*.words.json` y la amplitud del audio que ya produce `tools/ismv_prep.py`.
+1. **Ana cuenta todo.** Describe, narra y dice lo que dicen los personajes ("dijo Zaqueo…"). Puede variar el tono con sobriedad, pero no imita voces distintas ni voces de niños.
+2. **Tomi y Simón no hablan.** Actúan, y Ana responde a lo que expresan ("Sí, Simón, a mí también me daba miedo").
+3. **Citas bíblicas.** Ana las dice como cita y la referencia aparece en pantalla (por ejemplo "Lucas 19:5"). La paráfrasis y la dramatización van como narración, sin pasar por cita.
+4. **Texto en pantalla** solo para citas, lugares, fechas y títulos. No para el diálogo de los niños.
+5. **La música no compite con la voz.** Pistas sin letra y con poco movimiento en el registro de la voz (ver [`MUSICA.md`](MUSICA.md)).
+6. **Ritmo** de unas 130 a 150 palabras por minuto, con pausas en los giros. El silencio también cuenta.
+7. **Herramienta fija: Fish Audio**, con una sola voz para toda la serie. Se registra el ID de la voz, el plan, la fecha y los derechos (ver `AGENTS.md`).
+8. **Boca de Ana (propuesta):** no se anima. Se oye su voz y se ven sus gestos, así no hace falta sincronía de labios.
 
-## 8. Voces y música
+## 8. Cómo se ve y cómo se produce
 
-| Opción | A favor | En contra |
-|---|---|---|
-| **Fish Audio** (la herramienta del estudio) | Barata, rápida y ya está en el flujo; repetir líneas no cuesta | Las voces infantiles TTS suelen sonar artificiales. Si una voz de la comunidad desaparece o cambia de condiciones, **el personaje pierde su voz**. Hay que acreditar el uso comercial de cada voz. Es un riesgo de reputación con la vigilancia actual sobre IA en contenido infantil |
-| **Actores de voz** (adultos que hacen voces de niño, como en la industria) | Calidez, actuación y continuidad bajo contrato. Es el mayor valor humano demostrable ante YouTube | Costo por episodio, sesiones de grabación, dirección |
-| **Mixto** | Actores para el trío; Fish para la abuela narradora y voces sueltas, con voces de licencia clara | Dos procesos de audio |
+**Dos mundos visuales:**
+- **El hogar:** cartoon cálido con Ana, Tomi y Simón, en una sala con una lámpara y una mecedora (propuesta). Personajes por capas y hojas de sprites.
+- **La historia:** escenas por capas con parallax, en la dirección visual del estudio (siluetas, contraluz, ver [`../DIRECCION-VISUAL.md`](../DIRECCION-VISUAL.md)). El teatro de sombras queda como recurso para lo duro.
 
-**Recomendación:** hacer una prueba de casting para el piloto con las dos opciones (Fish y 1–2 actores) sobre la misma escena de `PILOTO.md` y decidir oyéndolas.
-- Si se usa Fish para un personaje fijo, registrar el ID exacto de la voz y sus derechos, y **guardar una voz propia** (por ejemplo, una clonada con permiso escrito de un actor) para no depender de una voz pública.
-- Nunca clonar la voz de una persona real sin su permiso escrito, y no usar voces de niños reales.
+**Técnica:** el mismo flujo de los Reels. La persona genera la base y las ediciones con fondo verde, `ismv-preproduccion` las procesa con `tools/ismv_prep.py`, y la composición se arma en Remotion. Lienzo **1080 × 1920 (9:16)**, 30 fps, MP4 H.264, igual que los Reels. Los episodios duran más de 3 minutos, así que YouTube debería tratarlos como videos normales y no como Shorts (verificar la regla vigente). La miniatura se prueba en 1280 × 720 con el título al centro. **Comprobado (2026-11-24, [ayuda de YouTube](https://support.google.com/youtube/answer/72431?hl=en)):** en un video vertical, la miniatura 16:9 se ve en la página del video, el historial y en computadora; en el inicio, explorar y suscripciones, YouTube la cambia por un cuadro 4:5 que elige del video. Primer caso: la miniatura de HIST-007 (`docs/deliveries/HIST-007-copy-youtube.md`).
 
-**Música.** Tres piezas se reutilizan siempre:
-- la **canción de entrada** (15 s, pegajosa; para los niños es la marca de la serie);
-- el tema de la carpa (entrada y regreso);
-- el sonido de marca de Ismael.
-
-Las tres necesitan licencia clara. Opciones: encargarlas, usar una biblioteca con licencia o generarlas con una herramienta que dé derechos comerciales. Además, YouTube pide declarar la música generada con IA cuando es un elemento central.
-
-## 9. Producción y costo
-
-### Biblioteca fija (se hace una vez, antes del piloto)
-
-| Pieza | Contenido |
+| Se hace una vez | Por episodio |
 |---|---|
-| Trío | Base frontal y de tres cuartos, 6 expresiones, 4 bocas por ángulo, 3–4 poses por personaje |
-| Abuela Ana y Matusalén | Base, 3 expresiones, bocas para la abuela |
-| Casa | Patio, sala y carpa (afuera y adentro) en 16:9 con capas |
-| Ritual | Animación de la carpa, la lámpara, la linterna y el paso de sombras a color |
-| Cabecera y cierre | Canción, título animado y cierre de marca horizontal |
+| Ana, Tomi y Simón: base, expresiones, poses y ciclos de caminata | 2 a 4 escenarios de la historia, con capas |
+| El hogar en vertical, por capas (fondo panorámico para recorrerlo con la cámara) | Los personajes de la historia (base y hojas) |
+| El libro y su pase de página | De 15 a 20 audios de Ana (Fish genera unos 500 caracteres por vez) |
+| Cabecera, cierre y kit de música y sonidos | 2 a 4 cortes al hogar |
 
-### Por episodio
+Cadencia realista al inicio: **un episodio al mes**. De cada episodio sale además un Reel de 30 a 45 s de gancho, que lleva gente al video largo. Eso último se decide aparte.
 
-- 1–2 escenarios bíblicos panorámicos con capas.
-- 2–4 personajes bíblicos con base y algunas hojas de sprites.
-- Multitud en siluetas y piezas de sombras.
-- 6–10 hojas de sprites nuevas del trío para las acciones del episodio.
-- ~1.000–1.200 palabras de voz entre 4 y 5 voces, en líneas cortas.
-- Sincronía de labios en las escenas de diálogo.
+### 8.1 La app de Ismael en el video
 
-### Escala
+**Decisión de la persona (2026-11-20):** la serie también promociona la app de Ismael, como hace Bible Chat con la suya. Ana lee o narra y, cuando entra la tecnología, saca su celular y se ve el diseño de Ismael.
 
-El Reel de HIST-004 dura 43 s. Un episodio de 8 min es ~11 veces más largo.
-- El trabajo **no** crece 11 veces si la biblioteca fija está hecha: la casa, el ritual, la cabecera y el cierre se repiten, y las sombras son baratas.
-- Aun así, un episodio puede equivaler a **8–12 Reels** de trabajo al ritmo actual. El primero cuesta más por la biblioteca.
-- Cadencia realista al inicio: **un episodio al mes** y 1–2 Shorts por semana. Si se publica por debajo de eso, conviene tener 3 episodios listos antes de abrir el canal.
+Reglas (propuesta):
+- **Dónde aparece.** Solo en el hogar, nunca dentro de la escena bíblica (sería un anacronismo). Dos momentos por episodio: en "Lo que aprendimos", Ana saca el celular y muestra el pasaje en la app (5–10 s); y en el cierre, una frase corta y la pantalla de inicio con el logo (3–5 s).- **El "pum".** Corte desde el celular de Ana a la pantalla de la app casi completa. En 9:16 la interfaz de la app, que es vertical, llena el cuadro y se ve como en la vida real. Con un toque suave de sonido ([`MUSICA.md`](MUSICA.md), S13 y S14).
+- **Verdad.** Solo funciones que existen hoy; se confirma su estado antes de cada episodio, como pide la guía de marca de la app. Sin promesas del tipo "Ismael te responde lo que Dios quiere decirte": la IA es una ayuda para pensar, no una autoridad espiritual.
+- **Datos.** Cuenta de demostración, sin fotos, correos ni reflexiones de personas reales. Las capturas de Play Store de octubre no sirven: están desactualizadas (el azul de la IA cambió el 5 de noviembre) y una muestra un avatar y un saldo de créditos reales.
+- **Texto bíblico en pantalla.** RVR1960, como las citas del video. La NVI tiene reglas de licencia propias dentro de la app.
+- **Un mismo mundo.** El hogar y el libro de Ana comparten la paleta y la tipografía de la app (crema `#F7F3EC`, verde salvia `#4F6B58`, dorado `#B78A3C` y Lora para el texto de lectura), para que el celular se sienta parte del mismo lugar.
+- **Descripción.** Enlace de descarga y una línea que avise que el video promociona la app de Ismael, como hace Bible Chat. Revisar si YouTube pide marcarlo.
+- **Qué ya existe para usar** en el proyecto de la app (`../ismael`, solo lectura): guía de diseño `docs/diseno/README.md`, logos en `docs/logo/` y `public/logo/`, y el banner de canal de YouTube `docs/redes/ismael-banner-youtube-2560x1440.png`.
+- **Ese proyecto tiene su propio flujo** (rama `dev` y PR hacia `main`). Desde aquí solo se lee: no se modifica.
 
-### Fases
+## 9. Plataforma y reglas
 
-| Fase | Qué sale | ✋ |
+Revisar las reglas de YouTube antes de subir el primero: cambian y la investigación del 2026-11-19 se hizo para público infantil.
+
+- **Audiencia.** La persona la define para todo público. En YouTube hay que declarar si el video es "para niños" y YouTube puede cambiarlo si ve personajes y temas dirigidos a ellos. Dos niños animados pueden ser una señal, así que el tono, el vocabulario y los temas deben ser de todo público. **Por verificar con la política vigente.**
+- **Canal.** Decidido: el canal actual de Ismael, con una lista de reproducción propia. Si YouTube trata un video como "para niños", se revisa.
+- **IA.** Línea honesta en la descripción ("Animación creada con apoyo de herramientas de IA; guion, dirección y revisión por el equipo de Ismael. Narración con voz generada por IA") y revisar si YouTube pide marcar el contenido. Bible Chat marca sus videos y YouTube les muestra una insignia "IA" bajo el título (ver §11).
+- **Historias humanas.** Declaradas como ficción inspirada en la vida; nunca como testimonio real. No se mezclan con los Testimonios, que son otro programa con personas reales y la etiqueta "Testimonio real".
+- **Contenido repetitivo.** Cada episodio es una historia distinta y con valor propio; solo se comparten cabecera, hogar y cierre.
+- **Música y sonidos.** Licencia verificada y registrada pista por pista ([`MUSICA.md`](MUSICA.md)).
+- **Títulos y miniaturas** honestos, sin promesas falsas.
+- **Marca Ismael** en la apertura (discreta) y en el cierre. La app se promociona con las reglas de §8.1.
+- **Carpetas, para que no se mezcle con Reels ni testimonios:**
+  - `docs/youtube/`: documentos de esta línea y su registro `YT-###`.
+  - `public/assets/youtube/`: personajes, fondos, props, música, sonidos y narración de esta línea.
+  - `src/video/youtube/`: composiciones (se crea al producir el primero).
+  - `public/videos/yt-###-*.mp4`: renders.
+
+## 10. Decisiones aprobadas y abiertas
+
+**El 2026-11-20 la persona aprobó todas las recomendaciones de las decisiones 1 a 11.** Quedan por hacer: cerrar el título (1), la prueba de voces de Ana (8), elegir el tema de la historia humana (10) y las decisiones de la app, más abajo.
+
+| # | Decisión | Recomendación (aprobada) |
 |---|---|---|
-| 0. Estudio (ahora) | Estos documentos | Elegir formato, trío y título (§10) |
-| 1. Diseño | Bases de personajes, casa, prueba de voces, maqueta de la canción | Aprobar diseños y voces |
-| 2. Piloto | YT-001 completo, por el flujo de siempre: investigación → escaleta → guion → recursos → preproducción → plan → ejecución → revisión | Aprobar cada etapa |
-| 3. Prueba privada | Piloto visto por 5–10 familias con niños de la edad. ¿Se quedan? ¿Qué repiten? ¿A quién quieren? | Decidir si sigue la temporada |
-| 4. Temporada 1 | 6 episodios + Shorts, con el canal abierto | — |
+| 1 | **Título** de la serie | "Las historias de la abuela Ana" como título de trabajo; cerrar uno antes de la cabecera |
+| 2 | **Parentesco:** ¿Tomi y Simón son nietos de Ana? | Sí, nietos y hermanos |
+| 3 | **¿Los niños entran a la historia o solo reaccionan desde el hogar?** | Solo reaccionan al inicio (ahorra poses en escenarios bíblicos); cameos puntuales cuando una historia lo pida |
+| 4 | **El libro:** ¿literal (páginas que pasan) o solo estilo narrado? | Literal y ligero: una página que pasa al cambiar de acto |
+| 5 | **Boca de Ana:** ¿animada o no? | No animada (§7, regla 8) |
+| 6 | **Historias humanas:** ¿siempre cierran con un puente bíblico? | Sí, marcado como aplicación |
+| 7 | **Canal:** el actual de Ismael con una lista de reproducción propia, o uno nuevo | El actual, si la audiencia queda "no es para niños"; reconsiderar si YouTube la cambia |
+| 8 | **Voz de Ana:** cuál, y probarla | Probar 2 o 3 voces de Fish con la misma apertura y registrar el ID y el plan |
+| 9 | **Traducción bíblica** | RVR1960 en citas cortas y paráfrasis sencilla en el resto |
+| 10 | **Duración y pilotos** | 6–9 min. Dos pilotos para probar los dos tipos: Zaqueo (bíblica) y una historia humana por elegir |
+| 11 | **Subtítulos de la voz de Ana** | Quemados al estilo de los Reels (el componente ya existe), y además la pista de subtítulos de YouTube para quien quiera apagarlos o traducirlos. Elegir si van las dos cosas |
 
-Para la fase 2 hay que adaptar las skills `ismv-*`: códigos `YT-###`, escaleta, guion con diálogo, 16:9 y voces múltiples. **No se modifican hasta que la persona apruebe el formato.**
+La pantalla tampoco está abierta: la persona eligió **9:16 vertical** el 2026-11-20.
 
-## 10. Decisiones abiertas
+### Abiertas por la app (§8.1)
 
-| # | Decisión | Opciones | Recomendación |
-|---|---|---|---|
-| 1 | Formato | A, B o C (§2) | A como programa principal, C como Shorts |
-| 2 | Trío | Nombres, edades, géneros y caracteres de `PERSONAJES.md` | Aprobar o ajustar antes de diseñar |
-| 3 | Título | "La carpa de los porqués" · "Bajo la carpa" · "¿Y por qué? Historias de la Biblia" · "Las aventuras de Tomi, Simón y Vale" | "La carpa de los porqués": dice el lugar y la curiosidad |
-| 4 | Jesús en pantalla | De frente y amable / de espaldas, a contraluz o en plano parcial | Decidir antes del piloto, porque Zaqueo lo necesita |
-| 5 | Voces | Fish, actores o mixto (§8) | Prueba de casting con las dos opciones |
-| 6 | Canal | Canal nuevo solo infantil / playlist en el canal actual | **Canal nuevo**, marcado como infantil completo. El canal actual sigue para adultos (§11) |
-| 7 | Traducción bíblica | RVR1960 / una versión para niños (TLA, NTV) | RVR1960 para las citas (el estudio ya la usa) y la paráfrasis de la abuela en lenguaje sencillo. Revisar los permisos de cita de cualquier versión |
-| 8 | Piloto | Zaqueo (ligero) / Agar y el muchacho Ismael (marca) | Zaqueo primero; Agar como episodio emblema |
-| 9 | Música | Encargada / biblioteca / IA con derechos | Encargar o licenciar la canción de entrada: es la pieza que más se repite |
+| # | Decisión | Recomendación |
+|---|---|---|
+| 12 | **Qué funciones se muestran** | Cuatro: Lectura (el pasaje de la historia), "Explícame este pasaje" (la guía), Palabra del día (la tarjeta para compartir) y Planes. Solo si existen el día del episodio |
+| 13 | **Pantallas reales o recreadas** | **Decidido (2026-11-23): recreadas** con la réplica de `src/video/brand/app/`, fiel a la rama `dev` de la app, con cuenta de demostración y RVR1960 (ver `docs/testimonios/README.md`). Nota: en `dev` la guía ya no se llama «Explícame este pasaje» sino «Prepárame la reflexión y la oración» |
+| 14 | **¿Ana dice "Ismael" en voz alta?** | Sí: una frase corta en la enseñanza y otra en el cierre. Nunca dentro de la historia bíblica |
+| 15 | **Enlace de descarga** | Play Store, con UTM por episodio para saber qué video trae gente. Falta el enlace |
+| 16 | **Cuenta de demostración** | Crear una cuenta de prueba limpia, sin foto ni datos personales, para grabar las pantallas |
+| 17 | **Cerrar el ciclo con la app** | Publicar cada episodio también en las News de la app, que ya tiene una tira "Videos de Ismael" |
 
-## 11. Reglas de canal y plataforma
+## 11. Referencias
 
-Resumen de `INVESTIGACION.md` §3, investigado el 2026-11-19. Las reglas de YouTube cambian seguido; revisarlas antes de abrir el canal.
-
-1. **Es contenido infantil (Made for Kids) y se declara así.** Un programa con personajes infantiles y lenguaje para niños cumple los criterios de COPPA. Ser "familiar" no lo saca de esa categoría, y YouTube puede forzar la etiqueta. Por eso el programa va en un **canal propio** y el canal actual de Reels sigue para adultos.
-2. **Lo que se pierde con esa etiqueta:** comentarios, campana de notificaciones, tarjetas y pantallas finales, anuncios personalizados, membresías y marca de agua. Para llevar de un video a otro quedan las **playlists** y la regularidad.
-3. **Nada de llamados a niños:** no pedir comentarios, fotos, datos ni concursos. Cualquier invitación es para los adultos ("para ver en familia") y va en la descripción.
-4. **Historias por edad:** apuntar a las franjas Menores (5–8) y Mayores (9–12) de YouTube Kids. Nada de miedo, tristeza o violencia extremos. Historias como la de Judá y Tamar no van en esta línea.
-5. **Cada episodio, una historia completa y distinta.** La política de contenido inauténtico castiga los videos que parecen hechos con plantilla. Solo se comparten la cabecera, el ritual y el cierre.
-6. **Valor humano demostrable:** guion, dirección, revisión bíblica y voces trabajados por personas. Guardar versiones y archivos de proyecto como respaldo ante una revisión del YPP.
-7. **Divulgación de IA:** la animación no realista no exige la etiqueta. Aun así, conviene una línea honesta en la descripción ("Animación creada con apoyo de herramientas de IA; guion, dirección y revisión por el equipo de Ismael").
-8. **Títulos y miniaturas honestos:** sin clickbait, sin repetir palabras clave y sin prometer más de lo que hay.
-9. **La monetización no es el plan.** Los anuncios en contenido infantil son solo contextuales y pagan poco, sobre todo en Latinoamérica. Desde 2027 entrar al YPP pide 8.000 horas de visualización. El programa se justifica como marca y como servicio a las familias.
+- **Bible Chat en YouTube** (canal `@TheBibleChatApp`, 67 videos). Visto el 2026-11-20: el canal y los videos `EI5VSJl09ic` y `xwMmfjnn7EM`, solo imagen, subtítulos y datos de la página, sin oír el audio.
+  - Son **anuncios de su app**, no una serie: llevan el enlace de descarga. Nosotros también promocionamos la app (§8.1), pero dentro de una serie con historias.
+  - Duran de 3 a 9 minutos y son **verticales (9:16)**. El más visto, "One Daily Reading at a Time" (8:56), tiene unas 14 mil vistas; el canal tiene 241 suscriptores.
+  - Cuentan una **historia humana en primera persona** (una mujer traicionada que piensa en la venganza y vuelve a la Biblia) y la unen a un personaje bíblico en el título ("Esther, Identity and Rebuilding Trust"). Es el cruce de historia humana y bíblica que queremos.
+  - **No es solo música:** hay narración, música ("[music]" en los subtítulos) y **subtítulos grandes quemados**. Los personajes tienen aspecto 3D cartoon con luz de cine y se ve movimiento, así que parece video generado y no imágenes fijas.
+  - **Declaran la IA:** "Dramatized content created with AI" y, en otro, "AI-generated or altered imagery and voices; the stories are creative illustrations, not verified customer testimonials". YouTube muestra una insignia "IA" bajo el título.
+  - Qué tomamos: el cruce historia humana + personaje bíblico, el título con problema y personaje, y la declaración honesta de IA. Qué no: el estilo 3D; nosotros vamos con el cartoon del estudio y la voz de Ana.
+- Investigación del 2026-11-19 sobre Bible Chat y programas bíblicos animados: [`INVESTIGACION.md`](INVESTIGACION.md).
+- Ideas de historias del estudio anterior: [`archivo-2026-11-19/PILOTO.md`](archivo-2026-11-19/PILOTO.md) (banco de 12).

@@ -1,6 +1,6 @@
 # HIST-002 — Una verdad a medias: Abraham, Sara y Abimelec
 
-**Estado:** historia y guion `script-approved` por la persona; recursos en preparación  
+**Estado:** **terminado (2026-11-20)** por decisión de la persona (revisión creativa de `review-06` aprobada el 2026-11-17; detalle en `docs/episodes/INDEX.md`). Historia y guion `script-approved` por la persona  
 **Revisión de arte:** la persona aprobó los siete diseños descargados recientemente como referencias visuales para HIST-002. La aprobación valida el diseño, no convierte las guías estáticas en fondos finales por capas ni aprueba todavía la portada exportada para publicar.  
 **Idea original:** `docs/ideas/abraham-sara-abimelec.md`  
 **Pasaje principal:** [Génesis 20:1–18, RVR1960](https://www.bible.com/bible/149/GEN.20.rvr1960)  
@@ -10,7 +10,7 @@
 **Gancho elegido por la persona:** “Te mintieron. Tú confiaste. Y tú pagaste las consecuencias.” La formulación y el guion narrado están aprobados; la mini escena sigue como propuesta visual.
 **Pregunta final elegida por la persona:** “¿Alguna vez pagaste por una mentira?”
 
-**Audio de referencia:** narración generada el 11 de noviembre de 2026 en Fish Audio con la voz `AUDIO DE TERROR` y el modelo `Fish Audio Drama 3`, en cuenta Free. Se conservaron los MP3 descargados en Descargas y una toma por fragmento se copió a `public/assets/audio/narration/02-abraham-abimelech-*.mp3`. Es material de animatic/revisión; no está autorizado como audio publicable mientras los derechos comerciales de la cuenta/voz no estén claros.
+**Audio de referencia:** narración generada el 11 de noviembre de 2026 en Fish Audio con la voz `AUDIO DE TERROR` y el modelo `Fish Audio Drama 3`, en cuenta Free. Se conservaron los MP3 descargados en Descargas y una toma por fragmento se copió a `public/assets/audio/narration/02-abraham-abimelech-*.mp3`. Fue material de animatic/revisión; el 2026-11-20 la persona dio por resuelto el permiso comercial de esta voz y se publica con ella (riesgo asumido, sin confirmar con Fish).
 
 ## Contexto y elección del pasaje
 
