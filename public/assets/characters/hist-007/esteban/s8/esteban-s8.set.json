@@ -1,0 +1,110 @@
+{
+  "set": "esteban-s8",
+  "source": "art-inbox/hist-007/EP/sprite-s8.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 262,
+    "y": 756,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    25,
+    13,
+    500,
+    756
+  ],
+  "base": {
+    "name": "serena",
+    "file": "esteban-s8-serena.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "esteban-s8-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "serena",
+      "changedVsPrev": 0.0104,
+      "changedVsBase": 0.0098,
+      "bbox": [
+        196,
+        100,
+        325,
+        148
+      ],
+      "align": {
+        "dx": -0.44,
+        "dy": 0.24,
+        "scale": 0.9997,
+        "rotDeg": -0.022,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "asiente",
+      "file": "esteban-s8-asiente.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.2345,
+      "changedVsBase": 0.2176,
+      "bbox": [
+        13,
+        2,
+        417,
+        765
+      ],
+      "align": {
+        "dx": 2.74,
+        "dy": -3.72,
+        "scale": 1.0006,
+        "rotDeg": 0.133,
+        "cc": 0.9978
+      },
+      "warnings": []
+    },
+    {
+      "name": "ora",
+      "file": "esteban-s8-ora.png",
+      "key": "key-chroma",
+      "pinnedTo": "asiente",
+      "changedVsPrev": 0.5814,
+      "changedVsBase": 0.5639,
+      "bbox": [
+        15,
+        2,
+        510,
+        766
+      ],
+      "align": {
+        "dx": -14.97,
+        "dy": -3.97,
+        "scale": 1.011,
+        "rotDeg": -0.058,
+        "cc": 0.9951
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s8.png",
+    "grid": "2x2",
+    "frames": [
+      "serena",
+      "parpadeo",
+      "asiente",
+      "ora"
+    ]
+  }
+}

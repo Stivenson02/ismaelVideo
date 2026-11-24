@@ -1,0 +1,332 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E04-condenaba.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 16.353,
+  "fps": 30,
+  "frames": 491,
+  "speechStart": 0.0,
+  "speechEnd": 15.78,
+  "text": "Durante mucho tiempo prediqué y condené el divorcio. Cuando llegaban parejas a pedirme consejo, yo no le consultaba al Señor. Estaba firme en mis creencias. Me llenaba de Biblia en los lugares donde eso es pecado, y sólo señalaba y juzgaba.",
+  "words": [
+    {
+      "word": "Durante",
+      "start": 0.0,
+      "end": 0.46,
+      "from": 0,
+      "to": 14
+    },
+    {
+      "word": "mucho",
+      "start": 0.46,
+      "end": 0.68,
+      "from": 14,
+      "to": 20
+    },
+    {
+      "word": "tiempo",
+      "start": 0.68,
+      "end": 1.04,
+      "from": 20,
+      "to": 31
+    },
+    {
+      "word": "prediqué",
+      "start": 1.04,
+      "end": 1.64,
+      "from": 31,
+      "to": 49
+    },
+    {
+      "word": "y",
+      "start": 1.64,
+      "end": 1.82,
+      "from": 49,
+      "to": 55
+    },
+    {
+      "word": "condené",
+      "start": 1.82,
+      "end": 2.3,
+      "from": 55,
+      "to": 69
+    },
+    {
+      "word": "el",
+      "start": 2.3,
+      "end": 2.42,
+      "from": 69,
+      "to": 73
+    },
+    {
+      "word": "divorcio.",
+      "start": 2.42,
+      "end": 2.94,
+      "from": 73,
+      "to": 88
+    },
+    {
+      "word": "Cuando",
+      "start": 3.66,
+      "end": 3.88,
+      "from": 110,
+      "to": 116
+    },
+    {
+      "word": "llegaban",
+      "start": 3.88,
+      "end": 4.3,
+      "from": 116,
+      "to": 129
+    },
+    {
+      "word": "parejas",
+      "start": 4.3,
+      "end": 4.78,
+      "from": 129,
+      "to": 143
+    },
+    {
+      "word": "a",
+      "start": 4.78,
+      "end": 4.94,
+      "from": 143,
+      "to": 148
+    },
+    {
+      "word": "pedirme",
+      "start": 4.94,
+      "end": 5.3,
+      "from": 148,
+      "to": 159
+    },
+    {
+      "word": "consejo,",
+      "start": 5.3,
+      "end": 5.9,
+      "from": 159,
+      "to": 177
+    },
+    {
+      "word": "yo",
+      "start": 6.38,
+      "end": 6.46,
+      "from": 191,
+      "to": 194
+    },
+    {
+      "word": "no",
+      "start": 6.46,
+      "end": 6.58,
+      "from": 194,
+      "to": 197
+    },
+    {
+      "word": "le",
+      "start": 6.58,
+      "end": 6.68,
+      "from": 197,
+      "to": 200
+    },
+    {
+      "word": "consultaba",
+      "start": 6.68,
+      "end": 7.34,
+      "from": 200,
+      "to": 220
+    },
+    {
+      "word": "al",
+      "start": 7.34,
+      "end": 7.54,
+      "from": 220,
+      "to": 226
+    },
+    {
+      "word": "Señor.",
+      "start": 7.54,
+      "end": 7.76,
+      "from": 226,
+      "to": 233
+    },
+    {
+      "word": "Estaba",
+      "start": 8.46,
+      "end": 8.82,
+      "from": 254,
+      "to": 265
+    },
+    {
+      "word": "firme",
+      "start": 8.82,
+      "end": 9.28,
+      "from": 265,
+      "to": 278
+    },
+    {
+      "word": "en",
+      "start": 9.28,
+      "end": 9.4,
+      "from": 278,
+      "to": 282
+    },
+    {
+      "word": "mis",
+      "start": 9.4,
+      "end": 9.54,
+      "from": 282,
+      "to": 286
+    },
+    {
+      "word": "creencias.",
+      "start": 9.54,
+      "end": 10.08,
+      "from": 286,
+      "to": 302
+    },
+    {
+      "word": "Me",
+      "start": 10.74,
+      "end": 10.84,
+      "from": 322,
+      "to": 325
+    },
+    {
+      "word": "llenaba",
+      "start": 10.84,
+      "end": 11.16,
+      "from": 325,
+      "to": 335
+    },
+    {
+      "word": "de",
+      "start": 11.16,
+      "end": 11.32,
+      "from": 335,
+      "to": 340
+    },
+    {
+      "word": "Biblia",
+      "start": 11.32,
+      "end": 11.72,
+      "from": 340,
+      "to": 352
+    },
+    {
+      "word": "en",
+      "start": 11.72,
+      "end": 11.82,
+      "from": 352,
+      "to": 355
+    },
+    {
+      "word": "los",
+      "start": 11.82,
+      "end": 11.96,
+      "from": 355,
+      "to": 359
+    },
+    {
+      "word": "lugares",
+      "start": 11.96,
+      "end": 12.3,
+      "from": 359,
+      "to": 369
+    },
+    {
+      "word": "donde",
+      "start": 12.3,
+      "end": 12.6,
+      "from": 369,
+      "to": 378
+    },
+    {
+      "word": "eso",
+      "start": 12.6,
+      "end": 12.98,
+      "from": 378,
+      "to": 389
+    },
+    {
+      "word": "es",
+      "start": 12.98,
+      "end": 13.16,
+      "from": 389,
+      "to": 395
+    },
+    {
+      "word": "pecado,",
+      "start": 13.16,
+      "end": 13.62,
+      "from": 395,
+      "to": 409
+    },
+    {
+      "word": "y",
+      "start": 14.2,
+      "end": 14.26,
+      "from": 426,
+      "to": 428
+    },
+    {
+      "word": "sólo",
+      "start": 14.26,
+      "end": 14.46,
+      "from": 428,
+      "to": 434
+    },
+    {
+      "word": "señalaba",
+      "start": 14.46,
+      "end": 15.16,
+      "from": 434,
+      "to": 455
+    },
+    {
+      "word": "y",
+      "start": 15.16,
+      "end": 15.32,
+      "from": 455,
+      "to": 460
+    },
+    {
+      "word": "juzgaba.",
+      "start": 15.32,
+      "end": 15.78,
+      "from": 460,
+      "to": 473
+    }
+  ],
+  "pauses": [
+    {
+      "after": "divorcio.",
+      "start": 2.94,
+      "end": 3.66,
+      "dur": 0.72
+    },
+    {
+      "after": "consejo,",
+      "start": 5.9,
+      "end": 6.38,
+      "dur": 0.48
+    },
+    {
+      "after": "Señor.",
+      "start": 7.76,
+      "end": 8.46,
+      "dur": 0.7
+    },
+    {
+      "after": "creencias.",
+      "start": 10.08,
+      "end": 10.74,
+      "dur": 0.66
+    },
+    {
+      "after": "pecado,",
+      "start": 13.62,
+      "end": 14.2,
+      "dur": 0.58
+    }
+  ]
+}

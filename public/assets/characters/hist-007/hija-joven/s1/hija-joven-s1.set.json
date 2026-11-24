@@ -1,0 +1,154 @@
+{
+  "set": "hija-joven-s1",
+  "source": "art-inbox/hist-007/HJ/sprite-s1.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 418,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 209,
+    "y": 621,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    34,
+    15,
+    384,
+    621
+  ],
+  "base": {
+    "name": "luz",
+    "file": "hija-joven-s1-luz.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "pequena",
+      "file": "hija-joven-s1-pequena.png",
+      "key": "key-chroma",
+      "pinnedTo": "luz",
+      "changedVsPrev": 0.1141,
+      "changedVsBase": 0.1126,
+      "bbox": [
+        110,
+        11,
+        301,
+        253
+      ],
+      "align": {
+        "dx": 0.4,
+        "dy": 0.58,
+        "scale": 0.999,
+        "rotDeg": -0.007,
+        "cc": 0.9988
+      },
+      "warnings": []
+    },
+    {
+      "name": "seria",
+      "file": "hija-joven-s1-seria.png",
+      "key": "key-chroma",
+      "pinnedTo": "pequena",
+      "changedVsPrev": 0.1193,
+      "changedVsBase": 0.0633,
+      "bbox": [
+        85,
+        4,
+        281,
+        271
+      ],
+      "align": {
+        "dx": 0.65,
+        "dy": 1.0,
+        "scale": 0.9986,
+        "rotDeg": -0.011,
+        "cc": 0.9985
+      },
+      "warnings": []
+    },
+    {
+      "name": "apagada",
+      "file": "hija-joven-s1-apagada.png",
+      "key": "key-chroma",
+      "pinnedTo": "seria",
+      "changedVsPrev": 0.0199,
+      "changedVsBase": 0.0744,
+      "bbox": [
+        85,
+        4,
+        369,
+        304
+      ],
+      "align": {
+        "dx": 0.04,
+        "dy": 0.78,
+        "scale": 0.9987,
+        "rotDeg": 0.075,
+        "cc": 0.9992
+      },
+      "warnings": []
+    },
+    {
+      "name": "humedece",
+      "file": "hija-joven-s1-humedece.png",
+      "key": "key-chroma",
+      "pinnedTo": "apagada",
+      "changedVsPrev": 0.0822,
+      "changedVsBase": 0.1101,
+      "bbox": [
+        51,
+        4,
+        369,
+        331
+      ],
+      "align": {
+        "dx": 0.03,
+        "dy": 1.29,
+        "scale": 0.9982,
+        "rotDeg": 0.039,
+        "cc": 0.9985
+      },
+      "warnings": []
+    },
+    {
+      "name": "llora",
+      "file": "hija-joven-s1-llora.png",
+      "key": "key-chroma",
+      "pinnedTo": "humedece",
+      "changedVsPrev": 0.2198,
+      "changedVsBase": 0.2195,
+      "bbox": [
+        51,
+        4,
+        369,
+        331
+      ],
+      "align": {
+        "dx": -0.19,
+        "dy": -0.93,
+        "scale": 1.0004,
+        "rotDeg": 0.005,
+        "cc": 0.9987
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 418x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "3x2",
+    "frames": [
+      "luz",
+      "pequena",
+      "seria",
+      "apagada",
+      "humedece",
+      "llora"
+    ]
+  }
+}

@@ -1,0 +1,477 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E06-hija.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 22.073,
+  "fps": 30,
+  "frames": 663,
+  "speechStart": 0.0,
+  "speechEnd": 21.56,
+  "text": "Mi hija creció en la fe, en el hogar de la iglesia, canta muy bien y toca el piano de una manera hermosa. Muy joven encontró el amor, y yo cometí un error. Querer que los hijos de la congregación se enamoren y secasen muy jóvenes, solo porque creemos que está bien. Siento que no la dejé vivir su soltería.",
+  "words": [
+    {
+      "word": "Mi",
+      "start": 0.0,
+      "end": 0.26,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "hija",
+      "start": 0.26,
+      "end": 0.54,
+      "from": 8,
+      "to": 16
+    },
+    {
+      "word": "creció",
+      "start": 0.54,
+      "end": 0.88,
+      "from": 16,
+      "to": 26
+    },
+    {
+      "word": "en",
+      "start": 0.88,
+      "end": 1.02,
+      "from": 26,
+      "to": 31
+    },
+    {
+      "word": "la",
+      "start": 1.02,
+      "end": 1.14,
+      "from": 31,
+      "to": 34
+    },
+    {
+      "word": "fe,",
+      "start": 1.14,
+      "end": 1.34,
+      "from": 34,
+      "to": 40
+    },
+    {
+      "word": "en",
+      "start": 1.74,
+      "end": 1.92,
+      "from": 52,
+      "to": 58
+    },
+    {
+      "word": "el",
+      "start": 1.92,
+      "end": 2.02,
+      "from": 58,
+      "to": 61
+    },
+    {
+      "word": "hogar",
+      "start": 2.02,
+      "end": 2.34,
+      "from": 61,
+      "to": 70
+    },
+    {
+      "word": "de",
+      "start": 2.34,
+      "end": 2.42,
+      "from": 70,
+      "to": 73
+    },
+    {
+      "word": "la",
+      "start": 2.42,
+      "end": 2.54,
+      "from": 73,
+      "to": 76
+    },
+    {
+      "word": "iglesia,",
+      "start": 2.54,
+      "end": 2.94,
+      "from": 76,
+      "to": 88
+    },
+    {
+      "word": "canta",
+      "start": 3.74,
+      "end": 4.02,
+      "from": 112,
+      "to": 121
+    },
+    {
+      "word": "muy",
+      "start": 4.02,
+      "end": 4.2,
+      "from": 121,
+      "to": 126
+    },
+    {
+      "word": "bien",
+      "start": 4.2,
+      "end": 4.52,
+      "from": 126,
+      "to": 136
+    },
+    {
+      "word": "y",
+      "start": 4.52,
+      "end": 5.1,
+      "from": 136,
+      "to": 153
+    },
+    {
+      "word": "toca",
+      "start": 5.1,
+      "end": 5.28,
+      "from": 153,
+      "to": 158
+    },
+    {
+      "word": "el",
+      "start": 5.28,
+      "end": 5.48,
+      "from": 158,
+      "to": 164
+    },
+    {
+      "word": "piano",
+      "start": 5.48,
+      "end": 5.78,
+      "from": 164,
+      "to": 173
+    },
+    {
+      "word": "de",
+      "start": 5.78,
+      "end": 5.96,
+      "from": 173,
+      "to": 179
+    },
+    {
+      "word": "una",
+      "start": 5.96,
+      "end": 6.12,
+      "from": 179,
+      "to": 184
+    },
+    {
+      "word": "manera",
+      "start": 6.12,
+      "end": 6.48,
+      "from": 184,
+      "to": 194
+    },
+    {
+      "word": "hermosa.",
+      "start": 6.48,
+      "end": 7.12,
+      "from": 194,
+      "to": 214
+    },
+    {
+      "word": "Muy",
+      "start": 7.8,
+      "end": 8.0,
+      "from": 234,
+      "to": 240
+    },
+    {
+      "word": "joven",
+      "start": 8.0,
+      "end": 8.48,
+      "from": 240,
+      "to": 254
+    },
+    {
+      "word": "encontró",
+      "start": 8.48,
+      "end": 9.16,
+      "from": 254,
+      "to": 275
+    },
+    {
+      "word": "el",
+      "start": 9.16,
+      "end": 9.3,
+      "from": 275,
+      "to": 279
+    },
+    {
+      "word": "amor,",
+      "start": 9.3,
+      "end": 9.52,
+      "from": 279,
+      "to": 286
+    },
+    {
+      "word": "y",
+      "start": 10.32,
+      "end": 10.4,
+      "from": 310,
+      "to": 312
+    },
+    {
+      "word": "yo",
+      "start": 10.4,
+      "end": 10.56,
+      "from": 312,
+      "to": 317
+    },
+    {
+      "word": "cometí",
+      "start": 10.56,
+      "end": 11.02,
+      "from": 317,
+      "to": 331
+    },
+    {
+      "word": "un",
+      "start": 11.02,
+      "end": 11.18,
+      "from": 331,
+      "to": 335
+    },
+    {
+      "word": "error.",
+      "start": 11.18,
+      "end": 11.44,
+      "from": 335,
+      "to": 343
+    },
+    {
+      "word": "Querer",
+      "start": 12.22,
+      "end": 12.54,
+      "from": 367,
+      "to": 376
+    },
+    {
+      "word": "que",
+      "start": 12.54,
+      "end": 12.66,
+      "from": 376,
+      "to": 380
+    },
+    {
+      "word": "los",
+      "start": 12.66,
+      "end": 12.84,
+      "from": 380,
+      "to": 385
+    },
+    {
+      "word": "hijos",
+      "start": 12.84,
+      "end": 13.08,
+      "from": 385,
+      "to": 392
+    },
+    {
+      "word": "de",
+      "start": 13.08,
+      "end": 13.24,
+      "from": 392,
+      "to": 397
+    },
+    {
+      "word": "la",
+      "start": 13.24,
+      "end": 13.34,
+      "from": 397,
+      "to": 400
+    },
+    {
+      "word": "congregación",
+      "start": 13.34,
+      "end": 14.02,
+      "from": 400,
+      "to": 421
+    },
+    {
+      "word": "se",
+      "start": 14.02,
+      "end": 14.22,
+      "from": 421,
+      "to": 427
+    },
+    {
+      "word": "enamoren",
+      "start": 14.22,
+      "end": 14.72,
+      "from": 427,
+      "to": 442
+    },
+    {
+      "word": "y",
+      "start": 14.72,
+      "end": 15.26,
+      "from": 442,
+      "to": 458
+    },
+    {
+      "word": "secasen",
+      "start": 15.26,
+      "end": 15.78,
+      "from": 458,
+      "to": 473
+    },
+    {
+      "word": "muy",
+      "start": 15.78,
+      "end": 16.0,
+      "from": 473,
+      "to": 480
+    },
+    {
+      "word": "jóvenes,",
+      "start": 16.0,
+      "end": 16.48,
+      "from": 480,
+      "to": 494
+    },
+    {
+      "word": "solo",
+      "start": 16.88,
+      "end": 17.18,
+      "from": 506,
+      "to": 515
+    },
+    {
+      "word": "porque",
+      "start": 17.18,
+      "end": 17.5,
+      "from": 515,
+      "to": 525
+    },
+    {
+      "word": "creemos",
+      "start": 17.5,
+      "end": 18.0,
+      "from": 525,
+      "to": 540
+    },
+    {
+      "word": "que",
+      "start": 18.0,
+      "end": 18.2,
+      "from": 540,
+      "to": 546
+    },
+    {
+      "word": "está",
+      "start": 18.2,
+      "end": 18.44,
+      "from": 546,
+      "to": 553
+    },
+    {
+      "word": "bien.",
+      "start": 18.44,
+      "end": 18.72,
+      "from": 553,
+      "to": 562
+    },
+    {
+      "word": "Siento",
+      "start": 19.38,
+      "end": 19.74,
+      "from": 581,
+      "to": 592
+    },
+    {
+      "word": "que",
+      "start": 19.74,
+      "end": 19.94,
+      "from": 592,
+      "to": 598
+    },
+    {
+      "word": "no",
+      "start": 19.94,
+      "end": 20.08,
+      "from": 598,
+      "to": 602
+    },
+    {
+      "word": "la",
+      "start": 20.08,
+      "end": 20.18,
+      "from": 602,
+      "to": 605
+    },
+    {
+      "word": "dejé",
+      "start": 20.18,
+      "end": 20.5,
+      "from": 605,
+      "to": 615
+    },
+    {
+      "word": "vivir",
+      "start": 20.5,
+      "end": 20.7,
+      "from": 615,
+      "to": 621
+    },
+    {
+      "word": "su",
+      "start": 20.7,
+      "end": 20.98,
+      "from": 621,
+      "to": 629
+    },
+    {
+      "word": "soltería.",
+      "start": 20.98,
+      "end": 21.56,
+      "from": 629,
+      "to": 647
+    }
+  ],
+  "pauses": [
+    {
+      "after": "fe,",
+      "start": 1.34,
+      "end": 1.74,
+      "dur": 0.4
+    },
+    {
+      "after": "iglesia,",
+      "start": 2.94,
+      "end": 3.74,
+      "dur": 0.8
+    },
+    {
+      "after": "hermosa.",
+      "start": 7.12,
+      "end": 7.8,
+      "dur": 0.68
+    },
+    {
+      "after": "amor,",
+      "start": 9.52,
+      "end": 10.32,
+      "dur": 0.8
+    },
+    {
+      "after": "error.",
+      "start": 11.44,
+      "end": 12.22,
+      "dur": 0.78
+    },
+    {
+      "after": "jóvenes,",
+      "start": 16.48,
+      "end": 16.88,
+      "dur": 0.4
+    },
+    {
+      "after": "bien.",
+      "start": 18.72,
+      "end": 19.38,
+      "dur": 0.66
+    }
+  ]
+}

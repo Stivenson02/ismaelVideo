@@ -1,0 +1,354 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E16-casa.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 15.386,
+  "fps": 30,
+  "frames": 462,
+  "speechStart": 0.0,
+  "speechEnd": 14.72,
+  "text": "El niño creció. Un día, mi hija lo trajo a la casa para que lo cuidáramos un tiempo. A la semana lo llevé de vuelta y al entrar vi una escena triste, la casa desorganizada y mi hija con los ojos rojos de tanto llorar.",
+  "words": [
+    {
+      "word": "El",
+      "start": 0.0,
+      "end": 0.24,
+      "from": 0,
+      "to": 7
+    },
+    {
+      "word": "niño",
+      "start": 0.24,
+      "end": 0.48,
+      "from": 7,
+      "to": 14
+    },
+    {
+      "word": "creció.",
+      "start": 0.48,
+      "end": 0.96,
+      "from": 14,
+      "to": 29
+    },
+    {
+      "word": "Un",
+      "start": 1.62,
+      "end": 1.8,
+      "from": 49,
+      "to": 54
+    },
+    {
+      "word": "día,",
+      "start": 1.8,
+      "end": 2.06,
+      "from": 54,
+      "to": 62
+    },
+    {
+      "word": "mi",
+      "start": 2.46,
+      "end": 2.68,
+      "from": 74,
+      "to": 80
+    },
+    {
+      "word": "hija",
+      "start": 2.68,
+      "end": 2.9,
+      "from": 80,
+      "to": 87
+    },
+    {
+      "word": "lo",
+      "start": 2.9,
+      "end": 3.0,
+      "from": 87,
+      "to": 90
+    },
+    {
+      "word": "trajo",
+      "start": 3.0,
+      "end": 3.32,
+      "from": 90,
+      "to": 100
+    },
+    {
+      "word": "a",
+      "start": 3.32,
+      "end": 3.38,
+      "from": 100,
+      "to": 101
+    },
+    {
+      "word": "la",
+      "start": 3.38,
+      "end": 3.48,
+      "from": 101,
+      "to": 104
+    },
+    {
+      "word": "casa",
+      "start": 3.48,
+      "end": 3.74,
+      "from": 104,
+      "to": 112
+    },
+    {
+      "word": "para",
+      "start": 3.74,
+      "end": 4.0,
+      "from": 112,
+      "to": 120
+    },
+    {
+      "word": "que",
+      "start": 4.0,
+      "end": 4.14,
+      "from": 120,
+      "to": 124
+    },
+    {
+      "word": "lo",
+      "start": 4.14,
+      "end": 4.28,
+      "from": 124,
+      "to": 128
+    },
+    {
+      "word": "cuidáramos",
+      "start": 4.28,
+      "end": 4.78,
+      "from": 128,
+      "to": 143
+    },
+    {
+      "word": "un",
+      "start": 4.78,
+      "end": 4.96,
+      "from": 143,
+      "to": 149
+    },
+    {
+      "word": "tiempo.",
+      "start": 4.96,
+      "end": 5.3,
+      "from": 149,
+      "to": 159
+    },
+    {
+      "word": "A",
+      "start": 6.08,
+      "end": 6.2,
+      "from": 182,
+      "to": 186
+    },
+    {
+      "word": "la",
+      "start": 6.2,
+      "end": 6.3,
+      "from": 186,
+      "to": 189
+    },
+    {
+      "word": "semana",
+      "start": 6.3,
+      "end": 6.56,
+      "from": 189,
+      "to": 197
+    },
+    {
+      "word": "lo",
+      "start": 6.56,
+      "end": 6.8,
+      "from": 197,
+      "to": 204
+    },
+    {
+      "word": "llevé",
+      "start": 6.8,
+      "end": 7.06,
+      "from": 204,
+      "to": 212
+    },
+    {
+      "word": "de",
+      "start": 7.06,
+      "end": 7.16,
+      "from": 212,
+      "to": 215
+    },
+    {
+      "word": "vuelta",
+      "start": 7.16,
+      "end": 7.46,
+      "from": 215,
+      "to": 224
+    },
+    {
+      "word": "y",
+      "start": 7.46,
+      "end": 8.06,
+      "from": 224,
+      "to": 242
+    },
+    {
+      "word": "al",
+      "start": 8.06,
+      "end": 8.16,
+      "from": 242,
+      "to": 245
+    },
+    {
+      "word": "entrar",
+      "start": 8.16,
+      "end": 8.48,
+      "from": 245,
+      "to": 254
+    },
+    {
+      "word": "vi",
+      "start": 8.48,
+      "end": 8.78,
+      "from": 254,
+      "to": 263
+    },
+    {
+      "word": "una",
+      "start": 8.78,
+      "end": 8.98,
+      "from": 263,
+      "to": 269
+    },
+    {
+      "word": "escena",
+      "start": 8.98,
+      "end": 9.36,
+      "from": 269,
+      "to": 281
+    },
+    {
+      "word": "triste,",
+      "start": 9.36,
+      "end": 9.7,
+      "from": 281,
+      "to": 291
+    },
+    {
+      "word": "la",
+      "start": 10.46,
+      "end": 10.56,
+      "from": 314,
+      "to": 317
+    },
+    {
+      "word": "casa",
+      "start": 10.56,
+      "end": 10.84,
+      "from": 317,
+      "to": 325
+    },
+    {
+      "word": "desorganizada",
+      "start": 10.84,
+      "end": 11.68,
+      "from": 325,
+      "to": 350
+    },
+    {
+      "word": "y",
+      "start": 11.68,
+      "end": 12.28,
+      "from": 350,
+      "to": 368
+    },
+    {
+      "word": "mi",
+      "start": 12.28,
+      "end": 12.4,
+      "from": 368,
+      "to": 372
+    },
+    {
+      "word": "hija",
+      "start": 12.4,
+      "end": 12.7,
+      "from": 372,
+      "to": 381
+    },
+    {
+      "word": "con",
+      "start": 12.7,
+      "end": 12.84,
+      "from": 381,
+      "to": 385
+    },
+    {
+      "word": "los",
+      "start": 12.84,
+      "end": 13.0,
+      "from": 385,
+      "to": 390
+    },
+    {
+      "word": "ojos",
+      "start": 13.0,
+      "end": 13.26,
+      "from": 390,
+      "to": 398
+    },
+    {
+      "word": "rojos",
+      "start": 13.26,
+      "end": 13.82,
+      "from": 398,
+      "to": 415
+    },
+    {
+      "word": "de",
+      "start": 13.82,
+      "end": 13.98,
+      "from": 415,
+      "to": 419
+    },
+    {
+      "word": "tanto",
+      "start": 13.98,
+      "end": 14.34,
+      "from": 419,
+      "to": 430
+    },
+    {
+      "word": "llorar.",
+      "start": 14.34,
+      "end": 14.72,
+      "from": 430,
+      "to": 442
+    }
+  ],
+  "pauses": [
+    {
+      "after": "creció.",
+      "start": 0.96,
+      "end": 1.62,
+      "dur": 0.66
+    },
+    {
+      "after": "día,",
+      "start": 2.06,
+      "end": 2.46,
+      "dur": 0.4
+    },
+    {
+      "after": "tiempo.",
+      "start": 5.3,
+      "end": 6.08,
+      "dur": 0.78
+    },
+    {
+      "after": "triste,",
+      "start": 9.7,
+      "end": 10.46,
+      "dur": 0.76
+    }
+  ]
+}

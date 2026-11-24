@@ -12,9 +12,13 @@
     "render:abraham-abimelech": "remotion render src/video/index.ts AbrahamAbimelech public/videos/ismael-002-abraham-abimelec-review-06.mp4",
     "render:juda-tamar": "remotion render src/video/index.ts JudaTamar public/videos/ismael-004-juda-tamar-review-01.mp4",
     "render:juda-tamar-publicacion": "remotion render src/video/index.ts JudaTamarPublicacion public/videos/ismael-004-juda-tamar-publicacion.mp4",
-    "render:juda-tamar-portada": "remotion still src/video/index.ts JudaTamarCover public/assets/social/hist-004/instagram-reel-cover.png"
+    "render:juda-tamar-portada": "remotion still src/video/index.ts JudaTamarCover public/assets/social/hist-004/instagram-reel-cover.png",
+    "render:esteban": "remotion render src/video/index.ts EstebanDejeDeSenalar public/videos/ismael-007-esteban-dejar-de-senalar-review-02.mp4",
+    "render:esteban-publicacion": "remotion render src/video/index.ts EstebanDejeDeSenalarPublicacion public/videos/ismael-007-esteban-dejar-de-senalar-publicacion.mp4",
+    "render:esteban-miniatura": "remotion still src/video/index.ts EstebanDejeDeSenalarMiniatura public/assets/social/hist-007/youtube-miniatura.png"
   },
   "dependencies": {
+    "@remotion/google-fonts": "4.0.542",
     "@remotion/player": "4.0.542",
     "next": "16.4.6",
     "react": "19.3.0",

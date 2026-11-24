@@ -1,0 +1,158 @@
+{
+  "set": "esteban-s3",
+  "source": "art-inbox/hist-007/EP/sprite-s3.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 418,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 210,
+    "y": 627,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    21,
+    22,
+    400,
+    627
+  ],
+  "base": {
+    "name": "neutro",
+    "file": "esteban-s3-neutro.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "sorpresa",
+      "file": "esteban-s3-sorpresa.png",
+      "key": "key-chroma",
+      "pinnedTo": "neutro",
+      "changedVsPrev": 0.1043,
+      "changedVsBase": 0.1016,
+      "bbox": [
+        127,
+        12,
+        370,
+        291
+      ],
+      "align": {
+        "dx": 0.15,
+        "dy": 0.35,
+        "scale": 0.9985,
+        "rotDeg": 0.036,
+        "cc": 0.9984
+      },
+      "warnings": []
+    },
+    {
+      "name": "angustia",
+      "file": "esteban-s3-angustia.png",
+      "key": "key-chroma",
+      "pinnedTo": "sorpresa",
+      "changedVsPrev": 0.1315,
+      "changedVsBase": 0.1242,
+      "bbox": [
+        125,
+        12,
+        370,
+        291
+      ],
+      "align": {
+        "dx": -0.78,
+        "dy": 0.39,
+        "scale": 0.9991,
+        "rotDeg": 0.004,
+        "cc": 0.9987
+      },
+      "warnings": []
+    },
+    {
+      "name": "humedece",
+      "file": "esteban-s3-humedece.png",
+      "key": "key-chroma",
+      "pinnedTo": "angustia",
+      "changedVsPrev": 0.1226,
+      "changedVsBase": 0.1063,
+      "bbox": [
+        134,
+        11,
+        370,
+        291
+      ],
+      "align": {
+        "dx": 0.31,
+        "dy": 0.35,
+        "scale": 0.9991,
+        "rotDeg": 0.011,
+        "cc": 0.9988
+      },
+      "warnings": []
+    },
+    {
+      "name": "baja",
+      "file": "esteban-s3-baja.png",
+      "key": "key-chroma",
+      "pinnedTo": "humedece",
+      "changedVsPrev": 0.3879,
+      "changedVsBase": 0.3841,
+      "bbox": [
+        9,
+        5,
+        411,
+        627
+      ],
+      "align": {
+        "dx": 10.97,
+        "dy": 6.34,
+        "scale": 0.9857,
+        "rotDeg": 0.21,
+        "cc": 0.9543
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "cierra",
+      "file": "esteban-s3-cierra.png",
+      "key": "key-chroma",
+      "pinnedTo": "baja",
+      "changedVsPrev": 0.3729,
+      "changedVsBase": 0.3333,
+      "bbox": [
+        23,
+        11,
+        411,
+        627
+      ],
+      "align": {
+        "dx": 9.69,
+        "dy": -0.67,
+        "scale": 0.9943,
+        "rotDeg": 0.31,
+        "cc": 0.9906
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 418x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s3.png",
+    "grid": "3x2",
+    "frames": [
+      "neutro",
+      "sorpresa",
+      "angustia",
+      "humedece",
+      "baja",
+      "cierra"
+    ]
+  }
+}

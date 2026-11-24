@@ -1,0 +1,108 @@
+{
+  "set": "hija-adulta-s1",
+  "source": "art-inbox/hist-007/HA/sprite-s1.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 260,
+    "y": 766,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    44,
+    12,
+    476,
+    766
+  ],
+  "base": {
+    "name": "cansada",
+    "file": "hija-adulta-s1-cansada.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "verguenza",
+      "file": "hija-adulta-s1-verguenza.png",
+      "key": "key-chroma",
+      "pinnedTo": "cansada",
+      "changedVsPrev": 0.0416,
+      "changedVsBase": 0.0357,
+      "bbox": [
+        172,
+        108,
+        366,
+        275
+      ],
+      "align": {
+        "dx": -0.15,
+        "dy": -0.23,
+        "scale": 0.9998,
+        "rotDeg": -0.006,
+        "cc": 0.999
+      },
+      "warnings": []
+    },
+    {
+      "name": "llora",
+      "file": "hija-adulta-s1-llora.png",
+      "key": "key-chroma",
+      "pinnedTo": "verguenza",
+      "changedVsPrev": 0.088,
+      "changedVsBase": 0.094,
+      "bbox": [
+        111,
+        1,
+        383,
+        324
+      ],
+      "align": {
+        "dx": 0.06,
+        "dy": -1.63,
+        "scale": 1.0015,
+        "rotDeg": -0.043,
+        "cc": 0.9992
+      },
+      "warnings": []
+    },
+    {
+      "name": "rota",
+      "file": "hija-adulta-s1-rota.png",
+      "key": "key-chroma",
+      "pinnedTo": "llora",
+      "changedVsPrev": 0.2484,
+      "changedVsBase": 0.2842,
+      "bbox": [
+        33,
+        1,
+        383,
+        768
+      ],
+      "align": {
+        "dx": -0.23,
+        "dy": -1.12,
+        "scale": 1.0004,
+        "rotDeg": -0.004,
+        "cc": 0.9991
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "cansada",
+      "verguenza",
+      "llora",
+      "rota"
+    ]
+  }
+}

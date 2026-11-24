@@ -1,0 +1,340 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E08-rostro-apagado.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 16.823,
+  "fps": 30,
+  "frames": 505,
+  "speechStart": 0.0,
+  "speechEnd": 16.18,
+  "text": "A los tres años de casada, mi hija tenía la cara apagada y yo no me daba cuenta. Día a día, su rostro se iba apagando. Su esposo la maltrataba y ella lo escondió siempre por miedo a que yo condenara el divorcio.",
+  "words": [
+    {
+      "word": "A",
+      "start": 0.0,
+      "end": 0.22,
+      "from": 0,
+      "to": 7
+    },
+    {
+      "word": "los",
+      "start": 0.22,
+      "end": 0.36,
+      "from": 7,
+      "to": 11
+    },
+    {
+      "word": "tres",
+      "start": 0.36,
+      "end": 0.54,
+      "from": 11,
+      "to": 16
+    },
+    {
+      "word": "años",
+      "start": 0.54,
+      "end": 0.84,
+      "from": 16,
+      "to": 25
+    },
+    {
+      "word": "de",
+      "start": 0.84,
+      "end": 1.06,
+      "from": 25,
+      "to": 32
+    },
+    {
+      "word": "casada,",
+      "start": 1.06,
+      "end": 1.46,
+      "from": 32,
+      "to": 44
+    },
+    {
+      "word": "mi",
+      "start": 1.9,
+      "end": 2.12,
+      "from": 57,
+      "to": 64
+    },
+    {
+      "word": "hija",
+      "start": 2.12,
+      "end": 2.4,
+      "from": 64,
+      "to": 72
+    },
+    {
+      "word": "tenía",
+      "start": 2.4,
+      "end": 2.64,
+      "from": 72,
+      "to": 79
+    },
+    {
+      "word": "la",
+      "start": 2.64,
+      "end": 2.84,
+      "from": 79,
+      "to": 85
+    },
+    {
+      "word": "cara",
+      "start": 2.84,
+      "end": 3.12,
+      "from": 85,
+      "to": 94
+    },
+    {
+      "word": "apagada",
+      "start": 3.12,
+      "end": 3.76,
+      "from": 94,
+      "to": 113
+    },
+    {
+      "word": "y",
+      "start": 3.76,
+      "end": 4.44,
+      "from": 113,
+      "to": 133
+    },
+    {
+      "word": "yo",
+      "start": 4.44,
+      "end": 4.62,
+      "from": 133,
+      "to": 139
+    },
+    {
+      "word": "no",
+      "start": 4.62,
+      "end": 4.78,
+      "from": 139,
+      "to": 143
+    },
+    {
+      "word": "me",
+      "start": 4.78,
+      "end": 4.92,
+      "from": 143,
+      "to": 148
+    },
+    {
+      "word": "daba",
+      "start": 4.92,
+      "end": 5.12,
+      "from": 148,
+      "to": 154
+    },
+    {
+      "word": "cuenta.",
+      "start": 5.12,
+      "end": 5.48,
+      "from": 154,
+      "to": 164
+    },
+    {
+      "word": "Día",
+      "start": 6.36,
+      "end": 6.64,
+      "from": 191,
+      "to": 199
+    },
+    {
+      "word": "a",
+      "start": 6.64,
+      "end": 6.8,
+      "from": 199,
+      "to": 204
+    },
+    {
+      "word": "día,",
+      "start": 6.8,
+      "end": 6.98,
+      "from": 204,
+      "to": 209
+    },
+    {
+      "word": "su",
+      "start": 7.54,
+      "end": 7.64,
+      "from": 226,
+      "to": 229
+    },
+    {
+      "word": "rostro",
+      "start": 7.64,
+      "end": 8.12,
+      "from": 229,
+      "to": 244
+    },
+    {
+      "word": "se",
+      "start": 8.12,
+      "end": 8.26,
+      "from": 244,
+      "to": 248
+    },
+    {
+      "word": "iba",
+      "start": 8.26,
+      "end": 8.52,
+      "from": 248,
+      "to": 256
+    },
+    {
+      "word": "apagando.",
+      "start": 8.52,
+      "end": 9.2,
+      "from": 256,
+      "to": 276
+    },
+    {
+      "word": "Su",
+      "start": 10.1,
+      "end": 10.2,
+      "from": 303,
+      "to": 306
+    },
+    {
+      "word": "esposo",
+      "start": 10.2,
+      "end": 10.6,
+      "from": 306,
+      "to": 318
+    },
+    {
+      "word": "la",
+      "start": 10.6,
+      "end": 10.78,
+      "from": 318,
+      "to": 323
+    },
+    {
+      "word": "maltrataba",
+      "start": 10.78,
+      "end": 11.46,
+      "from": 323,
+      "to": 344
+    },
+    {
+      "word": "y",
+      "start": 11.46,
+      "end": 12.12,
+      "from": 344,
+      "to": 364
+    },
+    {
+      "word": "ella",
+      "start": 12.12,
+      "end": 12.34,
+      "from": 364,
+      "to": 370
+    },
+    {
+      "word": "lo",
+      "start": 12.34,
+      "end": 12.5,
+      "from": 370,
+      "to": 375
+    },
+    {
+      "word": "escondió",
+      "start": 12.5,
+      "end": 12.98,
+      "from": 375,
+      "to": 389
+    },
+    {
+      "word": "siempre",
+      "start": 12.98,
+      "end": 13.48,
+      "from": 389,
+      "to": 404
+    },
+    {
+      "word": "por",
+      "start": 13.48,
+      "end": 14.08,
+      "from": 404,
+      "to": 422
+    },
+    {
+      "word": "miedo",
+      "start": 14.08,
+      "end": 14.38,
+      "from": 422,
+      "to": 431
+    },
+    {
+      "word": "a",
+      "start": 14.38,
+      "end": 14.58,
+      "from": 431,
+      "to": 437
+    },
+    {
+      "word": "que",
+      "start": 14.58,
+      "end": 14.66,
+      "from": 437,
+      "to": 440
+    },
+    {
+      "word": "yo",
+      "start": 14.66,
+      "end": 14.88,
+      "from": 440,
+      "to": 446
+    },
+    {
+      "word": "condenara",
+      "start": 14.88,
+      "end": 15.5,
+      "from": 446,
+      "to": 465
+    },
+    {
+      "word": "el",
+      "start": 15.5,
+      "end": 15.66,
+      "from": 465,
+      "to": 470
+    },
+    {
+      "word": "divorcio.",
+      "start": 15.66,
+      "end": 16.18,
+      "from": 470,
+      "to": 485
+    }
+  ],
+  "pauses": [
+    {
+      "after": "casada,",
+      "start": 1.46,
+      "end": 1.9,
+      "dur": 0.44
+    },
+    {
+      "after": "cuenta.",
+      "start": 5.48,
+      "end": 6.36,
+      "dur": 0.88
+    },
+    {
+      "after": "día,",
+      "start": 6.98,
+      "end": 7.54,
+      "dur": 0.56
+    },
+    {
+      "after": "apagando.",
+      "start": 9.2,
+      "end": 10.1,
+      "dur": 0.9
+    }
+  ]
+}

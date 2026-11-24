@@ -1,0 +1,332 @@
+{
+  "audio": "public/assets/audio/narration/07-esteban-E20-hoy.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 15.987,
+  "fps": 30,
+  "frames": 480,
+  "speechStart": 0.0,
+  "speechEnd": 15.52,
+  "text": "Pasó mucho tiempo. Hoy mi hija está casada otra vez, con un hombre que se llama como un rey de la Biblia. Mi nieto ya es un adolescente y tengo una nieta pequeña, una princesa hermosa. Yo oro por ese matrimonio.",
+  "words": [
+    {
+      "word": "Pasó",
+      "start": 0.0,
+      "end": 0.44,
+      "from": 0,
+      "to": 13
+    },
+    {
+      "word": "mucho",
+      "start": 0.44,
+      "end": 0.72,
+      "from": 13,
+      "to": 22
+    },
+    {
+      "word": "tiempo.",
+      "start": 0.72,
+      "end": 1.12,
+      "from": 22,
+      "to": 34
+    },
+    {
+      "word": "Hoy",
+      "start": 2.0,
+      "end": 2.22,
+      "from": 60,
+      "to": 67
+    },
+    {
+      "word": "mi",
+      "start": 2.22,
+      "end": 2.4,
+      "from": 67,
+      "to": 72
+    },
+    {
+      "word": "hija",
+      "start": 2.4,
+      "end": 2.66,
+      "from": 72,
+      "to": 80
+    },
+    {
+      "word": "está",
+      "start": 2.66,
+      "end": 2.84,
+      "from": 80,
+      "to": 85
+    },
+    {
+      "word": "casada",
+      "start": 2.84,
+      "end": 3.3,
+      "from": 85,
+      "to": 99
+    },
+    {
+      "word": "otra",
+      "start": 3.3,
+      "end": 3.52,
+      "from": 99,
+      "to": 106
+    },
+    {
+      "word": "vez,",
+      "start": 3.52,
+      "end": 3.82,
+      "from": 106,
+      "to": 115
+    },
+    {
+      "word": "con",
+      "start": 4.4,
+      "end": 4.56,
+      "from": 132,
+      "to": 137
+    },
+    {
+      "word": "un",
+      "start": 4.56,
+      "end": 4.68,
+      "from": 137,
+      "to": 140
+    },
+    {
+      "word": "hombre",
+      "start": 4.68,
+      "end": 4.92,
+      "from": 140,
+      "to": 148
+    },
+    {
+      "word": "que",
+      "start": 4.92,
+      "end": 5.06,
+      "from": 148,
+      "to": 152
+    },
+    {
+      "word": "se",
+      "start": 5.06,
+      "end": 5.18,
+      "from": 152,
+      "to": 155
+    },
+    {
+      "word": "llama",
+      "start": 5.18,
+      "end": 5.44,
+      "from": 155,
+      "to": 163
+    },
+    {
+      "word": "como",
+      "start": 5.44,
+      "end": 5.72,
+      "from": 163,
+      "to": 172
+    },
+    {
+      "word": "un",
+      "start": 5.72,
+      "end": 5.9,
+      "from": 172,
+      "to": 177
+    },
+    {
+      "word": "rey",
+      "start": 5.9,
+      "end": 6.26,
+      "from": 177,
+      "to": 188
+    },
+    {
+      "word": "de",
+      "start": 6.26,
+      "end": 6.32,
+      "from": 188,
+      "to": 190
+    },
+    {
+      "word": "la",
+      "start": 6.32,
+      "end": 6.44,
+      "from": 190,
+      "to": 193
+    },
+    {
+      "word": "Biblia.",
+      "start": 6.44,
+      "end": 6.88,
+      "from": 193,
+      "to": 206
+    },
+    {
+      "word": "Mi",
+      "start": 7.56,
+      "end": 7.72,
+      "from": 227,
+      "to": 232
+    },
+    {
+      "word": "nieto",
+      "start": 7.72,
+      "end": 8.06,
+      "from": 232,
+      "to": 242
+    },
+    {
+      "word": "ya",
+      "start": 8.06,
+      "end": 8.22,
+      "from": 242,
+      "to": 247
+    },
+    {
+      "word": "es",
+      "start": 8.22,
+      "end": 8.38,
+      "from": 247,
+      "to": 251
+    },
+    {
+      "word": "un",
+      "start": 8.38,
+      "end": 8.5,
+      "from": 251,
+      "to": 255
+    },
+    {
+      "word": "adolescente",
+      "start": 8.5,
+      "end": 9.14,
+      "from": 255,
+      "to": 274
+    },
+    {
+      "word": "y",
+      "start": 9.14,
+      "end": 9.8,
+      "from": 274,
+      "to": 294
+    },
+    {
+      "word": "tengo",
+      "start": 9.8,
+      "end": 10.08,
+      "from": 294,
+      "to": 302
+    },
+    {
+      "word": "una",
+      "start": 10.08,
+      "end": 10.3,
+      "from": 302,
+      "to": 309
+    },
+    {
+      "word": "nieta",
+      "start": 10.3,
+      "end": 10.68,
+      "from": 309,
+      "to": 320
+    },
+    {
+      "word": "pequeña,",
+      "start": 10.68,
+      "end": 11.04,
+      "from": 320,
+      "to": 331
+    },
+    {
+      "word": "una",
+      "start": 11.78,
+      "end": 11.92,
+      "from": 353,
+      "to": 358
+    },
+    {
+      "word": "princesa",
+      "start": 11.92,
+      "end": 12.6,
+      "from": 358,
+      "to": 378
+    },
+    {
+      "word": "hermosa.",
+      "start": 12.6,
+      "end": 13.2,
+      "from": 378,
+      "to": 396
+    },
+    {
+      "word": "Yo",
+      "start": 13.94,
+      "end": 14.12,
+      "from": 418,
+      "to": 424
+    },
+    {
+      "word": "oro",
+      "start": 14.12,
+      "end": 14.42,
+      "from": 424,
+      "to": 433
+    },
+    {
+      "word": "por",
+      "start": 14.42,
+      "end": 14.68,
+      "from": 433,
+      "to": 440
+    },
+    {
+      "word": "ese",
+      "start": 14.68,
+      "end": 14.84,
+      "from": 440,
+      "to": 445
+    },
+    {
+      "word": "matrimonio.",
+      "start": 14.84,
+      "end": 15.52,
+      "from": 445,
+      "to": 466
+    }
+  ],
+  "pauses": [
+    {
+      "after": "tiempo.",
+      "start": 1.12,
+      "end": 2.0,
+      "dur": 0.88
+    },
+    {
+      "after": "vez,",
+      "start": 3.82,
+      "end": 4.4,
+      "dur": 0.58
+    },
+    {
+      "after": "Biblia.",
+      "start": 6.88,
+      "end": 7.56,
+      "dur": 0.68
+    },
+    {
+      "after": "pequeña,",
+      "start": 11.04,
+      "end": 11.78,
+      "dur": 0.74
+    },
+    {
+      "after": "hermosa.",
+      "start": 13.2,
+      "end": 13.94,
+      "dur": 0.74
+    }
+  ]
+}

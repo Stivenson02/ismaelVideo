@@ -1,0 +1,105 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E23-camino.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.389,
+  "fps": 30,
+  "frames": 132,
+  "speechStart": 0.0,
+  "speechEnd": 3.8,
+  "text": "Yo solo seguiré el camino de Dios y su consejo en la Biblia.",
+  "words": [
+    {
+      "word": "Yo",
+      "start": 0.0,
+      "end": 0.28,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "solo",
+      "start": 0.28,
+      "end": 0.52,
+      "from": 8,
+      "to": 16
+    },
+    {
+      "word": "seguiré",
+      "start": 0.52,
+      "end": 1.0,
+      "from": 16,
+      "to": 30
+    },
+    {
+      "word": "el",
+      "start": 1.0,
+      "end": 1.1,
+      "from": 30,
+      "to": 33
+    },
+    {
+      "word": "camino",
+      "start": 1.1,
+      "end": 1.38,
+      "from": 33,
+      "to": 41
+    },
+    {
+      "word": "de",
+      "start": 1.38,
+      "end": 1.62,
+      "from": 41,
+      "to": 49
+    },
+    {
+      "word": "Dios",
+      "start": 1.62,
+      "end": 1.9,
+      "from": 49,
+      "to": 57
+    },
+    {
+      "word": "y",
+      "start": 1.9,
+      "end": 2.48,
+      "from": 57,
+      "to": 74
+    },
+    {
+      "word": "su",
+      "start": 2.48,
+      "end": 2.6,
+      "from": 74,
+      "to": 78
+    },
+    {
+      "word": "consejo",
+      "start": 2.6,
+      "end": 3.18,
+      "from": 78,
+      "to": 95
+    },
+    {
+      "word": "en",
+      "start": 3.18,
+      "end": 3.3,
+      "from": 95,
+      "to": 99
+    },
+    {
+      "word": "la",
+      "start": 3.3,
+      "end": 3.4,
+      "from": 99,
+      "to": 102
+    },
+    {
+      "word": "Biblia.",
+      "start": 3.4,
+      "end": 3.8,
+      "from": 102,
+      "to": 114
+    }
+  ],
+  "pauses": []
+}

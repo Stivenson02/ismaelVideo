@@ -1,0 +1,117 @@
+{
+  "set": "cong",
+  "source": "art-inbox/hist-007/PROPS/cong.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 247,
+    "y": 651,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    23,
+    248,
+    471,
+    651
+  ],
+  "base": {
+    "name": "cuatro",
+    "file": "cong-cuatro.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "nueve",
+      "file": "cong-nueve.png",
+      "key": "key-chroma",
+      "pinnedTo": "cuatro",
+      "changedVsPrev": 0.5028,
+      "changedVsBase": 0.5026,
+      "bbox": [
+        0,
+        194,
+        506,
+        662
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "quince",
+      "file": "cong-quince.png",
+      "key": "key-chroma",
+      "pinnedTo": "nueve",
+      "changedVsPrev": 0.6217,
+      "changedVsBase": 0.6125,
+      "bbox": [
+        2,
+        141,
+        510,
+        694
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "veinticinco",
+      "file": "cong-veinticinco.png",
+      "key": "key-chroma",
+      "pinnedTo": "quince",
+      "changedVsPrev": 0.6912,
+      "changedVsBase": 0.6876,
+      "bbox": [
+        0,
+        102,
+        512,
+        699
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "cong.png",
+    "grid": "2x2",
+    "frames": [
+      "cuatro",
+      "nueve",
+      "quince",
+      "veinticinco"
+    ]
+  }
+}

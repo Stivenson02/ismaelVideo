@@ -1,0 +1,110 @@
+{
+  "set": "familia-hoy-s1",
+  "source": "art-inbox/hist-007/FAM/sprite-s1.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 714,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    0,
+    105,
+    511,
+    714
+  ],
+  "base": {
+    "name": "serenos",
+    "file": "familia-hoy-s1-serenos.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "familia-hoy-s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "serenos",
+      "changedVsPrev": 0.1999,
+      "changedVsBase": 0.1835,
+      "bbox": [
+        10,
+        104,
+        512,
+        724
+      ],
+      "align": {
+        "dx": 1.98,
+        "dy": 0.33,
+        "scale": 0.9975,
+        "rotDeg": -0.01,
+        "cc": 0.9983
+      },
+      "warnings": []
+    },
+    {
+      "name": "sonrien",
+      "file": "familia-hoy-s1-sonrien.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.1581,
+      "changedVsBase": 0.034,
+      "bbox": [
+        10,
+        104,
+        458,
+        724
+      ],
+      "align": {
+        "dx": -0.47,
+        "dy": -0.72,
+        "scale": 1.0008,
+        "rotDeg": -0.016,
+        "cc": 0.9975
+      },
+      "warnings": []
+    },
+    {
+      "name": "rien",
+      "file": "familia-hoy-s1-rien.png",
+      "key": "key-chroma",
+      "pinnedTo": "sonrien",
+      "changedVsPrev": 0.3131,
+      "changedVsBase": 0.3225,
+      "bbox": [
+        0,
+        94,
+        512,
+        725
+      ],
+      "align": {
+        "dx": 1.57,
+        "dy": -0.02,
+        "scale": 0.9998,
+        "rotDeg": 0.038,
+        "cc": 0.9989
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "serenos",
+      "parpadeo",
+      "sonrien",
+      "rien"
+    ]
+  }
+}

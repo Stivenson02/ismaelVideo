@@ -4,8 +4,18 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
 const documents: Record<string, Record<string, string>> = {
-  episodio: { 'HIST-001': 'docs/episodes/01-origen-de-ismael.md', 'HIST-002': 'docs/episodes/02-abraham-sara-abimelec.md' },
-  plan: { 'HIST-001': 'docs/plans/HIST-001-plan.md', 'HIST-002': 'docs/plans/HIST-002-plan.md' },
+  episodio: {
+    'HIST-001': 'docs/episodes/01-origen-de-ismael.md',
+    'HIST-002': 'docs/episodes/02-abraham-sara-abimelec.md',
+    'HIST-004': 'docs/episodes/04-juda-tamar.md',
+    'HIST-007': 'docs/testimonios/esteban-dejar-de-senalar.md',
+  },
+  plan: {
+    'HIST-001': 'docs/plans/HIST-001-plan.md',
+    'HIST-002': 'docs/plans/HIST-002-plan.md',
+    'HIST-004': 'docs/plans/HIST-004-plan.md',
+    'HIST-007': 'docs/plans/HIST-007-plan.md',
+  },
 };
 
 export default async function DocumentPage({ params }: PageProps<'/documento/[tipo]/[code]'>) {

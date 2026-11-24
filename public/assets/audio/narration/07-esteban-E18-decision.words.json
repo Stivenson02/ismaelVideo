@@ -1,0 +1,429 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E18-decision.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 21.238,
+  "fps": 30,
+  "frames": 638,
+  "speechStart": 0.0,
+  "speechEnd": 20.56,
+  "text": "Ella quería divorciarse otra vez. No la condené, la comprendí. A mi cabeza volvieron todas las cosas que yo atendía y condenaba, y el corazón se me partía de ver a una mujer tan vulnerable. Quizás no fui el líder que pensaba ser. La apoyé y los dos aprendimos a darle tiempo a Dios.",
+  "words": [
+    {
+      "word": "Ella",
+      "start": 0.0,
+      "end": 0.32,
+      "from": 0,
+      "to": 10
+    },
+    {
+      "word": "quería",
+      "start": 0.32,
+      "end": 0.66,
+      "from": 10,
+      "to": 20
+    },
+    {
+      "word": "divorciarse",
+      "start": 0.66,
+      "end": 1.36,
+      "from": 20,
+      "to": 41
+    },
+    {
+      "word": "otra",
+      "start": 1.36,
+      "end": 1.62,
+      "from": 41,
+      "to": 49
+    },
+    {
+      "word": "vez.",
+      "start": 1.62,
+      "end": 1.94,
+      "from": 49,
+      "to": 58
+    },
+    {
+      "word": "No",
+      "start": 2.64,
+      "end": 2.86,
+      "from": 79,
+      "to": 86
+    },
+    {
+      "word": "la",
+      "start": 2.86,
+      "end": 2.98,
+      "from": 86,
+      "to": 89
+    },
+    {
+      "word": "condené,",
+      "start": 2.98,
+      "end": 3.44,
+      "from": 89,
+      "to": 103
+    },
+    {
+      "word": "la",
+      "start": 4.0,
+      "end": 4.12,
+      "from": 120,
+      "to": 124
+    },
+    {
+      "word": "comprendí.",
+      "start": 4.12,
+      "end": 4.74,
+      "from": 124,
+      "to": 142
+    },
+    {
+      "word": "A",
+      "start": 5.66,
+      "end": 5.8,
+      "from": 170,
+      "to": 174
+    },
+    {
+      "word": "mi",
+      "start": 5.8,
+      "end": 5.9,
+      "from": 174,
+      "to": 177
+    },
+    {
+      "word": "cabeza",
+      "start": 5.9,
+      "end": 6.22,
+      "from": 177,
+      "to": 187
+    },
+    {
+      "word": "volvieron",
+      "start": 6.22,
+      "end": 6.66,
+      "from": 187,
+      "to": 200
+    },
+    {
+      "word": "todas",
+      "start": 6.66,
+      "end": 7.0,
+      "from": 200,
+      "to": 210
+    },
+    {
+      "word": "las",
+      "start": 7.0,
+      "end": 7.28,
+      "from": 210,
+      "to": 218
+    },
+    {
+      "word": "cosas",
+      "start": 7.28,
+      "end": 7.62,
+      "from": 218,
+      "to": 229
+    },
+    {
+      "word": "que",
+      "start": 7.62,
+      "end": 7.88,
+      "from": 229,
+      "to": 236
+    },
+    {
+      "word": "yo",
+      "start": 7.88,
+      "end": 8.08,
+      "from": 236,
+      "to": 242
+    },
+    {
+      "word": "atendía",
+      "start": 8.08,
+      "end": 8.64,
+      "from": 242,
+      "to": 259
+    },
+    {
+      "word": "y",
+      "start": 8.64,
+      "end": 8.78,
+      "from": 259,
+      "to": 263
+    },
+    {
+      "word": "condenaba,",
+      "start": 8.78,
+      "end": 9.36,
+      "from": 263,
+      "to": 281
+    },
+    {
+      "word": "y",
+      "start": 9.9,
+      "end": 10.06,
+      "from": 297,
+      "to": 302
+    },
+    {
+      "word": "el",
+      "start": 10.06,
+      "end": 10.16,
+      "from": 302,
+      "to": 305
+    },
+    {
+      "word": "corazón",
+      "start": 10.16,
+      "end": 10.5,
+      "from": 305,
+      "to": 315
+    },
+    {
+      "word": "se",
+      "start": 10.5,
+      "end": 10.74,
+      "from": 315,
+      "to": 322
+    },
+    {
+      "word": "me",
+      "start": 10.74,
+      "end": 10.86,
+      "from": 322,
+      "to": 326
+    },
+    {
+      "word": "partía",
+      "start": 10.86,
+      "end": 11.34,
+      "from": 326,
+      "to": 340
+    },
+    {
+      "word": "de",
+      "start": 11.34,
+      "end": 11.5,
+      "from": 340,
+      "to": 345
+    },
+    {
+      "word": "ver",
+      "start": 11.5,
+      "end": 11.68,
+      "from": 345,
+      "to": 350
+    },
+    {
+      "word": "a",
+      "start": 11.68,
+      "end": 11.78,
+      "from": 350,
+      "to": 353
+    },
+    {
+      "word": "una",
+      "start": 11.78,
+      "end": 11.94,
+      "from": 353,
+      "to": 358
+    },
+    {
+      "word": "mujer",
+      "start": 11.94,
+      "end": 12.3,
+      "from": 358,
+      "to": 369
+    },
+    {
+      "word": "tan",
+      "start": 12.3,
+      "end": 12.62,
+      "from": 369,
+      "to": 379
+    },
+    {
+      "word": "vulnerable.",
+      "start": 12.62,
+      "end": 13.24,
+      "from": 379,
+      "to": 397
+    },
+    {
+      "word": "Quizás",
+      "start": 14.22,
+      "end": 14.62,
+      "from": 427,
+      "to": 439
+    },
+    {
+      "word": "no",
+      "start": 14.62,
+      "end": 14.78,
+      "from": 439,
+      "to": 443
+    },
+    {
+      "word": "fui",
+      "start": 14.78,
+      "end": 15.0,
+      "from": 443,
+      "to": 450
+    },
+    {
+      "word": "el",
+      "start": 15.0,
+      "end": 15.2,
+      "from": 450,
+      "to": 456
+    },
+    {
+      "word": "líder",
+      "start": 15.2,
+      "end": 15.44,
+      "from": 456,
+      "to": 463
+    },
+    {
+      "word": "que",
+      "start": 15.44,
+      "end": 15.68,
+      "from": 463,
+      "to": 470
+    },
+    {
+      "word": "pensaba",
+      "start": 15.68,
+      "end": 16.12,
+      "from": 470,
+      "to": 484
+    },
+    {
+      "word": "ser.",
+      "start": 16.12,
+      "end": 16.38,
+      "from": 484,
+      "to": 491
+    },
+    {
+      "word": "La",
+      "start": 17.16,
+      "end": 17.34,
+      "from": 515,
+      "to": 520
+    },
+    {
+      "word": "apoyé",
+      "start": 17.34,
+      "end": 17.78,
+      "from": 520,
+      "to": 533
+    },
+    {
+      "word": "y",
+      "start": 17.78,
+      "end": 18.36,
+      "from": 533,
+      "to": 551
+    },
+    {
+      "word": "los",
+      "start": 18.36,
+      "end": 18.54,
+      "from": 551,
+      "to": 556
+    },
+    {
+      "word": "dos",
+      "start": 18.54,
+      "end": 18.7,
+      "from": 556,
+      "to": 561
+    },
+    {
+      "word": "aprendimos",
+      "start": 18.7,
+      "end": 19.34,
+      "from": 561,
+      "to": 580
+    },
+    {
+      "word": "a",
+      "start": 19.34,
+      "end": 19.52,
+      "from": 580,
+      "to": 586
+    },
+    {
+      "word": "darle",
+      "start": 19.52,
+      "end": 19.78,
+      "from": 586,
+      "to": 593
+    },
+    {
+      "word": "tiempo",
+      "start": 19.78,
+      "end": 20.18,
+      "from": 593,
+      "to": 605
+    },
+    {
+      "word": "a",
+      "start": 20.18,
+      "end": 20.4,
+      "from": 605,
+      "to": 612
+    },
+    {
+      "word": "Dios.",
+      "start": 20.4,
+      "end": 20.56,
+      "from": 612,
+      "to": 617
+    }
+  ],
+  "pauses": [
+    {
+      "after": "vez.",
+      "start": 1.94,
+      "end": 2.64,
+      "dur": 0.7
+    },
+    {
+      "after": "condené,",
+      "start": 3.44,
+      "end": 4.0,
+      "dur": 0.56
+    },
+    {
+      "after": "comprendí.",
+      "start": 4.74,
+      "end": 5.66,
+      "dur": 0.92
+    },
+    {
+      "after": "condenaba,",
+      "start": 9.36,
+      "end": 9.9,
+      "dur": 0.54
+    },
+    {
+      "after": "vulnerable.",
+      "start": 13.24,
+      "end": 14.22,
+      "dur": 0.98
+    },
+    {
+      "after": "ser.",
+      "start": 16.38,
+      "end": 17.16,
+      "dur": 0.78
+    }
+  ]
+}

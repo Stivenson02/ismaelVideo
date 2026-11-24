@@ -1,0 +1,112 @@
+{
+  "set": "esteban-s7",
+  "source": "art-inbox/hist-007/EP/sprite-s7.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 260,
+    "y": 754,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    24,
+    38,
+    495,
+    754
+  ],
+  "base": {
+    "name": "baja",
+    "file": "esteban-s7-baja.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "levanta",
+      "file": "esteban-s7-levanta.png",
+      "key": "key-chroma",
+      "pinnedTo": "baja",
+      "changedVsPrev": 0.3835,
+      "changedVsBase": 0.3782,
+      "bbox": [
+        19,
+        6,
+        502,
+        766
+      ],
+      "align": {
+        "dx": -0.87,
+        "dy": 11.98,
+        "scale": 0.9915,
+        "rotDeg": -0.044,
+        "cc": 0.9821
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "abre",
+      "file": "esteban-s7-abre.png",
+      "key": "key-chroma",
+      "pinnedTo": "levanta",
+      "changedVsPrev": 0.3647,
+      "changedVsBase": 0.3957,
+      "bbox": [
+        15,
+        0,
+        503,
+        764
+      ],
+      "align": {
+        "dx": -3.16,
+        "dy": 11.24,
+        "scale": 0.9938,
+        "rotDeg": -0.034,
+        "cc": 0.8884
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "serena",
+      "file": "esteban-s7-serena.png",
+      "key": "key-chroma",
+      "pinnedTo": "abre",
+      "changedVsPrev": 0.2202,
+      "changedVsBase": 0.3967,
+      "bbox": [
+        19,
+        0,
+        503,
+        764
+      ],
+      "align": {
+        "dx": -2.8,
+        "dy": 17.93,
+        "scale": 0.988,
+        "rotDeg": -0.087,
+        "cc": 0.8901
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s7.png",
+    "grid": "2x2",
+    "frames": [
+      "baja",
+      "levanta",
+      "abre",
+      "serena"
+    ]
+  }
+}

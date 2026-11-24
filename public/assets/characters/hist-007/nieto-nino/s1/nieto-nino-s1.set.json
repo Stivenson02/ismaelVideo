@@ -1,0 +1,108 @@
+{
+  "set": "nieto-nino-s1",
+  "source": "art-inbox/hist-007/NN/sprite-s1.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 265,
+    "y": 764,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    68,
+    11,
+    462,
+    764
+  ],
+  "base": {
+    "name": "timido",
+    "file": "nieto-nino-s1-timido.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "nieto-nino-s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "timido",
+      "changedVsPrev": 0.0248,
+      "changedVsBase": 0.0246,
+      "bbox": [
+        165,
+        171,
+        355,
+        264
+      ],
+      "align": {
+        "dx": -0.15,
+        "dy": 0.1,
+        "scale": 0.9999,
+        "rotDeg": -0.004,
+        "cc": 0.9992
+      },
+      "warnings": []
+    },
+    {
+      "name": "triste",
+      "file": "nieto-nino-s1-triste.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.1084,
+      "changedVsBase": 0.1121,
+      "bbox": [
+        110,
+        103,
+        393,
+        372
+      ],
+      "align": {
+        "dx": -0.16,
+        "dy": -0.23,
+        "scale": 1.0003,
+        "rotDeg": 0.007,
+        "cc": 0.9988
+      },
+      "warnings": []
+    },
+    {
+      "name": "sonrie",
+      "file": "nieto-nino-s1-sonrie.png",
+      "key": "key-chroma",
+      "pinnedTo": "triste",
+      "changedVsPrev": 0.1194,
+      "changedVsBase": 0.0453,
+      "bbox": [
+        89,
+        44,
+        352,
+        263
+      ],
+      "align": {
+        "dx": -0.37,
+        "dy": -0.9,
+        "scale": 1.0007,
+        "rotDeg": 0.005,
+        "cc": 0.999
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "timido",
+      "parpadeo",
+      "triste",
+      "sonrie"
+    ]
+  }
+}

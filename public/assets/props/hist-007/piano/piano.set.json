@@ -1,0 +1,112 @@
+{
+  "set": "piano",
+  "source": "art-inbox/hist-007/PROPS/piano.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 746,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    10,
+    107,
+    502,
+    746
+  ],
+  "base": {
+    "name": "reposan",
+    "file": "piano-reposan.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "grave",
+      "file": "piano-grave.png",
+      "key": "key-chroma",
+      "pinnedTo": "reposan",
+      "changedVsPrev": 0.2642,
+      "changedVsBase": 0.2625,
+      "bbox": [
+        0,
+        114,
+        392,
+        691
+      ],
+      "align": {
+        "dx": -0.78,
+        "dy": 0.34,
+        "scale": 0.9999,
+        "rotDeg": -0.033,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "agudo",
+      "file": "piano-agudo.png",
+      "key": "key-chroma",
+      "pinnedTo": "grave",
+      "changedVsPrev": 0.4558,
+      "changedVsBase": 0.4094,
+      "bbox": [
+        8,
+        96,
+        512,
+        683
+      ],
+      "align": {
+        "dx": -0.2,
+        "dy": 1.64,
+        "scale": 1.0006,
+        "rotDeg": -0.002,
+        "cc": 0.9995
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "acorde",
+      "file": "piano-acorde.png",
+      "key": "key-chroma",
+      "pinnedTo": "agudo",
+      "changedVsPrev": 0.4256,
+      "changedVsBase": 0.3244,
+      "bbox": [
+        0,
+        96,
+        512,
+        683
+      ],
+      "align": {
+        "dx": 1.26,
+        "dy": 0.99,
+        "scale": 1.0004,
+        "rotDeg": -0.033,
+        "cc": 0.999
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "piano.png",
+    "grid": "2x2",
+    "frames": [
+      "reposan",
+      "grave",
+      "agudo",
+      "acorde"
+    ]
+  }
+}

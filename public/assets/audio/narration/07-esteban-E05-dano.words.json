@@ -1,0 +1,147 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E05-dano.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 6.243,
+  "fps": 30,
+  "frames": 188,
+  "speechStart": 0.0,
+  "speechEnd": 5.54,
+  "text": "No sé a cuántas personas les hice daño, dando mi punto de vista humano sin consultar a Dios.",
+  "words": [
+    {
+      "word": "No",
+      "start": 0.0,
+      "end": 0.26,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "sé",
+      "start": 0.26,
+      "end": 0.42,
+      "from": 8,
+      "to": 13
+    },
+    {
+      "word": "a",
+      "start": 0.42,
+      "end": 0.54,
+      "from": 13,
+      "to": 16
+    },
+    {
+      "word": "cuántas",
+      "start": 0.54,
+      "end": 0.94,
+      "from": 16,
+      "to": 28
+    },
+    {
+      "word": "personas",
+      "start": 0.94,
+      "end": 1.42,
+      "from": 28,
+      "to": 43
+    },
+    {
+      "word": "les",
+      "start": 1.42,
+      "end": 1.64,
+      "from": 43,
+      "to": 49
+    },
+    {
+      "word": "hice",
+      "start": 1.64,
+      "end": 1.86,
+      "from": 49,
+      "to": 56
+    },
+    {
+      "word": "daño,",
+      "start": 1.86,
+      "end": 2.28,
+      "from": 56,
+      "to": 68
+    },
+    {
+      "word": "dando",
+      "start": 2.7,
+      "end": 2.96,
+      "from": 81,
+      "to": 89
+    },
+    {
+      "word": "mi",
+      "start": 2.96,
+      "end": 3.18,
+      "from": 89,
+      "to": 95
+    },
+    {
+      "word": "punto",
+      "start": 3.18,
+      "end": 3.46,
+      "from": 95,
+      "to": 104
+    },
+    {
+      "word": "de",
+      "start": 3.46,
+      "end": 3.64,
+      "from": 104,
+      "to": 109
+    },
+    {
+      "word": "vista",
+      "start": 3.64,
+      "end": 3.9,
+      "from": 109,
+      "to": 117
+    },
+    {
+      "word": "humano",
+      "start": 3.9,
+      "end": 4.34,
+      "from": 117,
+      "to": 130
+    },
+    {
+      "word": "sin",
+      "start": 4.34,
+      "end": 4.6,
+      "from": 130,
+      "to": 138
+    },
+    {
+      "word": "consultar",
+      "start": 4.6,
+      "end": 5.32,
+      "from": 138,
+      "to": 160
+    },
+    {
+      "word": "a",
+      "start": 5.32,
+      "end": 5.38,
+      "from": 160,
+      "to": 161
+    },
+    {
+      "word": "Dios.",
+      "start": 5.38,
+      "end": 5.54,
+      "from": 161,
+      "to": 166
+    }
+  ],
+  "pauses": [
+    {
+      "after": "daño,",
+      "start": 2.28,
+      "end": 2.7,
+      "dur": 0.42
+    }
+  ]
+}

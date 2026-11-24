@@ -27,7 +27,7 @@ export async function getStories(): Promise<Story[]> {
 
 export type YoutubeProduction = { code: string; name: string; document: string; status: string; format: string; duration: string };
 
-/** Producciones de la línea YouTube (niños y familia) registradas en docs/youtube/INDEX.md. */
+/** Producciones de la línea YouTube (historias de la abuela Ana) registradas en docs/youtube/INDEX.md. */
 export async function getYoutubeProductions(): Promise<YoutubeProduction[]> {
   let index = '';
   try {
@@ -83,11 +83,13 @@ export function extractScript(markdown: string) {
 }
 
 export function statusLabel(status: string) {
+  if (status.trim().toLowerCase().startsWith('terminado')) return 'Terminado';
   if (status.includes('approved') && status.includes('ejecutado')) return 'Animatic en revisión';
+  // Los estados técnicos van antes que «aprobado»: una ficha larga menciona aprobaciones parciales (artes, guion…).
   if (status.includes('plan-approved')) return 'Plan aprobado';
-  if (status.includes('aprobada') || status.includes('aprobado')) return 'Aprobado';
-  if (status.includes('ready-for-plan')) return 'Listo para plan';
   if (status.includes('plan-draft')) return 'Plan en revisión';
+  if (status.includes('ready-for-plan')) return 'Listo para plan';
+  if (status.includes('aprobada') || status.includes('aprobado')) return 'Aprobado';
   if (status.includes('Revisión')) return 'En revisión';
   return 'En preparación';
 }

@@ -1,0 +1,108 @@
+{
+  "set": "esposa-s1",
+  "source": "art-inbox/hist-007/ES/sprite-s1.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 252,
+    "y": 754,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    27,
+    20,
+    478,
+    754
+  ],
+  "base": {
+    "name": "tranquila",
+    "file": "esposa-s1-tranquila.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "esposa-s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "tranquila",
+      "changedVsPrev": 0.0201,
+      "changedVsBase": 0.02,
+      "bbox": [
+        176,
+        99,
+        318,
+        183
+      ],
+      "align": {
+        "dx": -0.25,
+        "dy": 0.22,
+        "scale": 1.0003,
+        "rotDeg": 0.011,
+        "cc": 0.9989
+      },
+      "warnings": []
+    },
+    {
+      "name": "llora",
+      "file": "esposa-s1-llora.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.0392,
+      "changedVsBase": 0.0382,
+      "bbox": [
+        154,
+        10,
+        318,
+        232
+      ],
+      "align": {
+        "dx": -0.09,
+        "dy": -1.81,
+        "scale": 1.0016,
+        "rotDeg": -0.019,
+        "cc": 0.9989
+      },
+      "warnings": []
+    },
+    {
+      "name": "consuela",
+      "file": "esposa-s1-consuela.png",
+      "key": "key-chroma",
+      "pinnedTo": "llora",
+      "changedVsPrev": 0.1287,
+      "changedVsBase": 0.1275,
+      "bbox": [
+        111,
+        9,
+        373,
+        289
+      ],
+      "align": {
+        "dx": 0.66,
+        "dy": -2.02,
+        "scale": 1.0018,
+        "rotDeg": -0.017,
+        "cc": 0.9988
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "tranquila",
+      "parpadeo",
+      "llora",
+      "consuela"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "set": "hist-007-sala-hija",
+  "source": "art-inbox/hist-007/F4",
+  "generated": "2026-11-23",
+  "size": {
+    "width": 1440,
+    "height": 2560
+  },
+  "layers": [
+    {
+      "file": "hist-007-sala-hija-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-007-sala-hija-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.962,
+      "align": {
+        "dx": -0.05,
+        "dy": 0.25,
+        "scale": 0.9997,
+        "rotDeg": -0.004,
+        "cc": 0.9947
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.022
+}

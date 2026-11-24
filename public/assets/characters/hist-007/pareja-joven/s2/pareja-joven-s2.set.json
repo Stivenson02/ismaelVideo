@@ -1,0 +1,110 @@
+{
+  "set": "pareja-joven-s2",
+  "source": "art-inbox/hist-007/PJ/sprite-s2.png",
+  "generated": "2026-11-24",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 755,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    2,
+    45,
+    510,
+    755
+  ],
+  "base": {
+    "name": "vientre",
+    "file": "pareja-joven-s2-vientre.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "pareja-joven-s2-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "vientre",
+      "changedVsPrev": 0.067,
+      "changedVsBase": 0.0527,
+      "bbox": [
+        44,
+        97,
+        375,
+        281
+      ],
+      "align": {
+        "dx": 0.19,
+        "dy": 0.13,
+        "scale": 0.9996,
+        "rotDeg": -0.007,
+        "cc": 0.9995
+      },
+      "warnings": []
+    },
+    {
+      "name": "se-miran",
+      "file": "pareja-joven-s2-se-miran.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.2284,
+      "changedVsBase": 0.2272,
+      "bbox": [
+        34,
+        28,
+        472,
+        349
+      ],
+      "align": {
+        "dx": 0.06,
+        "dy": -0.35,
+        "scale": 1.0,
+        "rotDeg": 0.007,
+        "cc": 0.9997
+      },
+      "warnings": []
+    },
+    {
+      "name": "manos",
+      "file": "pareja-joven-s2-manos.png",
+      "key": "key-chroma",
+      "pinnedTo": "se-miran",
+      "changedVsPrev": 0.6705,
+      "changedVsBase": 0.5618,
+      "bbox": [
+        0,
+        26,
+        512,
+        768
+      ],
+      "align": {
+        "dx": -0.06,
+        "dy": -0.31,
+        "scale": 1.0002,
+        "rotDeg": -0.037,
+        "cc": 0.9992
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "vientre",
+      "parpadeo",
+      "se-miran",
+      "manos"
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E15-nieto.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 9.9,
+  "fps": 30,
+  "frames": 298,
+  "speechStart": 0.0,
+  "speechEnd": 9.26,
+  "text": "Después quedó embarazada y me hice abuelo. Sentí alegría y también tristeza porque yo veía ese mundo lejos de Dios.",
+  "words": [
+    {
+      "word": "Después",
+      "start": 0.0,
+      "end": 0.5,
+      "from": 0,
+      "to": 15
+    },
+    {
+      "word": "quedó",
+      "start": 0.5,
+      "end": 0.84,
+      "from": 15,
+      "to": 25
+    },
+    {
+      "word": "embarazada",
+      "start": 0.84,
+      "end": 1.5,
+      "from": 25,
+      "to": 45
+    },
+    {
+      "word": "y",
+      "start": 1.5,
+      "end": 2.08,
+      "from": 45,
+      "to": 62
+    },
+    {
+      "word": "me",
+      "start": 2.08,
+      "end": 2.2,
+      "from": 62,
+      "to": 66
+    },
+    {
+      "word": "hice",
+      "start": 2.2,
+      "end": 2.46,
+      "from": 66,
+      "to": 74
+    },
+    {
+      "word": "abuelo.",
+      "start": 2.46,
+      "end": 3.06,
+      "from": 74,
+      "to": 92
+    },
+    {
+      "word": "Sentí",
+      "start": 3.82,
+      "end": 4.26,
+      "from": 115,
+      "to": 128
+    },
+    {
+      "word": "alegría",
+      "start": 4.26,
+      "end": 4.82,
+      "from": 128,
+      "to": 145
+    },
+    {
+      "word": "y",
+      "start": 4.82,
+      "end": 5.42,
+      "from": 145,
+      "to": 163
+    },
+    {
+      "word": "también",
+      "start": 5.42,
+      "end": 5.7,
+      "from": 163,
+      "to": 171
+    },
+    {
+      "word": "tristeza",
+      "start": 5.7,
+      "end": 6.46,
+      "from": 171,
+      "to": 194
+    },
+    {
+      "word": "porque",
+      "start": 6.46,
+      "end": 7.16,
+      "from": 194,
+      "to": 215
+    },
+    {
+      "word": "yo",
+      "start": 7.16,
+      "end": 7.42,
+      "from": 215,
+      "to": 223
+    },
+    {
+      "word": "veía",
+      "start": 7.42,
+      "end": 7.8,
+      "from": 223,
+      "to": 234
+    },
+    {
+      "word": "ese",
+      "start": 7.8,
+      "end": 8.04,
+      "from": 234,
+      "to": 241
+    },
+    {
+      "word": "mundo",
+      "start": 8.04,
+      "end": 8.38,
+      "from": 241,
+      "to": 251
+    },
+    {
+      "word": "lejos",
+      "start": 8.38,
+      "end": 8.9,
+      "from": 251,
+      "to": 267
+    },
+    {
+      "word": "de",
+      "start": 8.9,
+      "end": 9.04,
+      "from": 267,
+      "to": 271
+    },
+    {
+      "word": "Dios.",
+      "start": 9.04,
+      "end": 9.26,
+      "from": 271,
+      "to": 278
+    }
+  ],
+  "pauses": [
+    {
+      "after": "abuelo.",
+      "start": 3.06,
+      "end": 3.82,
+      "dur": 0.76
+    }
+  ]
+}

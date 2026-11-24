@@ -1,0 +1,110 @@
+{
+  "set": "esteban-s9",
+  "source": "art-inbox/hist-007/EP/sprite-s9.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 755,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    17,
+    15,
+    494,
+    755
+  ],
+  "base": {
+    "name": "lee",
+    "file": "esteban-s9-lee.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "esteban-s9-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "lee",
+      "changedVsPrev": 0.008,
+      "changedVsBase": 0.0079,
+      "bbox": [
+        195,
+        134,
+        322,
+        176
+      ],
+      "align": {
+        "dx": 0.13,
+        "dy": 0.22,
+        "scale": 0.9999,
+        "rotDeg": -0.02,
+        "cc": 0.9988
+      },
+      "warnings": []
+    },
+    {
+      "name": "sonrie",
+      "file": "esteban-s9-sonrie.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.12,
+      "changedVsBase": 0.1193,
+      "bbox": [
+        144,
+        2,
+        370,
+        311
+      ],
+      "align": {
+        "dx": 0.5,
+        "dy": -0.45,
+        "scale": 1.0002,
+        "rotDeg": -0.019,
+        "cc": 0.999
+      },
+      "warnings": []
+    },
+    {
+      "name": "ajusta",
+      "file": "esteban-s9-ajusta.png",
+      "key": "key-chroma",
+      "pinnedTo": "sonrie",
+      "changedVsPrev": 0.4138,
+      "changedVsBase": 0.4107,
+      "bbox": [
+        2,
+        1,
+        504,
+        767
+      ],
+      "align": {
+        "dx": -0.3,
+        "dy": 2.39,
+        "scale": 0.9986,
+        "rotDeg": 0.23,
+        "cc": 0.997
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s9.png",
+    "grid": "2x2",
+    "frames": [
+      "lee",
+      "parpadeo",
+      "sonrie",
+      "ajusta"
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "set": "esteban-s1",
+  "source": "art-inbox/hist-007/EP/sprite-s1.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 260,
+    "y": 768,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    24,
+    15,
+    497,
+    768
+  ],
+  "base": {
+    "name": "sostiene",
+    "file": "esteban-s1-sostiene.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "esteban-s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "sostiene",
+      "changedVsPrev": 0.0119,
+      "changedVsBase": 0.0116,
+      "bbox": [
+        198,
+        86,
+        324,
+        150
+      ],
+      "align": {
+        "dx": 0.1,
+        "dy": 0.21,
+        "scale": 0.9999,
+        "rotDeg": -0.019,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "senala",
+      "file": "esteban-s1-senala.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.2467,
+      "changedVsBase": 0.2377,
+      "bbox": [
+        13,
+        83,
+        447,
+        768
+      ],
+      "align": {
+        "dx": 0.67,
+        "dy": 0.4,
+        "scale": 0.9988,
+        "rotDeg": -0.035,
+        "cc": 0.9989
+      },
+      "warnings": []
+    },
+    {
+      "name": "firme",
+      "file": "esteban-s1-firme.png",
+      "key": "key-chroma",
+      "pinnedTo": "senala",
+      "changedVsPrev": 0.1793,
+      "changedVsBase": 0.3378,
+      "bbox": [
+        13,
+        3,
+        447,
+        768
+      ],
+      "align": {
+        "dx": -0.02,
+        "dy": 1.5,
+        "scale": 0.9993,
+        "rotDeg": -0.078,
+        "cc": 0.9985
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "sostiene",
+      "parpadeo",
+      "senala",
+      "firme"
+    ]
+  }
+}

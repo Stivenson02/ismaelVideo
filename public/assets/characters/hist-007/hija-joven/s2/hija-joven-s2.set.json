@@ -1,0 +1,108 @@
+{
+  "set": "hija-joven-s2",
+  "source": "art-inbox/hist-007/HJ/sprite-s2.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 255,
+    "y": 756,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    52,
+    16,
+    458,
+    756
+  ],
+  "base": {
+    "name": "sonrie",
+    "file": "hija-joven-s2-sonrie.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "hija-joven-s2-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "sonrie",
+      "changedVsPrev": 0.0308,
+      "changedVsBase": 0.0251,
+      "bbox": [
+        181,
+        40,
+        389,
+        281
+      ],
+      "align": {
+        "dx": -0.5,
+        "dy": -0.05,
+        "scale": 1.0006,
+        "rotDeg": 0.001,
+        "cc": 0.9989
+      },
+      "warnings": []
+    },
+    {
+      "name": "escucha",
+      "file": "hija-joven-s2-escucha.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.1631,
+      "changedVsBase": 0.1529,
+      "bbox": [
+        108,
+        6,
+        379,
+        374
+      ],
+      "align": {
+        "dx": 0.56,
+        "dy": -1.27,
+        "scale": 1.0006,
+        "rotDeg": -0.025,
+        "cc": 0.9988
+      },
+      "warnings": []
+    },
+    {
+      "name": "disfruta",
+      "file": "hija-joven-s2-disfruta.png",
+      "key": "key-chroma",
+      "pinnedTo": "escucha",
+      "changedVsPrev": 0.2157,
+      "changedVsBase": 0.2167,
+      "bbox": [
+        58,
+        6,
+        406,
+        494
+      ],
+      "align": {
+        "dx": 1.42,
+        "dy": -1.18,
+        "scale": 1.0004,
+        "rotDeg": 0.041,
+        "cc": 0.9983
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "sonrie",
+      "parpadeo",
+      "escucha",
+      "disfruta"
+    ]
+  }
+}

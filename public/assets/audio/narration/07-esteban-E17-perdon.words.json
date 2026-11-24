@@ -1,0 +1,324 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E17-perdon.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 15.804,
+  "fps": 30,
+  "frames": 475,
+  "speechStart": 0.0,
+  "speechEnd": 14.9,
+  "text": "Otra vez me pidió perdón y me contó. Su esposo se iba y pasaba días sin que lo vieran. A veces daba dinero, a veces no. Por eso dejaba al niño con nosotros, porque aquí, al menos, tenía comida.",
+  "words": [
+    {
+      "word": "Otra",
+      "start": 0.0,
+      "end": 0.4,
+      "from": 0,
+      "to": 12
+    },
+    {
+      "word": "vez",
+      "start": 0.4,
+      "end": 0.58,
+      "from": 12,
+      "to": 17
+    },
+    {
+      "word": "me",
+      "start": 0.58,
+      "end": 0.72,
+      "from": 17,
+      "to": 22
+    },
+    {
+      "word": "pidió",
+      "start": 0.72,
+      "end": 1.02,
+      "from": 22,
+      "to": 31
+    },
+    {
+      "word": "perdón",
+      "start": 1.02,
+      "end": 1.48,
+      "from": 31,
+      "to": 44
+    },
+    {
+      "word": "y",
+      "start": 1.48,
+      "end": 1.94,
+      "from": 44,
+      "to": 58
+    },
+    {
+      "word": "me",
+      "start": 1.94,
+      "end": 2.06,
+      "from": 58,
+      "to": 62
+    },
+    {
+      "word": "contó.",
+      "start": 2.06,
+      "end": 2.5,
+      "from": 62,
+      "to": 75
+    },
+    {
+      "word": "Su",
+      "start": 3.14,
+      "end": 3.22,
+      "from": 94,
+      "to": 97
+    },
+    {
+      "word": "esposo",
+      "start": 3.22,
+      "end": 3.64,
+      "from": 97,
+      "to": 109
+    },
+    {
+      "word": "se",
+      "start": 3.64,
+      "end": 3.84,
+      "from": 109,
+      "to": 115
+    },
+    {
+      "word": "iba",
+      "start": 3.84,
+      "end": 4.1,
+      "from": 115,
+      "to": 123
+    },
+    {
+      "word": "y",
+      "start": 4.1,
+      "end": 4.6,
+      "from": 123,
+      "to": 138
+    },
+    {
+      "word": "pasaba",
+      "start": 4.6,
+      "end": 4.96,
+      "from": 138,
+      "to": 149
+    },
+    {
+      "word": "días",
+      "start": 4.96,
+      "end": 5.22,
+      "from": 149,
+      "to": 157
+    },
+    {
+      "word": "sin",
+      "start": 5.22,
+      "end": 5.5,
+      "from": 157,
+      "to": 165
+    },
+    {
+      "word": "que",
+      "start": 5.5,
+      "end": 5.64,
+      "from": 165,
+      "to": 169
+    },
+    {
+      "word": "lo",
+      "start": 5.64,
+      "end": 5.76,
+      "from": 169,
+      "to": 173
+    },
+    {
+      "word": "vieran.",
+      "start": 5.76,
+      "end": 6.08,
+      "from": 173,
+      "to": 182
+    },
+    {
+      "word": "A",
+      "start": 6.86,
+      "end": 6.94,
+      "from": 206,
+      "to": 208
+    },
+    {
+      "word": "veces",
+      "start": 6.94,
+      "end": 7.18,
+      "from": 208,
+      "to": 215
+    },
+    {
+      "word": "daba",
+      "start": 7.18,
+      "end": 7.48,
+      "from": 215,
+      "to": 224
+    },
+    {
+      "word": "dinero,",
+      "start": 7.48,
+      "end": 7.72,
+      "from": 224,
+      "to": 232
+    },
+    {
+      "word": "a",
+      "start": 8.32,
+      "end": 8.48,
+      "from": 250,
+      "to": 254
+    },
+    {
+      "word": "veces",
+      "start": 8.48,
+      "end": 8.78,
+      "from": 254,
+      "to": 263
+    },
+    {
+      "word": "no.",
+      "start": 8.78,
+      "end": 9.4,
+      "from": 263,
+      "to": 282
+    },
+    {
+      "word": "Por",
+      "start": 10.02,
+      "end": 10.32,
+      "from": 301,
+      "to": 310
+    },
+    {
+      "word": "eso",
+      "start": 10.32,
+      "end": 10.5,
+      "from": 310,
+      "to": 315
+    },
+    {
+      "word": "dejaba",
+      "start": 10.5,
+      "end": 10.9,
+      "from": 315,
+      "to": 327
+    },
+    {
+      "word": "al",
+      "start": 10.9,
+      "end": 11.06,
+      "from": 327,
+      "to": 332
+    },
+    {
+      "word": "niño",
+      "start": 11.06,
+      "end": 11.3,
+      "from": 332,
+      "to": 339
+    },
+    {
+      "word": "con",
+      "start": 11.3,
+      "end": 11.54,
+      "from": 339,
+      "to": 346
+    },
+    {
+      "word": "nosotros,",
+      "start": 11.54,
+      "end": 11.94,
+      "from": 346,
+      "to": 358
+    },
+    {
+      "word": "porque",
+      "start": 12.48,
+      "end": 12.8,
+      "from": 374,
+      "to": 384
+    },
+    {
+      "word": "aquí,",
+      "start": 12.8,
+      "end": 13.14,
+      "from": 384,
+      "to": 394
+    },
+    {
+      "word": "al",
+      "start": 13.42,
+      "end": 13.54,
+      "from": 403,
+      "to": 406
+    },
+    {
+      "word": "menos,",
+      "start": 13.54,
+      "end": 13.82,
+      "from": 406,
+      "to": 415
+    },
+    {
+      "word": "tenía",
+      "start": 14.24,
+      "end": 14.58,
+      "from": 427,
+      "to": 437
+    },
+    {
+      "word": "comida.",
+      "start": 14.58,
+      "end": 14.9,
+      "from": 437,
+      "to": 447
+    }
+  ],
+  "pauses": [
+    {
+      "after": "contó.",
+      "start": 2.5,
+      "end": 3.14,
+      "dur": 0.64
+    },
+    {
+      "after": "vieran.",
+      "start": 6.08,
+      "end": 6.86,
+      "dur": 0.78
+    },
+    {
+      "after": "dinero,",
+      "start": 7.72,
+      "end": 8.32,
+      "dur": 0.6
+    },
+    {
+      "after": "no.",
+      "start": 9.4,
+      "end": 10.02,
+      "dur": 0.62
+    },
+    {
+      "after": "nosotros,",
+      "start": 11.94,
+      "end": 12.48,
+      "dur": 0.54
+    },
+    {
+      "after": "menos,",
+      "start": 13.82,
+      "end": 14.24,
+      "dur": 0.42
+    }
+  ]
+}

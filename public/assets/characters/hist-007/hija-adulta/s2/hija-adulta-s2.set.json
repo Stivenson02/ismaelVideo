@@ -1,0 +1,108 @@
+{
+  "set": "hija-adulta-s2",
+  "source": "art-inbox/hist-007/HA/sprite-s2.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 258,
+    "y": 763,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    46,
+    16,
+    471,
+    763
+  ],
+  "base": {
+    "name": "serena",
+    "file": "hija-adulta-s2-serena.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "hija-adulta-s2-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "serena",
+      "changedVsPrev": 0.0154,
+      "changedVsBase": 0.014,
+      "bbox": [
+        195,
+        105,
+        334,
+        174
+      ],
+      "align": {
+        "dx": -0.1,
+        "dy": 0.11,
+        "scale": 0.9996,
+        "rotDeg": -0.006,
+        "cc": 0.9996
+      },
+      "warnings": []
+    },
+    {
+      "name": "carino",
+      "file": "hija-adulta-s2-carino.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.1614,
+      "changedVsBase": 0.159,
+      "bbox": [
+        100,
+        5,
+        419,
+        341
+      ],
+      "align": {
+        "dx": 0.29,
+        "dy": 0.29,
+        "scale": 0.9992,
+        "rotDeg": 0.02,
+        "cc": 0.9998
+      },
+      "warnings": []
+    },
+    {
+      "name": "rie",
+      "file": "hija-adulta-s2-rie.png",
+      "key": "key-chroma",
+      "pinnedTo": "carino",
+      "changedVsPrev": 0.1681,
+      "changedVsBase": 0.196,
+      "bbox": [
+        59,
+        5,
+        419,
+        400
+      ],
+      "align": {
+        "dx": 1.46,
+        "dy": 0.35,
+        "scale": 0.9993,
+        "rotDeg": 0.025,
+        "cc": 0.9994
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "serena",
+      "parpadeo",
+      "carino",
+      "rie"
+    ]
+  }
+}

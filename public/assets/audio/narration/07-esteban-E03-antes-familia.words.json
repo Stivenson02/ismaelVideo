@@ -1,0 +1,270 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E03-antes-familia.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 14.002,
+  "fps": 30,
+  "frames": 421,
+  "speechStart": 0.0,
+  "speechEnd": 13.38,
+  "text": "Con los años, dentro de esa congregación conocía mi esposa y me casé. Tiempo después, nació mi hija. Mi iglesia ya estaba bien puesta, y así como crecía mi hija, crecía mi congregación.",
+  "words": [
+    {
+      "word": "Con",
+      "start": 0.0,
+      "end": 0.22,
+      "from": 0,
+      "to": 7
+    },
+    {
+      "word": "los",
+      "start": 0.22,
+      "end": 0.4,
+      "from": 7,
+      "to": 12
+    },
+    {
+      "word": "años,",
+      "start": 0.4,
+      "end": 0.72,
+      "from": 12,
+      "to": 22
+    },
+    {
+      "word": "dentro",
+      "start": 1.16,
+      "end": 1.46,
+      "from": 35,
+      "to": 44
+    },
+    {
+      "word": "de",
+      "start": 1.46,
+      "end": 1.72,
+      "from": 44,
+      "to": 52
+    },
+    {
+      "word": "esa",
+      "start": 1.72,
+      "end": 1.92,
+      "from": 52,
+      "to": 58
+    },
+    {
+      "word": "congregación",
+      "start": 1.92,
+      "end": 2.64,
+      "from": 58,
+      "to": 79
+    },
+    {
+      "word": "conocía",
+      "start": 2.64,
+      "end": 3.26,
+      "from": 79,
+      "to": 98
+    },
+    {
+      "word": "mi",
+      "start": 3.26,
+      "end": 3.42,
+      "from": 98,
+      "to": 103
+    },
+    {
+      "word": "esposa",
+      "start": 3.42,
+      "end": 3.86,
+      "from": 103,
+      "to": 116
+    },
+    {
+      "word": "y",
+      "start": 3.86,
+      "end": 4.04,
+      "from": 116,
+      "to": 121
+    },
+    {
+      "word": "me",
+      "start": 4.04,
+      "end": 4.14,
+      "from": 121,
+      "to": 124
+    },
+    {
+      "word": "casé.",
+      "start": 4.14,
+      "end": 4.5,
+      "from": 124,
+      "to": 135
+    },
+    {
+      "word": "Tiempo",
+      "start": 5.36,
+      "end": 5.62,
+      "from": 161,
+      "to": 169
+    },
+    {
+      "word": "después,",
+      "start": 5.62,
+      "end": 5.98,
+      "from": 169,
+      "to": 179
+    },
+    {
+      "word": "nació",
+      "start": 6.14,
+      "end": 6.46,
+      "from": 184,
+      "to": 194
+    },
+    {
+      "word": "mi",
+      "start": 6.46,
+      "end": 6.66,
+      "from": 194,
+      "to": 200
+    },
+    {
+      "word": "hija.",
+      "start": 6.66,
+      "end": 6.98,
+      "from": 200,
+      "to": 209
+    },
+    {
+      "word": "Mi",
+      "start": 7.78,
+      "end": 7.9,
+      "from": 233,
+      "to": 237
+    },
+    {
+      "word": "iglesia",
+      "start": 7.9,
+      "end": 8.24,
+      "from": 237,
+      "to": 247
+    },
+    {
+      "word": "ya",
+      "start": 8.24,
+      "end": 8.5,
+      "from": 247,
+      "to": 255
+    },
+    {
+      "word": "estaba",
+      "start": 8.5,
+      "end": 8.82,
+      "from": 255,
+      "to": 265
+    },
+    {
+      "word": "bien",
+      "start": 8.82,
+      "end": 9.08,
+      "from": 265,
+      "to": 272
+    },
+    {
+      "word": "puesta,",
+      "start": 9.08,
+      "end": 9.56,
+      "from": 272,
+      "to": 287
+    },
+    {
+      "word": "y",
+      "start": 10.18,
+      "end": 10.22,
+      "from": 305,
+      "to": 307
+    },
+    {
+      "word": "así",
+      "start": 10.22,
+      "end": 10.42,
+      "from": 307,
+      "to": 313
+    },
+    {
+      "word": "como",
+      "start": 10.42,
+      "end": 10.7,
+      "from": 313,
+      "to": 321
+    },
+    {
+      "word": "crecía",
+      "start": 10.7,
+      "end": 11.12,
+      "from": 321,
+      "to": 334
+    },
+    {
+      "word": "mi",
+      "start": 11.12,
+      "end": 11.32,
+      "from": 334,
+      "to": 340
+    },
+    {
+      "word": "hija,",
+      "start": 11.32,
+      "end": 11.9,
+      "from": 340,
+      "to": 357
+    },
+    {
+      "word": "crecía",
+      "start": 12.14,
+      "end": 12.5,
+      "from": 364,
+      "to": 375
+    },
+    {
+      "word": "mi",
+      "start": 12.5,
+      "end": 12.68,
+      "from": 375,
+      "to": 380
+    },
+    {
+      "word": "congregación.",
+      "start": 12.68,
+      "end": 13.38,
+      "from": 380,
+      "to": 401
+    }
+  ],
+  "pauses": [
+    {
+      "after": "años,",
+      "start": 0.72,
+      "end": 1.16,
+      "dur": 0.44
+    },
+    {
+      "after": "casé.",
+      "start": 4.5,
+      "end": 5.36,
+      "dur": 0.86
+    },
+    {
+      "after": "hija.",
+      "start": 6.98,
+      "end": 7.78,
+      "dur": 0.8
+    },
+    {
+      "after": "puesta,",
+      "start": 9.56,
+      "end": 10.18,
+      "dur": 0.62
+    }
+  ]
+}

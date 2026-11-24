@@ -1,0 +1,360 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E22-mananas.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 17.607,
+  "fps": 30,
+  "frames": 529,
+  "speechStart": 0.0,
+  "speechEnd": 17.0,
+  "text": "Es curioso, leo en mis mañanas y cuando ese mismo día me llega una consejería, Dios ya habló y ya sé cómo guiar. Y cuando son programadas, leo el caso, investigo y leo tratando de ver más allá de lo que mis ojos pueden ver.",
+  "words": [
+    {
+      "word": "Es",
+      "start": 0.0,
+      "end": 0.26,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "curioso,",
+      "start": 0.26,
+      "end": 0.9,
+      "from": 8,
+      "to": 27
+    },
+    {
+      "word": "leo",
+      "start": 1.42,
+      "end": 1.7,
+      "from": 43,
+      "to": 51
+    },
+    {
+      "word": "en",
+      "start": 1.7,
+      "end": 1.82,
+      "from": 51,
+      "to": 55
+    },
+    {
+      "word": "mis",
+      "start": 1.82,
+      "end": 1.96,
+      "from": 55,
+      "to": 59
+    },
+    {
+      "word": "mañanas",
+      "start": 1.96,
+      "end": 2.48,
+      "from": 59,
+      "to": 74
+    },
+    {
+      "word": "y",
+      "start": 2.48,
+      "end": 2.98,
+      "from": 74,
+      "to": 89
+    },
+    {
+      "word": "cuando",
+      "start": 2.98,
+      "end": 3.18,
+      "from": 89,
+      "to": 95
+    },
+    {
+      "word": "ese",
+      "start": 3.18,
+      "end": 3.42,
+      "from": 95,
+      "to": 103
+    },
+    {
+      "word": "mismo",
+      "start": 3.42,
+      "end": 3.7,
+      "from": 103,
+      "to": 111
+    },
+    {
+      "word": "día",
+      "start": 3.7,
+      "end": 4.04,
+      "from": 111,
+      "to": 121
+    },
+    {
+      "word": "me",
+      "start": 4.04,
+      "end": 4.22,
+      "from": 121,
+      "to": 127
+    },
+    {
+      "word": "llega",
+      "start": 4.22,
+      "end": 4.42,
+      "from": 127,
+      "to": 133
+    },
+    {
+      "word": "una",
+      "start": 4.42,
+      "end": 4.68,
+      "from": 133,
+      "to": 140
+    },
+    {
+      "word": "consejería,",
+      "start": 4.68,
+      "end": 5.46,
+      "from": 140,
+      "to": 164
+    },
+    {
+      "word": "Dios",
+      "start": 6.02,
+      "end": 6.26,
+      "from": 181,
+      "to": 188
+    },
+    {
+      "word": "ya",
+      "start": 6.26,
+      "end": 6.6,
+      "from": 188,
+      "to": 198
+    },
+    {
+      "word": "habló",
+      "start": 6.6,
+      "end": 7.32,
+      "from": 198,
+      "to": 220
+    },
+    {
+      "word": "y",
+      "start": 7.32,
+      "end": 7.52,
+      "from": 220,
+      "to": 226
+    },
+    {
+      "word": "ya",
+      "start": 7.52,
+      "end": 7.72,
+      "from": 226,
+      "to": 232
+    },
+    {
+      "word": "sé",
+      "start": 7.72,
+      "end": 7.96,
+      "from": 232,
+      "to": 239
+    },
+    {
+      "word": "cómo",
+      "start": 7.96,
+      "end": 8.26,
+      "from": 239,
+      "to": 248
+    },
+    {
+      "word": "guiar.",
+      "start": 8.26,
+      "end": 8.66,
+      "from": 248,
+      "to": 260
+    },
+    {
+      "word": "Y",
+      "start": 9.46,
+      "end": 9.58,
+      "from": 284,
+      "to": 287
+    },
+    {
+      "word": "cuando",
+      "start": 9.58,
+      "end": 9.78,
+      "from": 287,
+      "to": 293
+    },
+    {
+      "word": "son",
+      "start": 9.78,
+      "end": 10.04,
+      "from": 293,
+      "to": 301
+    },
+    {
+      "word": "programadas,",
+      "start": 10.04,
+      "end": 10.7,
+      "from": 301,
+      "to": 321
+    },
+    {
+      "word": "leo",
+      "start": 11.2,
+      "end": 11.58,
+      "from": 336,
+      "to": 347
+    },
+    {
+      "word": "el",
+      "start": 11.58,
+      "end": 11.7,
+      "from": 347,
+      "to": 351
+    },
+    {
+      "word": "caso,",
+      "start": 11.7,
+      "end": 12.04,
+      "from": 351,
+      "to": 361
+    },
+    {
+      "word": "investigo",
+      "start": 12.58,
+      "end": 13.3,
+      "from": 377,
+      "to": 399
+    },
+    {
+      "word": "y",
+      "start": 13.3,
+      "end": 13.78,
+      "from": 399,
+      "to": 413
+    },
+    {
+      "word": "leo",
+      "start": 13.78,
+      "end": 14.06,
+      "from": 413,
+      "to": 422
+    },
+    {
+      "word": "tratando",
+      "start": 14.06,
+      "end": 14.56,
+      "from": 422,
+      "to": 437
+    },
+    {
+      "word": "de",
+      "start": 14.56,
+      "end": 14.68,
+      "from": 437,
+      "to": 440
+    },
+    {
+      "word": "ver",
+      "start": 14.68,
+      "end": 14.86,
+      "from": 440,
+      "to": 446
+    },
+    {
+      "word": "más",
+      "start": 14.86,
+      "end": 15.12,
+      "from": 446,
+      "to": 454
+    },
+    {
+      "word": "allá",
+      "start": 15.12,
+      "end": 15.44,
+      "from": 454,
+      "to": 463
+    },
+    {
+      "word": "de",
+      "start": 15.44,
+      "end": 15.62,
+      "from": 463,
+      "to": 469
+    },
+    {
+      "word": "lo",
+      "start": 15.62,
+      "end": 15.72,
+      "from": 469,
+      "to": 472
+    },
+    {
+      "word": "que",
+      "start": 15.72,
+      "end": 15.84,
+      "from": 472,
+      "to": 475
+    },
+    {
+      "word": "mis",
+      "start": 15.84,
+      "end": 16.0,
+      "from": 475,
+      "to": 480
+    },
+    {
+      "word": "ojos",
+      "start": 16.0,
+      "end": 16.26,
+      "from": 480,
+      "to": 488
+    },
+    {
+      "word": "pueden",
+      "start": 16.26,
+      "end": 16.68,
+      "from": 488,
+      "to": 500
+    },
+    {
+      "word": "ver.",
+      "start": 16.68,
+      "end": 17.0,
+      "from": 500,
+      "to": 510
+    }
+  ],
+  "pauses": [
+    {
+      "after": "curioso,",
+      "start": 0.9,
+      "end": 1.42,
+      "dur": 0.52
+    },
+    {
+      "after": "consejería,",
+      "start": 5.46,
+      "end": 6.02,
+      "dur": 0.56
+    },
+    {
+      "after": "guiar.",
+      "start": 8.66,
+      "end": 9.46,
+      "dur": 0.8
+    },
+    {
+      "after": "programadas,",
+      "start": 10.7,
+      "end": 11.2,
+      "dur": 0.5
+    },
+    {
+      "after": "caso,",
+      "start": 12.04,
+      "end": 12.58,
+      "dur": 0.54
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E02-antes-iglesia.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 15.203,
+  "fps": 30,
+  "frames": 457,
+  "speechStart": 0.0,
+  "speechEnd": 14.46,
+  "text": "Soy pastor de una iglesia pequeña. La empecé muy joven, a los 21 años más o menos. Desde niño supe que tenía el llamado y empecé solo con muy pocas personas. El Señor fue armando el camino.",
+  "words": [
+    {
+      "word": "Soy",
+      "start": 0.0,
+      "end": 0.3,
+      "from": 0,
+      "to": 9
+    },
+    {
+      "word": "pastor",
+      "start": 0.3,
+      "end": 0.7,
+      "from": 9,
+      "to": 21
+    },
+    {
+      "word": "de",
+      "start": 0.7,
+      "end": 0.94,
+      "from": 21,
+      "to": 28
+    },
+    {
+      "word": "una",
+      "start": 0.94,
+      "end": 1.1,
+      "from": 28,
+      "to": 33
+    },
+    {
+      "word": "iglesia",
+      "start": 1.1,
+      "end": 1.44,
+      "from": 33,
+      "to": 43
+    },
+    {
+      "word": "pequeña.",
+      "start": 1.44,
+      "end": 1.88,
+      "from": 43,
+      "to": 56
+    },
+    {
+      "word": "La",
+      "start": 2.74,
+      "end": 2.84,
+      "from": 82,
+      "to": 85
+    },
+    {
+      "word": "empecé",
+      "start": 2.84,
+      "end": 3.2,
+      "from": 85,
+      "to": 96
+    },
+    {
+      "word": "muy",
+      "start": 3.2,
+      "end": 3.4,
+      "from": 96,
+      "to": 102
+    },
+    {
+      "word": "joven,",
+      "start": 3.4,
+      "end": 3.92,
+      "from": 102,
+      "to": 118
+    },
+    {
+      "word": "a",
+      "start": 4.26,
+      "end": 4.58,
+      "from": 128,
+      "to": 137
+    },
+    {
+      "word": "los",
+      "start": 4.58,
+      "end": 4.68,
+      "from": 137,
+      "to": 140
+    },
+    {
+      "word": "21",
+      "start": 4.68,
+      "end": 5.02,
+      "from": 140,
+      "to": 151
+    },
+    {
+      "word": "años",
+      "start": 5.02,
+      "end": 5.44,
+      "from": 151,
+      "to": 163
+    },
+    {
+      "word": "más",
+      "start": 5.44,
+      "end": 5.66,
+      "from": 163,
+      "to": 170
+    },
+    {
+      "word": "o",
+      "start": 5.66,
+      "end": 5.8,
+      "from": 170,
+      "to": 174
+    },
+    {
+      "word": "menos.",
+      "start": 5.8,
+      "end": 6.02,
+      "from": 174,
+      "to": 181
+    },
+    {
+      "word": "Desde",
+      "start": 6.9,
+      "end": 7.1,
+      "from": 207,
+      "to": 213
+    },
+    {
+      "word": "niño",
+      "start": 7.1,
+      "end": 7.44,
+      "from": 213,
+      "to": 223
+    },
+    {
+      "word": "supe",
+      "start": 7.44,
+      "end": 7.88,
+      "from": 223,
+      "to": 236
+    },
+    {
+      "word": "que",
+      "start": 7.88,
+      "end": 8.0,
+      "from": 236,
+      "to": 240
+    },
+    {
+      "word": "tenía",
+      "start": 8.0,
+      "end": 8.28,
+      "from": 240,
+      "to": 248
+    },
+    {
+      "word": "el",
+      "start": 8.28,
+      "end": 8.5,
+      "from": 248,
+      "to": 255
+    },
+    {
+      "word": "llamado",
+      "start": 8.5,
+      "end": 8.78,
+      "from": 255,
+      "to": 263
+    },
+    {
+      "word": "y",
+      "start": 8.78,
+      "end": 9.5,
+      "from": 263,
+      "to": 285
+    },
+    {
+      "word": "empecé",
+      "start": 9.5,
+      "end": 9.9,
+      "from": 285,
+      "to": 297
+    },
+    {
+      "word": "solo",
+      "start": 9.9,
+      "end": 10.24,
+      "from": 297,
+      "to": 307
+    },
+    {
+      "word": "con",
+      "start": 10.24,
+      "end": 10.84,
+      "from": 307,
+      "to": 325
+    },
+    {
+      "word": "muy",
+      "start": 10.84,
+      "end": 11.12,
+      "from": 325,
+      "to": 334
+    },
+    {
+      "word": "pocas",
+      "start": 11.12,
+      "end": 11.5,
+      "from": 334,
+      "to": 345
+    },
+    {
+      "word": "personas.",
+      "start": 11.5,
+      "end": 11.94,
+      "from": 345,
+      "to": 358
+    },
+    {
+      "word": "El",
+      "start": 12.84,
+      "end": 12.98,
+      "from": 385,
+      "to": 389
+    },
+    {
+      "word": "Señor",
+      "start": 12.98,
+      "end": 13.24,
+      "from": 389,
+      "to": 397
+    },
+    {
+      "word": "fue",
+      "start": 13.24,
+      "end": 13.58,
+      "from": 397,
+      "to": 407
+    },
+    {
+      "word": "armando",
+      "start": 13.58,
+      "end": 14.1,
+      "from": 407,
+      "to": 423
+    },
+    {
+      "word": "el",
+      "start": 14.1,
+      "end": 14.22,
+      "from": 423,
+      "to": 427
+    },
+    {
+      "word": "camino.",
+      "start": 14.22,
+      "end": 14.46,
+      "from": 427,
+      "to": 434
+    }
+  ],
+  "pauses": [
+    {
+      "after": "pequeña.",
+      "start": 1.88,
+      "end": 2.74,
+      "dur": 0.86
+    },
+    {
+      "after": "joven,",
+      "start": 3.92,
+      "end": 4.26,
+      "dur": 0.34
+    },
+    {
+      "after": "menos.",
+      "start": 6.02,
+      "end": 6.9,
+      "dur": 0.88
+    },
+    {
+      "after": "personas.",
+      "start": 11.94,
+      "end": 12.84,
+      "dur": 0.9
+    }
+  ]
+}

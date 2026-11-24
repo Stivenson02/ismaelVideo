@@ -18,7 +18,7 @@ export default async function Home() {
         <p className="side-label">ESPACIO DE TRABAJO</p>
         <Link className="nav-item nav-active" href="/"><span>◫</span> Historias</Link>
         <a className="nav-item" href="#producciones"><span>▤</span> Producciones</a>
-        <a className="nav-item" href="#youtube"><span>▷</span> YouTube niños</a>
+        <a className="nav-item" href="#youtube"><span>▷</span> YouTube</a>
         <Link className="nav-item" href="/guia-artes"><span>◇</span> Guía de artes</Link>
         <div className="sidebar-bottom"><span className="local-dot" /> Archivos locales · sin base de datos</div>
       </aside>
@@ -48,8 +48,8 @@ export default async function Home() {
           </section>
 
           <section id="youtube" className="production-section youtube-section">
-            <div className="section-heading"><div><span className="section-kicker">LÍNEA EN ESTUDIO · NIÑOS Y FAMILIA</span><h2>YouTube</h2></div><span className="source-note">Estados leídos desde docs/youtube/INDEX.md</span></div>
-            <p className="youtube-intro">Programa largo para niños con un trío fijo de personajes que recorre historias de la Biblia. Investigación, formato, personajes y piloto en docs/youtube/; nada está aprobado todavía.</p>
+            <div className="section-heading"><div><span className="section-kicker">SUEÑO EN CONSTRUCCIÓN · HISTORIAS DE LA ABUELA ANA</span><h2>YouTube</h2></div><span className="source-note">Estados leídos desde docs/youtube/INDEX.md</span></div>
+            <p className="youtube-intro">Videos largos en los que la abuela Ana cuenta historias bíblicas y humanas a Tomi y Simón, con una sola voz narradora y música. Formato, personajes y música en docs/youtube/; se arma de a poco con la skill ismv-ana (tablero en docs/youtube/AVANCE.md).</p>
             <div className="production-list">
               {youtube.map((item) => <article className="production-card" key={item.code}>
                 <div className="production-index">{item.code.replace('YT-', '')}</div>

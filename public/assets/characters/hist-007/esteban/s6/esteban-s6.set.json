@@ -1,0 +1,108 @@
+{
+  "set": "esteban-s6",
+  "source": "art-inbox/hist-007/EP/sprite-s6.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 266,
+    "y": 768,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    32,
+    11,
+    500,
+    768
+  ],
+  "base": {
+    "name": "sonrie",
+    "file": "esteban-s6-sonrie.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "esteban-s6-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "sonrie",
+      "changedVsPrev": 0.0175,
+      "changedVsBase": 0.0173,
+      "bbox": [
+        189,
+        71,
+        326,
+        146
+      ],
+      "align": {
+        "dx": -0.06,
+        "dy": 0.56,
+        "scale": 0.9991,
+        "rotDeg": 0.016,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "lejos",
+      "file": "esteban-s6-lejos.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.1053,
+      "changedVsBase": 0.104,
+      "bbox": [
+        143,
+        2,
+        372,
+        283
+      ],
+      "align": {
+        "dx": -0.03,
+        "dy": -0.38,
+        "scale": 1.0002,
+        "rotDeg": 0.049,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "apaga",
+      "file": "esteban-s6-apaga.png",
+      "key": "key-chroma",
+      "pinnedTo": "lejos",
+      "changedVsPrev": 0.2498,
+      "changedVsBase": 0.2428,
+      "bbox": [
+        22,
+        1,
+        472,
+        768
+      ],
+      "align": {
+        "dx": 3.78,
+        "dy": -0.57,
+        "scale": 0.9999,
+        "rotDeg": 0.308,
+        "cc": 0.9967
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s6.png",
+    "grid": "2x2",
+    "frames": [
+      "sonrie",
+      "parpadeo",
+      "lejos",
+      "apaga"
+    ]
+  }
+}

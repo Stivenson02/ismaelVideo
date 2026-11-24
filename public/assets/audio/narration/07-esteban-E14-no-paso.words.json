@@ -1,0 +1,435 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E14-no-paso.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 19.331,
+  "fps": 30,
+  "frames": 580,
+  "speechStart": 0.0,
+  "speechEnd": 18.78,
+  "text": "No pasó. Yo pensaba que mi hija se alejaba de Dios, llevó una vida de fiestas. Ella tenía claro que, si algún día tenía hijos, los tendría casada, y al poco tiempo se casó otra vez. Yo no estaba de acuerdo con esa relación ni con esa vida, y no fui a su boda.",
+  "words": [
+    {
+      "word": "No",
+      "start": 0.0,
+      "end": 0.34,
+      "from": 0,
+      "to": 10
+    },
+    {
+      "word": "pasó.",
+      "start": 0.34,
+      "end": 0.6,
+      "from": 10,
+      "to": 18
+    },
+    {
+      "word": "Yo",
+      "start": 1.42,
+      "end": 1.62,
+      "from": 43,
+      "to": 49
+    },
+    {
+      "word": "pensaba",
+      "start": 1.62,
+      "end": 2.02,
+      "from": 49,
+      "to": 61
+    },
+    {
+      "word": "que",
+      "start": 2.02,
+      "end": 2.18,
+      "from": 61,
+      "to": 65
+    },
+    {
+      "word": "mi",
+      "start": 2.18,
+      "end": 2.34,
+      "from": 65,
+      "to": 70
+    },
+    {
+      "word": "hija",
+      "start": 2.34,
+      "end": 2.62,
+      "from": 70,
+      "to": 79
+    },
+    {
+      "word": "se",
+      "start": 2.62,
+      "end": 2.74,
+      "from": 79,
+      "to": 82
+    },
+    {
+      "word": "alejaba",
+      "start": 2.74,
+      "end": 3.14,
+      "from": 82,
+      "to": 94
+    },
+    {
+      "word": "de",
+      "start": 3.14,
+      "end": 3.3,
+      "from": 94,
+      "to": 99
+    },
+    {
+      "word": "Dios,",
+      "start": 3.3,
+      "end": 3.56,
+      "from": 99,
+      "to": 107
+    },
+    {
+      "word": "llevó",
+      "start": 4.26,
+      "end": 4.58,
+      "from": 128,
+      "to": 137
+    },
+    {
+      "word": "una",
+      "start": 4.58,
+      "end": 4.76,
+      "from": 137,
+      "to": 143
+    },
+    {
+      "word": "vida",
+      "start": 4.76,
+      "end": 5.02,
+      "from": 143,
+      "to": 151
+    },
+    {
+      "word": "de",
+      "start": 5.02,
+      "end": 5.18,
+      "from": 151,
+      "to": 155
+    },
+    {
+      "word": "fiestas.",
+      "start": 5.18,
+      "end": 5.76,
+      "from": 155,
+      "to": 173
+    },
+    {
+      "word": "Ella",
+      "start": 6.4,
+      "end": 6.54,
+      "from": 192,
+      "to": 196
+    },
+    {
+      "word": "tenía",
+      "start": 6.54,
+      "end": 6.86,
+      "from": 196,
+      "to": 206
+    },
+    {
+      "word": "claro",
+      "start": 6.86,
+      "end": 7.22,
+      "from": 206,
+      "to": 217
+    },
+    {
+      "word": "que,",
+      "start": 7.22,
+      "end": 7.48,
+      "from": 217,
+      "to": 224
+    },
+    {
+      "word": "si",
+      "start": 7.78,
+      "end": 7.9,
+      "from": 233,
+      "to": 237
+    },
+    {
+      "word": "algún",
+      "start": 7.9,
+      "end": 8.22,
+      "from": 237,
+      "to": 247
+    },
+    {
+      "word": "día",
+      "start": 8.22,
+      "end": 8.46,
+      "from": 247,
+      "to": 254
+    },
+    {
+      "word": "tenía",
+      "start": 8.46,
+      "end": 8.78,
+      "from": 254,
+      "to": 263
+    },
+    {
+      "word": "hijos,",
+      "start": 8.78,
+      "end": 9.2,
+      "from": 263,
+      "to": 276
+    },
+    {
+      "word": "los",
+      "start": 9.72,
+      "end": 9.82,
+      "from": 292,
+      "to": 295
+    },
+    {
+      "word": "tendría",
+      "start": 9.82,
+      "end": 10.28,
+      "from": 295,
+      "to": 308
+    },
+    {
+      "word": "casada,",
+      "start": 10.28,
+      "end": 10.76,
+      "from": 308,
+      "to": 323
+    },
+    {
+      "word": "y",
+      "start": 11.48,
+      "end": 11.54,
+      "from": 344,
+      "to": 346
+    },
+    {
+      "word": "al",
+      "start": 11.54,
+      "end": 11.66,
+      "from": 346,
+      "to": 350
+    },
+    {
+      "word": "poco",
+      "start": 11.66,
+      "end": 11.86,
+      "from": 350,
+      "to": 356
+    },
+    {
+      "word": "tiempo",
+      "start": 11.86,
+      "end": 12.2,
+      "from": 356,
+      "to": 366
+    },
+    {
+      "word": "se",
+      "start": 12.2,
+      "end": 12.5,
+      "from": 366,
+      "to": 375
+    },
+    {
+      "word": "casó",
+      "start": 12.5,
+      "end": 12.9,
+      "from": 375,
+      "to": 387
+    },
+    {
+      "word": "otra",
+      "start": 12.9,
+      "end": 13.1,
+      "from": 387,
+      "to": 393
+    },
+    {
+      "word": "vez.",
+      "start": 13.1,
+      "end": 13.42,
+      "from": 393,
+      "to": 403
+    },
+    {
+      "word": "Yo",
+      "start": 14.12,
+      "end": 14.28,
+      "from": 424,
+      "to": 428
+    },
+    {
+      "word": "no",
+      "start": 14.28,
+      "end": 14.42,
+      "from": 428,
+      "to": 433
+    },
+    {
+      "word": "estaba",
+      "start": 14.42,
+      "end": 14.7,
+      "from": 433,
+      "to": 441
+    },
+    {
+      "word": "de",
+      "start": 14.7,
+      "end": 14.88,
+      "from": 441,
+      "to": 446
+    },
+    {
+      "word": "acuerdo",
+      "start": 14.88,
+      "end": 15.18,
+      "from": 446,
+      "to": 455
+    },
+    {
+      "word": "con",
+      "start": 15.18,
+      "end": 15.46,
+      "from": 455,
+      "to": 464
+    },
+    {
+      "word": "esa",
+      "start": 15.46,
+      "end": 15.64,
+      "from": 464,
+      "to": 469
+    },
+    {
+      "word": "relación",
+      "start": 15.64,
+      "end": 16.18,
+      "from": 469,
+      "to": 485
+    },
+    {
+      "word": "ni",
+      "start": 16.18,
+      "end": 16.4,
+      "from": 485,
+      "to": 492
+    },
+    {
+      "word": "con",
+      "start": 16.4,
+      "end": 16.62,
+      "from": 492,
+      "to": 499
+    },
+    {
+      "word": "esa",
+      "start": 16.62,
+      "end": 16.8,
+      "from": 499,
+      "to": 504
+    },
+    {
+      "word": "vida,",
+      "start": 16.8,
+      "end": 17.06,
+      "from": 504,
+      "to": 512
+    },
+    {
+      "word": "y",
+      "start": 17.7,
+      "end": 17.78,
+      "from": 531,
+      "to": 533
+    },
+    {
+      "word": "no",
+      "start": 17.78,
+      "end": 17.96,
+      "from": 533,
+      "to": 539
+    },
+    {
+      "word": "fui",
+      "start": 17.96,
+      "end": 18.2,
+      "from": 539,
+      "to": 546
+    },
+    {
+      "word": "a",
+      "start": 18.2,
+      "end": 18.38,
+      "from": 546,
+      "to": 551
+    },
+    {
+      "word": "su",
+      "start": 18.38,
+      "end": 18.52,
+      "from": 551,
+      "to": 556
+    },
+    {
+      "word": "boda.",
+      "start": 18.52,
+      "end": 18.78,
+      "from": 556,
+      "to": 563
+    }
+  ],
+  "pauses": [
+    {
+      "after": "pasó.",
+      "start": 0.6,
+      "end": 1.42,
+      "dur": 0.82
+    },
+    {
+      "after": "Dios,",
+      "start": 3.56,
+      "end": 4.26,
+      "dur": 0.7
+    },
+    {
+      "after": "fiestas.",
+      "start": 5.76,
+      "end": 6.4,
+      "dur": 0.64
+    },
+    {
+      "after": "hijos,",
+      "start": 9.2,
+      "end": 9.72,
+      "dur": 0.52
+    },
+    {
+      "after": "casada,",
+      "start": 10.76,
+      "end": 11.48,
+      "dur": 0.72
+    },
+    {
+      "after": "vez.",
+      "start": 13.42,
+      "end": 14.12,
+      "dur": 0.7
+    },
+    {
+      "after": "vida,",
+      "start": 17.06,
+      "end": 17.7,
+      "dur": 0.64
+    }
+  ]
+}

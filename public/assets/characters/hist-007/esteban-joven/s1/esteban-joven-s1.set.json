@@ -1,0 +1,108 @@
+{
+  "set": "esteban-joven-s1",
+  "source": "art-inbox/hist-007/EJ/sprite-s1.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 259,
+    "y": 755,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    34,
+    11,
+    484,
+    755
+  ],
+  "base": {
+    "name": "ilusion",
+    "file": "esteban-joven-s1-ilusion.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "esteban-joven-s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "ilusion",
+      "changedVsPrev": 0.0205,
+      "changedVsBase": 0.0199,
+      "bbox": [
+        203,
+        9,
+        350,
+        149
+      ],
+      "align": {
+        "dx": -0.27,
+        "dy": -0.01,
+        "scale": 0.9995,
+        "rotDeg": 0.034,
+        "cc": 0.9996
+      },
+      "warnings": []
+    },
+    {
+      "name": "sonrie",
+      "file": "esteban-joven-s1-sonrie.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.151,
+      "changedVsBase": 0.1477,
+      "bbox": [
+        127,
+        3,
+        377,
+        380
+      ],
+      "align": {
+        "dx": -0.05,
+        "dy": -0.79,
+        "scale": 1.0003,
+        "rotDeg": 0.006,
+        "cc": 0.9996
+      },
+      "warnings": []
+    },
+    {
+      "name": "asiente",
+      "file": "esteban-joven-s1-asiente.png",
+      "key": "key-chroma",
+      "pinnedTo": "sonrie",
+      "changedVsPrev": 0.1658,
+      "changedVsBase": 0.1461,
+      "bbox": [
+        39,
+        1,
+        490,
+        764
+      ],
+      "align": {
+        "dx": -0.26,
+        "dy": -0.47,
+        "scale": 0.9993,
+        "rotDeg": 0.018,
+        "cc": 0.9994
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "ilusion",
+      "parpadeo",
+      "sonrie",
+      "asiente"
+    ]
+  }
+}

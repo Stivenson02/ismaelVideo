@@ -1,0 +1,318 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E11-tape.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 16.562,
+  "fps": 30,
+  "frames": 497,
+  "speechStart": 0.0,
+  "speechEnd": 15.48,
+  "text": "Pero mi corazón seguía en desacuerdo. Algo en mí me decía, esto está mal. Y por el bien físico de mi hija lo dejé pasar. Lo tapé debajo de la alfombra. Quise esconderlo y seguí condenando a los demás.",
+  "words": [
+    {
+      "word": "Pero",
+      "start": 0.0,
+      "end": 0.24,
+      "from": 0,
+      "to": 7
+    },
+    {
+      "word": "mi",
+      "start": 0.24,
+      "end": 0.4,
+      "from": 7,
+      "to": 12
+    },
+    {
+      "word": "corazón",
+      "start": 0.4,
+      "end": 0.74,
+      "from": 12,
+      "to": 22
+    },
+    {
+      "word": "seguía",
+      "start": 0.74,
+      "end": 1.32,
+      "from": 22,
+      "to": 40
+    },
+    {
+      "word": "en",
+      "start": 1.32,
+      "end": 1.44,
+      "from": 40,
+      "to": 43
+    },
+    {
+      "word": "desacuerdo.",
+      "start": 1.44,
+      "end": 2.0,
+      "from": 43,
+      "to": 60
+    },
+    {
+      "word": "Algo",
+      "start": 2.9,
+      "end": 3.18,
+      "from": 87,
+      "to": 95
+    },
+    {
+      "word": "en",
+      "start": 3.18,
+      "end": 3.32,
+      "from": 95,
+      "to": 100
+    },
+    {
+      "word": "mí",
+      "start": 3.32,
+      "end": 3.48,
+      "from": 100,
+      "to": 104
+    },
+    {
+      "word": "me",
+      "start": 3.48,
+      "end": 3.58,
+      "from": 104,
+      "to": 107
+    },
+    {
+      "word": "decía,",
+      "start": 3.58,
+      "end": 3.94,
+      "from": 107,
+      "to": 118
+    },
+    {
+      "word": "esto",
+      "start": 4.54,
+      "end": 4.86,
+      "from": 136,
+      "to": 146
+    },
+    {
+      "word": "está",
+      "start": 4.86,
+      "end": 5.16,
+      "from": 146,
+      "to": 155
+    },
+    {
+      "word": "mal.",
+      "start": 5.16,
+      "end": 5.46,
+      "from": 155,
+      "to": 164
+    },
+    {
+      "word": "Y",
+      "start": 6.18,
+      "end": 6.38,
+      "from": 185,
+      "to": 191
+    },
+    {
+      "word": "por",
+      "start": 6.38,
+      "end": 6.54,
+      "from": 191,
+      "to": 196
+    },
+    {
+      "word": "el",
+      "start": 6.54,
+      "end": 6.64,
+      "from": 196,
+      "to": 199
+    },
+    {
+      "word": "bien",
+      "start": 6.64,
+      "end": 6.8,
+      "from": 199,
+      "to": 204
+    },
+    {
+      "word": "físico",
+      "start": 6.8,
+      "end": 7.34,
+      "from": 204,
+      "to": 220
+    },
+    {
+      "word": "de",
+      "start": 7.34,
+      "end": 7.46,
+      "from": 220,
+      "to": 224
+    },
+    {
+      "word": "mi",
+      "start": 7.46,
+      "end": 7.58,
+      "from": 224,
+      "to": 227
+    },
+    {
+      "word": "hija",
+      "start": 7.58,
+      "end": 7.98,
+      "from": 227,
+      "to": 239
+    },
+    {
+      "word": "lo",
+      "start": 7.98,
+      "end": 8.48,
+      "from": 239,
+      "to": 254
+    },
+    {
+      "word": "dejé",
+      "start": 8.48,
+      "end": 8.8,
+      "from": 254,
+      "to": 264
+    },
+    {
+      "word": "pasar.",
+      "start": 8.8,
+      "end": 9.06,
+      "from": 264,
+      "to": 272
+    },
+    {
+      "word": "Lo",
+      "start": 10.02,
+      "end": 10.14,
+      "from": 301,
+      "to": 304
+    },
+    {
+      "word": "tapé",
+      "start": 10.14,
+      "end": 10.48,
+      "from": 304,
+      "to": 314
+    },
+    {
+      "word": "debajo",
+      "start": 10.48,
+      "end": 10.84,
+      "from": 314,
+      "to": 325
+    },
+    {
+      "word": "de",
+      "start": 10.84,
+      "end": 11.0,
+      "from": 325,
+      "to": 330
+    },
+    {
+      "word": "la",
+      "start": 11.0,
+      "end": 11.1,
+      "from": 330,
+      "to": 333
+    },
+    {
+      "word": "alfombra.",
+      "start": 11.1,
+      "end": 11.62,
+      "from": 333,
+      "to": 349
+    },
+    {
+      "word": "Quise",
+      "start": 12.32,
+      "end": 12.66,
+      "from": 370,
+      "to": 380
+    },
+    {
+      "word": "esconderlo",
+      "start": 12.66,
+      "end": 13.46,
+      "from": 380,
+      "to": 404
+    },
+    {
+      "word": "y",
+      "start": 13.46,
+      "end": 14.06,
+      "from": 404,
+      "to": 422
+    },
+    {
+      "word": "seguí",
+      "start": 14.06,
+      "end": 14.38,
+      "from": 422,
+      "to": 431
+    },
+    {
+      "word": "condenando",
+      "start": 14.38,
+      "end": 15.04,
+      "from": 431,
+      "to": 451
+    },
+    {
+      "word": "a",
+      "start": 15.04,
+      "end": 15.14,
+      "from": 451,
+      "to": 454
+    },
+    {
+      "word": "los",
+      "start": 15.14,
+      "end": 15.28,
+      "from": 454,
+      "to": 458
+    },
+    {
+      "word": "demás.",
+      "start": 15.28,
+      "end": 15.48,
+      "from": 458,
+      "to": 464
+    }
+  ],
+  "pauses": [
+    {
+      "after": "desacuerdo.",
+      "start": 2.0,
+      "end": 2.9,
+      "dur": 0.9
+    },
+    {
+      "after": "decía,",
+      "start": 3.94,
+      "end": 4.54,
+      "dur": 0.6
+    },
+    {
+      "after": "mal.",
+      "start": 5.46,
+      "end": 6.18,
+      "dur": 0.72
+    },
+    {
+      "after": "pasar.",
+      "start": 9.06,
+      "end": 10.02,
+      "dur": 0.96
+    },
+    {
+      "after": "alfombra.",
+      "start": 11.62,
+      "end": 12.32,
+      "dur": 0.7
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "set": "esteban-narrador",
+  "source": "art-inbox/hist-007/EPH/_set",
+  "generated": "2026-11-24",
+  "canvas": {
+    "width": 1024,
+    "height": 1536
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 512,
+    "y": 1536,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    0,
+    81,
+    1024,
+    1536
+  ],
+  "base": {
+    "name": "base",
+    "file": "esteban-narrador-base.png",
+    "key": "key-chroma"
+  },
+  "poses": [],
+  "patches": [
+    {
+      "name": "blink",
+      "on": "base",
+      "file": "esteban-narrador-blink.png",
+      "key": "key-chroma",
+      "changed": 0.0181,
+      "bbox": [
+        250,
+        180,
+        736,
+        391
+      ],
+      "align": {
+        "dx": 0.16,
+        "dy": -0.27,
+        "scale": 0.9999,
+        "rotDeg": 0.007,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "face-sereno",
+      "on": "base",
+      "file": "esteban-narrador-face-sereno.png",
+      "key": "key-chroma",
+      "changed": 0.0721,
+      "bbox": [
+        98,
+        129,
+        966,
+        1411
+      ],
+      "align": {
+        "dx": -0.41,
+        "dy": 0.24,
+        "scale": 0.9998,
+        "rotDeg": 0.007,
+        "cc": 0.9983
+      },
+      "warnings": []
+    },
+    {
+      "name": "mouth-a",
+      "on": "base",
+      "file": "esteban-narrador-mouth-a.png",
+      "key": "key-chroma",
+      "changed": 0.028,
+      "bbox": [
+        250,
+        197,
+        768,
+        762
+      ],
+      "align": {
+        "dx": 0.04,
+        "dy": -0.33,
+        "scale": 1.0001,
+        "rotDeg": 0.006,
+        "cc": 0.9986
+      },
+      "warnings": []
+    },
+    {
+      "name": "mouth-e",
+      "on": "base",
+      "file": "esteban-narrador-mouth-e.png",
+      "key": "key-chroma",
+      "changed": 0.0153,
+      "bbox": [
+        250,
+        131,
+        776,
+        764
+      ],
+      "align": {
+        "dx": 0.05,
+        "dy": -0.47,
+        "scale": 0.9999,
+        "rotDeg": 0.011,
+        "cc": 0.9986
+      },
+      "warnings": []
+    },
+    {
+      "name": "mouth-entre",
+      "on": "base",
+      "file": "esteban-narrador-mouth-entre.png",
+      "key": "key-chroma",
+      "changed": 0.0106,
+      "bbox": [
+        250,
+        132,
+        744,
+        589
+      ],
+      "align": {
+        "dx": 0.09,
+        "dy": 0.06,
+        "scale": 0.9998,
+        "rotDeg": 0.005,
+        "cc": 0.999
+      },
+      "warnings": []
+    },
+    {
+      "name": "mouth-f",
+      "on": "base",
+      "file": "esteban-narrador-mouth-f.png",
+      "key": "key-chroma",
+      "changed": 0.03,
+      "bbox": [
+        245,
+        196,
+        774,
+        754
+      ],
+      "align": {
+        "dx": 0.07,
+        "dy": 0.01,
+        "scale": 0.9996,
+        "rotDeg": 0.015,
+        "cc": 0.9989
+      },
+      "warnings": []
+    },
+    {
+      "name": "mouth-o",
+      "on": "base",
+      "file": "esteban-narrador-mouth-o.png",
+      "key": "key-chroma",
+      "changed": 0.037,
+      "bbox": [
+        355,
+        422,
+        705,
+        690
+      ],
+      "align": {
+        "dx": 0.05,
+        "dy": -0.31,
+        "scale": 0.9998,
+        "rotDeg": 0.005,
+        "cc": 0.9993
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

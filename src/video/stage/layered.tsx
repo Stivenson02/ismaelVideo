@@ -62,7 +62,7 @@ export type FigureArt = {
 export type FigureLayer = {
   kind: 'figure';
   arts: Record<string, FigureArt>;
-  /** [cuadro relativo, id de variante]; el último con cuadro <= actual manda. */
+  /** [cuadro relativo, id de variante]; el último con cuadro <= actual manda. Un id que no está en `arts` (p. ej. '') no dibuja nada. */
   cuts: Array<[number, string]>;
   /** Posición en pantalla del punto ancla (centro de la cabeza). */
   x: Keys;
@@ -81,6 +81,10 @@ export type FigureLayer = {
   ease?: boolean;
   /** Filtro CSS, p. ej. una silueta a contraluz. */
   filter?: string;
+  /** Cuadros de fundido en cada corte: el cuadro anterior se desvanece encima del nuevo (HIST-007). */
+  dissolve?: number;
+  /** Desaturación 0–1 de la figura (0 = color, 1 = gris), animable (HIST-007). */
+  grade?: Keys;
 };
 
 export type PropLayer = {
@@ -100,8 +104,11 @@ export type Layer = FigureLayer | PropLayer;
 
 export type Tint = { color: string; opacity: Keys; blend?: 'screen' | 'multiply' | 'normal' };
 
-/** Luz radial en pantalla (lámpara, antorcha, pantalla de celular); se suma por encima de la sombra. */
-export type Light = { x: number; y: number; radius: number; color: string; opacity: Keys; blend?: 'screen' | 'normal' };
+/**
+ * Luz radial en pantalla (lámpara, antorcha, pantalla de celular); se suma por encima de la sombra.
+ * `radius` puede animarse con claves (HIST-007: la sombra que crece en la pared).
+ */
+export type Light = { x: number; y: number; radius: number | Keys; color: string; opacity: Keys; blend?: 'screen' | 'normal' };
 
 export type LayeredShot = {
   id: string;
@@ -126,38 +133,62 @@ export type LayeredShot = {
   /** Atenuación breve al entrar (corte con dip de 3 cuadros). */
   dipIn?: boolean;
   label?: string;
+  /** Desaturación 0–1 de todo el plano (0 = color, 1 = gris), animable (HIST-007). */
+  grade?: Keys;
 };
 
 const FigureView: React.FC<{ layer: FigureLayer; frame: number; camera: Camera; viewport: Size }> = ({ layer, frame, camera, viewport }) => {
-  const cut = [...layer.cuts].filter(([f]) => f <= frame).pop() ?? layer.cuts[0];
-  const art = layer.arts[cut[1]];
+  const passed = layer.cuts.filter(([f]) => f <= frame);
+  const cut = passed[passed.length - 1] ?? layer.cuts[0];
+  const prev = passed.length > 1 ? passed[passed.length - 2] : undefined;
   const world = layer.space === 'world';
   const ease = layer.ease ?? false;
-  const k = valueAt(frame, layer.k, 1, ease) * (art.scale ?? 1) * (world ? camera.zoom : 1);
-  const size = art.size ?? { width: 1024, height: 1536 };
   const wx = valueAt(frame, layer.x, 0, ease);
   const wy = valueAt(frame, layer.y, 0, ease);
   const X = world ? (wx - camera.x) * camera.zoom + viewport.width / 2 : wx;
   const Y = world ? (wy - camera.y) * camera.zoom + viewport.height / 2 : wy;
-  const ox = art.anchor.x * k;
-  const oy = art.anchor.y * k;
   const rot = valueAt(frame, layer.rot) + (layer.breathe ? Math.sin((2 * Math.PI * frame) / 150) * 0.3 : 0);
   const breathe = layer.breathe ? 1 + Math.sin((2 * Math.PI * frame) / 96) * 0.004 : 1;
+  const grade = valueAt(frame, layer.grade);
+  const filter = [layer.filter, grade > 0 ? `saturate(${1 - grade})` : undefined].filter(Boolean).join(' ') || undefined;
+  const opacity = valueAt(frame, layer.opacity, 1);
+
+  const draw = (name: string, alpha: number) => {
+    const art = layer.arts[name];
+    // Un id sin arte no dibuja nada: sirve para capas de parches (boca, parpadeo) que a ratos se apagan.
+    if (!art) return null;
+    const k = valueAt(frame, layer.k, 1, ease) * (art.scale ?? 1) * (world ? camera.zoom : 1);
+    const size = art.size ?? { width: 1024, height: 1536 };
+    const ox = art.anchor.x * k;
+    const oy = art.anchor.y * k;
+    return (
+      <Img
+        key={name}
+        src={staticFile(art.src)}
+        style={{
+          position: 'absolute',
+          left: X - ox,
+          top: Y - oy,
+          width: size.width * k,
+          height: size.height * k,
+          transformOrigin: `${ox}px ${oy}px`,
+          transform: `rotate(${rot}deg) scale(${layer.flip ? -1 : 1}, ${breathe})`,
+          opacity: alpha,
+          filter,
+        }}
+      />
+    );
+  };
+
+  // Fundido entre cuadros: el anterior se desvanece encima del nuevo durante `dissolve` cuadros.
+  const since = frame - cut[0];
+  const fading = layer.dissolve && prev && prev[1] !== cut[1] && since < layer.dissolve ? 1 - since / layer.dissolve : 0;
+  if (fading <= 0) return draw(cut[1], opacity);
   return (
-    <Img
-      src={staticFile(art.src)}
-      style={{
-        position: 'absolute',
-        left: X - ox,
-        top: Y - oy,
-        width: size.width * k,
-        height: size.height * k,
-        transformOrigin: `${ox}px ${oy}px`,
-        transform: `rotate(${rot}deg) scale(${layer.flip ? -1 : 1}, ${breathe})`,
-        opacity: valueAt(frame, layer.opacity, 1),
-        filter: layer.filter,
-      }}
-    />
+    <>
+      {draw(cut[1], opacity)}
+      {draw(prev![1], opacity * fading)}
+    </>
   );
 };
 
@@ -217,6 +248,7 @@ export const LayeredShotView: React.FC<{ shot: LayeredShot; frameOffset?: number
   );
 
   const opacity = transitionFrames > 0 ? interpolate(sequenceFrame, [0, transitionFrames], [0, 1], clamp) : 1;
+  const grade = valueAt(frame, shot.grade);
   const planes: BgPlane[] = shot.bg.planes ?? (shot.bg.src ? [{ src: shot.bg.src, depth: 1 }] : []);
   const back = planes.filter((p) => p.depth <= 1);
   const front = planes.filter((p) => p.depth > 1);
@@ -244,7 +276,9 @@ export const LayeredShotView: React.FC<{ shot: LayeredShot; frameOffset?: number
   const between = shot.layers.map((layer, i) => (layer.kind === 'figure' && layer.between ? renderLayer(layer, i) : null));
 
   return (
-    <AbsoluteFill style={{ backgroundColor: transitionFrames > 0 ? 'transparent' : '#000', overflow: 'hidden', opacity }}>
+    <AbsoluteFill
+      style={{ backgroundColor: transitionFrames > 0 ? 'transparent' : '#000', overflow: 'hidden', opacity, filter: grade > 0 ? `saturate(${1 - grade})` : undefined }}
+    >
       <AbsoluteFill style={{ filter: bgFilter }}>
         {back.map((plane) => (
           <Fragment key={plane.src}>
@@ -286,13 +320,14 @@ export const LayeredShotView: React.FC<{ shot: LayeredShot; frameOffset?: number
 
       {(shot.lights ?? []).map((l, i) => {
         const o = valueAt(frame, l.opacity);
+        const radius = typeof l.radius === 'number' ? l.radius : valueAt(frame, l.radius);
         return o > 0 ? (
           <AbsoluteFill
             key={`light-${i}`}
             style={{
               opacity: o,
               mixBlendMode: l.blend ?? 'screen',
-              background: `radial-gradient(circle ${l.radius}px at ${l.x}px ${l.y}px, ${l.color} 0%, transparent 100%)`,
+              background: `radial-gradient(circle ${radius}px at ${l.x}px ${l.y}px, ${l.color} 0%, transparent 100%)`,
             }}
           />
         ) : null;

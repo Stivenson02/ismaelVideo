@@ -1,0 +1,383 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E09-llanto.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 18.312,
+  "fps": 30,
+  "frames": 550,
+  "speechStart": 0.0,
+  "speechEnd": 17.86,
+  "text": "Hasta que un día llegué de la iglesia y encontré a mi esposa y a mi hija rota en llanto, pidiendo me que la entendiera. Yo no podía dejar de mirar su rostro y la comprendí. No la condené y vi en sus ojos el error que yo había cometido.",
+  "words": [
+    {
+      "word": "Hasta",
+      "start": 0.0,
+      "end": 0.32,
+      "from": 0,
+      "to": 10
+    },
+    {
+      "word": "que",
+      "start": 0.32,
+      "end": 0.5,
+      "from": 10,
+      "to": 15
+    },
+    {
+      "word": "un",
+      "start": 0.5,
+      "end": 0.64,
+      "from": 15,
+      "to": 19
+    },
+    {
+      "word": "día",
+      "start": 0.64,
+      "end": 0.86,
+      "from": 19,
+      "to": 26
+    },
+    {
+      "word": "llegué",
+      "start": 0.86,
+      "end": 1.2,
+      "from": 26,
+      "to": 36
+    },
+    {
+      "word": "de",
+      "start": 1.2,
+      "end": 1.28,
+      "from": 36,
+      "to": 38
+    },
+    {
+      "word": "la",
+      "start": 1.28,
+      "end": 1.38,
+      "from": 38,
+      "to": 41
+    },
+    {
+      "word": "iglesia",
+      "start": 1.38,
+      "end": 1.82,
+      "from": 41,
+      "to": 55
+    },
+    {
+      "word": "y",
+      "start": 1.82,
+      "end": 2.36,
+      "from": 55,
+      "to": 71
+    },
+    {
+      "word": "encontré",
+      "start": 2.36,
+      "end": 2.86,
+      "from": 71,
+      "to": 86
+    },
+    {
+      "word": "a",
+      "start": 2.86,
+      "end": 2.94,
+      "from": 86,
+      "to": 88
+    },
+    {
+      "word": "mi",
+      "start": 2.94,
+      "end": 3.08,
+      "from": 88,
+      "to": 92
+    },
+    {
+      "word": "esposa",
+      "start": 3.08,
+      "end": 3.58,
+      "from": 92,
+      "to": 107
+    },
+    {
+      "word": "y",
+      "start": 3.58,
+      "end": 4.14,
+      "from": 107,
+      "to": 124
+    },
+    {
+      "word": "a",
+      "start": 4.14,
+      "end": 4.2,
+      "from": 124,
+      "to": 126
+    },
+    {
+      "word": "mi",
+      "start": 4.2,
+      "end": 4.36,
+      "from": 126,
+      "to": 131
+    },
+    {
+      "word": "hija",
+      "start": 4.36,
+      "end": 5.0,
+      "from": 131,
+      "to": 150
+    },
+    {
+      "word": "rota",
+      "start": 5.0,
+      "end": 5.52,
+      "from": 150,
+      "to": 166
+    },
+    {
+      "word": "en",
+      "start": 5.52,
+      "end": 5.66,
+      "from": 166,
+      "to": 170
+    },
+    {
+      "word": "llanto,",
+      "start": 5.66,
+      "end": 6.12,
+      "from": 170,
+      "to": 184
+    },
+    {
+      "word": "pidiendo",
+      "start": 6.46,
+      "end": 6.96,
+      "from": 194,
+      "to": 209
+    },
+    {
+      "word": "me",
+      "start": 6.96,
+      "end": 7.16,
+      "from": 209,
+      "to": 215
+    },
+    {
+      "word": "que",
+      "start": 7.16,
+      "end": 7.28,
+      "from": 215,
+      "to": 218
+    },
+    {
+      "word": "la",
+      "start": 7.28,
+      "end": 7.38,
+      "from": 218,
+      "to": 221
+    },
+    {
+      "word": "entendiera.",
+      "start": 7.38,
+      "end": 7.96,
+      "from": 221,
+      "to": 239
+    },
+    {
+      "word": "Yo",
+      "start": 9.04,
+      "end": 9.18,
+      "from": 271,
+      "to": 275
+    },
+    {
+      "word": "no",
+      "start": 9.18,
+      "end": 9.3,
+      "from": 275,
+      "to": 279
+    },
+    {
+      "word": "podía",
+      "start": 9.3,
+      "end": 9.6,
+      "from": 279,
+      "to": 288
+    },
+    {
+      "word": "dejar",
+      "start": 9.6,
+      "end": 9.96,
+      "from": 288,
+      "to": 299
+    },
+    {
+      "word": "de",
+      "start": 9.96,
+      "end": 10.12,
+      "from": 299,
+      "to": 304
+    },
+    {
+      "word": "mirar",
+      "start": 10.12,
+      "end": 10.4,
+      "from": 304,
+      "to": 312
+    },
+    {
+      "word": "su",
+      "start": 10.4,
+      "end": 10.54,
+      "from": 312,
+      "to": 316
+    },
+    {
+      "word": "rostro",
+      "start": 10.54,
+      "end": 11.06,
+      "from": 316,
+      "to": 332
+    },
+    {
+      "word": "y",
+      "start": 11.06,
+      "end": 11.62,
+      "from": 332,
+      "to": 349
+    },
+    {
+      "word": "la",
+      "start": 11.62,
+      "end": 11.74,
+      "from": 349,
+      "to": 352
+    },
+    {
+      "word": "comprendí.",
+      "start": 11.74,
+      "end": 12.4,
+      "from": 352,
+      "to": 372
+    },
+    {
+      "word": "No",
+      "start": 13.08,
+      "end": 13.34,
+      "from": 392,
+      "to": 400
+    },
+    {
+      "word": "la",
+      "start": 13.34,
+      "end": 13.48,
+      "from": 400,
+      "to": 404
+    },
+    {
+      "word": "condené",
+      "start": 13.48,
+      "end": 14.04,
+      "from": 404,
+      "to": 421
+    },
+    {
+      "word": "y",
+      "start": 14.04,
+      "end": 14.66,
+      "from": 421,
+      "to": 440
+    },
+    {
+      "word": "vi",
+      "start": 14.66,
+      "end": 14.82,
+      "from": 440,
+      "to": 445
+    },
+    {
+      "word": "en",
+      "start": 14.82,
+      "end": 14.96,
+      "from": 445,
+      "to": 449
+    },
+    {
+      "word": "sus",
+      "start": 14.96,
+      "end": 15.12,
+      "from": 449,
+      "to": 454
+    },
+    {
+      "word": "ojos",
+      "start": 15.12,
+      "end": 15.5,
+      "from": 454,
+      "to": 465
+    },
+    {
+      "word": "el",
+      "start": 15.5,
+      "end": 16.1,
+      "from": 465,
+      "to": 483
+    },
+    {
+      "word": "error",
+      "start": 16.1,
+      "end": 16.4,
+      "from": 483,
+      "to": 492
+    },
+    {
+      "word": "que",
+      "start": 16.4,
+      "end": 16.66,
+      "from": 492,
+      "to": 500
+    },
+    {
+      "word": "yo",
+      "start": 16.66,
+      "end": 16.9,
+      "from": 500,
+      "to": 507
+    },
+    {
+      "word": "había",
+      "start": 16.9,
+      "end": 17.2,
+      "from": 507,
+      "to": 516
+    },
+    {
+      "word": "cometido.",
+      "start": 17.2,
+      "end": 17.86,
+      "from": 516,
+      "to": 536
+    }
+  ],
+  "pauses": [
+    {
+      "after": "llanto,",
+      "start": 6.12,
+      "end": 6.46,
+      "dur": 0.34
+    },
+    {
+      "after": "entendiera.",
+      "start": 7.96,
+      "end": 9.04,
+      "dur": 1.08
+    },
+    {
+      "after": "comprendí.",
+      "start": 12.4,
+      "end": 13.08,
+      "dur": 0.68
+    }
+  ]
+}

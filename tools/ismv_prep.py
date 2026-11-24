@@ -3,8 +3,8 @@
 
 Convierte las imágenes generadas (fondo liso verde/magenta o con alfa) en piezas listas
 para Remotion: recorte de croma, registro contra una base, estabilización de cuadros de
-sprite, parches de expresión, intermedios opcionales, capas de fondo, previsualización
-y tiempos de voz por palabra.
+sprite, parches de expresión, intermedios opcionales, capas de fondo, previsualización,
+tiempos de voz por palabra y cortes de boca (lip-sync) a partir de esos tiempos.
 
 Método completo: docs/technical/ANIMACION-POR-CAPAS.md
 Uso:             python tools/ismv_prep.py <comando> --help
@@ -12,12 +12,14 @@ Uso:             python tools/ismv_prep.py <comando> --help
 from __future__ import annotations
 
 import argparse
+import bisect
 import fnmatch
 import json
 import math
 import re
 import subprocess
 import sys
+import unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -849,6 +851,106 @@ def cmd_voz(args) -> None:
         print(f"Total de voz: {total:.2f} s en {len(rows)} audios ({int(math.ceil(total * args.fps))} cuadros a {args.fps} fps, sin contar pausas entre audios)")
 
 
+# ------------------------------------------------------------------ boca (lip-sync)
+# Bocas de un set de narrador a cámara (HIST-007): "" = la base (labios cerrados) y los parches
+# mouth-entre, mouth-a, mouth-e, mouth-o y mouth-f. La ortografía del español es casi fonética,
+# así que cada letra de la palabra se asigna a una boca y se reparte el tiempo de la palabra.
+BOCA_VOCAL = {"a": "a", "e": "e", "i": "e", "o": "o", "u": "o"}
+BOCA_LABIAL = set("mbpv")  # en español la v suena como b: labios cerrados
+
+
+def letras_boca(palabra: str) -> list[tuple[str, float]]:
+    """Unidades (boca, peso) de una palabra en español, según su ortografía."""
+    w = palabra.lower().replace("ü", "w")  # güe/güi: la u sí suena
+    w = "".join(c for c in unicodedata.normalize("NFD", w) if unicodedata.category(c) != "Mn")  # tildes fuera; ñ → n
+    digits = re.findall(r"\d", w)
+    w = re.sub(r"[^a-zw]", "", w)
+    if not w:  # números que Whisper escribió con cifras: sílabas genéricas
+        return [("entre", 0.5), ("e", 1.0), ("entre", 0.5), ("a", 1.0)] * len(digits)
+    w = w.replace("ch", "C").replace("ll", "L").replace("rr", "R")
+    w = re.sub(r"qu(?=[ei])", "k", w)
+    w = re.sub(r"gu(?=[ei])", "g", w).replace("w", "u")
+    out = []
+    for i, c in enumerate(w):
+        if c == "h":
+            continue
+        if c == "y" and (i == len(w) - 1 or w[i + 1] not in BOCA_VOCAL):
+            out.append(("e", 1.0))  # «y», «hoy», «muy»: suena i
+        elif c in BOCA_VOCAL:
+            out.append((BOCA_VOCAL[c], 1.0))
+        elif c in BOCA_LABIAL:
+            out.append(("", 0.6))
+        elif c == "f":
+            out.append(("f", 0.7))
+        else:
+            out.append(("entre", 0.5))
+    return out
+
+
+def boca_cortes(words: list[dict], frames: int, fps: int, adelanto: float) -> list[list]:
+    """Cortes [cuadro, boca] de un audio a partir de sus palabras con tiempos (Whisper)."""
+    segs = []  # (t0, t1, boca)
+    for w in words:
+        units = letras_boca(w["word"])
+        if not units:
+            continue
+        t0, t1 = float(w["start"]), float(w["end"])
+        # Whisper suele estirar el final de la palabra sobre la pausa: se acota a una duración esperable.
+        esperado = 0.03 + sum(0.075 if s in ("a", "e", "o") else 0.05 for s, _ in units)
+        if t1 - t0 > esperado * 1.6:
+            t1 = t0 + esperado * 1.3
+        total = sum(p for _, p in units)
+        t = t0
+        for s, p in units:
+            dt = (t1 - t0) * p / total
+            segs.append((t, t + dt, s))
+            t += dt
+    starts = [a for a, _, _ in segs]
+    shapes = []
+    for f in range(frames):
+        t = (f + 0.5) / fps + adelanto / fps
+        i = bisect.bisect_right(starts, t) - 1
+        if i >= 0 and t < segs[i][1]:
+            shapes.append(segs[i][2])
+            continue
+        prev_end = segs[i][1] if i >= 0 else -1.0
+        next_start = segs[i + 1][0] if i + 1 < len(segs) else 1e9
+        # Entre palabras seguidas la boca no se cierra del todo; en las pausas, sí.
+        shapes.append("entre" if 0 <= prev_end and next_start - prev_end < 0.12 else "")
+    # Una boca abierta de un solo cuadro parpadea: se funde con la anterior. Un cierre de un cuadro
+    # entre dos bocas abiertas se queda (es la m, la b o la p).
+    for f in range(1, frames - 1):
+        if shapes[f] != "" and shapes[f] != shapes[f - 1] and shapes[f] != shapes[f + 1]:
+            shapes[f] = shapes[f - 1]
+    cuts = []
+    for f, s in enumerate(shapes):
+        if not cuts or cuts[-1][1] != s:
+            cuts.append([f, s])
+    return cuts
+
+
+def cmd_boca(args) -> None:
+    """Cortes de boca por audio, para un narrador a cámara con parches de boca."""
+    out = Path(args.out)
+    data = {"generated": date.today().isoformat(), "fps": args.fps, "adelanto": args.adelanto,
+            "bocas": {"": "base (labios cerrados)", "entre": "mouth-entre", "a": "mouth-a", "e": "mouth-e",
+                      "o": "mouth-o", "f": "mouth-f"},
+            "clips": {}}
+    for path in map(Path, args.words):
+        d = json.loads(path.read_text("utf-8"))
+        frames = int(d.get("frames") or math.ceil(d["duration"] * args.fps))
+        cuts = boca_cortes(d["words"], frames, args.fps, args.adelanto)
+        stem = path.name[: -len(".words.json")] if path.name.endswith(".words.json") else path.stem
+        data["clips"][stem] = {"frames": frames, "cuts": cuts}
+        hablados = sum(1 for _, s in cuts if s)
+        cuenta = {k: sum(1 for _, s in cuts if s == k) for k in ("entre", "a", "e", "o", "f", "")}
+        print(f"{stem}: {len(cuts)} cortes en {frames} cuadros ({len(cuts) / max(frames / args.fps, 1e-6):.1f}/s); "
+              + ", ".join(f"{k or 'cerrada'} {v}" for k, v in cuenta.items()) + f"; abiertas {hablados}")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
+    print(f"→ {out}")
+
+
 def parse_time(s: str) -> float:
     """'83.4', '1:23.4' o '0:01:23.4' → segundos."""
     parts = [float(p) for p in s.strip().replace(",", ".").split(":")]
@@ -1031,6 +1133,13 @@ def main() -> None:
     s.add_argument("--fps", type=int, default=30)
     s.add_argument("--pause", type=float, default=0.3)
     s.set_defaults(fn=cmd_voz)
+
+    s = sub.add_parser("boca", help="Cortes de boca (lip-sync) por audio a partir de sus .words.json")
+    s.add_argument("words", nargs="+", help="archivos <audio>.words.json (del comando 'voz')")
+    s.add_argument("--out", required=True, help="JSON con los cortes por audio (p. ej. junto a la composición)")
+    s.add_argument("--fps", type=int, default=30)
+    s.add_argument("--adelanto", type=float, default=1.0, help="cuadros que la boca se adelanta a la voz")
+    s.set_defaults(fn=cmd_boca)
 
     args = ap.parse_args()
     args.fn(args)

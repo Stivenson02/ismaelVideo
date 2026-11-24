@@ -1,0 +1,435 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E19-ojos.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 18.442,
+  "fps": 30,
+  "frames": 554,
+  "speechStart": 0.0,
+  "speechEnd": 17.84,
+  "text": "Mi hija se divorció por segunda vez, y ahí, Dios me abrió los ojos. A dejar de juzgar, porque sólo soy un humano que no ve a las personas, que no entiende su dolor. A dejar de ver las cosas como yo las veo, y a aconsejar como Dios me diga que lo haga.",
+  "words": [
+    {
+      "word": "Mi",
+      "start": 0.0,
+      "end": 0.26,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "hija",
+      "start": 0.26,
+      "end": 0.56,
+      "from": 8,
+      "to": 17
+    },
+    {
+      "word": "se",
+      "start": 0.56,
+      "end": 0.66,
+      "from": 17,
+      "to": 20
+    },
+    {
+      "word": "divorció",
+      "start": 0.66,
+      "end": 1.1,
+      "from": 20,
+      "to": 33
+    },
+    {
+      "word": "por",
+      "start": 1.1,
+      "end": 1.34,
+      "from": 33,
+      "to": 40
+    },
+    {
+      "word": "segunda",
+      "start": 1.34,
+      "end": 1.68,
+      "from": 40,
+      "to": 50
+    },
+    {
+      "word": "vez,",
+      "start": 1.68,
+      "end": 2.02,
+      "from": 50,
+      "to": 61
+    },
+    {
+      "word": "y",
+      "start": 2.52,
+      "end": 2.78,
+      "from": 76,
+      "to": 83
+    },
+    {
+      "word": "ahí,",
+      "start": 2.78,
+      "end": 2.98,
+      "from": 83,
+      "to": 89
+    },
+    {
+      "word": "Dios",
+      "start": 3.48,
+      "end": 3.78,
+      "from": 104,
+      "to": 113
+    },
+    {
+      "word": "me",
+      "start": 3.78,
+      "end": 4.02,
+      "from": 113,
+      "to": 121
+    },
+    {
+      "word": "abrió",
+      "start": 4.02,
+      "end": 4.3,
+      "from": 121,
+      "to": 129
+    },
+    {
+      "word": "los",
+      "start": 4.3,
+      "end": 4.5,
+      "from": 129,
+      "to": 135
+    },
+    {
+      "word": "ojos.",
+      "start": 4.5,
+      "end": 4.82,
+      "from": 135,
+      "to": 145
+    },
+    {
+      "word": "A",
+      "start": 5.64,
+      "end": 5.72,
+      "from": 169,
+      "to": 172
+    },
+    {
+      "word": "dejar",
+      "start": 5.72,
+      "end": 5.98,
+      "from": 172,
+      "to": 179
+    },
+    {
+      "word": "de",
+      "start": 5.98,
+      "end": 6.14,
+      "from": 179,
+      "to": 184
+    },
+    {
+      "word": "juzgar,",
+      "start": 6.14,
+      "end": 6.56,
+      "from": 184,
+      "to": 197
+    },
+    {
+      "word": "porque",
+      "start": 7.06,
+      "end": 7.28,
+      "from": 212,
+      "to": 218
+    },
+    {
+      "word": "sólo",
+      "start": 7.28,
+      "end": 7.56,
+      "from": 218,
+      "to": 227
+    },
+    {
+      "word": "soy",
+      "start": 7.56,
+      "end": 7.86,
+      "from": 227,
+      "to": 236
+    },
+    {
+      "word": "un",
+      "start": 7.86,
+      "end": 8.02,
+      "from": 236,
+      "to": 241
+    },
+    {
+      "word": "humano",
+      "start": 8.02,
+      "end": 8.3,
+      "from": 241,
+      "to": 249
+    },
+    {
+      "word": "que",
+      "start": 8.3,
+      "end": 8.54,
+      "from": 249,
+      "to": 256
+    },
+    {
+      "word": "no",
+      "start": 8.54,
+      "end": 8.74,
+      "from": 256,
+      "to": 262
+    },
+    {
+      "word": "ve",
+      "start": 8.74,
+      "end": 8.9,
+      "from": 262,
+      "to": 267
+    },
+    {
+      "word": "a",
+      "start": 8.9,
+      "end": 9.02,
+      "from": 267,
+      "to": 271
+    },
+    {
+      "word": "las",
+      "start": 9.02,
+      "end": 9.16,
+      "from": 271,
+      "to": 275
+    },
+    {
+      "word": "personas,",
+      "start": 9.16,
+      "end": 9.66,
+      "from": 275,
+      "to": 290
+    },
+    {
+      "word": "que",
+      "start": 10.22,
+      "end": 10.38,
+      "from": 307,
+      "to": 311
+    },
+    {
+      "word": "no",
+      "start": 10.38,
+      "end": 10.54,
+      "from": 311,
+      "to": 316
+    },
+    {
+      "word": "entiende",
+      "start": 10.54,
+      "end": 11.0,
+      "from": 316,
+      "to": 330
+    },
+    {
+      "word": "su",
+      "start": 11.0,
+      "end": 11.26,
+      "from": 330,
+      "to": 338
+    },
+    {
+      "word": "dolor.",
+      "start": 11.26,
+      "end": 11.54,
+      "from": 338,
+      "to": 346
+    },
+    {
+      "word": "A",
+      "start": 12.54,
+      "end": 12.62,
+      "from": 376,
+      "to": 379
+    },
+    {
+      "word": "dejar",
+      "start": 12.62,
+      "end": 12.88,
+      "from": 379,
+      "to": 386
+    },
+    {
+      "word": "de",
+      "start": 12.88,
+      "end": 13.06,
+      "from": 386,
+      "to": 392
+    },
+    {
+      "word": "ver",
+      "start": 13.06,
+      "end": 13.22,
+      "from": 392,
+      "to": 397
+    },
+    {
+      "word": "las",
+      "start": 13.22,
+      "end": 13.42,
+      "from": 397,
+      "to": 403
+    },
+    {
+      "word": "cosas",
+      "start": 13.42,
+      "end": 13.78,
+      "from": 403,
+      "to": 413
+    },
+    {
+      "word": "como",
+      "start": 13.78,
+      "end": 14.1,
+      "from": 413,
+      "to": 423
+    },
+    {
+      "word": "yo",
+      "start": 14.1,
+      "end": 14.3,
+      "from": 423,
+      "to": 429
+    },
+    {
+      "word": "las",
+      "start": 14.3,
+      "end": 14.48,
+      "from": 429,
+      "to": 434
+    },
+    {
+      "word": "veo,",
+      "start": 14.48,
+      "end": 14.76,
+      "from": 434,
+      "to": 443
+    },
+    {
+      "word": "y",
+      "start": 15.44,
+      "end": 15.54,
+      "from": 463,
+      "to": 466
+    },
+    {
+      "word": "a",
+      "start": 15.54,
+      "end": 15.64,
+      "from": 466,
+      "to": 469
+    },
+    {
+      "word": "aconsejar",
+      "start": 15.64,
+      "end": 16.26,
+      "from": 469,
+      "to": 488
+    },
+    {
+      "word": "como",
+      "start": 16.26,
+      "end": 16.54,
+      "from": 488,
+      "to": 496
+    },
+    {
+      "word": "Dios",
+      "start": 16.54,
+      "end": 16.82,
+      "from": 496,
+      "to": 505
+    },
+    {
+      "word": "me",
+      "start": 16.82,
+      "end": 17.08,
+      "from": 505,
+      "to": 512
+    },
+    {
+      "word": "diga",
+      "start": 17.08,
+      "end": 17.38,
+      "from": 512,
+      "to": 521
+    },
+    {
+      "word": "que",
+      "start": 17.38,
+      "end": 17.5,
+      "from": 521,
+      "to": 525
+    },
+    {
+      "word": "lo",
+      "start": 17.5,
+      "end": 17.66,
+      "from": 525,
+      "to": 530
+    },
+    {
+      "word": "haga.",
+      "start": 17.66,
+      "end": 17.84,
+      "from": 530,
+      "to": 535
+    }
+  ],
+  "pauses": [
+    {
+      "after": "vez,",
+      "start": 2.02,
+      "end": 2.52,
+      "dur": 0.5
+    },
+    {
+      "after": "ahí,",
+      "start": 2.98,
+      "end": 3.48,
+      "dur": 0.5
+    },
+    {
+      "after": "ojos.",
+      "start": 4.82,
+      "end": 5.64,
+      "dur": 0.82
+    },
+    {
+      "after": "juzgar,",
+      "start": 6.56,
+      "end": 7.06,
+      "dur": 0.5
+    },
+    {
+      "after": "personas,",
+      "start": 9.66,
+      "end": 10.22,
+      "dur": 0.56
+    },
+    {
+      "after": "dolor.",
+      "start": 11.54,
+      "end": 12.54,
+      "dur": 1.0
+    },
+    {
+      "after": "veo,",
+      "start": 14.76,
+      "end": 15.44,
+      "dur": 0.68
+    }
+  ]
+}

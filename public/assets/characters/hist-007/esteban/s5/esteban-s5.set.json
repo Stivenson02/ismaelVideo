@@ -1,0 +1,112 @@
+{
+  "set": "esteban-s5",
+  "source": "art-inbox/hist-007/EP/sprite-s5.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 262,
+    "y": 767,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    39,
+    17,
+    485,
+    767
+  ],
+  "base": {
+    "name": "cruza",
+    "file": "esteban-s5-cruza.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "esteban-s5-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "cruza",
+      "changedVsPrev": 0.0544,
+      "changedVsBase": 0.053,
+      "bbox": [
+        120,
+        6,
+        443,
+        357
+      ],
+      "align": {
+        "dx": 0.53,
+        "dy": 0.7,
+        "scale": 0.9999,
+        "rotDeg": -0.029,
+        "cc": 0.9978
+      },
+      "warnings": []
+    },
+    {
+      "name": "aparta",
+      "file": "esteban-s5-aparta.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.6786,
+      "changedVsBase": 0.6784,
+      "bbox": [
+        4,
+        6,
+        498,
+        768
+      ],
+      "align": {
+        "dx": 9.18,
+        "dy": -23.83,
+        "scale": 0.9827,
+        "rotDeg": 1.307,
+        "cc": 0.802
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "tenso",
+      "file": "esteban-s5-tenso.png",
+      "key": "key-chroma",
+      "pinnedTo": "aparta",
+      "changedVsPrev": 0.6803,
+      "changedVsBase": 0.1442,
+      "bbox": [
+        94,
+        7,
+        446,
+        352
+      ],
+      "align": {
+        "dx": -0.2,
+        "dy": -0.32,
+        "scale": 1.0003,
+        "rotDeg": -0.03,
+        "cc": 0.9976
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s5.png",
+    "grid": "2x2",
+    "frames": [
+      "cruza",
+      "parpadeo",
+      "aparta",
+      "tenso"
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E24-remate.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.788,
+  "fps": 30,
+  "frames": 114,
+  "speechStart": 0.0,
+  "speechEnd": 3.24,
+  "text": "Ser comprensivo es algo que Dios formó en mí.",
+  "words": [
+    {
+      "word": "Ser",
+      "start": 0.0,
+      "end": 0.32,
+      "from": 0,
+      "to": 10
+    },
+    {
+      "word": "comprensivo",
+      "start": 0.32,
+      "end": 1.08,
+      "from": 10,
+      "to": 32
+    },
+    {
+      "word": "es",
+      "start": 1.08,
+      "end": 1.66,
+      "from": 32,
+      "to": 50
+    },
+    {
+      "word": "algo",
+      "start": 1.66,
+      "end": 1.9,
+      "from": 50,
+      "to": 57
+    },
+    {
+      "word": "que",
+      "start": 1.9,
+      "end": 2.1,
+      "from": 57,
+      "to": 63
+    },
+    {
+      "word": "Dios",
+      "start": 2.1,
+      "end": 2.34,
+      "from": 63,
+      "to": 70
+    },
+    {
+      "word": "formó",
+      "start": 2.34,
+      "end": 2.9,
+      "from": 70,
+      "to": 87
+    },
+    {
+      "word": "en",
+      "start": 2.9,
+      "end": 3.06,
+      "from": 87,
+      "to": 92
+    },
+    {
+      "word": "mí.",
+      "start": 3.06,
+      "end": 3.24,
+      "from": 92,
+      "to": 97
+    }
+  ],
+  "pauses": []
+}

@@ -1,0 +1,119 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E01-gancho.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.042,
+  "fps": 30,
+  "frames": 152,
+  "speechStart": 0.0,
+  "speechEnd": 4.36,
+  "text": "Yo aconsejaba aparejas con la Biblia en la mano, pero sin consultar a Dios.",
+  "words": [
+    {
+      "word": "Yo",
+      "start": 0.0,
+      "end": 0.26,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "aconsejaba",
+      "start": 0.26,
+      "end": 0.88,
+      "from": 8,
+      "to": 26
+    },
+    {
+      "word": "aparejas",
+      "start": 0.88,
+      "end": 1.44,
+      "from": 26,
+      "to": 43
+    },
+    {
+      "word": "con",
+      "start": 1.44,
+      "end": 1.6,
+      "from": 43,
+      "to": 48
+    },
+    {
+      "word": "la",
+      "start": 1.6,
+      "end": 1.74,
+      "from": 48,
+      "to": 52
+    },
+    {
+      "word": "Biblia",
+      "start": 1.74,
+      "end": 2.12,
+      "from": 52,
+      "to": 64
+    },
+    {
+      "word": "en",
+      "start": 2.12,
+      "end": 2.2,
+      "from": 64,
+      "to": 66
+    },
+    {
+      "word": "la",
+      "start": 2.2,
+      "end": 2.3,
+      "from": 66,
+      "to": 69
+    },
+    {
+      "word": "mano,",
+      "start": 2.3,
+      "end": 2.58,
+      "from": 69,
+      "to": 77
+    },
+    {
+      "word": "pero",
+      "start": 2.92,
+      "end": 3.24,
+      "from": 88,
+      "to": 97
+    },
+    {
+      "word": "sin",
+      "start": 3.24,
+      "end": 3.42,
+      "from": 97,
+      "to": 103
+    },
+    {
+      "word": "consultar",
+      "start": 3.42,
+      "end": 4.14,
+      "from": 103,
+      "to": 124
+    },
+    {
+      "word": "a",
+      "start": 4.14,
+      "end": 4.22,
+      "from": 124,
+      "to": 127
+    },
+    {
+      "word": "Dios.",
+      "start": 4.22,
+      "end": 4.36,
+      "from": 127,
+      "to": 131
+    }
+  ],
+  "pauses": [
+    {
+      "after": "mano,",
+      "start": 2.58,
+      "end": 2.92,
+      "dur": 0.34
+    }
+  ]
+}

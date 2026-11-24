@@ -1,0 +1,539 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/07-esteban-E21-consulto.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 23.85,
+  "fps": 30,
+  "frames": 716,
+  "speechStart": 0.0,
+  "speechEnd": 23.24,
+  "text": "Hoy, antes de dar cualquier consejo, antes de juzgar o de pensar lo que yo pienso en mi carne, consulto a Dios. Cada día me armo con sus enseñanzas y le pido que sea Él quien hable y quien guíe por mí, que, si es su voluntad, yo pueda entender a las personas y lo que están viviendo, así como comprendí a mi hija en sus dos divorcios.",
+  "words": [
+    {
+      "word": "Hoy,",
+      "start": 0.0,
+      "end": 0.32,
+      "from": 0,
+      "to": 10
+    },
+    {
+      "word": "antes",
+      "start": 0.74,
+      "end": 1.04,
+      "from": 22,
+      "to": 31
+    },
+    {
+      "word": "de",
+      "start": 1.04,
+      "end": 1.22,
+      "from": 31,
+      "to": 37
+    },
+    {
+      "word": "dar",
+      "start": 1.22,
+      "end": 1.38,
+      "from": 37,
+      "to": 41
+    },
+    {
+      "word": "cualquier",
+      "start": 1.38,
+      "end": 1.76,
+      "from": 41,
+      "to": 53
+    },
+    {
+      "word": "consejo,",
+      "start": 1.76,
+      "end": 2.46,
+      "from": 53,
+      "to": 74
+    },
+    {
+      "word": "antes",
+      "start": 3.02,
+      "end": 3.28,
+      "from": 91,
+      "to": 98
+    },
+    {
+      "word": "de",
+      "start": 3.28,
+      "end": 3.46,
+      "from": 98,
+      "to": 104
+    },
+    {
+      "word": "juzgar",
+      "start": 3.46,
+      "end": 3.86,
+      "from": 104,
+      "to": 116
+    },
+    {
+      "word": "o",
+      "start": 3.86,
+      "end": 4.02,
+      "from": 116,
+      "to": 121
+    },
+    {
+      "word": "de",
+      "start": 4.02,
+      "end": 4.12,
+      "from": 121,
+      "to": 124
+    },
+    {
+      "word": "pensar",
+      "start": 4.12,
+      "end": 4.44,
+      "from": 124,
+      "to": 133
+    },
+    {
+      "word": "lo",
+      "start": 4.44,
+      "end": 4.7,
+      "from": 133,
+      "to": 141
+    },
+    {
+      "word": "que",
+      "start": 4.7,
+      "end": 4.84,
+      "from": 141,
+      "to": 145
+    },
+    {
+      "word": "yo",
+      "start": 4.84,
+      "end": 5.0,
+      "from": 145,
+      "to": 150
+    },
+    {
+      "word": "pienso",
+      "start": 5.0,
+      "end": 5.44,
+      "from": 150,
+      "to": 163
+    },
+    {
+      "word": "en",
+      "start": 5.44,
+      "end": 5.54,
+      "from": 163,
+      "to": 166
+    },
+    {
+      "word": "mi",
+      "start": 5.54,
+      "end": 5.68,
+      "from": 166,
+      "to": 170
+    },
+    {
+      "word": "carne,",
+      "start": 5.68,
+      "end": 6.0,
+      "from": 170,
+      "to": 180
+    },
+    {
+      "word": "consulto",
+      "start": 6.66,
+      "end": 7.24,
+      "from": 200,
+      "to": 217
+    },
+    {
+      "word": "a",
+      "start": 7.24,
+      "end": 7.34,
+      "from": 217,
+      "to": 220
+    },
+    {
+      "word": "Dios.",
+      "start": 7.34,
+      "end": 7.54,
+      "from": 220,
+      "to": 226
+    },
+    {
+      "word": "Cada",
+      "start": 8.58,
+      "end": 8.78,
+      "from": 257,
+      "to": 263
+    },
+    {
+      "word": "día",
+      "start": 8.78,
+      "end": 9.04,
+      "from": 263,
+      "to": 271
+    },
+    {
+      "word": "me",
+      "start": 9.04,
+      "end": 9.26,
+      "from": 271,
+      "to": 278
+    },
+    {
+      "word": "armo",
+      "start": 9.26,
+      "end": 9.58,
+      "from": 278,
+      "to": 287
+    },
+    {
+      "word": "con",
+      "start": 9.58,
+      "end": 9.74,
+      "from": 287,
+      "to": 292
+    },
+    {
+      "word": "sus",
+      "start": 9.74,
+      "end": 9.96,
+      "from": 292,
+      "to": 299
+    },
+    {
+      "word": "enseñanzas",
+      "start": 9.96,
+      "end": 10.78,
+      "from": 299,
+      "to": 323
+    },
+    {
+      "word": "y",
+      "start": 10.78,
+      "end": 11.32,
+      "from": 323,
+      "to": 340
+    },
+    {
+      "word": "le",
+      "start": 11.32,
+      "end": 11.44,
+      "from": 340,
+      "to": 343
+    },
+    {
+      "word": "pido",
+      "start": 11.44,
+      "end": 11.7,
+      "from": 343,
+      "to": 351
+    },
+    {
+      "word": "que",
+      "start": 11.7,
+      "end": 11.84,
+      "from": 351,
+      "to": 355
+    },
+    {
+      "word": "sea",
+      "start": 11.84,
+      "end": 12.06,
+      "from": 355,
+      "to": 362
+    },
+    {
+      "word": "Él",
+      "start": 12.06,
+      "end": 12.4,
+      "from": 362,
+      "to": 372
+    },
+    {
+      "word": "quien",
+      "start": 12.4,
+      "end": 12.6,
+      "from": 372,
+      "to": 378
+    },
+    {
+      "word": "hable",
+      "start": 12.6,
+      "end": 13.02,
+      "from": 378,
+      "to": 391
+    },
+    {
+      "word": "y",
+      "start": 13.02,
+      "end": 13.46,
+      "from": 391,
+      "to": 404
+    },
+    {
+      "word": "quien",
+      "start": 13.46,
+      "end": 13.68,
+      "from": 404,
+      "to": 410
+    },
+    {
+      "word": "guíe",
+      "start": 13.68,
+      "end": 14.14,
+      "from": 410,
+      "to": 424
+    },
+    {
+      "word": "por",
+      "start": 14.14,
+      "end": 14.32,
+      "from": 424,
+      "to": 430
+    },
+    {
+      "word": "mí,",
+      "start": 14.32,
+      "end": 14.54,
+      "from": 430,
+      "to": 436
+    },
+    {
+      "word": "que,",
+      "start": 15.08,
+      "end": 15.26,
+      "from": 452,
+      "to": 458
+    },
+    {
+      "word": "si",
+      "start": 15.58,
+      "end": 15.7,
+      "from": 467,
+      "to": 471
+    },
+    {
+      "word": "es",
+      "start": 15.7,
+      "end": 15.88,
+      "from": 471,
+      "to": 476
+    },
+    {
+      "word": "su",
+      "start": 15.88,
+      "end": 16.0,
+      "from": 476,
+      "to": 480
+    },
+    {
+      "word": "voluntad,",
+      "start": 16.0,
+      "end": 16.58,
+      "from": 480,
+      "to": 497
+    },
+    {
+      "word": "yo",
+      "start": 17.06,
+      "end": 17.18,
+      "from": 512,
+      "to": 515
+    },
+    {
+      "word": "pueda",
+      "start": 17.18,
+      "end": 17.44,
+      "from": 515,
+      "to": 523
+    },
+    {
+      "word": "entender",
+      "start": 17.44,
+      "end": 17.88,
+      "from": 523,
+      "to": 536
+    },
+    {
+      "word": "a",
+      "start": 17.88,
+      "end": 18.1,
+      "from": 536,
+      "to": 543
+    },
+    {
+      "word": "las",
+      "start": 18.1,
+      "end": 18.22,
+      "from": 543,
+      "to": 547
+    },
+    {
+      "word": "personas",
+      "start": 18.22,
+      "end": 18.7,
+      "from": 547,
+      "to": 561
+    },
+    {
+      "word": "y",
+      "start": 18.7,
+      "end": 18.94,
+      "from": 561,
+      "to": 568
+    },
+    {
+      "word": "lo",
+      "start": 18.94,
+      "end": 19.04,
+      "from": 568,
+      "to": 571
+    },
+    {
+      "word": "que",
+      "start": 19.04,
+      "end": 19.14,
+      "from": 571,
+      "to": 574
+    },
+    {
+      "word": "están",
+      "start": 19.14,
+      "end": 19.42,
+      "from": 574,
+      "to": 583
+    },
+    {
+      "word": "viviendo,",
+      "start": 19.42,
+      "end": 20.02,
+      "from": 583,
+      "to": 601
+    },
+    {
+      "word": "así",
+      "start": 20.56,
+      "end": 20.76,
+      "from": 617,
+      "to": 623
+    },
+    {
+      "word": "como",
+      "start": 20.76,
+      "end": 21.02,
+      "from": 623,
+      "to": 631
+    },
+    {
+      "word": "comprendí",
+      "start": 21.02,
+      "end": 21.66,
+      "from": 631,
+      "to": 650
+    },
+    {
+      "word": "a",
+      "start": 21.66,
+      "end": 21.72,
+      "from": 650,
+      "to": 652
+    },
+    {
+      "word": "mi",
+      "start": 21.72,
+      "end": 21.86,
+      "from": 652,
+      "to": 656
+    },
+    {
+      "word": "hija",
+      "start": 21.86,
+      "end": 22.18,
+      "from": 656,
+      "to": 665
+    },
+    {
+      "word": "en",
+      "start": 22.18,
+      "end": 22.28,
+      "from": 665,
+      "to": 668
+    },
+    {
+      "word": "sus",
+      "start": 22.28,
+      "end": 22.46,
+      "from": 668,
+      "to": 674
+    },
+    {
+      "word": "dos",
+      "start": 22.46,
+      "end": 22.68,
+      "from": 674,
+      "to": 680
+    },
+    {
+      "word": "divorcios.",
+      "start": 22.68,
+      "end": 23.24,
+      "from": 680,
+      "to": 697
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Hoy,",
+      "start": 0.32,
+      "end": 0.74,
+      "dur": 0.42
+    },
+    {
+      "after": "consejo,",
+      "start": 2.46,
+      "end": 3.02,
+      "dur": 0.56
+    },
+    {
+      "after": "carne,",
+      "start": 6.0,
+      "end": 6.66,
+      "dur": 0.66
+    },
+    {
+      "after": "Dios.",
+      "start": 7.54,
+      "end": 8.58,
+      "dur": 1.04
+    },
+    {
+      "after": "mí,",
+      "start": 14.54,
+      "end": 15.08,
+      "dur": 0.54
+    },
+    {
+      "after": "que,",
+      "start": 15.26,
+      "end": 15.58,
+      "dur": 0.32
+    },
+    {
+      "after": "voluntad,",
+      "start": 16.58,
+      "end": 17.06,
+      "dur": 0.48
+    },
+    {
+      "after": "viviendo,",
+      "start": 20.02,
+      "end": 20.56,
+      "dur": 0.54
+    }
+  ]
+}

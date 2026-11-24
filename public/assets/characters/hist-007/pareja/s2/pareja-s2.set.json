@@ -1,0 +1,108 @@
+{
+  "set": "pareja-s2",
+  "source": "art-inbox/hist-007/PAREJA/sprite-s2.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 736,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    7,
+    62,
+    505,
+    736
+  ],
+  "base": {
+    "name": "calma",
+    "file": "pareja-s2-calma.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "pareja-s2-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "calma",
+      "changedVsPrev": 0.0338,
+      "changedVsBase": 0.0335,
+      "bbox": [
+        101,
+        123,
+        401,
+        289
+      ],
+      "align": {
+        "dx": 0.15,
+        "dy": 0.22,
+        "scale": 0.9995,
+        "rotDeg": 0.041,
+        "cc": 0.9988
+      },
+      "warnings": []
+    },
+    {
+      "name": "asiente",
+      "file": "pareja-s2-asiente.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.1215,
+      "changedVsBase": 0.1078,
+      "bbox": [
+        24,
+        113,
+        258,
+        368
+      ],
+      "align": {
+        "dx": 0.07,
+        "dy": -0.02,
+        "scale": 1.0,
+        "rotDeg": -0.033,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "respira",
+      "file": "pareja-s2-respira.png",
+      "key": "key-chroma",
+      "pinnedTo": "asiente",
+      "changedVsPrev": 0.2843,
+      "changedVsBase": 0.2172,
+      "bbox": [
+        0,
+        51,
+        512,
+        722
+      ],
+      "align": {
+        "dx": 0.22,
+        "dy": -0.49,
+        "scale": 1.0017,
+        "rotDeg": -0.006,
+        "cc": 0.9952
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "calma",
+      "parpadeo",
+      "asiente",
+      "respira"
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "set": "esteban-s2",
+  "source": "art-inbox/hist-007/EP/sprite-s2.png",
+  "generated": "2026-11-23",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 760,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    28,
+    24,
+    485,
+    760
+  ],
+  "base": {
+    "name": "contento",
+    "file": "esteban-s2-contento.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "esteban-s2-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "contento",
+      "changedVsPrev": 0.0283,
+      "changedVsBase": 0.0256,
+      "bbox": [
+        145,
+        13,
+        340,
+        153
+      ],
+      "align": {
+        "dx": 0.03,
+        "dy": 0.85,
+        "scale": 0.9985,
+        "rotDeg": -0.009,
+        "cc": 0.999
+      },
+      "warnings": []
+    },
+    {
+      "name": "mira",
+      "file": "esteban-s2-mira.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.053,
+      "changedVsBase": 0.035,
+      "bbox": [
+        53,
+        82,
+        464,
+        768
+      ],
+      "align": {
+        "dx": -0.25,
+        "dy": -2.08,
+        "scale": 1.0025,
+        "rotDeg": 0.001,
+        "cc": 0.9989
+      },
+      "warnings": []
+    },
+    {
+      "name": "asiente",
+      "file": "esteban-s2-asiente.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.1366,
+      "changedVsBase": 0.1562,
+      "bbox": [
+        53,
+        13,
+        464,
+        768
+      ],
+      "align": {
+        "dx": 0.73,
+        "dy": 0.51,
+        "scale": 1.0,
+        "rotDeg": -0.025,
+        "cc": 0.9991
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "contento",
+      "parpadeo",
+      "mira",
+      "asiente"
+    ]
+  }
+}
