@@ -1,0 +1,158 @@
+{
+  "set": "lj-frente",
+  "source": "art-inbox/hist-006/P2/lj-frente.png",
+  "generated": "2026-11-26",
+  "canvas": {
+    "width": 418,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 206,
+    "y": 601,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    104,
+    23,
+    309,
+    601
+  ],
+  "base": {
+    "name": "paso1",
+    "file": "lj-frente-paso1.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "paso2",
+      "file": "lj-frente-paso2.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso1",
+      "changedVsPrev": 0.2772,
+      "changedVsBase": 0.2772,
+      "bbox": [
+        94,
+        13,
+        318,
+        610
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": []
+    },
+    {
+      "name": "paso3",
+      "file": "lj-frente-paso3.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso2",
+      "changedVsPrev": 0.3255,
+      "changedVsBase": 0.3234,
+      "bbox": [
+        94,
+        6,
+        319,
+        612
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso4",
+      "file": "lj-frente-paso4.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso3",
+      "changedVsPrev": 0.297,
+      "changedVsBase": 0.3272,
+      "bbox": [
+        94,
+        9,
+        330,
+        612
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": []
+    },
+    {
+      "name": "paso5",
+      "file": "lj-frente-paso5.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso4",
+      "changedVsPrev": 0.2891,
+      "changedVsBase": 0.3262,
+      "bbox": [
+        94,
+        13,
+        330,
+        612
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": []
+    },
+    {
+      "name": "paso6",
+      "file": "lj-frente-paso6.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso5",
+      "changedVsPrev": 0.324,
+      "changedVsBase": 0.3218,
+      "bbox": [
+        94,
+        6,
+        319,
+        612
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 418x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "lj-frente.png",
+    "grid": "3x2",
+    "frames": [
+      "paso1",
+      "paso2",
+      "paso3",
+      "paso4",
+      "paso5",
+      "paso6"
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "set": "s4",
+  "source": "art-inbox/hist-008/ZQ/sprite-s4.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 261,
+    "y": 766,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    14,
+    37,
+    508,
+    766
+  ],
+  "base": {
+    "name": "pecho",
+    "file": "s4-pecho.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "s4-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "pecho",
+      "changedVsPrev": 0.0164,
+      "changedVsBase": 0.0163,
+      "bbox": [
+        197,
+        97,
+        326,
+        160
+      ],
+      "align": {
+        "dx": 0.2,
+        "dy": -0.08,
+        "scale": 0.9995,
+        "rotDeg": 0.024,
+        "cc": 0.9989
+      },
+      "warnings": []
+    },
+    {
+      "name": "abre",
+      "file": "s4-abre.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.2259,
+      "changedVsBase": 0.2079,
+      "bbox": [
+        3,
+        248,
+        468,
+        768
+      ],
+      "align": {
+        "dx": 0.11,
+        "dy": -0.52,
+        "scale": 1.0001,
+        "rotDeg": -0.008,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "da",
+      "file": "s4-da.png",
+      "key": "key-chroma",
+      "pinnedTo": "abre",
+      "changedVsPrev": 0.039,
+      "changedVsBase": 0.2393,
+      "bbox": [
+        3,
+        92,
+        468,
+        768
+      ],
+      "align": {
+        "dx": 0.03,
+        "dy": -0.53,
+        "scale": 0.9999,
+        "rotDeg": -0.013,
+        "cc": 0.9989
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s4.png",
+    "grid": "2x2",
+    "frames": [
+      "pecho",
+      "parpadeo",
+      "abre",
+      "da"
+    ]
+  }
+}

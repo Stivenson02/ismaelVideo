@@ -1,0 +1,117 @@
+{
+  "set": "s2",
+  "source": "art-inbox/hist-008/ZQ/sprite-s2.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 258,
+    "y": 734,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    11,
+    46,
+    504,
+    734
+  ],
+  "base": {
+    "name": "cuelga",
+    "file": "s2-cuelga.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "rodilla",
+      "file": "s2-rodilla.png",
+      "key": "key-chroma",
+      "pinnedTo": "cuelga",
+      "changedVsPrev": 0.4054,
+      "changedVsBase": 0.4052,
+      "bbox": [
+        66,
+        99,
+        406,
+        756
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "impulsa",
+      "file": "s2-impulsa.png",
+      "key": "key-chroma",
+      "pinnedTo": "rodilla",
+      "changedVsPrev": 0.5514,
+      "changedVsBase": 0.5873,
+      "bbox": [
+        1,
+        24,
+        512,
+        745
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sentado",
+      "file": "s2-sentado.png",
+      "key": "key-chroma",
+      "pinnedTo": "impulsa",
+      "changedVsPrev": 0.4117,
+      "changedVsBase": 0.5909,
+      "bbox": [
+        1,
+        6,
+        512,
+        745
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "cuelga",
+      "rodilla",
+      "impulsa",
+      "sentado"
+    ]
+  }
+}

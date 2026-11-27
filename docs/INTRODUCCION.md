@@ -9,6 +9,8 @@ Desde 2026-11-19 hay una tercera línea **en definición**: **YouTube, "Las hist
 
 **Los tres tipos de video (desde 2026-11-20):** (1) **Ecos** (los Reels bíblicos), de 30 a 45 s, con gancho, historia corta y cierre, para Instagram y Shorts; (2) **Testimonios**, un programa de YouTube con testimonios largos que se pueden recortar para Reels (y los que salen cortos van directo); (3) **las historias de la abuela Ana**, otro programa de YouTube con historias bíblicas y humanas en formato familiar, hoy en construcción (por ahora se producen Ecos y Testimonios). Cada uno tiene su carpeta. Detalle en [`FLUJO-DE-TRABAJO.md`](FLUJO-DE-TRABAJO.md).
 
+Desde 2026-11-27 hay un programa más de YouTube: **Dios oye**. Cada 15 días, en martes y alternando con Los Hilos de Dios, un video horizontal (16:9) de 6 a 9 minutos parte de un dolor de quien mira y responde con una o dos historias bíblicas, con un plan de lectura en la app al final. Se llama así porque Ismael significa «Dios oye» (Génesis 16:11). Formato y calendario en [`dios-oye/README.md`](dios-oye/README.md).
+
 ## Método visual
 Usamos animación 2D minimalista de recortes, con una atmósfera cinematográfica, misteriosa y emocional. Apilamos fondos, personajes y elementos de primer plano; los paneos, acercamientos y desplazamientos entre capas dan movimiento sin dibujar cada cuadro. El formato vertical define la ventana de cámara, no el tamaño del fondo: los escenarios pueden ser panorámicos y recorrerlos es parte clave de la animación. Los detalles se mantienen simples y legibles en formato vertical.
 

@@ -47,16 +47,30 @@ const captionPlace = (frame: number): { top: number } | 'bottom' => {
   return p ? p[2] : { top: 300 };
 };
 
-const TOP_SPANS = merge([
-  [onScreen.title.from, onScreen.title.to],
-  [onScreen.closing.from, onScreen.closing.to],
-  ...captions.filter((c) => captionPlace(c.from) !== 'bottom').map((c) => [c.from, c.to] as [number, number]),
-]);
-const BOTTOM_SPANS = merge(captions.filter((c) => captionPlace(c.from) === 'bottom').map((c) => [c.from, c.to] as [number, number]));
+type CaptionList = typeof captions;
 
-const TextLayer: React.FC = () => {
+const shadeSpans = (list: CaptionList) => ({
+  top: merge([
+    [onScreen.title.from, onScreen.title.to],
+    [onScreen.closing.from, onScreen.closing.to],
+    ...list.filter((c) => captionPlace(c.from) !== 'bottom').map((c) => [c.from, c.to] as [number, number]),
+  ]),
+  bottom: merge(list.filter((c) => captionPlace(c.from) === 'bottom').map((c) => [c.from, c.to] as [number, number])),
+});
+const LONG_SPANS = shadeSpans(captions);
+
+/**
+ * Textos en cuadros de la larga. El Eco (EcoComposition.tsx) la reutiliza con solo los subtítulos de sus
+ * fragmentos, así que acepta otra lista.
+ */
+export const TextLayer: React.FC<{ list?: CaptionList; spans?: { top: Array<[number, number]>; bottom: Array<[number, number]> } }> = ({
+  list = captions,
+  spans = LONG_SPANS,
+}) => {
+  const TOP_SPANS = spans.top;
+  const BOTTOM_SPANS = spans.bottom;
   const frame = useCurrentFrame();
-  const caption = captions.find((c) => frame >= c.from && frame < c.to);
+  const caption = list.find((c) => frame >= c.from && frame < c.to);
   const { title, notice, appLabel, closing } = onScreen;
   const showTitle = frame >= title.from && frame < title.to;
   const noticeSpan = notice.spans.find(([a, b]) => frame >= a && frame < b);
@@ -129,15 +143,11 @@ const TextLayer: React.FC = () => {
   );
 };
 
-const AnimaticLabel: React.FC = () => (
-  <div style={{ position: 'absolute', top: 64, width: '100%', textAlign: 'center', font: '700 22px Arial, sans-serif', letterSpacing: 3, color: 'rgba(255, 248, 236, 0.55)' }}>
-    ANIMATIC DE REVISIÓN
-  </div>
-);
+export { shadeSpans };
 
-/** `review`: muestra la etiqueta de animatic. */
-export const EstebanDejeDeSenalar: React.FC<{ review?: boolean }> = ({ review = true }) => (
-  <AbsoluteFill style={{ backgroundColor: '#000' }}>
+/** Todos los planos de la larga, en cuadros de la larga (el Eco los desplaza con un `Sequence`). */
+export const ShotsLayer: React.FC = () => (
+  <>
     {shots.map((shot) => {
       const t = shot.crossfadeIn ?? 0;
       return (
@@ -146,6 +156,19 @@ export const EstebanDejeDeSenalar: React.FC<{ review?: boolean }> = ({ review = 
         </Sequence>
       );
     })}
+  </>
+);
+
+export const AnimaticLabel: React.FC = () => (
+  <div style={{ position: 'absolute', top: 64, width: '100%', textAlign: 'center', font: '700 22px Arial, sans-serif', letterSpacing: 3, color: 'rgba(255, 248, 236, 0.55)' }}>
+    ANIMATIC DE REVISIÓN
+  </div>
+);
+
+/** `review`: muestra la etiqueta de animatic. */
+export const EstebanDejeDeSenalar: React.FC<{ review?: boolean }> = ({ review = true }) => (
+  <AbsoluteFill style={{ backgroundColor: '#000' }}>
+    <ShotsLayer />
 
     <Sequence name="inserto de la app" from={APP.from} durationInFrames={APP.frames}>
       <AppInsert

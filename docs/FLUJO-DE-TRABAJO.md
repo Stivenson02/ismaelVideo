@@ -2,15 +2,31 @@
 
 Este flujo convierte una idea en un Reel bíblico aprobado y reproducible. Las skills propias del proyecto automatizarán cada etapa; **la aprobación editorial y de arte sigue siendo humana**. Ninguna skill debe saltarse un estado pendiente ni inventar una aprobación.
 
-## Tres tipos de video (desde 2026-11-20)
+## Tipos de video (desde 2026-11-20; Hilos desde 2026-11-26; Dios oye desde 2026-11-27)
 
 | Tipo | Dónde se publica | Duración | Código y documentos |
 |---|---|---|---|
+| **Los Hilos de Dios** (inspirados en historias reales, en un universo compartido) | **Programa de YouTube**, en versión larga; sus Ecos quedan locales | Larga: **más de 3:00** (la fija el texto; menos de 3:00 es Short) | `HIST-###`, `docs/hilos/` |
+| **Dios oye** (un dolor de quien mira, respondido con historias bíblicas; **16:9**) | **Programa de YouTube**; el Eco vertical de su historia bíblica sale un viernes | 6–9 min (16:9: no cae como Short) | `HIST-###`, `docs/dios-oye/` |
 | **Ecos** (los Reels bíblicos: gancho, historia corta y cierre) | Instagram (Reels) y YouTube (Shorts) | 30–45 s | `HIST-###`, `docs/episodes/` |
-| **Testimonios** (historias reales, con una sola voz: la de quien cuenta) | **Programa de YouTube**, siempre en versión larga; ya producida y aprobada, de ella se saca un guion base para Ecos (Reels y Shorts) | Larga: de 3 a 8 min (propuesta, la fija el texto). Eco: 45–60 s | `HIST-###`, `docs/testimonios/` |
+| **Testimonios** (historias reales, con una sola voz: la de quien cuenta) | **Programa de YouTube**, siempre en versión larga; ya producida y aprobada, de ella se saca un guion base para Ecos (Reels y Shorts) | Larga: de 3 a 8 min, **siempre más de 3:00** (propuesta, la fija el texto). Eco: 45–60 s | `HIST-###`, `docs/testimonios/` |
 | **Las historias de la abuela Ana** (historias bíblicas y humanas, en formato familiar) | **Programa de YouTube** | 6–9 min | `YT-###`, `docs/youtube/` |
 
-YouTube tiene entonces dos programas, Testimonios y Ana (esta última en construcción); Ecos es el tercero y sale como Reels y Shorts. Cada tipo tiene su carpeta y no se mezclan. Este documento describe el flujo completo de Ecos y de los testimonios. Ana es un sueño en construcción que se lleva de a poco con `$ismv-ana` ([`youtube/README.md`](youtube/README.md)).
+YouTube tiene entonces cuatro programas: Testimonios, Los Hilos de Dios, Dios oye y Ana (esta última en construcción); Ecos sale como Reels y Shorts. Cada tipo tiene su carpeta y no se mezclan. Este documento describe el flujo completo de Ecos y de los testimonios. Ana es un sueño en construcción que se lleva de a poco con `$ismv-ana` ([`youtube/README.md`](youtube/README.md)).
+
+**Short o video normal (lección de HIST-006, 2026-11-27).** YouTube clasifica como Short todo video **vertical o cuadrado de hasta 3:00**, y un Short ya subido no se puede convertir. Por eso toda versión larga vertical (Hilos, Testimonios, Ana) debe durar **más de 3:00; apunta a 3:03 o más** (Lucía, con 3:03,94, quedó como video normal). Dios oye es 16:9 y no corre este riesgo; su Eco vertical sí es Short a propósito. `$ismv-cerrar` mide la duración del MP4 antes de entregar. Detalle en [`hilos/README.md`](hilos/README.md) § Duración y [`dios-oye/README.md`](dios-oye/README.md) §5.
+
+### Calendario de publicación (decisión de la persona, 2026-11-26)
+
+| Día | Qué sale | Ritmo |
+|---|---|---|
+| **Martes** | Video largo de YouTube: **Los Hilos de Dios** y **Dios oye** ([`dios-oye/README.md`](dios-oye/README.md)), alternados | Cada programa cada 15 días: un martes uno y el siguiente el otro |
+| **Viernes** | **Ecos**: Reel de Instagram y Short de YouTube | Uno por semana |
+| **Domingo** | No se publica: es el **día de producción** (audios en Fish y contenido en tanda) | Se trabaja con varios videos de adelanto, en local y programados |
+
+- Fecha límite de cada entrega: el domingo anterior a su día de publicación.
+- No se suben varios Ecos el mismo día: cada uno necesita su propio empujón (los tres Shorts del 20 de noviembre de 2026 se repartieron uno solo).
+- La hora se fija cuando YouTube Studio muestre las horas de actividad del público (el 2026-11-26 todavía no había datos).
 
 ## Mapa completo
 

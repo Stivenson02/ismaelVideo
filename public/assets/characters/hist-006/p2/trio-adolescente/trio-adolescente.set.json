@@ -1,0 +1,164 @@
+{
+  "set": "trio-adolescente",
+  "source": "art-inbox/hist-006/P2/trio-adolescente.png",
+  "generated": "2026-11-26",
+  "canvas": {
+    "width": 627,
+    "height": 418
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 321,
+    "y": 398,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    130,
+    23,
+    512,
+    398
+  ],
+  "base": {
+    "name": "paso1",
+    "file": "trio-adolescente-paso1.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "paso2",
+      "file": "trio-adolescente-paso2.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso1",
+      "changedVsPrev": 0.3428,
+      "changedVsBase": 0.3428,
+      "bbox": [
+        119,
+        12,
+        522,
+        409
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso3",
+      "file": "trio-adolescente-paso3.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso2",
+      "changedVsPrev": 0.4167,
+      "changedVsBase": 0.4076,
+      "bbox": [
+        119,
+        3,
+        525,
+        409
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso4",
+      "file": "trio-adolescente-paso4.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso3",
+      "changedVsPrev": 0.3986,
+      "changedVsBase": 0.3438,
+      "bbox": [
+        118,
+        10,
+        521,
+        409
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso5",
+      "file": "trio-adolescente-paso5.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso4",
+      "changedVsPrev": 0.3875,
+      "changedVsBase": 0.3551,
+      "bbox": [
+        118,
+        12,
+        522,
+        409
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso6",
+      "file": "trio-adolescente-paso6.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso5",
+      "changedVsPrev": 0.4007,
+      "changedVsBase": 0.3982,
+      "bbox": [
+        119,
+        7,
+        525,
+        409
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 627x418: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "trio-adolescente.png",
+    "grid": "2x3",
+    "frames": [
+      "paso1",
+      "paso2",
+      "paso3",
+      "paso4",
+      "paso5",
+      "paso6"
+    ]
+  }
+}

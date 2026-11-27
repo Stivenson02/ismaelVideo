@@ -1,0 +1,140 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/06-lucia-L11-gozo.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.825,
+  "fps": 30,
+  "frames": 175,
+  "speechStart": 0.0,
+  "speechEnd": 5.3,
+  "text": "En la iglesia sentí un gozo, algo se alegró en mí, pero el vacío de Dios seguía ahí.",
+  "words": [
+    {
+      "word": "En",
+      "start": 0.0,
+      "end": 0.24,
+      "from": 0,
+      "to": 7
+    },
+    {
+      "word": "la",
+      "start": 0.24,
+      "end": 0.34,
+      "from": 7,
+      "to": 10
+    },
+    {
+      "word": "iglesia",
+      "start": 0.34,
+      "end": 0.68,
+      "from": 10,
+      "to": 20
+    },
+    {
+      "word": "sentí",
+      "start": 0.68,
+      "end": 1.14,
+      "from": 20,
+      "to": 34
+    },
+    {
+      "word": "un",
+      "start": 1.14,
+      "end": 1.26,
+      "from": 34,
+      "to": 38
+    },
+    {
+      "word": "gozo,",
+      "start": 1.26,
+      "end": 1.7,
+      "from": 38,
+      "to": 51
+    },
+    {
+      "word": "algo",
+      "start": 1.86,
+      "end": 2.12,
+      "from": 56,
+      "to": 64
+    },
+    {
+      "word": "se",
+      "start": 2.12,
+      "end": 2.3,
+      "from": 64,
+      "to": 69
+    },
+    {
+      "word": "alegró",
+      "start": 2.3,
+      "end": 2.7,
+      "from": 69,
+      "to": 81
+    },
+    {
+      "word": "en",
+      "start": 2.7,
+      "end": 2.82,
+      "from": 81,
+      "to": 85
+    },
+    {
+      "word": "mí,",
+      "start": 2.82,
+      "end": 3.0,
+      "from": 85,
+      "to": 90
+    },
+    {
+      "word": "pero",
+      "start": 3.2,
+      "end": 3.34,
+      "from": 96,
+      "to": 100
+    },
+    {
+      "word": "el",
+      "start": 3.34,
+      "end": 3.48,
+      "from": 100,
+      "to": 104
+    },
+    {
+      "word": "vacío",
+      "start": 3.48,
+      "end": 3.9,
+      "from": 104,
+      "to": 117
+    },
+    {
+      "word": "de",
+      "start": 3.9,
+      "end": 4.0,
+      "from": 117,
+      "to": 120
+    },
+    {
+      "word": "Dios",
+      "start": 4.0,
+      "end": 4.3,
+      "from": 120,
+      "to": 129
+    },
+    {
+      "word": "seguía",
+      "start": 4.3,
+      "end": 5.02,
+      "from": 129,
+      "to": 151
+    },
+    {
+      "word": "ahí.",
+      "start": 5.02,
+      "end": 5.3,
+      "from": 151,
+      "to": 159
+    }
+  ],
+  "pauses": []
+}

@@ -1,0 +1,56 @@
+{
+  "set": "hist-006-iglesia-grande",
+  "source": "art-inbox/hist-006/F2",
+  "generated": "2026-11-25",
+  "size": {
+    "width": 1254,
+    "height": 3135
+  },
+  "layers": [
+    {
+      "file": "hist-006-iglesia-grande-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-006-iglesia-grande-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.859,
+      "align": {
+        "dx": 1.37,
+        "dy": 1.79,
+        "scale": 0.9979,
+        "rotDeg": -0.029,
+        "cc": 0.993
+      },
+      "depth": null
+    },
+    {
+      "file": "hist-006-iglesia-grande-l2.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.077,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    }
+  ],
+  "stackVsFull": 0.026
+}

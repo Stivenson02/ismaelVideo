@@ -1,0 +1,28 @@
+{
+  "audio": "public/assets/audio/narration/08-zaqueo-L09-murmuran.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 1.28,
+  "fps": 30,
+  "frames": 39,
+  "speechStart": 0.0,
+  "speechEnd": 1.0,
+  "text": "Todos murmuraban.",
+  "words": [
+    {
+      "word": "Todos",
+      "start": 0.0,
+      "end": 0.3,
+      "from": 0,
+      "to": 9
+    },
+    {
+      "word": "murmuraban.",
+      "start": 0.3,
+      "end": 1.0,
+      "from": 9,
+      "to": 30
+    }
+  ],
+  "pauses": []
+}

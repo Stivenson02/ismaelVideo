@@ -1,0 +1,126 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/06-lucia-L12-cuarto.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.172,
+  "fps": 30,
+  "frames": 156,
+  "speechStart": 0.0,
+  "speechEnd": 4.42,
+  "text": "Ya en mi cuarto vi el bolso, la cartilla se asomaba, la saqué y la leí.",
+  "words": [
+    {
+      "word": "Ya",
+      "start": 0.0,
+      "end": 0.26,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "en",
+      "start": 0.26,
+      "end": 0.36,
+      "from": 8,
+      "to": 11
+    },
+    {
+      "word": "mi",
+      "start": 0.36,
+      "end": 0.46,
+      "from": 11,
+      "to": 14
+    },
+    {
+      "word": "cuarto",
+      "start": 0.46,
+      "end": 0.76,
+      "from": 14,
+      "to": 23
+    },
+    {
+      "word": "vi",
+      "start": 0.76,
+      "end": 0.98,
+      "from": 23,
+      "to": 29
+    },
+    {
+      "word": "el",
+      "start": 0.98,
+      "end": 1.12,
+      "from": 29,
+      "to": 34
+    },
+    {
+      "word": "bolso,",
+      "start": 1.12,
+      "end": 1.54,
+      "from": 34,
+      "to": 46
+    },
+    {
+      "word": "la",
+      "start": 1.72,
+      "end": 1.82,
+      "from": 52,
+      "to": 55
+    },
+    {
+      "word": "cartilla",
+      "start": 1.82,
+      "end": 2.24,
+      "from": 55,
+      "to": 67
+    },
+    {
+      "word": "se",
+      "start": 2.24,
+      "end": 2.4,
+      "from": 67,
+      "to": 72
+    },
+    {
+      "word": "asomaba,",
+      "start": 2.4,
+      "end": 2.94,
+      "from": 72,
+      "to": 88
+    },
+    {
+      "word": "la",
+      "start": 3.16,
+      "end": 3.26,
+      "from": 95,
+      "to": 98
+    },
+    {
+      "word": "saqué",
+      "start": 3.26,
+      "end": 3.64,
+      "from": 98,
+      "to": 109
+    },
+    {
+      "word": "y",
+      "start": 3.64,
+      "end": 3.98,
+      "from": 109,
+      "to": 119
+    },
+    {
+      "word": "la",
+      "start": 3.98,
+      "end": 4.1,
+      "from": 119,
+      "to": 123
+    },
+    {
+      "word": "leí.",
+      "start": 4.1,
+      "end": 4.42,
+      "from": 123,
+      "to": 133
+    }
+  ],
+  "pauses": []
+}

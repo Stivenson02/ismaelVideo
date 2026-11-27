@@ -6,7 +6,7 @@ import bocas from './bocas.json';
 import { clips } from './story';
 
 // Planos visuales de HIST-007 (animatic por capas). La fuente es la hoja de animación
-// (docs/testimonios/esteban-dejar-de-senalar-preproduccion.md §6) y el plan (docs/plans/HIST-007-plan.md).
+// (docs/hilos/esteban-dejar-de-senalar-preproduccion.md §6) y el plan (docs/plans/HIST-007-plan.md).
 // AQUÍ TODOS LOS CUADROS SON GLOBALES, como en la hoja; `localize` los pasa a relativos al plano.
 // Figuras en pantalla: x/y = ancla del set (centro inferior, el corte de medio cuerpo queda bajo el borde);
 // `h` = alto en pantalla de la figura (se convierte a k con el alto del bbox de cada set).

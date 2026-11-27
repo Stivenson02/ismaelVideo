@@ -1,0 +1,115 @@
+{
+  "set": "lucia-joven-s2",
+  "source": "art-inbox/hist-006/LJ/sprite-s2.png",
+  "generated": "2026-11-25",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 259,
+    "y": 760,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    44,
+    24,
+    474,
+    760
+  ],
+  "base": {
+    "name": "escucha",
+    "file": "lucia-joven-s2-escucha.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "ojos",
+      "file": "lucia-joven-s2-ojos.png",
+      "key": "key-chroma",
+      "pinnedTo": "escucha",
+      "changedVsPrev": 0.4922,
+      "changedVsBase": 0.485,
+      "bbox": [
+        33,
+        9,
+        489,
+        768
+      ],
+      "align": {
+        "dx": -19.82,
+        "dy": 1.83,
+        "scale": 0.9958,
+        "rotDeg": -0.386,
+        "cc": 0.9983
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "brazos",
+      "file": "lucia-joven-s2-brazos.png",
+      "key": "key-chroma",
+      "pinnedTo": "ojos",
+      "changedVsPrev": 0.6887,
+      "changedVsBase": 0.7004,
+      "bbox": [
+        33,
+        0,
+        484,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sonrisa",
+      "file": "lucia-joven-s2-sonrisa.png",
+      "key": "key-chroma",
+      "pinnedTo": "brazos",
+      "changedVsPrev": 0.6898,
+      "changedVsBase": 0.4966,
+      "bbox": [
+        33,
+        13,
+        488,
+        768
+      ],
+      "align": {
+        "dx": -5.42,
+        "dy": -15.01,
+        "scale": 1.0039,
+        "rotDeg": -0.475,
+        "cc": 0.9972
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "escucha",
+      "ojos",
+      "brazos",
+      "sonrisa"
+    ]
+  }
+}

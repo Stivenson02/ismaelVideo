@@ -1,0 +1,112 @@
+{
+  "set": "lucia-joven-s1",
+  "source": "art-inbox/hist-006/LJ/sprite-s1.png",
+  "generated": "2026-11-25",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 760,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    42,
+    16,
+    470,
+    760
+  ],
+  "base": {
+    "name": "mira",
+    "file": "lucia-joven-s1-mira.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "lucia-joven-s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.0583,
+      "changedVsBase": 0.0547,
+      "bbox": [
+        31,
+        7,
+        452,
+        425
+      ],
+      "align": {
+        "dx": -0.05,
+        "dy": 0.61,
+        "scale": 0.9985,
+        "rotDeg": -0.033,
+        "cc": 0.9985
+      },
+      "warnings": []
+    },
+    {
+      "name": "baja",
+      "file": "lucia-joven-s1-baja.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.4042,
+      "changedVsBase": 0.397,
+      "bbox": [
+        31,
+        0,
+        471,
+        768
+      ],
+      "align": {
+        "dx": 0.47,
+        "dy": 6.01,
+        "scale": 0.9975,
+        "rotDeg": 0.089,
+        "cc": 0.9979
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "triste",
+      "file": "lucia-joven-s1-triste.png",
+      "key": "key-chroma",
+      "pinnedTo": "baja",
+      "changedVsPrev": 0.8042,
+      "changedVsBase": 0.8466,
+      "bbox": [
+        31,
+        0,
+        512,
+        768
+      ],
+      "align": {
+        "dx": -0.34,
+        "dy": 28.71,
+        "scale": 0.989,
+        "rotDeg": -2.079,
+        "cc": 0.8187
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "mira",
+      "parpadeo",
+      "baja",
+      "triste"
+    ]
+  }
+}

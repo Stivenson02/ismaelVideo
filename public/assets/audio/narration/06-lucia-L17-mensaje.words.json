@@ -1,0 +1,210 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/06-lucia-L17-mensaje.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 9.169,
+  "fps": 30,
+  "frames": 276,
+  "speechStart": 0.0,
+  "speechEnd": 8.68,
+  "text": "Pero le pedí a Dios que siguiera conmigo y entendí algo. Tengo que ablandar mi corazón, porque si mi corazón se endurece, cierro la puerta que él abrió.",
+  "words": [
+    {
+      "word": "Pero",
+      "start": 0.0,
+      "end": 0.24,
+      "from": 0,
+      "to": 7
+    },
+    {
+      "word": "le",
+      "start": 0.24,
+      "end": 0.4,
+      "from": 7,
+      "to": 12
+    },
+    {
+      "word": "pedí",
+      "start": 0.4,
+      "end": 0.72,
+      "from": 12,
+      "to": 22
+    },
+    {
+      "word": "a",
+      "start": 0.72,
+      "end": 0.78,
+      "from": 22,
+      "to": 23
+    },
+    {
+      "word": "Dios",
+      "start": 0.78,
+      "end": 1.0,
+      "from": 23,
+      "to": 30
+    },
+    {
+      "word": "que",
+      "start": 1.0,
+      "end": 1.18,
+      "from": 30,
+      "to": 35
+    },
+    {
+      "word": "siguiera",
+      "start": 1.18,
+      "end": 1.56,
+      "from": 35,
+      "to": 47
+    },
+    {
+      "word": "conmigo",
+      "start": 1.56,
+      "end": 2.12,
+      "from": 47,
+      "to": 64
+    },
+    {
+      "word": "y",
+      "start": 2.12,
+      "end": 2.32,
+      "from": 64,
+      "to": 70
+    },
+    {
+      "word": "entendí",
+      "start": 2.32,
+      "end": 2.8,
+      "from": 70,
+      "to": 84
+    },
+    {
+      "word": "algo.",
+      "start": 2.8,
+      "end": 3.1,
+      "from": 84,
+      "to": 93
+    },
+    {
+      "word": "Tengo",
+      "start": 3.34,
+      "end": 3.64,
+      "from": 100,
+      "to": 109
+    },
+    {
+      "word": "que",
+      "start": 3.64,
+      "end": 3.76,
+      "from": 109,
+      "to": 113
+    },
+    {
+      "word": "ablandar",
+      "start": 3.76,
+      "end": 4.26,
+      "from": 113,
+      "to": 128
+    },
+    {
+      "word": "mi",
+      "start": 4.26,
+      "end": 4.36,
+      "from": 128,
+      "to": 131
+    },
+    {
+      "word": "corazón,",
+      "start": 4.36,
+      "end": 4.8,
+      "from": 131,
+      "to": 144
+    },
+    {
+      "word": "porque",
+      "start": 5.06,
+      "end": 5.32,
+      "from": 152,
+      "to": 160
+    },
+    {
+      "word": "si",
+      "start": 5.32,
+      "end": 5.52,
+      "from": 160,
+      "to": 166
+    },
+    {
+      "word": "mi",
+      "start": 5.52,
+      "end": 5.62,
+      "from": 166,
+      "to": 169
+    },
+    {
+      "word": "corazón",
+      "start": 5.62,
+      "end": 6.0,
+      "from": 169,
+      "to": 180
+    },
+    {
+      "word": "se",
+      "start": 6.0,
+      "end": 6.2,
+      "from": 180,
+      "to": 186
+    },
+    {
+      "word": "endurece,",
+      "start": 6.2,
+      "end": 6.82,
+      "from": 186,
+      "to": 205
+    },
+    {
+      "word": "cierro",
+      "start": 7.04,
+      "end": 7.42,
+      "from": 211,
+      "to": 223
+    },
+    {
+      "word": "la",
+      "start": 7.42,
+      "end": 7.52,
+      "from": 223,
+      "to": 226
+    },
+    {
+      "word": "puerta",
+      "start": 7.52,
+      "end": 7.84,
+      "from": 226,
+      "to": 235
+    },
+    {
+      "word": "que",
+      "start": 7.84,
+      "end": 8.1,
+      "from": 235,
+      "to": 243
+    },
+    {
+      "word": "él",
+      "start": 8.1,
+      "end": 8.34,
+      "from": 243,
+      "to": 250
+    },
+    {
+      "word": "abrió.",
+      "start": 8.34,
+      "end": 8.68,
+      "from": 250,
+      "to": 260
+    }
+  ],
+  "pauses": []
+}

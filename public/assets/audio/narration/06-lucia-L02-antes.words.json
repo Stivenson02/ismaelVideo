@@ -1,0 +1,259 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/06-lucia-L02-antes.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 10.919,
+  "fps": 30,
+  "frames": 328,
+  "speechStart": 0.0,
+  "speechEnd": 10.18,
+  "text": "Yo nací en un hogar religioso, en un pueblo. Mis papás eran muy debotos y siempre me llevaban a la iglesia. Pero cuando llegué a la adolescencia, esas cosas de Dios dejaron de interesarme.",
+  "words": [
+    {
+      "word": "Yo",
+      "start": 0.0,
+      "end": 0.28,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "nací",
+      "start": 0.28,
+      "end": 0.56,
+      "from": 8,
+      "to": 17
+    },
+    {
+      "word": "en",
+      "start": 0.56,
+      "end": 0.64,
+      "from": 17,
+      "to": 19
+    },
+    {
+      "word": "un",
+      "start": 0.64,
+      "end": 0.76,
+      "from": 19,
+      "to": 23
+    },
+    {
+      "word": "hogar",
+      "start": 0.76,
+      "end": 1.0,
+      "from": 23,
+      "to": 30
+    },
+    {
+      "word": "religioso,",
+      "start": 1.0,
+      "end": 1.62,
+      "from": 30,
+      "to": 49
+    },
+    {
+      "word": "en",
+      "start": 1.84,
+      "end": 1.92,
+      "from": 55,
+      "to": 58
+    },
+    {
+      "word": "un",
+      "start": 1.92,
+      "end": 2.08,
+      "from": 58,
+      "to": 62
+    },
+    {
+      "word": "pueblo.",
+      "start": 2.08,
+      "end": 2.38,
+      "from": 62,
+      "to": 71
+    },
+    {
+      "word": "Mis",
+      "start": 2.68,
+      "end": 2.8,
+      "from": 80,
+      "to": 84
+    },
+    {
+      "word": "papás",
+      "start": 2.8,
+      "end": 3.12,
+      "from": 84,
+      "to": 94
+    },
+    {
+      "word": "eran",
+      "start": 3.12,
+      "end": 3.28,
+      "from": 94,
+      "to": 98
+    },
+    {
+      "word": "muy",
+      "start": 3.28,
+      "end": 3.56,
+      "from": 98,
+      "to": 107
+    },
+    {
+      "word": "debotos",
+      "start": 3.56,
+      "end": 4.16,
+      "from": 107,
+      "to": 125
+    },
+    {
+      "word": "y",
+      "start": 4.16,
+      "end": 4.32,
+      "from": 125,
+      "to": 130
+    },
+    {
+      "word": "siempre",
+      "start": 4.32,
+      "end": 4.58,
+      "from": 130,
+      "to": 137
+    },
+    {
+      "word": "me",
+      "start": 4.58,
+      "end": 4.76,
+      "from": 137,
+      "to": 143
+    },
+    {
+      "word": "llevaban",
+      "start": 4.76,
+      "end": 5.18,
+      "from": 143,
+      "to": 155
+    },
+    {
+      "word": "a",
+      "start": 5.18,
+      "end": 5.28,
+      "from": 155,
+      "to": 158
+    },
+    {
+      "word": "la",
+      "start": 5.28,
+      "end": 5.36,
+      "from": 158,
+      "to": 161
+    },
+    {
+      "word": "iglesia.",
+      "start": 5.36,
+      "end": 5.84,
+      "from": 161,
+      "to": 175
+    },
+    {
+      "word": "Pero",
+      "start": 6.08,
+      "end": 6.14,
+      "from": 182,
+      "to": 184
+    },
+    {
+      "word": "cuando",
+      "start": 6.14,
+      "end": 6.34,
+      "from": 184,
+      "to": 190
+    },
+    {
+      "word": "llegué",
+      "start": 6.34,
+      "end": 6.7,
+      "from": 190,
+      "to": 201
+    },
+    {
+      "word": "a",
+      "start": 6.7,
+      "end": 6.78,
+      "from": 201,
+      "to": 203
+    },
+    {
+      "word": "la",
+      "start": 6.78,
+      "end": 6.86,
+      "from": 203,
+      "to": 206
+    },
+    {
+      "word": "adolescencia,",
+      "start": 6.86,
+      "end": 7.62,
+      "from": 206,
+      "to": 229
+    },
+    {
+      "word": "esas",
+      "start": 7.86,
+      "end": 8.0,
+      "from": 236,
+      "to": 240
+    },
+    {
+      "word": "cosas",
+      "start": 8.0,
+      "end": 8.3,
+      "from": 240,
+      "to": 249
+    },
+    {
+      "word": "de",
+      "start": 8.3,
+      "end": 8.54,
+      "from": 249,
+      "to": 256
+    },
+    {
+      "word": "Dios",
+      "start": 8.54,
+      "end": 8.78,
+      "from": 256,
+      "to": 263
+    },
+    {
+      "word": "dejaron",
+      "start": 8.78,
+      "end": 9.38,
+      "from": 263,
+      "to": 281
+    },
+    {
+      "word": "de",
+      "start": 9.38,
+      "end": 9.52,
+      "from": 281,
+      "to": 286
+    },
+    {
+      "word": "interesarme.",
+      "start": 9.52,
+      "end": 10.18,
+      "from": 286,
+      "to": 305
+    }
+  ],
+  "pauses": [
+    {
+      "after": "pueblo.",
+      "start": 2.38,
+      "end": 2.68,
+      "dur": 0.3
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/06-lucia-L06-novio.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 8.568,
+  "fps": 30,
+  "frames": 258,
+  "speechStart": 0.0,
+  "speechEnd": 7.98,
+  "text": "y terminé de novia con un compañero de la universidad. Él no conocía a Dios. Los dos salíamos de fiesta, a bares y arrumbas. Nada más.",
+  "words": [
+    {
+      "word": "y",
+      "start": 0.0,
+      "end": 0.2,
+      "from": 0,
+      "to": 6
+    },
+    {
+      "word": "terminé",
+      "start": 0.2,
+      "end": 0.62,
+      "from": 6,
+      "to": 19
+    },
+    {
+      "word": "de",
+      "start": 0.62,
+      "end": 0.68,
+      "from": 19,
+      "to": 20
+    },
+    {
+      "word": "novia",
+      "start": 0.68,
+      "end": 1.02,
+      "from": 20,
+      "to": 31
+    },
+    {
+      "word": "con",
+      "start": 1.02,
+      "end": 1.22,
+      "from": 31,
+      "to": 37
+    },
+    {
+      "word": "un",
+      "start": 1.22,
+      "end": 1.32,
+      "from": 37,
+      "to": 40
+    },
+    {
+      "word": "compañero",
+      "start": 1.32,
+      "end": 1.9,
+      "from": 40,
+      "to": 57
+    },
+    {
+      "word": "de",
+      "start": 1.9,
+      "end": 1.96,
+      "from": 57,
+      "to": 59
+    },
+    {
+      "word": "la",
+      "start": 1.96,
+      "end": 2.06,
+      "from": 59,
+      "to": 62
+    },
+    {
+      "word": "universidad.",
+      "start": 2.06,
+      "end": 2.78,
+      "from": 62,
+      "to": 83
+    },
+    {
+      "word": "Él",
+      "start": 2.94,
+      "end": 3.1,
+      "from": 88,
+      "to": 93
+    },
+    {
+      "word": "no",
+      "start": 3.1,
+      "end": 3.22,
+      "from": 93,
+      "to": 97
+    },
+    {
+      "word": "conocía",
+      "start": 3.22,
+      "end": 3.74,
+      "from": 97,
+      "to": 112
+    },
+    {
+      "word": "a",
+      "start": 3.74,
+      "end": 3.9,
+      "from": 112,
+      "to": 117
+    },
+    {
+      "word": "Dios.",
+      "start": 3.9,
+      "end": 4.08,
+      "from": 117,
+      "to": 122
+    },
+    {
+      "word": "Los",
+      "start": 4.42,
+      "end": 4.54,
+      "from": 133,
+      "to": 136
+    },
+    {
+      "word": "dos",
+      "start": 4.54,
+      "end": 4.68,
+      "from": 136,
+      "to": 140
+    },
+    {
+      "word": "salíamos",
+      "start": 4.68,
+      "end": 5.12,
+      "from": 140,
+      "to": 154
+    },
+    {
+      "word": "de",
+      "start": 5.12,
+      "end": 5.28,
+      "from": 154,
+      "to": 158
+    },
+    {
+      "word": "fiesta,",
+      "start": 5.28,
+      "end": 5.84,
+      "from": 158,
+      "to": 175
+    },
+    {
+      "word": "a",
+      "start": 6.04,
+      "end": 6.18,
+      "from": 181,
+      "to": 185
+    },
+    {
+      "word": "bares",
+      "start": 6.18,
+      "end": 6.6,
+      "from": 185,
+      "to": 198
+    },
+    {
+      "word": "y",
+      "start": 6.6,
+      "end": 6.7,
+      "from": 198,
+      "to": 201
+    },
+    {
+      "word": "arrumbas.",
+      "start": 6.7,
+      "end": 7.28,
+      "from": 201,
+      "to": 218
+    },
+    {
+      "word": "Nada",
+      "start": 7.5,
+      "end": 7.66,
+      "from": 225,
+      "to": 230
+    },
+    {
+      "word": "más.",
+      "start": 7.66,
+      "end": 7.98,
+      "from": 230,
+      "to": 239
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Dios.",
+      "start": 4.08,
+      "end": 4.42,
+      "dur": 0.34
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "audio": "public/assets/audio/narration/08-zaqueo-L02-gancho-invitar.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.351,
+  "fps": 30,
+  "frames": 71,
+  "speechStart": 0.0,
+  "speechEnd": 2.14,
+  "text": "Es la de alguien a quien todos dejaron de invitar.",
+  "words": [
+    {
+      "word": "Es",
+      "start": 0.0,
+      "end": 0.2,
+      "from": 0,
+      "to": 6
+    },
+    {
+      "word": "la",
+      "start": 0.2,
+      "end": 0.32,
+      "from": 6,
+      "to": 10
+    },
+    {
+      "word": "de",
+      "start": 0.32,
+      "end": 0.44,
+      "from": 10,
+      "to": 13
+    },
+    {
+      "word": "alguien",
+      "start": 0.44,
+      "end": 0.6,
+      "from": 13,
+      "to": 18
+    },
+    {
+      "word": "a",
+      "start": 0.6,
+      "end": 0.8,
+      "from": 18,
+      "to": 24
+    },
+    {
+      "word": "quien",
+      "start": 0.8,
+      "end": 0.88,
+      "from": 24,
+      "to": 26
+    },
+    {
+      "word": "todos",
+      "start": 0.88,
+      "end": 1.18,
+      "from": 26,
+      "to": 35
+    },
+    {
+      "word": "dejaron",
+      "start": 1.18,
+      "end": 1.66,
+      "from": 35,
+      "to": 50
+    },
+    {
+      "word": "de",
+      "start": 1.66,
+      "end": 1.76,
+      "from": 50,
+      "to": 53
+    },
+    {
+      "word": "invitar.",
+      "start": 1.76,
+      "end": 2.14,
+      "from": 53,
+      "to": 64
+    }
+  ],
+  "pauses": []
+}

@@ -123,7 +123,7 @@ Los testimonios reales ([`testimonios/README.md`](testimonios/README.md)) usan l
 - **Sin datos reales en el arte:** nada de nombres, documentos, diagnósticos legibles, marcas, logos de hospitales o empresas, ni placas o direcciones.
 - **Momentos duros** (enfermedad, hospital, violencia, adicción, duelo): sobriedad. Se cuentan con encuadre, luz y metáfora (sombra que crece, cuarto que se oscurece, manos, objetos), no con imágenes gráficas. Nada de sangre ni heridas.
 - **Lo que la persona atribuye a Dios** se sugiere con luz, calor y color (una luz cálida que entra, el frío que cede), como en "Seres celestiales y lo sobrenatural". No se dibuja a Jesús ni a ángeles como figura, salvo decisión explícita.
-- **La persona narra, no habla en cuadro.** La voz (leída por ella o recreada) es narración en primera persona: el personaje no mueve la boca al ritmo del audio, salvo un plano pensado como "la persona contando hoy" y acordado en el plan.
+- **La persona narra, no habla en cuadro.** La voz (leída por ella o recreada) es narración en primera persona: el personaje no mueve la boca al ritmo del audio en las escenas dramatizadas. La excepción, pedida por la persona (2026-11-24), son los **tramos a cámara**: "la persona contando hoy", de frente y en el lugar de su presente, con la boca sincronizada. Todo testimonio los propone en sus recursos (ver `docs/testimonios/README.md`, «El narrador a cámara»).
 - **"Testimonio real"** (y "nombre cambiado" / "voz recreada" si aplica) aparece en pantalla como texto compuesto en Remotion, nunca dentro del arte.
 
 ## Aplicación en el flujo

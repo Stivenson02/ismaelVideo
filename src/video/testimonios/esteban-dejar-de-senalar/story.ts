@@ -1,7 +1,7 @@
 // HIST-007 · Testimonio — Esteban: Dejé de señalar · 30 fps · 1080 × 1920 · versión larga (YouTube).
-// Guion v2 aprobado en docs/testimonios/esteban-dejar-de-senalar.md; texto de cada audio en -voz.md.
+// Guion v2 aprobado en docs/hilos/esteban-dejar-de-senalar.md; texto de cada audio en -voz.md.
 // Tiempos medidos con `tools/ismv_prep.py voz` (public/assets/audio/narration/07-esteban-*.words.json) y hoja de
-// animación en docs/testimonios/esteban-dejar-de-senalar-preproduccion.md §6. Solo texto, tiempo y referencia:
+// animación en docs/hilos/esteban-dejar-de-senalar-preproduccion.md §6. Solo texto, tiempo y referencia:
 // las decisiones visuales viven en shots.ts y la mezcla en sound.ts.
 
 /** `frames`: el audio se corta 6 cuadros después de su última palabra. Una sola voz: la de Esteban (voz recreada en Fish). */

@@ -5,7 +5,7 @@ import { AppScreen, GuideScreen, PhoneFrame, ReadingScreen } from './IsmaelApp';
 import { SCREEN_H, SCREEN_W } from './theme';
 
 /**
- * Inserto de la app de Ismael para los testimonios (HIST-007 «leo en mis mañanas»; sirve igual para HIST-006).
+ * Inserto de la app de Ismael para los testimonios (HIST-007 «leo en mis mañanas»; HIST-006 lo usa solo con la lectura).
  * Un «pum» lleva del celular que la persona tiene en la mano a la pantalla: primero la lectura del Día, con el
  * versículo resaltado, y después, con un desplazamiento como en la app, la guía de Ismael. Al final el celular
  * vuelve a la mano. Va dentro de una <Sequence> que empieza en el «pum»; todos los cuadros son relativos a ella.
@@ -13,7 +13,8 @@ import { SCREEN_H, SCREEN_W } from './theme';
  */
 export type AppInsertProps = {
   passage: Passage;
-  guide: Guide;
+  /** Guía de Ismael tras la lectura (HIST-007). Sin ella (HIST-006) el celular se queda en la lectura. */
+  guide?: Guide;
   fecha: string;
   hora: string;
   /** Punto de pantalla donde está el celular en la mano (de ahí crece y ahí vuelve). */
@@ -52,8 +53,10 @@ export const AppInsert: React.FC<AppInsertProps> = ({ passage, guide, fecha, hor
   const cy = from.y + (centerOpen.y - from.y) * Math.min(t, 1);
   const opacity = Math.min(interpolate(frame, [0, 3], [0, 1], clamp), interpolate(frame, [end - 3, end], [1, 0], clamp));
 
-  const scrollY =
-    frame < toGuide
+  // Sin guía (HIST-006) la lectura se desplaza suavemente hasta el regreso del celular a la mano.
+  const scrollY = !guide
+    ? interpolate(frame, [open, close], scroll.read, clamp)
+    : frame < toGuide
       ? interpolate(frame, [open, toGuide], scroll.read, clamp)
       : frame < guideIn
         ? interpolate(frame, [toGuide, guideIn], [scroll.read[1], scroll.guide], { ...clamp, easing: smooth })
@@ -74,8 +77,12 @@ export const AppInsert: React.FC<AppInsertProps> = ({ passage, guide, fecha, hor
         <PhoneFrame width={width}>
           <AppScreen hora={hora} scrollY={scrollY}>
             <ReadingScreen fecha={fecha} passage={passage} />
-            <div style={{ height: 24 }} />
-            <GuideScreen guide={guide} />
+            {guide ? (
+              <>
+                <div style={{ height: 24 }} />
+                <GuideScreen guide={guide} />
+              </>
+            ) : null}
           </AppScreen>
         </PhoneFrame>
       </div>

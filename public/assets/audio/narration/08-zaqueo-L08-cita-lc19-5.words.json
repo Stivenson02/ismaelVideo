@@ -1,0 +1,112 @@
+{
+  "audio": "public/assets/audio/narration/08-zaqueo-L08-cita-lc19-5.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.519,
+  "fps": 30,
+  "frames": 136,
+  "speechStart": 0.0,
+  "speechEnd": 4.22,
+  "text": "Saqueo, date prisa, desciende, porque hoy es necesario que pose yo en tu casa.",
+  "words": [
+    {
+      "word": "Saqueo,",
+      "start": 0.0,
+      "end": 0.48,
+      "from": 0,
+      "to": 14
+    },
+    {
+      "word": "date",
+      "start": 0.64,
+      "end": 0.76,
+      "from": 19,
+      "to": 23
+    },
+    {
+      "word": "prisa,",
+      "start": 0.76,
+      "end": 1.16,
+      "from": 23,
+      "to": 35
+    },
+    {
+      "word": "desciende,",
+      "start": 1.36,
+      "end": 1.8,
+      "from": 41,
+      "to": 54
+    },
+    {
+      "word": "porque",
+      "start": 2.02,
+      "end": 2.32,
+      "from": 61,
+      "to": 70
+    },
+    {
+      "word": "hoy",
+      "start": 2.32,
+      "end": 2.48,
+      "from": 70,
+      "to": 74
+    },
+    {
+      "word": "es",
+      "start": 2.48,
+      "end": 2.6,
+      "from": 74,
+      "to": 78
+    },
+    {
+      "word": "necesario",
+      "start": 2.6,
+      "end": 3.1,
+      "from": 78,
+      "to": 93
+    },
+    {
+      "word": "que",
+      "start": 3.1,
+      "end": 3.28,
+      "from": 93,
+      "to": 98
+    },
+    {
+      "word": "pose",
+      "start": 3.28,
+      "end": 3.52,
+      "from": 98,
+      "to": 106
+    },
+    {
+      "word": "yo",
+      "start": 3.52,
+      "end": 3.76,
+      "from": 106,
+      "to": 113
+    },
+    {
+      "word": "en",
+      "start": 3.76,
+      "end": 3.88,
+      "from": 113,
+      "to": 116
+    },
+    {
+      "word": "tu",
+      "start": 3.88,
+      "end": 3.98,
+      "from": 116,
+      "to": 119
+    },
+    {
+      "word": "casa.",
+      "start": 3.98,
+      "end": 4.22,
+      "from": 119,
+      "to": 127
+    }
+  ],
+  "pauses": []
+}

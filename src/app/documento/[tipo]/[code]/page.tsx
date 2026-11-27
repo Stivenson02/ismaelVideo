@@ -8,12 +8,14 @@ const documents: Record<string, Record<string, string>> = {
     'HIST-001': 'docs/episodes/01-origen-de-ismael.md',
     'HIST-002': 'docs/episodes/02-abraham-sara-abimelec.md',
     'HIST-004': 'docs/episodes/04-juda-tamar.md',
-    'HIST-007': 'docs/testimonios/esteban-dejar-de-senalar.md',
+    'HIST-006': 'docs/hilos/lucia-dios-no-me-solto.md',
+    'HIST-007': 'docs/hilos/esteban-dejar-de-senalar.md',
   },
   plan: {
     'HIST-001': 'docs/plans/HIST-001-plan.md',
     'HIST-002': 'docs/plans/HIST-002-plan.md',
     'HIST-004': 'docs/plans/HIST-004-plan.md',
+    'HIST-006': 'docs/plans/HIST-006-plan.md',
     'HIST-007': 'docs/plans/HIST-007-plan.md',
   },
 };

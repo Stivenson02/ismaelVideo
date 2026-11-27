@@ -1,0 +1,217 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/06-lucia-L14-puerta.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 10.501,
+  "fps": 30,
+  "frames": 316,
+  "speechStart": 0.0,
+  "speechEnd": 10.06,
+  "text": "Sentí que Dios separó a mi lado y que una puerta se abrió. Sentí tanto calor que no podía parar de llorar. Sólo le repetía, Señor, obediente, obediente.",
+  "words": [
+    {
+      "word": "Sentí",
+      "start": 0.0,
+      "end": 0.5,
+      "from": 0,
+      "to": 15
+    },
+    {
+      "word": "que",
+      "start": 0.5,
+      "end": 0.56,
+      "from": 15,
+      "to": 17
+    },
+    {
+      "word": "Dios",
+      "start": 0.56,
+      "end": 0.82,
+      "from": 17,
+      "to": 25
+    },
+    {
+      "word": "separó",
+      "start": 0.82,
+      "end": 1.2,
+      "from": 25,
+      "to": 36
+    },
+    {
+      "word": "a",
+      "start": 1.2,
+      "end": 1.3,
+      "from": 36,
+      "to": 39
+    },
+    {
+      "word": "mi",
+      "start": 1.3,
+      "end": 1.34,
+      "from": 39,
+      "to": 40
+    },
+    {
+      "word": "lado",
+      "start": 1.34,
+      "end": 1.74,
+      "from": 40,
+      "to": 52
+    },
+    {
+      "word": "y",
+      "start": 1.74,
+      "end": 2.04,
+      "from": 52,
+      "to": 61
+    },
+    {
+      "word": "que",
+      "start": 2.04,
+      "end": 2.16,
+      "from": 61,
+      "to": 65
+    },
+    {
+      "word": "una",
+      "start": 2.16,
+      "end": 2.32,
+      "from": 65,
+      "to": 70
+    },
+    {
+      "word": "puerta",
+      "start": 2.32,
+      "end": 2.7,
+      "from": 70,
+      "to": 81
+    },
+    {
+      "word": "se",
+      "start": 2.7,
+      "end": 2.9,
+      "from": 81,
+      "to": 87
+    },
+    {
+      "word": "abrió.",
+      "start": 2.9,
+      "end": 3.26,
+      "from": 87,
+      "to": 98
+    },
+    {
+      "word": "Sentí",
+      "start": 3.48,
+      "end": 3.9,
+      "from": 104,
+      "to": 117
+    },
+    {
+      "word": "tanto",
+      "start": 3.9,
+      "end": 4.16,
+      "from": 117,
+      "to": 125
+    },
+    {
+      "word": "calor",
+      "start": 4.16,
+      "end": 4.64,
+      "from": 125,
+      "to": 139
+    },
+    {
+      "word": "que",
+      "start": 4.64,
+      "end": 4.84,
+      "from": 139,
+      "to": 145
+    },
+    {
+      "word": "no",
+      "start": 4.84,
+      "end": 5.04,
+      "from": 145,
+      "to": 151
+    },
+    {
+      "word": "podía",
+      "start": 5.04,
+      "end": 5.42,
+      "from": 151,
+      "to": 163
+    },
+    {
+      "word": "parar",
+      "start": 5.42,
+      "end": 5.68,
+      "from": 163,
+      "to": 170
+    },
+    {
+      "word": "de",
+      "start": 5.68,
+      "end": 5.92,
+      "from": 170,
+      "to": 178
+    },
+    {
+      "word": "llorar.",
+      "start": 5.92,
+      "end": 6.36,
+      "from": 178,
+      "to": 191
+    },
+    {
+      "word": "Sólo",
+      "start": 6.52,
+      "end": 6.8,
+      "from": 196,
+      "to": 204
+    },
+    {
+      "word": "le",
+      "start": 6.8,
+      "end": 6.9,
+      "from": 204,
+      "to": 207
+    },
+    {
+      "word": "repetía,",
+      "start": 6.9,
+      "end": 7.52,
+      "from": 207,
+      "to": 226
+    },
+    {
+      "word": "Señor,",
+      "start": 7.76,
+      "end": 8.08,
+      "from": 233,
+      "to": 242
+    },
+    {
+      "word": "obediente,",
+      "start": 8.42,
+      "end": 9.12,
+      "from": 253,
+      "to": 274
+    },
+    {
+      "word": "obediente.",
+      "start": 9.38,
+      "end": 10.06,
+      "from": 281,
+      "to": 302
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Señor,",
+      "start": 8.08,
+      "end": 8.42,
+      "dur": 0.34
+    }
+  ]
+}

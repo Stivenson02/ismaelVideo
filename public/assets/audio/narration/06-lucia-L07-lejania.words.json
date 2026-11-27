@@ -1,0 +1,329 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/06-lucia-L07-lejania.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 12.643,
+  "fps": 30,
+  "frames": 380,
+  "speechStart": 0.0,
+  "speechEnd": 12.18,
+  "text": "En mi vida emocional hice lo que me dio la gana y durante unos dos años dejé de sentir la presencia de Dios. Cuando uno crece en un hogar cristiano, aprende a sentir a Dios con los sentidos y yo ya no lo sentía.",
+  "words": [
+    {
+      "word": "En",
+      "start": 0.0,
+      "end": 0.24,
+      "from": 0,
+      "to": 7
+    },
+    {
+      "word": "mi",
+      "start": 0.24,
+      "end": 0.34,
+      "from": 7,
+      "to": 10
+    },
+    {
+      "word": "vida",
+      "start": 0.34,
+      "end": 0.54,
+      "from": 10,
+      "to": 16
+    },
+    {
+      "word": "emocional",
+      "start": 0.54,
+      "end": 1.12,
+      "from": 16,
+      "to": 34
+    },
+    {
+      "word": "hice",
+      "start": 1.12,
+      "end": 1.38,
+      "from": 34,
+      "to": 41
+    },
+    {
+      "word": "lo",
+      "start": 1.38,
+      "end": 1.54,
+      "from": 41,
+      "to": 46
+    },
+    {
+      "word": "que",
+      "start": 1.54,
+      "end": 1.64,
+      "from": 46,
+      "to": 49
+    },
+    {
+      "word": "me",
+      "start": 1.64,
+      "end": 1.76,
+      "from": 49,
+      "to": 53
+    },
+    {
+      "word": "dio",
+      "start": 1.76,
+      "end": 1.9,
+      "from": 53,
+      "to": 57
+    },
+    {
+      "word": "la",
+      "start": 1.9,
+      "end": 2.02,
+      "from": 57,
+      "to": 61
+    },
+    {
+      "word": "gana",
+      "start": 2.02,
+      "end": 2.36,
+      "from": 61,
+      "to": 71
+    },
+    {
+      "word": "y",
+      "start": 2.36,
+      "end": 2.74,
+      "from": 71,
+      "to": 82
+    },
+    {
+      "word": "durante",
+      "start": 2.74,
+      "end": 2.98,
+      "from": 82,
+      "to": 89
+    },
+    {
+      "word": "unos",
+      "start": 2.98,
+      "end": 3.26,
+      "from": 89,
+      "to": 98
+    },
+    {
+      "word": "dos",
+      "start": 3.26,
+      "end": 3.52,
+      "from": 98,
+      "to": 106
+    },
+    {
+      "word": "años",
+      "start": 3.52,
+      "end": 3.88,
+      "from": 106,
+      "to": 116
+    },
+    {
+      "word": "dejé",
+      "start": 3.88,
+      "end": 4.28,
+      "from": 116,
+      "to": 128
+    },
+    {
+      "word": "de",
+      "start": 4.28,
+      "end": 4.34,
+      "from": 128,
+      "to": 130
+    },
+    {
+      "word": "sentir",
+      "start": 4.34,
+      "end": 4.62,
+      "from": 130,
+      "to": 139
+    },
+    {
+      "word": "la",
+      "start": 4.62,
+      "end": 4.84,
+      "from": 139,
+      "to": 145
+    },
+    {
+      "word": "presencia",
+      "start": 4.84,
+      "end": 5.32,
+      "from": 145,
+      "to": 160
+    },
+    {
+      "word": "de",
+      "start": 5.32,
+      "end": 5.5,
+      "from": 160,
+      "to": 165
+    },
+    {
+      "word": "Dios.",
+      "start": 5.5,
+      "end": 5.76,
+      "from": 165,
+      "to": 173
+    },
+    {
+      "word": "Cuando",
+      "start": 6.22,
+      "end": 6.5,
+      "from": 187,
+      "to": 195
+    },
+    {
+      "word": "uno",
+      "start": 6.5,
+      "end": 6.78,
+      "from": 195,
+      "to": 203
+    },
+    {
+      "word": "crece",
+      "start": 6.78,
+      "end": 7.18,
+      "from": 203,
+      "to": 215
+    },
+    {
+      "word": "en",
+      "start": 7.18,
+      "end": 7.3,
+      "from": 215,
+      "to": 219
+    },
+    {
+      "word": "un",
+      "start": 7.3,
+      "end": 7.42,
+      "from": 219,
+      "to": 223
+    },
+    {
+      "word": "hogar",
+      "start": 7.42,
+      "end": 7.66,
+      "from": 223,
+      "to": 230
+    },
+    {
+      "word": "cristiano,",
+      "start": 7.66,
+      "end": 8.28,
+      "from": 230,
+      "to": 248
+    },
+    {
+      "word": "aprende",
+      "start": 8.4,
+      "end": 8.9,
+      "from": 252,
+      "to": 267
+    },
+    {
+      "word": "a",
+      "start": 8.9,
+      "end": 8.94,
+      "from": 267,
+      "to": 268
+    },
+    {
+      "word": "sentir",
+      "start": 8.94,
+      "end": 9.16,
+      "from": 268,
+      "to": 275
+    },
+    {
+      "word": "a",
+      "start": 9.16,
+      "end": 9.38,
+      "from": 275,
+      "to": 281
+    },
+    {
+      "word": "Dios",
+      "start": 9.38,
+      "end": 9.58,
+      "from": 281,
+      "to": 287
+    },
+    {
+      "word": "con",
+      "start": 9.58,
+      "end": 9.8,
+      "from": 287,
+      "to": 294
+    },
+    {
+      "word": "los",
+      "start": 9.8,
+      "end": 9.94,
+      "from": 294,
+      "to": 298
+    },
+    {
+      "word": "sentidos",
+      "start": 9.94,
+      "end": 10.54,
+      "from": 298,
+      "to": 316
+    },
+    {
+      "word": "y",
+      "start": 10.54,
+      "end": 11.04,
+      "from": 316,
+      "to": 331
+    },
+    {
+      "word": "yo",
+      "start": 11.04,
+      "end": 11.2,
+      "from": 331,
+      "to": 336
+    },
+    {
+      "word": "ya",
+      "start": 11.2,
+      "end": 11.42,
+      "from": 336,
+      "to": 343
+    },
+    {
+      "word": "no",
+      "start": 11.42,
+      "end": 11.54,
+      "from": 343,
+      "to": 346
+    },
+    {
+      "word": "lo",
+      "start": 11.54,
+      "end": 11.64,
+      "from": 346,
+      "to": 349
+    },
+    {
+      "word": "sentía.",
+      "start": 11.64,
+      "end": 12.18,
+      "from": 349,
+      "to": 365
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Dios.",
+      "start": 5.76,
+      "end": 6.22,
+      "dur": 0.46
+    }
+  ]
+}

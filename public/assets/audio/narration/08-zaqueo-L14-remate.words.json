@@ -1,0 +1,98 @@
+{
+  "audio": "public/assets/audio/narration/08-zaqueo-L14-remate.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.135,
+  "fps": 30,
+  "frames": 95,
+  "speechStart": 0.0,
+  "speechEnd": 2.8,
+  "text": "Jesús no esperó a que Zaqueo cambiara para entrar a su casa.",
+  "words": [
+    {
+      "word": "Jesús",
+      "start": 0.0,
+      "end": 0.3,
+      "from": 0,
+      "to": 9
+    },
+    {
+      "word": "no",
+      "start": 0.3,
+      "end": 0.56,
+      "from": 9,
+      "to": 17
+    },
+    {
+      "word": "esperó",
+      "start": 0.56,
+      "end": 0.88,
+      "from": 17,
+      "to": 26
+    },
+    {
+      "word": "a",
+      "start": 0.88,
+      "end": 0.96,
+      "from": 26,
+      "to": 29
+    },
+    {
+      "word": "que",
+      "start": 0.96,
+      "end": 1.04,
+      "from": 29,
+      "to": 31
+    },
+    {
+      "word": "Zaqueo",
+      "start": 1.04,
+      "end": 1.46,
+      "from": 31,
+      "to": 44
+    },
+    {
+      "word": "cambiara",
+      "start": 1.46,
+      "end": 1.88,
+      "from": 44,
+      "to": 56
+    },
+    {
+      "word": "para",
+      "start": 1.88,
+      "end": 2.08,
+      "from": 56,
+      "to": 62
+    },
+    {
+      "word": "entrar",
+      "start": 2.08,
+      "end": 2.32,
+      "from": 62,
+      "to": 70
+    },
+    {
+      "word": "a",
+      "start": 2.32,
+      "end": 2.44,
+      "from": 70,
+      "to": 73
+    },
+    {
+      "word": "su",
+      "start": 2.44,
+      "end": 2.56,
+      "from": 73,
+      "to": 77
+    },
+    {
+      "word": "casa.",
+      "start": 2.56,
+      "end": 2.8,
+      "from": 77,
+      "to": 84
+    }
+  ],
+  "pauses": []
+}

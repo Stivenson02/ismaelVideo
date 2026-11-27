@@ -1,0 +1,158 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-008/JE/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 418,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 208,
+    "y": 568,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    10,
+    68,
+    405,
+    568
+  ],
+  "base": {
+    "name": "camina",
+    "file": "s1-camina.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "levanta",
+      "file": "s1-levanta.png",
+      "key": "key-chroma",
+      "pinnedTo": "camina",
+      "changedVsPrev": 0.2354,
+      "changedVsBase": 0.2322,
+      "bbox": [
+        34,
+        45,
+        366,
+        344
+      ],
+      "align": {
+        "dx": -0.62,
+        "dy": -0.51,
+        "scale": 1.0003,
+        "rotDeg": -0.014,
+        "cc": 0.9986
+      },
+      "warnings": []
+    },
+    {
+      "name": "mira",
+      "file": "s1-mira.png",
+      "key": "key-chroma",
+      "pinnedTo": "levanta",
+      "changedVsPrev": 0.2107,
+      "changedVsBase": 0.235,
+      "bbox": [
+        34,
+        28,
+        366,
+        344
+      ],
+      "align": {
+        "dx": 0.31,
+        "dy": -0.16,
+        "scale": 0.9997,
+        "rotDeg": -0.024,
+        "cc": 0.9994
+      },
+      "warnings": []
+    },
+    {
+      "name": "parpadeo",
+      "file": "s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.0301,
+      "changedVsBase": 0.2351,
+      "bbox": [
+        34,
+        28,
+        366,
+        344
+      ],
+      "align": {
+        "dx": -0.25,
+        "dy": 0.05,
+        "scale": 0.9991,
+        "rotDeg": -0.025,
+        "cc": 0.9996
+      },
+      "warnings": []
+    },
+    {
+      "name": "llama",
+      "file": "s1-llama.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.5578,
+      "changedVsBase": 0.5359,
+      "bbox": [
+        0,
+        47,
+        417,
+        579
+      ],
+      "align": {
+        "dx": 2.95,
+        "dy": -23.94,
+        "scale": 1.0096,
+        "rotDeg": 0.873,
+        "cc": 0.8013
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sostiene",
+      "file": "s1-sostiene.png",
+      "key": "key-chroma",
+      "pinnedTo": "llama",
+      "changedVsPrev": 0.5885,
+      "changedVsBase": 0.4955,
+      "bbox": [
+        0,
+        26,
+        357,
+        579
+      ],
+      "align": {
+        "dx": 2.8,
+        "dy": 2.62,
+        "scale": 0.995,
+        "rotDeg": -0.222,
+        "cc": 0.9988
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 418x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "3x2",
+    "frames": [
+      "camina",
+      "levanta",
+      "mira",
+      "parpadeo",
+      "llama",
+      "sostiene"
+    ]
+  }
+}

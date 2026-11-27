@@ -41,6 +41,8 @@ Evita: voces o coros con letra, pop, electrónica, melodías famosas y pistas qu
 | **M13** | Celebración y fiesta | Cuerda y percusión suaves, cálidas |
 | **M14** | Noche y peligro | Más oscura que M05, más quieta |
 | **M15** | Vida cotidiana y nostalgia (historias humanas y testimonios) | Guitarra o piano de recuerdo, íntimo |
+| **M16** | Fiesta lejana (la fiesta vista desde fuera, de fondo) | Pop o ritmo de fiesta, con o sin voz; siempre filtrada y muy baja para que no se entienda |
+| **M17** | Angustia: tristeza con miedo o inquietud (culpa, lejanía de Dios, tensión emocional) | Piano disonante y pulso grave lento, quizá voces sin letra. Más inquietante que M10 y más triste que M14; con mucha sobriedad, sin dramatismo de película de terror |
 
 ### Sonidos (SFX)
 
@@ -57,9 +59,15 @@ Evita: voces o coros con letra, pop, electrónica, melodías famosas y pistas qu
 | **S09** | Puerta de madera | Suelto |
 | **S10** | Pájaros de mañana | En bucle |
 | **S11** | Lluvia suave y trueno lejano | En bucle |
-| **S12** | Taza, tetera, cuchara | Sueltos, para el hogar |
+| **S12** | Taza, tetera, cuchara, platos y cubiertos | Sueltos, para el hogar y la mesa |
 | **S13** | Toque suave en la pantalla de un celular | Suelto; el momento en que Ana toca el celular |
 | **S14** | Entrada suave a la app (notificación o destello corto) | Suelto; acompaña el "pum" del corte a la pantalla de Ismael. Que no suene a alarma |
+| **S15** | Gente en un interior: murmullo de sala, risas | En bucle, muy bajo; cena, reunión, iglesia antes del culto |
+| **S16** | Monedas | Sueltas; dinero, cofre, ofrenda |
+| **S17** | Silencio incómodo (grillos de comedia) | Suelto; con cuidado, puede sonar a chiste |
+| **S18** | Toques musicales suaves | Sueltos; transiciones o acentos cortos |
+| **S19** | Ambiente de suspenso o niebla | En bucle, muy bajo |
+| **S20** | Hojas y ramas (trepar un árbol, hojas que crujen) | Sueltos |
 
 Sin risas ni voces de niños reales.
 
@@ -145,14 +153,26 @@ Orden sugerido. Verifica las condiciones de cada uno al descargar.
 | M04 | | | | | | | | |
 | M05 | | | | | | | | |
 | M06 | Melodic Piano · The_Mountain (HIST-007). **Hecha con IA** («AI generated» en Pixabay) | Pixabay · https://pixabay.com/music/modern-classical-melodic-piano-634011/ | Pixabay Content License (sin Content ID) | No, pero se declara como música generada con IA (decisión de la persona, 2026-11-23) | Sí | 2026-11-23 | Registro `M06.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-23) | `public/assets/audio/music/m06-esperanza-melodic-piano.mp3` (fuera de git) |
-| M07 | Echo of Sadness (Cinematic Fantasy) · TURNIQUE (HIST-007) | Bensound · https://www.bensound.com/royalty-free-music/track/echo-of-sadness-cinematic-fantasy | Bensound Free License with Attribution (revocable; solo cortes y fundidos) | **Sí:** el texto de Bensound con su código, **uno distinto por video** (va en la descripción) | Sí (YouTube, Facebook, Instagram) | 2026-11-23 | `art-inbox/youtube/musica-licencias/M07.txt` (texto y código de la versión larga) | `public/assets/audio/music/m07-hilo-piano-echo-of-sadness.mp3` (fuera de git) |
+| M07 | Echo of Sadness (Cinematic Fantasy) · TURNIQUE (HIST-007 y HIST-006) | Bensound · https://www.bensound.com/royalty-free-music/track/echo-of-sadness-cinematic-fantasy | Bensound Free License with Attribution (revocable; solo cortes y fundidos) | **Sí:** el texto de Bensound con su código, **uno distinto por video** (va en la descripción) | Sí (YouTube, Facebook, Instagram) | 2026-11-23 | `art-inbox/youtube/musica-licencias/M07.txt` (texto y código de cada versión larga: HIST-007 el 2026-11-23 y HIST-006 el 2026-11-25) | `public/assets/audio/music/m07-hilo-piano-echo-of-sadness.mp3` (fuera de git) |
 | M08 | | | | | | | | |
 | M10 | Bible Soundtrack (Instrumental) #17 · Misselle. **Hecha con IA** («AI generated» en Pixabay; ver §8) | Pixabay · https://pixabay.com/music/instrumental-bible-soundtrack-instrumental-17-525990/ | Pixabay Content License | No, pero se declara como música generada con IA (decisión de la persona, 2026-11-23) | Sí: la licencia no limita las plataformas | 2026-11-23 | Registro `M10.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-23) | `public/assets/audio/music/m10-tristeza-bible-soundtrack-17.mp3` (fuera de git) |
-| M15 | | | | | | | | |
+| M15 | autumn memory, Orchestral Strings, folk, nostalgia · 38534292 (HIST-006). Instrumental, piano y cuerdas | Pixabay · https://pixabay.com/music/solo-piano-autumn-memory-orchestral-strings-folk-nostalgia-165948/ | Pixabay Content License (sin Content ID) | No | Sí | 2026-11-25 | Registro `M15.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-25) | `public/assets/audio/music/m15-nostalgia-autumn-memory-165948.mp3` (fuera de git) |
 | S09 | Puerta cerrándose · Yeyasempai (Freesound), publicado por freesound_community | Pixabay · https://pixabay.com/sound-effects/household-puerta-cerr%C3%A1ndose-44322/ | Pixabay Content License | No | Sí | 2026-11-23 | Registro `S09.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-23) | `public/assets/audio/sfx/terceros/s09-puerta-cerrandose.mp3` (fuera de git) |
 | S10 | Beautiful birdsong 3 · AudioPapkin | Pixabay · https://pixabay.com/sound-effects/nature-beautiful-birdsong-3-301866/ | Pixabay Content License | No | Sí | 2026-11-23 | Registro `S10.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-23) | `public/assets/audio/sfx/terceros/s10-pajaros-birdsong-3.mp3` (fuera de git) |
 | S13 | Audio_Teclado_Celular · Prefacio (Freesound), publicado por freesound_community | Pixabay · https://pixabay.com/sound-effects/technology-audio-teclado-celular-29264/ | Pixabay Content License | No | Sí | 2026-11-23 | Registro `S13.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-23) | `public/assets/audio/sfx/terceros/s13-toque-teclado-celular.mp3` (fuera de git) |
 | S14 | Modern App Message Notification 1 · Vadim_Makes_Sound. **Hecho con IA** («AI generated» en Pixabay) | Pixabay · https://pixabay.com/sound-effects/technology-modern-app-message-notification-1-614154/ | Pixabay Content License | No | Sí | 2026-11-23 | Registro `S14.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-23) | `public/assets/audio/sfx/terceros/s14-entrada-app-notification.mp3` (fuera de git) |
+| M16 | A Little Peril · alanajordan (HIST-006). **Hecha con IA** («AI generated» en Pixabay). **Tiene voz cantada** en inglés (letra sobre tentación): solo como música de fiesta lejana y apagada | Pixabay · https://pixabay.com/music/pop-a-little-peril-413505/ | Pixabay Content License (sin Content ID) | No, pero se declara como música generada con IA | Sí | 2026-11-25 | Registro `M16.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-25) | `public/assets/audio/music/m16-fiesta-lejana-a-little-peril-413505.mp3` (fuera de git) |
+| M17 | Minimal Dark Background Music with Creepy Piano and Heartbeat Bass · DesiFreeMusic. Clasificada como angustia (reserva; no usada en un video todavía) | Pixabay · https://pixabay.com/music/solo-classical-instruments-minimal-dark-background-music-with-creepy-piano-and-heartbeat-bass-491385/ | Pixabay Content License (sin Content ID ni marca de IA) | No | Sí | 2026-11-25 | Registro `M17.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-25) | `public/assets/audio/music/m17-angustia-creepy-piano-heartbeat-491385.mp3` (fuera de git) |
+| S07 | Pasos suaves loseta y Pasos suaves 02 · primisteka (Freesound), publicados por freesound_community (HIST-006) | Pixabay · https://pixabay.com/sound-effects/film-special-effects-pasos-suaves-loseta-68342/ y https://pixabay.com/sound-effects/film-special-effects-pasos-suaves-02-68341/ | Pixabay Content License | No | Sí | 2026-11-25 | Registro `S07.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-25) | `public/assets/audio/sfx/terceros/s07-pasos-suaves-loseta-68342.mp3` y `s07-pasos-suaves-02-68341.mp3` (fuera de git) |
+| S08 | Escobar_Diego_Baja_fidelidad_Calle (artesmediales), murmur_on_ferry_1 (ivolipa) y Crowd Worried (sketchygio), publicados por freesound_community (HIST-006) | Pixabay · https://pixabay.com/sound-effects/city-escobar-diego-baja-fidelidad-calle-68169/ , https://pixabay.com/sound-effects/people-murmur-on-ferry-1-72366/ y https://pixabay.com/sound-effects/film-special-effects-crowd-worried-90368/ | Pixabay Content License | No | Sí | 2026-11-25 | Registro `S08.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-25) | `public/assets/audio/sfx/terceros/s08-calle-baja-fidelidad-68169.mp3`, `s08-murmullo-ferry-72366.mp3` y `s08-multitud-preocupada-90368.mp3` (fuera de git) |
+| S07 (otro) | passos · u_kgvh2pcoau (HIST-008) | Pixabay · https://pixabay.com/sound-effects/people-passos-461702/ | Pixabay Content License | No | Sí | 2026-11-27 | Registro `S07.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-27) | `public/assets/audio/sfx/terceros/s07-pasos-461702.mp3` (fuera de git) |
+| S12 | cubiertos, tenedor, fork, cutlery · VikukaChannel ; dishes clearing · bevibeldesign (Freesound), publicado por freesound_community ; Plato roto · ktinquelal (Freesound), publicado por freesound_community ; Golpe corto y suave · marianabetancure (Freesound), publicado por freesound_community (HIST-008) | Pixabay · https://pixabay.com/sound-effects/film-special-effects-cubiertos-tenedor-fork-cutlery-169735/ , https://pixabay.com/sound-effects/household-dishes-clearing-73302/ , https://pixabay.com/sound-effects/film-special-effects-plato-roto-101816/ , https://pixabay.com/sound-effects/film-special-effects-golpe-corto-y-suave-44138/ | Pixabay Content License | No | Sí | 2026-11-27 | Registro `S12.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-27) | `public/assets/audio/sfx/terceros/s12-cubiertos-tenedor-169735.mp3` , `public/assets/audio/sfx/terceros/s12-platos-recogiendo-73302.mp3` , `public/assets/audio/sfx/terceros/s12-plato-roto-101816.mp3` , `public/assets/audio/sfx/terceros/s12-golpe-corto-suave-44138.mp3` (fuera de git) |
+| S15 | Cathedral public before concert · ruidostudios (Freesound), publicado por freesound_community ; risas de programas - sound effect · u_me7de86ad6 (HIST-008) | Pixabay · https://pixabay.com/sound-effects/city-cathedral-public-before-concert-22783/ , https://pixabay.com/sound-effects/people-risas-de-programas-sound-effect-468064/ | Pixabay Content License | No | Sí | 2026-11-27 | Registro `S15.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-27) | `public/assets/audio/sfx/terceros/s15-gente-interior-murmullo-22783.mp3` , `public/assets/audio/sfx/terceros/s15-risas-de-programas-468064.mp3` (fuera de git) |
+| S16 | Coin Spill · clairinski (Freesound), publicado por freesound_community ; Som de moedas · Tiovanlley (HIST-008) | Pixabay · https://pixabay.com/sound-effects/film-special-effects-coin-spill-105867/ , https://pixabay.com/sound-effects/film-special-effects-som-de-moedas-226160/ | Pixabay Content License | No | Sí | 2026-11-27 | Registro `S16.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-27) | `public/assets/audio/sfx/terceros/s16-monedas-coin-spill-105867.mp3` , `public/assets/audio/sfx/terceros/s16-monedas-som-de-moedas-226160.mp3` (fuera de git) |
+| S17 | Comedic silence · MeTwo99 (Freesound), publicado por freesound_community (HIST-008) | Pixabay · https://pixabay.com/sound-effects/nature-comedic-silence-90574/ | Pixabay Content License | No | Sí | 2026-11-27 | Registro `S17.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-27) | `public/assets/audio/sfx/terceros/s17-silencio-incomodo-90574.mp3` (fuera de git) |
+| S18 | sincopa suave 2 · nicole_andrea523 (Freesound), publicado por freesound_community (HIST-008) | Pixabay · https://pixabay.com/sound-effects/musical-sincopa-suave-2-47274/ | Pixabay Content License | No | Sí | 2026-11-27 | Registro `S18.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-27) | `public/assets/audio/sfx/terceros/s18-sincopa-suave-47274.mp3` (fuera de git) |
+| S19 | Suspensfull fog · chiara.arambarri (Freesound), publicado por freesound_community (HIST-008) | Pixabay · https://pixabay.com/sound-effects/nature-suspensfull-fog-19682/ | Pixabay Content License | No | Sí | 2026-11-27 | Registro `S19.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-27) | `public/assets/audio/sfx/terceros/s19-suspenso-niebla-19682.mp3` (fuera de git) |
+| S20 | crujir de hoja · mariaalejandra (Freesound), publicado por freesound_community ; destruccion de hoja · estebanc1503 (Freesound), publicado por freesound_community (HIST-008) | Pixabay · https://pixabay.com/sound-effects/film-special-effects-crujir-de-hoja-89419/ , https://pixabay.com/sound-effects/film-special-effects-destruccion-de-hoja-81407/ | Pixabay Content License | No | Sí | 2026-11-27 | Registro `S20.txt` en `art-inbox/youtube/musica-licencias/` (2026-11-27) | `public/assets/audio/sfx/terceros/s20-hojas-crujir-89419.mp3` , `public/assets/audio/sfx/terceros/s20-hojas-romper-81407.mp3` (fuera de git) |
 
 Las atribuciones requeridas se copian a la descripción de cada episodio que use la pista.
 
@@ -162,7 +182,7 @@ Cuando tengas las pistas, las reviso contra §3 y §4, las mido, las agrego al c
 
 ## 8. Testimonio de Esteban (HIST-007)
 
-El primer testimonio largo necesita su música antes del video final; el animatic va sin ella. Detalle por plano en [`../testimonios/esteban-dejar-de-senalar-recursos.md`](../testimonios/esteban-dejar-de-senalar-recursos.md) («Música y efectos»). **El hilo es el piano** (la hija toca el piano): se calla cuando ella apaga su rostro (P7) y vuelve cuando «Dios me abrió los ojos» (P15).
+El primer testimonio largo necesita su música antes del video final; el animatic va sin ella. Detalle por plano en [`../hilos/esteban-dejar-de-senalar-recursos.md`](../hilos/esteban-dejar-de-senalar-recursos.md) («Música y efectos»). **El hilo es el piano** (la hija toca el piano): se calla cuando ella apaga su rostro (P7) y vuelve cuando «Dios me abrió los ojos» (P15).
 
 ### Qué falta
 
@@ -353,3 +373,42 @@ La persona encontró tres pistas en Artlist. Revisé sus páginas (etiquetas de 
 - **Elegidos:** M07 «Echo of Sadness» (Bensound), M06 «Melodic Piano» (Pixabay, hecha con IA y declarada), M10 «Instrumental 17» (Pixabay, hecha con IA y declarada) y los cuatro efectos (Pixabay). **La versión mínima está completa.**
 - **Opcionales:** M15 (recuerdo; si falta, lo cubre M07) y M05 (tensión baja; si falta, M10 muy baja o casi silencio).
 - **En Bensound, cada pista lleva su texto de crédito en cada video:** con dos pistas de Bensound, la descripción lleva dos textos. Las de Artlist quedan fuera (cuenta gratuita). M06 y M15 están por buscar; M05 es opcional. En la versión mínima, M07 cubre P2–P4 y P9–P12 van con M10 muy baja o casi en silencio.
+
+## 9. Testimonio de Lucía (HIST-006)
+
+La música y los sonidos de este testimonio se eligieron el 2026-11-25. Detalle por plano, con la voz real, en [`../hilos/lucia-dios-no-me-solto-recursos.md`](../hilos/lucia-dios-no-me-solto-recursos.md) («Plan de música y sonidos»).
+
+| ID | Dónde va | Pista | Estado |
+|---|---|---|---|
+| **M07** | Gancho, el cuarto y el encuentro, y el mensaje y el remate (P1, P8d–P9, P11) | «Echo of Sadness» (Bensound), la misma de HIST-007 | En disco. **Código de atribución de HIST-006 recibido (2026-11-25)** y guardado en `M07.txt`; va en la descripción de la versión larga. Para cada Eco, otro código nuevo (§4.2 de Bensound: un código por video). Enlace: https://www.bensound.com/royalty-free-music/track/echo-of-sadness-cinematic-fantasy |
+| **M15** | Infancia, ciudad y tía (P2–P5, unos 40 s) | «autumn memory…» (38534292), 1:28 | Elegida y registrada |
+| **M16** | La fiesta (P6) | «A Little Peril» (alanajordan), 2:54, con voz cantada, hecha con IA | Elegida y registrada. Solo lejana y apagada; se declara como IA |
+| **M10** | Vacío, carrito, cartilla y gozo (P7–P8c) | «Instrumental 17», de HIST-007 | Reutilizada; hecha con IA, se declara |
+| **M06** | La puerta y el hogar (P9–P10) | «Melodic Piano», de HIST-007 | Reutilizada; hecha con IA, se declara |
+| **S07** | Pasos (P3, P8a) | Pasos suaves loseta y Pasos suaves 02 | Elegidos y registrados |
+| **S08** | Ciudad y gente lejana (P2–P3, P8a) | Calle de baja fidelidad, murmullo de ferry y multitud preocupada | Elegidos y registrados; conviene escuchar los dos con voces de fondo |
+| S09, S10, S13, S14 | Puerta, pájaros, toque en el celular y entrada a la app | De HIST-007 | Reutilizados |
+
+**M17, «angustia» (decisión de la persona, 2026-11-25):** «Minimal Dark Background Music with Creepy Piano and Heartbeat Bass» (DesiFreeMusic, https://pixabay.com/music/solo-classical-instruments-minimal-dark-background-music-with-creepy-piano-and-heartbeat-bass-491385/) no sirve como M07 (la propia página la describe como pista de **terror**, con voces sin letra y pulso de bajo, y llega a 0 dBFS de pico), pero la persona la oyó como **tristeza con miedo o angustia** y la guardó como pista de reserva para otros videos. Licencia Pixabay sin marcas de IA ni de Content ID. En un testimonio se usa con mucha sobriedad, baja en la mezcla y en pocos segundos (por ejemplo, un momento de culpa o de lejanía). **No está en el plan de HIST-006.** Archivo: `public/assets/audio/music/m17-angustia-creepy-piano-heartbeat-491385.mp3`.
+
+**Derivado de M16 (2026-11-25, ejecución de HIST-006):** `public/assets/audio/music/m16-fiesta-apagada.wav` (fuera de git), 30 s sacados de «A Little Peril» desde el segundo 2,0 (sin el silencio inicial), con paso bajo a 1000 Hz (dos pasadas) y normalizado a −20 LUFS, para que suene como una fiesta lejana y la letra no se entienda. Se hizo con ffmpeg (el de `imageio-ffmpeg`; el de Remotion no trae el filtro). Es una derivada de una pista de Pixabay con licencia de uso comercial; no cambia las condiciones ni la declaración de IA. M07 (Bensound) no se filtra: solo cortes, fundidos y volumen.
+
+**Declaración en la descripción del video:** música generada con IA (M06, M10 y M16, de Pixabay), el crédito de Bensound con su código (M07) y la voz generada con IA (Fish).
+
+## 10. Eco de Zaqueo (HIST-008) y biblioteca de efectos (2026-11-27)
+
+Los efectos de HIST-008 se bajaron de Pixabay el 2026-11-27 y quedan en `public/assets/audio/sfx/terceros/` (fuera de git), con su código, para **reutilizarlos en otros videos**. Licencia leída en cada página: Pixabay Content License, sin Content ID ni marca de IA. Los clasifiqué por título y duración, pero **no los escuché**.
+
+| Momento de HIST-008 | Efecto | Archivo | Nota |
+|---|---|---|---|
+| M1, M9 · cena familiar | S15 + S12 | `s15-gente-interior-murmullo-22783.mp3` (público en una catedral antes de un concierto, 1:27) y `s12-cubiertos-tenedor-169735.mp3` | El murmullo de sala sirve como cena lejana si va muy bajo |
+| M1, M9 · risas | S15 | `s15-risas-de-programas-468064.mp3` | Son **risas de programa de TV** (enlatadas): pueden sonar a sitcom. Solo un trozo corto, muy bajo y filtrado; si no convence, se busca `family dinner laughter` |
+| P3–P6 · multitud | S08 | Ya estaban (`s08-murmullo-ferry-72366.mp3`, `s08-multitud-preocupada-90368.mp3`) | Los de Descargas eran copias idénticas; se dejaron allí |
+| P4 · carrera | S07 | `s07-pasos-461702.mp3` (nuevo) o los de HIST-006 | |
+| P4 · hojas y ramas al trepar | S20 | `s20-hojas-crujir-89419.mp3` (11 s) y `s20-hojas-romper-81407.mp3` (3 s) | Llegaron el 2026-11-27. Son hojas que crujen o se rompen en la mano, no ramas: se usa un trozo corto y bajo para el trepar |
+| P5a · silencio cuando Jesús se detiene | corte del ambiente | — | `s17-silencio-incomodo-90574.mp3` (grillos de comedia) **no** va aquí: sería un chiste en el momento más serio. Queda en la biblioteca |
+| P7 · monedas en el cofre | S16 | `s16-monedas-coin-spill-105867.mp3` (4 s) y `s16-monedas-som-de-moedas-226160.mp3` (37 s, varias tomas) | Se recorta un tintineo suave |
+| M9 · plato en la mesa | S12 | `s12-golpe-corto-suave-44138.mp3` o un golpe de `s12-platos-recogiendo-73302.mp3` | `s12-plato-roto-101816.mp3` es un plato **que se rompe**: no sirve para M9; queda en la biblioteca |
+| Reserva | S18, S19 | `s18-sincopa-suave-47274.mp3` (toque musical, 4 s), `s19-suspenso-niebla-19682.mp3` (11:35) | Sin uso previsto en HIST-008 |
+
+Música: M15 (ya registrada). Sting: `ismael-outro-sting-short.wav`.

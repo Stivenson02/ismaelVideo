@@ -1,0 +1,160 @@
+{
+  "set": "padres",
+  "source": "art-inbox/hist-006/P2/padres.png",
+  "generated": "2026-11-26",
+  "canvas": {
+    "width": 627,
+    "height": 418
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 321,
+    "y": 394,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    124,
+    22,
+    518,
+    394
+  ],
+  "base": {
+    "name": "paso1",
+    "file": "padres-paso1.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "paso2",
+      "file": "padres-paso2.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso1",
+      "changedVsPrev": 0.2979,
+      "changedVsBase": 0.2979,
+      "bbox": [
+        114,
+        12,
+        529,
+        405
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": []
+    },
+    {
+      "name": "paso3",
+      "file": "padres-paso3.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso2",
+      "changedVsPrev": 0.3211,
+      "changedVsBase": 0.318,
+      "bbox": [
+        114,
+        6,
+        529,
+        405
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso4",
+      "file": "padres-paso4.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso3",
+      "changedVsPrev": 0.3102,
+      "changedVsBase": 0.2053,
+      "bbox": [
+        114,
+        11,
+        529,
+        405
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso5",
+      "file": "padres-paso5.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso4",
+      "changedVsPrev": 0.2606,
+      "changedVsBase": 0.2442,
+      "bbox": [
+        114,
+        12,
+        529,
+        405
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": []
+    },
+    {
+      "name": "paso6",
+      "file": "padres-paso6.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso5",
+      "changedVsPrev": 0.3123,
+      "changedVsBase": 0.3122,
+      "bbox": [
+        114,
+        8,
+        529,
+        405
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 627x418: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "padres.png",
+    "grid": "2x3",
+    "frames": [
+      "paso1",
+      "paso2",
+      "paso3",
+      "paso4",
+      "paso5",
+      "paso6"
+    ]
+  }
+}

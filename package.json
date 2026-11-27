@@ -13,9 +13,16 @@
     "render:juda-tamar": "remotion render src/video/index.ts JudaTamar public/videos/ismael-004-juda-tamar-review-01.mp4",
     "render:juda-tamar-publicacion": "remotion render src/video/index.ts JudaTamarPublicacion public/videos/ismael-004-juda-tamar-publicacion.mp4",
     "render:juda-tamar-portada": "remotion still src/video/index.ts JudaTamarCover public/assets/social/hist-004/instagram-reel-cover.png",
+    "render:zaqueo": "remotion render src/video/index.ts Zaqueo public/videos/ismael-008-zaqueo-review-01.mp4",
+    "render:zaqueo-publicacion": "remotion render src/video/index.ts ZaqueoPublicacion public/videos/ismael-008-zaqueo-publicacion.mp4",
     "render:esteban": "remotion render src/video/index.ts EstebanDejeDeSenalar public/videos/ismael-007-esteban-dejar-de-senalar-review-02.mp4",
     "render:esteban-publicacion": "remotion render src/video/index.ts EstebanDejeDeSenalarPublicacion public/videos/ismael-007-esteban-dejar-de-senalar-publicacion.mp4",
-    "render:esteban-miniatura": "remotion still src/video/index.ts EstebanDejeDeSenalarMiniatura public/assets/social/hist-007/youtube-miniatura.png"
+    "render:esteban-miniatura": "remotion still src/video/index.ts EstebanDejeDeSenalarMiniatura public/assets/social/hist-007/youtube-miniatura.png",
+    "render:lucia": "remotion render src/video/index.ts LuciaDiosNoMeSolto public/videos/ismael-006-lucia-dios-no-me-solto-review-02.mp4",
+    "render:lucia-publicacion": "remotion render src/video/index.ts LuciaDiosNoMeSoltoPublicacion public/videos/ismael-006-lucia-dios-no-me-solto-publicacion.mp4",
+    "render:lucia-miniatura": "remotion still src/video/index.ts LuciaDiosNoMeSoltoMiniatura public/assets/social/hist-006/youtube-miniatura.png",
+    "render:esteban-eco": "remotion render src/video/index.ts EstebanEco public/videos/ismael-007-esteban-eco-review-01.mp4",
+    "render:esteban-eco-publicacion": "remotion render src/video/index.ts EstebanEcoPublicacion public/videos/ismael-007-esteban-eco-publicacion.mp4"
   },
   "dependencies": {
     "@remotion/google-fonts": "4.0.542",

@@ -1,0 +1,112 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/06-lucia-L18-remate.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.702,
+  "fps": 30,
+  "frames": 142,
+  "speechStart": 0.0,
+  "speechEnd": 4.16,
+  "text": "Dios, al que escoge, no lo suelta hasta que termina lo que comenzó.",
+  "words": [
+    {
+      "word": "Dios,",
+      "start": 0.0,
+      "end": 0.4,
+      "from": 0,
+      "to": 12
+    },
+    {
+      "word": "al",
+      "start": 0.76,
+      "end": 0.84,
+      "from": 23,
+      "to": 25
+    },
+    {
+      "word": "que",
+      "start": 0.84,
+      "end": 0.98,
+      "from": 25,
+      "to": 29
+    },
+    {
+      "word": "escoge,",
+      "start": 0.98,
+      "end": 1.5,
+      "from": 29,
+      "to": 45
+    },
+    {
+      "word": "no",
+      "start": 1.7,
+      "end": 1.84,
+      "from": 51,
+      "to": 55
+    },
+    {
+      "word": "lo",
+      "start": 1.84,
+      "end": 1.96,
+      "from": 55,
+      "to": 59
+    },
+    {
+      "word": "suelta",
+      "start": 1.96,
+      "end": 2.42,
+      "from": 59,
+      "to": 73
+    },
+    {
+      "word": "hasta",
+      "start": 2.42,
+      "end": 2.66,
+      "from": 73,
+      "to": 80
+    },
+    {
+      "word": "que",
+      "start": 2.66,
+      "end": 2.84,
+      "from": 80,
+      "to": 85
+    },
+    {
+      "word": "termina",
+      "start": 2.84,
+      "end": 3.34,
+      "from": 85,
+      "to": 100
+    },
+    {
+      "word": "lo",
+      "start": 3.34,
+      "end": 3.46,
+      "from": 100,
+      "to": 104
+    },
+    {
+      "word": "que",
+      "start": 3.46,
+      "end": 3.6,
+      "from": 104,
+      "to": 108
+    },
+    {
+      "word": "comenzó.",
+      "start": 3.6,
+      "end": 4.16,
+      "from": 108,
+      "to": 125
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Dios,",
+      "start": 0.4,
+      "end": 0.76,
+      "dur": 0.36
+    }
+  ]
+}

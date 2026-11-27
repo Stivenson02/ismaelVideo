@@ -1,0 +1,162 @@
+{
+  "set": "lucia-joven-s6",
+  "source": "art-inbox/hist-006/LJ/sprite-s6.png",
+  "generated": "2026-11-25",
+  "canvas": {
+    "width": 418,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 205,
+    "y": 621,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    26,
+    14,
+    384,
+    621
+  ],
+  "base": {
+    "name": "abre",
+    "file": "lucia-joven-s6-abre.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "lee",
+      "file": "lucia-joven-s6-lee.png",
+      "key": "key-chroma",
+      "pinnedTo": "abre",
+      "changedVsPrev": 0.0338,
+      "changedVsBase": 0.0309,
+      "bbox": [
+        153,
+        105,
+        289,
+        220
+      ],
+      "align": {
+        "dx": -0.12,
+        "dy": 0.06,
+        "scale": 1.0002,
+        "rotDeg": 0.012,
+        "cc": 0.9975
+      },
+      "warnings": []
+    },
+    {
+      "name": "humedece",
+      "file": "lucia-joven-s6-humedece.png",
+      "key": "key-chroma",
+      "pinnedTo": "lee",
+      "changedVsPrev": 0.035,
+      "changedVsBase": 0.0259,
+      "bbox": [
+        159,
+        106,
+        289,
+        182
+      ],
+      "align": {
+        "dx": -0.08,
+        "dy": -0.03,
+        "scale": 1.0002,
+        "rotDeg": 0.007,
+        "cc": 0.9976
+      },
+      "warnings": []
+    },
+    {
+      "name": "llora",
+      "file": "lucia-joven-s6-llora.png",
+      "key": "key-chroma",
+      "pinnedTo": "humedece",
+      "changedVsPrev": 0.4255,
+      "changedVsBase": 0.4218,
+      "bbox": [
+        16,
+        108,
+        394,
+        576
+      ],
+      "align": {
+        "dx": 0.38,
+        "dy": -0.09,
+        "scale": 0.9991,
+        "rotDeg": 0.09,
+        "cc": 0.9976
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "cabeza",
+      "file": "lucia-joven-s6-cabeza.png",
+      "key": "key-chroma",
+      "pinnedTo": "llora",
+      "changedVsPrev": 0.6232,
+      "changedVsBase": 0.6352,
+      "bbox": [
+        16,
+        3,
+        394,
+        604
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "cierra",
+      "file": "lucia-joven-s6-cierra.png",
+      "key": "key-chroma",
+      "pinnedTo": "cabeza",
+      "changedVsPrev": 0.6552,
+      "changedVsBase": 0.6201,
+      "bbox": [
+        18,
+        2,
+        398,
+        595
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 418x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s6.png",
+    "grid": "3x2",
+    "frames": [
+      "abre",
+      "lee",
+      "humedece",
+      "llora",
+      "cabeza",
+      "cierra"
+    ]
+  }
+}

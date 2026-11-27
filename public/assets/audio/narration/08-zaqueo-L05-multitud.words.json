@@ -1,0 +1,112 @@
+{
+  "audio": "public/assets/audio/narration/08-zaqueo-L05-multitud.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.788,
+  "fps": 30,
+  "frames": 114,
+  "speechStart": 0.0,
+  "speechEnd": 3.5,
+  "text": "Quería ver a Jesús, pero era pequeño y la multitud no lo dejaba pasar.",
+  "words": [
+    {
+      "word": "Quería",
+      "start": 0.0,
+      "end": 0.32,
+      "from": 0,
+      "to": 10
+    },
+    {
+      "word": "ver",
+      "start": 0.32,
+      "end": 0.44,
+      "from": 10,
+      "to": 13
+    },
+    {
+      "word": "a",
+      "start": 0.44,
+      "end": 0.52,
+      "from": 13,
+      "to": 16
+    },
+    {
+      "word": "Jesús,",
+      "start": 0.52,
+      "end": 0.8,
+      "from": 16,
+      "to": 24
+    },
+    {
+      "word": "pero",
+      "start": 1.06,
+      "end": 1.14,
+      "from": 32,
+      "to": 34
+    },
+    {
+      "word": "era",
+      "start": 1.14,
+      "end": 1.26,
+      "from": 34,
+      "to": 38
+    },
+    {
+      "word": "pequeño",
+      "start": 1.26,
+      "end": 1.64,
+      "from": 38,
+      "to": 49
+    },
+    {
+      "word": "y",
+      "start": 1.64,
+      "end": 2.08,
+      "from": 49,
+      "to": 62
+    },
+    {
+      "word": "la",
+      "start": 2.08,
+      "end": 2.2,
+      "from": 62,
+      "to": 66
+    },
+    {
+      "word": "multitud",
+      "start": 2.2,
+      "end": 2.66,
+      "from": 66,
+      "to": 80
+    },
+    {
+      "word": "no",
+      "start": 2.66,
+      "end": 2.84,
+      "from": 80,
+      "to": 85
+    },
+    {
+      "word": "lo",
+      "start": 2.84,
+      "end": 2.94,
+      "from": 85,
+      "to": 88
+    },
+    {
+      "word": "dejaba",
+      "start": 2.94,
+      "end": 3.28,
+      "from": 88,
+      "to": 98
+    },
+    {
+      "word": "pasar.",
+      "start": 3.28,
+      "end": 3.5,
+      "from": 98,
+      "to": 105
+    }
+  ],
+  "pauses": []
+}

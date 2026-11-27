@@ -1,0 +1,91 @@
+{
+  "audio": "public/assets/audio/narration/08-zaqueo-L10-baja.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.9,
+  "fps": 30,
+  "frames": 87,
+  "speechStart": 0.0,
+  "speechEnd": 2.58,
+  "text": "Pero saqueó bajo feliz, se puso de pie y dijo.",
+  "words": [
+    {
+      "word": "Pero",
+      "start": 0.0,
+      "end": 0.2,
+      "from": 0,
+      "to": 6
+    },
+    {
+      "word": "saqueó",
+      "start": 0.2,
+      "end": 0.6,
+      "from": 6,
+      "to": 18
+    },
+    {
+      "word": "bajo",
+      "start": 0.6,
+      "end": 0.78,
+      "from": 18,
+      "to": 23
+    },
+    {
+      "word": "feliz,",
+      "start": 0.78,
+      "end": 1.1,
+      "from": 23,
+      "to": 33
+    },
+    {
+      "word": "se",
+      "start": 1.5,
+      "end": 1.64,
+      "from": 45,
+      "to": 49
+    },
+    {
+      "word": "puso",
+      "start": 1.64,
+      "end": 1.9,
+      "from": 49,
+      "to": 57
+    },
+    {
+      "word": "de",
+      "start": 1.9,
+      "end": 2.02,
+      "from": 57,
+      "to": 61
+    },
+    {
+      "word": "pie",
+      "start": 2.02,
+      "end": 2.22,
+      "from": 61,
+      "to": 67
+    },
+    {
+      "word": "y",
+      "start": 2.22,
+      "end": 2.36,
+      "from": 67,
+      "to": 71
+    },
+    {
+      "word": "dijo.",
+      "start": 2.36,
+      "end": 2.58,
+      "from": 71,
+      "to": 77
+    }
+  ],
+  "pauses": [
+    {
+      "after": "feliz,",
+      "start": 1.1,
+      "end": 1.5,
+      "dur": 0.4
+    }
+  ]
+}

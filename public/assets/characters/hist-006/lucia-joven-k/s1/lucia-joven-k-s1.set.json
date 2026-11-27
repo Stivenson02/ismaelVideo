@@ -1,0 +1,115 @@
+{
+  "set": "lucia-joven-k-s1",
+  "source": "art-inbox/hist-006/LJK/sprite-s1.png",
+  "generated": "2026-11-25",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 740,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    65,
+    22,
+    447,
+    740
+  ],
+  "base": {
+    "name": "ruega",
+    "file": "lucia-joven-k-s1-ruega.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "llora",
+      "file": "lucia-joven-k-s1-llora.png",
+      "key": "key-chroma",
+      "pinnedTo": "ruega",
+      "changedVsPrev": 0.3738,
+      "changedVsBase": 0.3722,
+      "bbox": [
+        55,
+        12,
+        438,
+        556
+      ],
+      "align": {
+        "dx": 1.79,
+        "dy": 0.45,
+        "scale": 0.9981,
+        "rotDeg": 0.08,
+        "cc": 0.9974
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "mira",
+      "file": "lucia-joven-k-s1-mira.png",
+      "key": "key-chroma",
+      "pinnedTo": "llora",
+      "changedVsPrev": 0.4037,
+      "changedVsBase": 0.3732,
+      "bbox": [
+        53,
+        0,
+        453,
+        629
+      ],
+      "align": {
+        "dx": 2.84,
+        "dy": 3.67,
+        "scale": 0.9984,
+        "rotDeg": 0.037,
+        "cc": 0.9937
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paz",
+      "file": "lucia-joven-k-s1-paz.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.4955,
+      "changedVsBase": 0.4927,
+      "bbox": [
+        55,
+        0,
+        457,
+        753
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "ruega",
+      "llora",
+      "mira",
+      "paz"
+    ]
+  }
+}

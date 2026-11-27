@@ -1,0 +1,113 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-008/ZQ/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 753,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    6,
+    34,
+    505,
+    753
+  ],
+  "base": {
+    "name": "ansioso",
+    "file": "s1-ansioso.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "ansioso",
+      "changedVsPrev": 0.0279,
+      "changedVsBase": 0.0274,
+      "bbox": [
+        0,
+        70,
+        330,
+        670
+      ],
+      "align": {
+        "dx": -0.32,
+        "dy": 0.02,
+        "scale": 1.0002,
+        "rotDeg": 0.029,
+        "cc": 0.9987
+      },
+      "warnings": []
+    },
+    {
+      "name": "empina",
+      "file": "s1-empina.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.7828,
+      "changedVsBase": 0.7827,
+      "bbox": [
+        0,
+        1,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "frustrado",
+      "file": "s1-frustrado.png",
+      "key": "key-chroma",
+      "pinnedTo": "empina",
+      "changedVsPrev": 0.6328,
+      "changedVsBase": 0.3261,
+      "bbox": [
+        0,
+        16,
+        512,
+        758
+      ],
+      "align": {
+        "dx": 0.6,
+        "dy": 7.17,
+        "scale": 0.9952,
+        "rotDeg": 0.04,
+        "cc": 0.9984
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "ansioso",
+      "parpadeo",
+      "empina",
+      "frustrado"
+    ]
+  }
+}

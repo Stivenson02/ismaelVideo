@@ -1,0 +1,110 @@
+{
+  "set": "lucia-joven-s3",
+  "source": "art-inbox/hist-006/LJ/sprite-s3.png",
+  "generated": "2026-11-25",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 254,
+    "y": 751,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    49,
+    18,
+    458,
+    751
+  ],
+  "base": {
+    "name": "fuerza",
+    "file": "lucia-joven-s3-fuerza.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "mira",
+      "file": "lucia-joven-s3-mira.png",
+      "key": "key-chroma",
+      "pinnedTo": "fuerza",
+      "changedVsPrev": 0.0362,
+      "changedVsBase": 0.0325,
+      "bbox": [
+        188,
+        91,
+        383,
+        224
+      ],
+      "align": {
+        "dx": 1.62,
+        "dy": -0.22,
+        "scale": 0.9988,
+        "rotDeg": 0.063,
+        "cc": 0.9992
+      },
+      "warnings": []
+    },
+    {
+      "name": "apaga",
+      "file": "lucia-joven-s3-apaga.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.0766,
+      "changedVsBase": 0.0741,
+      "bbox": [
+        82,
+        7,
+        383,
+        274
+      ],
+      "align": {
+        "dx": -0.22,
+        "dy": -0.01,
+        "scale": 1.0008,
+        "rotDeg": -0.059,
+        "cc": 0.9986
+      },
+      "warnings": []
+    },
+    {
+      "name": "vacia",
+      "file": "lucia-joven-s3-vacia.png",
+      "key": "key-chroma",
+      "pinnedTo": "apaga",
+      "changedVsPrev": 0.6491,
+      "changedVsBase": 0.6474,
+      "bbox": [
+        36,
+        1,
+        469,
+        768
+      ],
+      "align": {
+        "dx": 10.55,
+        "dy": 6.68,
+        "scale": 0.9778,
+        "rotDeg": 0.318,
+        "cc": 0.8645
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s3.png",
+    "grid": "2x2",
+    "frames": [
+      "fuerza",
+      "mira",
+      "apaga",
+      "vacia"
+    ]
+  }
+}

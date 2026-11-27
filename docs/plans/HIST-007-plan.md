@@ -1,7 +1,7 @@
 # Plan de producción — HIST-007
 
 **Historia:** Testimonio — Esteban: Dejé de señalar
-**Documento fuente:** `docs/testimonios/esteban-dejar-de-senalar.md`. Brief "Preparación para plan — HIST-007 (animatic)" (2026-11-23).
+**Documento fuente:** `docs/hilos/esteban-dejar-de-senalar.md`. Brief "Preparación para plan — HIST-007 (animatic)" (2026-11-23).
 **Estado:** `plan-approved` (2026-11-23), por la persona: «apruebo el plan, ejecútalo con la música». Incluye el ajuste de música y efectos (ver «Ajuste aprobado: música y efectos»). **Ajustes del review-01 ejecutados (2026-11-24): `review-02`** (ver «Ejecución de los ajustes del review-01»). **`review-02` aprobado por la persona (2026-11-24)** y pasado a video final (ver «Aprobación y video final»).
 **Objetivo:** `animatic` de revisión de la **versión larga (YouTube)**, con piezas por capas y sprites aprobadas para animatic y los 24 audios de Fish como voz de referencia. No es video final ni publicable.
 **Formato:** 1080 × 1920, 30 fps, H.264. **10 534 cuadros (5:51,1)** = 10 504 de escenas con voz y remate + 30 del sting integrado.
@@ -16,7 +16,7 @@ Montar el guion v2 aprobado en una composición Remotion nueva, `EstebanDejeDeSe
 
 Además, trae una novedad: el **inserto de la app de Ismael**, animado en vivo con los componentes de `src/video/brand/app/`.
 
-El animatic sirve para revisar el ritmo de casi seis minutos, la armonía del tono, la dignidad de la hija, la sincronía entre voz y gesto, la lectura en móvil, el inserto de la app y el bucle visual del despacho. La fuente de los tiempos es la hoja de animación (`docs/testimonios/esteban-dejar-de-senalar-preproduccion.md` §6); este plan la convierte en tareas.
+El animatic sirve para revisar el ritmo de casi seis minutos, la armonía del tono, la dignidad de la hija, la sincronía entre voz y gesto, la lectura en móvil, el inserto de la app y el bucle visual del despacho. La fuente de los tiempos es la hoja de animación (`docs/hilos/esteban-dejar-de-senalar-preproduccion.md` §6); este plan la convierte en tareas.
 
 ## Fuentes aprobadas y fuera de alcance
 
@@ -157,7 +157,7 @@ Cuadros globales a 30 fps. Los cortes de sprite, las claves de cámara, la luz y
 
 ## Textos en pantalla (para `story.ts`)
 
-El texto sale del guion de voz (`docs/testimonios/esteban-dejar-de-senalar-voz.md`), nunca de la transcripción.
+El texto sale del guion de voz (`docs/hilos/esteban-dejar-de-senalar-voz.md`), nunca de la transcripción.
 
 - **Subtítulos:** una frase por bloque, o media si es larga, entrando en la primera palabra de cada frase según su `.words.json`. Cada bloque dura hasta el siguiente, con un máximo de 200 cuadros, y se apaga en los silencios.
   - Se generan con un script local de un solo uso, que no se agrega al repositorio: alinea las frases del guion con las palabras medidas y el resultado se copia como constantes.
@@ -228,7 +228,7 @@ Todos son campos opcionales. Sin ellos, HIST-002 y HIST-004 se dibujan igual que
 
 ### 7. `CODE` (panel, opcional): enlaces y estado en el panel local
 Antes de tocarlo, leer la guía aplicable de `node_modules/next/dist/docs/`.
-- `src/app/documento/[tipo]/[code]/page.tsx` solo conoce los documentos de HIST-001 y HIST-002. Agregar HIST-004 y HIST-007, para que "Abrir plan completo" funcione. El documento de HIST-007 es `docs/testimonios/esteban-dejar-de-senalar.md`.
+- `src/app/documento/[tipo]/[code]/page.tsx` solo conoce los documentos de HIST-001 y HIST-002. Agregar HIST-004 y HIST-007, para que "Abrir plan completo" funcione. El documento de HIST-007 es `docs/hilos/esteban-dejar-de-senalar.md`.
 - En `src/lib/stories.ts`, `statusLabel` busca «aprobado» antes que `plan-draft` o `ready-for-plan`. Por eso hoy HIST-007 sale como "Aprobado". Revisar los estados técnicos primero.
 
 ### 8. `RENDER`
@@ -402,7 +402,7 @@ El plan dejaba el animatic sin música porque no había pistas con licencia. Ant
 
 ## Ajustes pedidos en review-01 (2026-11-24)
 
-La persona vio `review-01` («quedó excelente, una maravilla») y pidió ajustes. El detalle está en [`recursos`](../testimonios/esteban-dejar-de-senalar-recursos.md), en «Ajustes del review-01».
+La persona vio `review-01` («quedó excelente, una maravilla») y pidió ajustes. El detalle está en [`recursos`](../hilos/esteban-dejar-de-senalar-recursos.md), en «Ajustes del review-01».
 
 - **Hechos en el código:**
   - **Destello entre subtítulos:** `Composition.tsx` calcula una presencia suave del texto (rampas de 12 cuadros) y el degradado ya no se apaga entre frases.
@@ -415,7 +415,7 @@ La persona vio `review-01` («quedó excelente, una maravilla») y pidió ajuste
 
 ## Ejecución de los ajustes del review-01 → `review-02` (2026-11-24)
 
-La persona generó con su agente las 12 imágenes de la Fase 7 y las aprobó el 2026-11-24 («ya los miré, aprobados»). Pidió correr todo hasta el render. Se procesaron (ver [`preproduccion`](../testimonios/esteban-dejar-de-senalar-preproduccion.md) §8) y se montaron así:
+La persona generó con su agente las 12 imágenes de la Fase 7 y las aprobó el 2026-11-24 («ya los miré, aprobados»). Pidió correr todo hasta el render. Se procesaron (ver [`preproduccion`](../hilos/esteban-dejar-de-senalar-preproduccion.md) §8) y se montaron así:
 
 **P3 en cuatro tiempos que se funden** (`shots.ts`, `p03a`–`p03d`, fundidos de 10–14 cuadros, cámara continua):
 
@@ -462,9 +462,9 @@ La pareja va a la derecha (x 730, alto 1050): la hoja de los recién casados toc
 
 ## Aprobación y video final (2026-11-24)
 
-- **Aprobación:** la persona usuaria vio `review-02` y lo aprobó: «ya vi, perfecto quedó». Pidió pasarlo a producción final, cerrar y preparar la publicación en YouTube. Registro en [`esteban-dejar-de-senalar-review-02.md`](../testimonios/esteban-dejar-de-senalar-review-02.md).
+- **Aprobación:** la persona usuaria vio `review-02` y lo aprobó: «ya vi, perfecto quedó». Pidió pasarlo a producción final, cerrar y preparar la publicación en YouTube. Registro en [`esteban-dejar-de-senalar-review-02.md`](../hilos/esteban-dejar-de-senalar-review-02.md).
 - **Video final:** la composición `EstebanDejeDeSenalarPublicacion` es la misma `EstebanDejeDeSenalar` con `review: false`, sin la etiqueta «ANIMATIC DE REVISIÓN» y sin otro cambio. Se renderiza con `npm run render:esteban-publicacion` a `public/videos/ismael-007-esteban-dejar-de-senalar-publicacion.mp4`.
 - **No se ampliaron las hojas ×2.** Igual que en HIST-004, la persona aprobó el video tal como se ve. Las observaciones de «Pendientes y riesgos (review-02)» quedan como mejoras opcionales.
 - **Miniatura de YouTube:** `EstebanDejeDeSenalarMiniatura` (1920 × 1080, `src/video/testimonios/esteban-dejar-de-senalar/Cover.tsx`), con `npm run render:esteban-miniatura` a `public/assets/social/hist-007/youtube-miniatura.png`. Es una propuesta: Esteban del gancho señalando hacia el título, «TESTIMONIO REAL» y el símbolo oficial.
 - **Cierre:** [`HIST-007-copy-youtube.md`](../deliveries/HIST-007-copy-youtube.md). Listo para publicar: Esteban dio su autorización por escrito en WhatsApp (2026-11-24).
-- **Eco:** base en [`esteban-dejar-de-senalar-ecos.md`](../testimonios/esteban-dejar-de-senalar-ecos.md), pendiente de aprobación.
+- **Eco:** base en [`esteban-dejar-de-senalar-ecos.md`](../hilos/esteban-dejar-de-senalar-ecos.md), pendiente de aprobación.

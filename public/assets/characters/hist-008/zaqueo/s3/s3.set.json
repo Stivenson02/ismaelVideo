@@ -1,0 +1,113 @@
+{
+  "set": "s3",
+  "source": "art-inbox/hist-008/ZQ/sprite-s3.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 740,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    0,
+    72,
+    512,
+    740
+  ],
+  "base": {
+    "name": "mira",
+    "file": "s3-mira.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "sorpresa",
+      "file": "s3-sorpresa.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.1264,
+      "changedVsBase": 0.1199,
+      "bbox": [
+        9,
+        95,
+        512,
+        730
+      ],
+      "align": {
+        "dx": 0.25,
+        "dy": -0.02,
+        "scale": 1.0003,
+        "rotDeg": 0.038,
+        "cc": 0.9971
+      },
+      "warnings": []
+    },
+    {
+      "name": "yo",
+      "file": "s3-yo.png",
+      "key": "key-chroma",
+      "pinnedTo": "sorpresa",
+      "changedVsPrev": 0.395,
+      "changedVsBase": 0.3801,
+      "bbox": [
+        0,
+        71,
+        512,
+        747
+      ],
+      "align": {
+        "dx": 0.84,
+        "dy": -1.1,
+        "scale": 1.0002,
+        "rotDeg": -0.006,
+        "cc": 0.9987
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "alegria",
+      "file": "s3-alegria.png",
+      "key": "key-chroma",
+      "pinnedTo": "yo",
+      "changedVsPrev": 0.7752,
+      "changedVsBase": 0.7751,
+      "bbox": [
+        0,
+        61,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s3.png",
+    "grid": "2x2",
+    "frames": [
+      "mira",
+      "sorpresa",
+      "yo",
+      "alegria"
+    ]
+  }
+}

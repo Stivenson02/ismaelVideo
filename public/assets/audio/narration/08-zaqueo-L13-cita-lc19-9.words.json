@@ -1,0 +1,70 @@
+{
+  "audio": "public/assets/audio/narration/08-zaqueo-L13-cita-lc19-9.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.142,
+  "fps": 30,
+  "frames": 65,
+  "speechStart": 0.0,
+  "speechEnd": 1.74,
+  "text": "Hoy ha venido la salvación a esta casa.",
+  "words": [
+    {
+      "word": "Hoy",
+      "start": 0.0,
+      "end": 0.24,
+      "from": 0,
+      "to": 7
+    },
+    {
+      "word": "ha",
+      "start": 0.24,
+      "end": 0.34,
+      "from": 7,
+      "to": 10
+    },
+    {
+      "word": "venido",
+      "start": 0.34,
+      "end": 0.64,
+      "from": 10,
+      "to": 19
+    },
+    {
+      "word": "la",
+      "start": 0.64,
+      "end": 0.76,
+      "from": 19,
+      "to": 23
+    },
+    {
+      "word": "salvación",
+      "start": 0.76,
+      "end": 1.28,
+      "from": 23,
+      "to": 38
+    },
+    {
+      "word": "a",
+      "start": 1.28,
+      "end": 1.38,
+      "from": 38,
+      "to": 41
+    },
+    {
+      "word": "esta",
+      "start": 1.38,
+      "end": 1.54,
+      "from": 41,
+      "to": 46
+    },
+    {
+      "word": "casa.",
+      "start": 1.54,
+      "end": 1.74,
+      "from": 46,
+      "to": 52
+    }
+  ],
+  "pauses": []
+}

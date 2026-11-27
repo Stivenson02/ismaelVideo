@@ -1,0 +1,110 @@
+{
+  "set": "lucia-adulta-s3",
+  "source": "art-inbox/hist-006/LA/sprite-s3.png",
+  "generated": "2026-11-25",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 756,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    45,
+    18,
+    468,
+    756
+  ],
+  "base": {
+    "name": "lee",
+    "file": "lucia-adulta-s3-lee.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "lucia-adulta-s3-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "lee",
+      "changedVsPrev": 0.0984,
+      "changedVsBase": 0.0888,
+      "bbox": [
+        37,
+        11,
+        461,
+        670
+      ],
+      "align": {
+        "dx": 0.33,
+        "dy": -0.04,
+        "scale": 1.0019,
+        "rotDeg": -0.018,
+        "cc": 0.9977
+      },
+      "warnings": []
+    },
+    {
+      "name": "sonrie",
+      "file": "lucia-adulta-s3-sonrie.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.2148,
+      "changedVsBase": 0.2349,
+      "bbox": [
+        37,
+        3,
+        461,
+        670
+      ],
+      "align": {
+        "dx": 2.8,
+        "dy": 0.8,
+        "scale": 0.9999,
+        "rotDeg": -0.03,
+        "cc": 0.9985
+      },
+      "warnings": []
+    },
+    {
+      "name": "ajusta",
+      "file": "lucia-adulta-s3-ajusta.png",
+      "key": "key-chroma",
+      "pinnedTo": "sonrie",
+      "changedVsPrev": 0.3927,
+      "changedVsBase": 0.3464,
+      "bbox": [
+        29,
+        8,
+        461,
+        766
+      ],
+      "align": {
+        "dx": -0.67,
+        "dy": 0.07,
+        "scale": 1.0041,
+        "rotDeg": 0.043,
+        "cc": 0.9982
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s3.png",
+    "grid": "2x2",
+    "frames": [
+      "lee",
+      "parpadeo",
+      "sonrie",
+      "ajusta"
+    ]
+  }
+}

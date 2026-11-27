@@ -1,5 +1,7 @@
 # Testimonios animados
 
+> **Desde 2026-11-26 (decisión de la persona usuaria):** Testimonios es solo lo que **la gente cuenta por la app de Ismael** (o por WhatsApp): cada testimonio va solo, sin relación con otros, no se añaden hechos y en pantalla dice «Testimonio real». Las historias que se conectan entre sí pasaron a su propio programa, **[Los Hilos de Dios](../hilos/README.md)** (Lucía `HIST-006`, Esteban `HIST-007` y Rosa `HIST-012`). Cada historia va a uno de los dos programas, nunca a ambos, para no contar lo mismo dos veces; de los dos nacen Ecos. Las reglas de esta página (voz, anonimato, permiso, la app, el narrador a cámara, la plantilla) valen para los dos programas; Hilos solo cambia lo que dice su README.
+
 Segunda línea de contenido de Ismael (desde 2026-11-19): **historias reales de personas, contadas en primera persona y animadas** con el mismo estilo 2D moderno y la misma técnica de sprites y capas de los episodios bíblicos. Referencia de formato: los testimonios animados de El Lugar de Su Presencia.
 
 - **Cómo llegan:** la persona **escribe** su testimonio y la persona usuaria lo pasa al agente. Desde ahí se trabaja igual que un episodio bíblico: historia → guion (gancho, orden, giros) → recursos y guion de voz → artes y audios → preproducción → animación.
@@ -8,9 +10,10 @@ Segunda línea de contenido de Ismael (desde 2026-11-19): **historias reales de 
 - **Programa de YouTube (desde 2026-11-20):** los testimonios salen **largos en YouTube**, porque a la gente le gusta escuchar testimonios. Todo testimonio se produce primero como **versión larga**; cuando está producida y aprobada, de ella se saca un **guion base para los Ecos** (Reels y Shorts de Instagram y YouTube). Así no se escriben ni se producen dos versiones a la vez (decisión del 2026-11-22).
   - **Versión larga (YouTube):** vertical 9:16 (1080 × 1920), con la duración que dé el texto: en la práctica **de 3 a 8 min (unas 450 a 1.200 palabras a 150 por minuto)**, con el cierre de marca. No se rellena ni se añaden hechos para alargarla. Formato y duración son propuesta, por confirmar.
   - **Ecos del testimonio (Reel/Short):** **45–60 s** (hasta 90 s si la historia lo pide), con el cierre de marca de ~1 s. Se arman **después** de que la larga esté producida y aprobada, como un guion base con fragmentos exactos de la larga: el momento más fuerte, el encuentro y una **frase remate** (reflexión de una frase, dicha y en pantalla). Sin hechos nuevos, y se aprueban aparte.
+  - **Ecos de testimonios e Hilos (decisión de la persona, 2026-11-26):** se pueden producir, pero quedan **locales y sin publicar**: se sienten largos y vuelven a contar la misma historia. Quizás más adelante, solo como Reel de Instagram, para atraer al video original; no van a YouTube. Los Ecos que se publican son las **historias bíblicas cortas**, que caben en un Short y un Reel.
   - La larga y los Ecos comparten el código `HIST-###` y el documento; cada uno se registra y se cierra por separado.
   - **Orden de producción (decisión del 2026-11-22, desde HIST-006 y para todos los testimonios):** se produce primero la versión larga. Cuando está terminada, los Ecos se sacan de ella con fragmentos exactos de sus audios y planos, sin artes ni voces nuevos. El Eco solo lleva su propio cierre (frase remate y sting) y su portada.
-- **Código y registro:** el mismo índice de los episodios (`docs/episodes/INDEX.md`, código `HIST-###`, nombre "Testimonio — <alias>: …"). El documento de cada testimonio vive en esta carpeta, ya anonimizado. El texto original queda en `art-inbox/<hist>/TEXTO/`, que no se sube a git.
+- **Código y registro:** el mismo índice de los episodios (`docs/episodes/INDEX.md`, código `HIST-###`, nombre "Testimonio — <alias>: …"; en Hilos, "Los Hilos de Dios · Cap N — <alias>: …" y el documento en `docs/hilos/`). El documento de cada testimonio vive en esta carpeta, ya anonimizado. El texto original queda en `art-inbox/<hist>/TEXTO/`, que no se sube a git.
 - **Estilo:** sección "Línea de testimonios" de [`../DIRECCION-VISUAL.md`](../DIRECCION-VISUAL.md), con referencias en `public/assets/concepts/testimonios/estilo/`.
 - **Personas con cara, nunca en silueta (decisión del 2026-11-22):** es animación con nuestro estilo y nada es real; todo personaje humano se inventa con cara y sin parecido con nadie real. La silueta queda solo para los seres santos (Dios, ángeles). Un tercero delicado puede no dibujarse.
 
@@ -19,6 +22,7 @@ Segunda línea de contenido de Ismael (desde 2026-11-19): **historias reales de 
 - **Se arma la historia, no se transcribe.** Las personas no son expertas: mandan su historia como se la escribirían a un amigo. El equipo la ordena, la parafrasea, mejora la expresión y la dramatiza **sin alterar lo que pasó**, para que enganche y muestre su esencia. No se añaden hechos. Es para YouTube y para la familia: tono sobrio y sin detalles que la historia no necesite.
 - **Permiso (decisión del 2026-11-24): sin trabas.** Si alguien manda su testimonio, es porque acepta que se cuente y se publique (video largo y Ecos). La persona usuaria está en contacto constante con quien lo da y se encarga de esa comunicación. No se pide autorización escrita ni constancia, y el permiso no bloquea ninguna etapa ni la publicación. Los testimonios llegan por un canal de WhatsApp, donde las personas también dicen sí o no.
 - **Más adelante:** se quiere recoger testimonios **dentro de la app de Ismael**. Ese flujo se diseñará cuando llegue el caso; mientras tanto aplica la misma regla.
+- **Duración de la versión larga: más de 3:00 (lección de HIST-006, 2026-11-27).** La larga es vertical, y YouTube clasifica como Short todo vertical de hasta 3:00; un Short ya subido no se puede convertir. Apunta a 3:03 o más, con una pantalla final si hace falta. Detalle en [`../hilos/README.md`](../hilos/README.md) § Duración.
 
 ## La app de Ismael en los testimonios (decisión del 2026-11-22)
 
@@ -31,6 +35,22 @@ La persona decidió llevar a los testimonios lo preparado para la serie de Ana: 
 - **Pantallas recreadas, no capturas (decisión de la persona, 2026-11-23):** las pantallas de la app se dibujan con la réplica de `src/video/brand/app/` (paleta «Alba», Lora y Geist, copiadas en modo lectura de la rama `dev` de `../ismael`). Se ven igual que la app, con una cuenta de demostración, y se pueden animar (desplazar, resaltar el versículo, el «pum» al celular). Los versículos van en RV1960 tomados de bolls.life, la fuente de la app. La guía de la réplica es **contenido de ejemplo escrito por el equipo** (en la app la genera la IA). Las imágenes fijas para revisar salen de las composiciones `App-de-Ismael` de Remotion, en `art-inbox/<hist>/APP/`; las aprobadas se copian a `public/assets/brand/app-screens/`. `$ismv-recursos` deja una ficha por pantalla en el documento de prompts y `$ismv-artes` la crea junto con los demás artes.
 - **El pasaje en pantalla lo elige el equipo**; no son palabras de la persona. Se confirma contra RVR1960.
 - Primer caso: `HIST-007` ([`esteban-dejar-de-senalar.md`](esteban-dejar-de-senalar.md)).
+
+## El narrador a cámara, con la boca sincronizada (decisión del 2026-11-24)
+
+En los testimonios, los tramos largos en los que solo sale el protagonista haciendo gestos aburren. La persona pidió intercalar **al protagonista de hoy contando su historia a cámara**, como en una entrevista, con la boca sincronizada a la voz (*lip-sync*). Es la excepción a «la persona narra, no habla en cuadro» (`docs/DIRECCION-VISUAL.md`) y a la regla de no animar bocas de `AGENTS.md`: aquí el narrador es el protagonista.
+
+- **En los recursos (`$ismv-recursos`)**, todo testimonio propone esta fase, que **aprueba la persona con los artes**:
+  - una **base del narrador de hoy** en plano medio corto, de frente y mirando a cámara, editada desde la base del protagonista adulto;
+  - un **parpadeo** y **cinco bocas** (entreabierta, «a», «e», «o» y «f»; la boca cerrada de la base sirve para «m», «b», «p» y los silencios);
+  - opcionalmente una **sonrisa serena** para después del remate.
+
+  Son 7 u 8 imágenes. Los prompts son los de `esteban-dejar-de-senalar-prompts.md` (Fase 7, EPH) cambiando solo la ficha del personaje, y el documento de recursos marca los **tramos a cámara** (unos 30–55 s del video). Un caso: `lucia-dios-no-me-solto-prompts.md` (Fase 7, LAH).
+- **Dónde:** el protagonista de hoy, en el lugar de su presente (despacho, hogar). Nunca dentro de la dramatización del pasado.
+- **En la preproducción:** la base y las ediciones se procesan con `ismv_prep.py set`, con `regions` limitadas a la boca y la mandíbula (el generador suele mover las cejas). Los cortes de boca salen de los `*.words.json` con `ismv_prep.py boca … --out bocas.json`.
+- **En la composición:** `aCamara()` (cuerpo, cara opcional, boca y parpadeo apilados) en `src/video/testimonios/esteban-dejar-de-senalar/shots.ts`. Método en `docs/technical/ANIMACION-POR-CAPAS.md`.
+- **Subtítulos:** arriba o abajo según el plano, sin tapar la cara.
+- Primer caso: `HIST-007` (`review-02`).
 
 ## Paso a paso
 

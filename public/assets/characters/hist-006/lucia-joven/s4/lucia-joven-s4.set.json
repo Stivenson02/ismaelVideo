@@ -1,0 +1,114 @@
+{
+  "set": "lucia-joven-s4",
+  "source": "art-inbox/hist-006/LJ/sprite-s4.png",
+  "generated": "2026-11-25",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 236,
+    "y": 761,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    13,
+    20,
+    460,
+    761
+  ],
+  "base": {
+    "name": "maleta",
+    "file": "lucia-joven-s4-maleta.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "mira",
+      "file": "lucia-joven-s4-mira.png",
+      "key": "key-chroma",
+      "pinnedTo": "maleta",
+      "changedVsPrev": 0.3723,
+      "changedVsBase": 0.3608,
+      "bbox": [
+        2,
+        8,
+        450,
+        768
+      ],
+      "align": {
+        "dx": -0.56,
+        "dy": 1.21,
+        "scale": 0.9957,
+        "rotDeg": -0.115,
+        "cc": 0.9968
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "aprieta",
+      "file": "lucia-joven-s4-aprieta.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.6463,
+      "changedVsBase": 0.6275,
+      "bbox": [
+        2,
+        7,
+        474,
+        768
+      ],
+      "align": {
+        "dx": -2.29,
+        "dy": 3.05,
+        "scale": 1.0019,
+        "rotDeg": -0.244,
+        "cc": 0.8105
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "respira",
+      "file": "lucia-joven-s4-respira.png",
+      "key": "key-chroma",
+      "pinnedTo": "aprieta",
+      "changedVsPrev": 0.6522,
+      "changedVsBase": 0.5689,
+      "bbox": [
+        2,
+        9,
+        476,
+        768
+      ],
+      "align": {
+        "dx": -9.99,
+        "dy": -8.78,
+        "scale": 1.0195,
+        "rotDeg": 1.172,
+        "cc": 0.8421
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s4.png",
+    "grid": "2x2",
+    "frames": [
+      "maleta",
+      "mira",
+      "aprieta",
+      "respira"
+    ]
+  }
+}

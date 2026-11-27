@@ -1,0 +1,162 @@
+{
+  "set": "esteban-pr1",
+  "source": "art-inbox/hist-006/EP/sprite-predica1.png",
+  "generated": "2026-11-26",
+  "canvas": {
+    "width": 418,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 208,
+    "y": 619,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    24,
+    14,
+    391,
+    619
+  ],
+  "base": {
+    "name": "atiende",
+    "file": "esteban-pr1-atiende.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "palma",
+      "file": "esteban-pr1-palma.png",
+      "key": "key-chroma",
+      "pinnedTo": "atiende",
+      "changedVsPrev": 0.2845,
+      "changedVsBase": 0.2845,
+      "bbox": [
+        13,
+        3,
+        392,
+        464
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": []
+    },
+    {
+      "name": "brazos",
+      "file": "esteban-pr1-brazos.png",
+      "key": "key-chroma",
+      "pinnedTo": "palma",
+      "changedVsPrev": 0.7517,
+      "changedVsBase": 0.7566,
+      "bbox": [
+        0,
+        2,
+        418,
+        627
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "indice",
+      "file": "esteban-pr1-indice.png",
+      "key": "key-chroma",
+      "pinnedTo": "brazos",
+      "changedVsPrev": 0.7928,
+      "changedVsBase": 0.3363,
+      "bbox": [
+        6,
+        0,
+        402,
+        464
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "pecho",
+      "file": "esteban-pr1-pecho.png",
+      "key": "key-chroma",
+      "pinnedTo": "indice",
+      "changedVsPrev": 0.3936,
+      "changedVsBase": 0.3778,
+      "bbox": [
+        13,
+        4,
+        402,
+        464
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "abarca",
+      "file": "esteban-pr1-abarca.png",
+      "key": "key-chroma",
+      "pinnedTo": "pecho",
+      "changedVsPrev": 0.8018,
+      "changedVsBase": 0.7861,
+      "bbox": [
+        0,
+        3,
+        418,
+        627
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 418x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-predica1.png",
+    "grid": "3x2",
+    "frames": [
+      "atiende",
+      "palma",
+      "brazos",
+      "indice",
+      "pecho",
+      "abarca"
+    ]
+  }
+}

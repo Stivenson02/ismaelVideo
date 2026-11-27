@@ -1,0 +1,160 @@
+{
+  "set": "trio-nina",
+  "source": "art-inbox/hist-006/P2/trio-nina.png",
+  "generated": "2026-11-26",
+  "canvas": {
+    "width": 627,
+    "height": 418
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 322,
+    "y": 393,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    133,
+    24,
+    512,
+    393
+  ],
+  "base": {
+    "name": "paso1",
+    "file": "trio-nina-paso1.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "paso2",
+      "file": "trio-nina-paso2.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso1",
+      "changedVsPrev": 0.2588,
+      "changedVsBase": 0.2588,
+      "bbox": [
+        120,
+        13,
+        524,
+        404
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": []
+    },
+    {
+      "name": "paso3",
+      "file": "trio-nina-paso3.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso2",
+      "changedVsPrev": 0.3851,
+      "changedVsBase": 0.353,
+      "bbox": [
+        120,
+        6,
+        527,
+        404
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso4",
+      "file": "trio-nina-paso4.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso3",
+      "changedVsPrev": 0.3097,
+      "changedVsBase": 0.2377,
+      "bbox": [
+        120,
+        12,
+        524,
+        404
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso5",
+      "file": "trio-nina-paso5.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso4",
+      "changedVsPrev": 0.298,
+      "changedVsBase": 0.2705,
+      "bbox": [
+        119,
+        13,
+        523,
+        404
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": []
+    },
+    {
+      "name": "paso6",
+      "file": "trio-nina-paso6.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso5",
+      "changedVsPrev": 0.3543,
+      "changedVsBase": 0.3213,
+      "bbox": [
+        121,
+        9,
+        526,
+        404
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 627x418: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "trio-nina.png",
+    "grid": "2x3",
+    "frames": [
+      "paso1",
+      "paso2",
+      "paso3",
+      "paso4",
+      "paso5",
+      "paso6"
+    ]
+  }
+}

@@ -453,7 +453,7 @@ def set_manifest(base: np.ndarray, prefix: str, src: Path, scale: float, base_na
     }
 
 
-def stabilize_sequence(base, base_name, frames, cfg, thr, stabilize, out, prefix, align_limit, big_change_msg):
+def stabilize_sequence(base, base_name, frames, cfg, thr, stabilize, out, prefix, align_limit, big_change_msg, align=True):
     """Registra cada cuadro contra la base y fija lo que no cambió al cuadro anterior (o a la base).
 
     frames: [(nombre, RGBA premultiplicado, info)]. Escribe los PNG y devuelve
@@ -462,7 +462,11 @@ def stabilize_sequence(base, base_name, frames, cfg, thr, stabilize, out, prefix
     entries, qa_items, done = [], [], {base_name: base}
     prev_name, prev = base_name, base
     for name, mov, info in frames:
-        aligned, warp, cc = align_to(base, mov, limit=align_limit)
+        if align:
+            aligned, warp, cc = align_to(base, mov, limit=align_limit)
+        else:  # cuadros crudos de la hoja (ciclos de caminata, atril fijo): sin registro contra la base
+            aligned = mov if mov.shape[:2] == base.shape[:2] else resize(mov, (base.shape[1], base.shape[0]))
+            warp, cc = np.eye(2, 3, dtype=np.float32), 1.0
         ref = prev if cfg.get("chain", True) else base
         m, st = change_mask(ref, aligned, thr)
         boxes = matches(name + ".png", cfg.get("regions"))
@@ -625,7 +629,7 @@ def cmd_sprites(args) -> None:
         cells[0], names[0], [(names[i], cells[i], info) for i in range(1, n)], cfg, args.threshold,
         not args.no_stabilize, out, prefix, 0.10,
         "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador "
-        "redibujó la figura (revisar)")
+        "redibujó la figura (revisar)", align=not args.no_align)
     manifest["poses"] = entries
     (out / f"{prefix}.set.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), "utf-8")
     qa_sheet([(names[0], cells[0], None)] + qa_items, qa_dir / f"{prefix}-qa.png")
@@ -1079,6 +1083,7 @@ def main() -> None:
     s.add_argument("--threshold", type=float, default=0.11)
     s.add_argument("--mode", default="auto")
     s.add_argument("--no-stabilize", action="store_true")
+    s.add_argument("--no-align", action="store_true", help="no registrar cada cuadro contra el primero (ciclos de caminata: respeta pies y rebote tal como vienen)")
     s.set_defaults(fn=cmd_sprites)
 
     s = sub.add_parser("sheet", help="Separa una hoja de expresiones en celdas iguales con alfa")

@@ -29,7 +29,7 @@ Convierte una historia aprobada en un guion corto, claro y narrable para un Reel
 
 ## Testimonios
 
-Si el código es un testimonio (nombre "Testimonio —", documento en `docs/testimonios/`), parte del enfoque aprobado en `ismv-testimonio` y aplica estas reglas en lugar de las de cita bíblica:
+Si el código es un testimonio (nombre "Testimonio —", documento en `docs/testimonios/`) o un capítulo de **Los Hilos de Dios** (nombre "Los Hilos de Dios · Cap N —", documento en `docs/hilos/`), parte del enfoque aprobado en `ismv-testimonio` y aplica estas reglas en lugar de las de cita bíblica. **En Hilos** (`docs/hilos/README.md`), lee antes `docs/hilos/UNIVERSO.md` para no contradecir lo ya contado; el guion puede añadir cruces con otros capítulos (márcalos en notas como cruce **del universo**), pero no altera lo central de la vida de la persona; el aviso en pantalla es «Inspirado en historias reales · nombre cambiado · voz recreada» y, al aprobarse el guion, actualiza `UNIVERSO.md`:
 
 - **Primera persona** ("Yo…"): es la persona contando su historia, aunque la voz la lea ella o la genere Fish. **Una sola voz, la de quien cuenta** (decisión de la persona, 2026-11-22): lo que dijeron otros va con palabras reportadas por esa voz, nunca con otra voz. Habla como habla la gente, no como un sermón.
 - **Solo hechos del texto.** Puedes resumir, ordenar, parafrasear y mejorar la expresión (la persona no es experta) y dramatizar sin alterar lo que pasó, pero no añadir hechos, diálogos, lugares ni emociones que la persona no contó. Conserva casi literales sus frases más fuertes cuando funcionen. Tono sobrio y familiar: es para YouTube. (Decisión de la persona, 2026-11-22.)
@@ -50,7 +50,19 @@ Si el código es un testimonio (nombre "Testimonio —", documento en `docs/test
 - **Personas con cara en el desglose visual:** nunca propongas siluetas para personas (la familia, los niños, los grupos): son personajes inventados con cara (decisión de la persona, 2026-11-22). La silueta queda para los seres santos (Dios, ángeles). Si un tercero delicado no conviene dibujarlo, dilo en el desglose.
 - **Sensibles:** sanidad contada como su experiencia, sin consejo médico; nada gráfico. Las palabras delicadas para las plataformas se parafrasean y se anotan.
 - ✋ Además de la aprobación de la persona usuaria, recomienda que **quien dio el testimonio confirme el guion** ("¿así lo contarías tú?") antes de grabar o generar la voz. Regístralo en el documento.
-- Guarda el guion en `docs/testimonios/<slug>.md`, con el mismo desglose de abajo. Después sigue `$ismv-recursos HIST-###`, que entrega los prompts y el guion de voz por audios.
+- Guarda el guion en `docs/testimonios/<slug>.md` (o `docs/hilos/<slug>.md` en Hilos), con el mismo desglose de abajo. Después sigue `$ismv-recursos HIST-###`, que entrega los prompts y el guion de voz por audios.
+
+## Dios oye
+
+Si el código es un episodio de **Dios oye** (nombre «Dios oye · Cap N —», documento en `docs/dios-oye/`), lee antes `docs/dios-oye/README.md` y aplica estas reglas en lugar de las del Reel:
+- **Duración:** de 6 a 9 min, a unas 140 palabras por minuto (de 850 a 1.250 palabras). No rellenes para alargar.
+- **Estructura** (README §2): gancho con el dolor dicho a quien mira (0–25 s, sin presentación ni logo) → el dolor con nombre, sin juzgar → historia 1 → historia 2 opcional → «lo que dice el texto» (dos o tres versículos en pantalla con su referencia) → «Para estos días» (el plan de lectura en la app) → frase remate → «Dios oye» → sting. Escribe primero el gancho y la frase remate.
+- **Una sola voz, en segunda persona** («Tú también le prometiste…»). Lo que dicen Jesús u otros personajes va como **cita bíblica** marcada (RVR1960) dicha por el narrador. **Jesús solo dice lo que dice la Biblia**: no inventes palabras de Jesús ni de Dios.
+- **«Para estos días» es la única invitación hablada:** una o dos frases que invitan a leer los pasajes en la app, sin prometer lo que la app no hace. No añadas otro CTA.
+- **Desglose en 16:9:** propone planos horizontales, con la acción en el centro para el corte vertical del Eco. Marca en el desglose qué tramo de la historia bíblica sirve como Eco (de 30 a 45 s, con su propia frase remate).
+- **Temas delicados:** sin consejo médico ni psicológico y sin promesas de sanidad. Si el tema es agotamiento o desesperanza, deja anotada la línea de ayuda para la descripción.
+- **El presente es de un protagonista fijo** (Camila o Sebastián, `docs/dios-oye/PERSONAJES.md`): usa su vida tal como está definida ahí y no le añadas rasgos ni hechos que contradigan su ficha. El narrador le habla a quien mira, no al personaje.
+- Guarda el guion en `docs/dios-oye/<slug>.md`. Las reglas de citas, paráfrasis y palabras delicadas de arriba siguen valiendo.
 
 Entrega junto al texto narrado un desglose compacto para revisión:
 

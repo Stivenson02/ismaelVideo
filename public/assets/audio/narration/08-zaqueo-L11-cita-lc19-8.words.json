@@ -1,0 +1,105 @@
+{
+  "audio": "public/assets/audio/narration/08-zaqueo-L11-cita-lc19-8.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.631,
+  "fps": 30,
+  "frames": 109,
+  "speechStart": 0.0,
+  "speechEnd": 3.3,
+  "text": "He aquí, señor. La mitad de mis bienes doy a los pobres.",
+  "words": [
+    {
+      "word": "He",
+      "start": 0.0,
+      "end": 0.2,
+      "from": 0,
+      "to": 6
+    },
+    {
+      "word": "aquí,",
+      "start": 0.2,
+      "end": 0.46,
+      "from": 6,
+      "to": 14
+    },
+    {
+      "word": "señor.",
+      "start": 0.54,
+      "end": 0.76,
+      "from": 16,
+      "to": 23
+    },
+    {
+      "word": "La",
+      "start": 1.28,
+      "end": 1.44,
+      "from": 38,
+      "to": 43
+    },
+    {
+      "word": "mitad",
+      "start": 1.44,
+      "end": 1.68,
+      "from": 43,
+      "to": 50
+    },
+    {
+      "word": "de",
+      "start": 1.68,
+      "end": 1.88,
+      "from": 50,
+      "to": 56
+    },
+    {
+      "word": "mis",
+      "start": 1.88,
+      "end": 2.0,
+      "from": 56,
+      "to": 60
+    },
+    {
+      "word": "bienes",
+      "start": 2.0,
+      "end": 2.46,
+      "from": 60,
+      "to": 74
+    },
+    {
+      "word": "doy",
+      "start": 2.46,
+      "end": 2.74,
+      "from": 74,
+      "to": 82
+    },
+    {
+      "word": "a",
+      "start": 2.74,
+      "end": 2.78,
+      "from": 82,
+      "to": 83
+    },
+    {
+      "word": "los",
+      "start": 2.78,
+      "end": 2.88,
+      "from": 83,
+      "to": 86
+    },
+    {
+      "word": "pobres.",
+      "start": 2.88,
+      "end": 3.3,
+      "from": 86,
+      "to": 99
+    }
+  ],
+  "pauses": [
+    {
+      "after": "señor.",
+      "start": 0.76,
+      "end": 1.28,
+      "dur": 0.52
+    }
+  ]
+}

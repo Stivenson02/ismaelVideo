@@ -1,0 +1,314 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/06-lucia-L15-despues.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 14.916,
+  "fps": 30,
+  "frames": 448,
+  "speechStart": 0.0,
+  "speechEnd": 14.04,
+  "text": "De eso hace 17 años. Desde ese día, Dios ha restaurado todas las locuras que hice y transformó mi hogar. Un año después, mi esposo, el mismo de la universidad, también conoció a Dios y un año más tarde nos casamos.",
+  "words": [
+    {
+      "word": "De",
+      "start": 0.0,
+      "end": 0.26,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "eso",
+      "start": 0.26,
+      "end": 0.5,
+      "from": 8,
+      "to": 15
+    },
+    {
+      "word": "hace",
+      "start": 0.5,
+      "end": 0.72,
+      "from": 15,
+      "to": 22
+    },
+    {
+      "word": "17",
+      "start": 0.72,
+      "end": 1.36,
+      "from": 22,
+      "to": 41
+    },
+    {
+      "word": "años.",
+      "start": 1.36,
+      "end": 1.84,
+      "from": 41,
+      "to": 55
+    },
+    {
+      "word": "Desde",
+      "start": 2.16,
+      "end": 2.3,
+      "from": 65,
+      "to": 69
+    },
+    {
+      "word": "ese",
+      "start": 2.3,
+      "end": 2.58,
+      "from": 69,
+      "to": 77
+    },
+    {
+      "word": "día,",
+      "start": 2.58,
+      "end": 2.92,
+      "from": 77,
+      "to": 88
+    },
+    {
+      "word": "Dios",
+      "start": 3.2,
+      "end": 3.32,
+      "from": 96,
+      "to": 100
+    },
+    {
+      "word": "ha",
+      "start": 3.32,
+      "end": 3.48,
+      "from": 100,
+      "to": 104
+    },
+    {
+      "word": "restaurado",
+      "start": 3.48,
+      "end": 4.1,
+      "from": 104,
+      "to": 123
+    },
+    {
+      "word": "todas",
+      "start": 4.1,
+      "end": 4.44,
+      "from": 123,
+      "to": 133
+    },
+    {
+      "word": "las",
+      "start": 4.44,
+      "end": 4.72,
+      "from": 133,
+      "to": 142
+    },
+    {
+      "word": "locuras",
+      "start": 4.72,
+      "end": 5.14,
+      "from": 142,
+      "to": 154
+    },
+    {
+      "word": "que",
+      "start": 5.14,
+      "end": 5.36,
+      "from": 154,
+      "to": 161
+    },
+    {
+      "word": "hice",
+      "start": 5.36,
+      "end": 5.7,
+      "from": 161,
+      "to": 171
+    },
+    {
+      "word": "y",
+      "start": 5.7,
+      "end": 5.98,
+      "from": 171,
+      "to": 179
+    },
+    {
+      "word": "transformó",
+      "start": 5.98,
+      "end": 6.62,
+      "from": 179,
+      "to": 199
+    },
+    {
+      "word": "mi",
+      "start": 6.62,
+      "end": 6.76,
+      "from": 199,
+      "to": 203
+    },
+    {
+      "word": "hogar.",
+      "start": 6.76,
+      "end": 7.18,
+      "from": 203,
+      "to": 215
+    },
+    {
+      "word": "Un",
+      "start": 7.32,
+      "end": 7.46,
+      "from": 220,
+      "to": 224
+    },
+    {
+      "word": "año",
+      "start": 7.46,
+      "end": 7.62,
+      "from": 224,
+      "to": 229
+    },
+    {
+      "word": "después,",
+      "start": 7.62,
+      "end": 8.0,
+      "from": 229,
+      "to": 240
+    },
+    {
+      "word": "mi",
+      "start": 8.3,
+      "end": 8.44,
+      "from": 249,
+      "to": 253
+    },
+    {
+      "word": "esposo,",
+      "start": 8.44,
+      "end": 8.98,
+      "from": 253,
+      "to": 269
+    },
+    {
+      "word": "el",
+      "start": 9.18,
+      "end": 9.28,
+      "from": 275,
+      "to": 278
+    },
+    {
+      "word": "mismo",
+      "start": 9.28,
+      "end": 9.64,
+      "from": 278,
+      "to": 289
+    },
+    {
+      "word": "de",
+      "start": 9.64,
+      "end": 9.8,
+      "from": 289,
+      "to": 294
+    },
+    {
+      "word": "la",
+      "start": 9.8,
+      "end": 9.88,
+      "from": 294,
+      "to": 296
+    },
+    {
+      "word": "universidad,",
+      "start": 9.88,
+      "end": 10.66,
+      "from": 296,
+      "to": 320
+    },
+    {
+      "word": "también",
+      "start": 10.82,
+      "end": 11.1,
+      "from": 325,
+      "to": 333
+    },
+    {
+      "word": "conoció",
+      "start": 11.1,
+      "end": 11.64,
+      "from": 333,
+      "to": 349
+    },
+    {
+      "word": "a",
+      "start": 11.64,
+      "end": 11.76,
+      "from": 349,
+      "to": 353
+    },
+    {
+      "word": "Dios",
+      "start": 11.76,
+      "end": 11.98,
+      "from": 353,
+      "to": 359
+    },
+    {
+      "word": "y",
+      "start": 11.98,
+      "end": 12.34,
+      "from": 359,
+      "to": 370
+    },
+    {
+      "word": "un",
+      "start": 12.34,
+      "end": 12.48,
+      "from": 370,
+      "to": 374
+    },
+    {
+      "word": "año",
+      "start": 12.48,
+      "end": 12.66,
+      "from": 374,
+      "to": 380
+    },
+    {
+      "word": "más",
+      "start": 12.66,
+      "end": 12.86,
+      "from": 380,
+      "to": 386
+    },
+    {
+      "word": "tarde",
+      "start": 12.86,
+      "end": 13.28,
+      "from": 386,
+      "to": 398
+    },
+    {
+      "word": "nos",
+      "start": 13.28,
+      "end": 13.48,
+      "from": 398,
+      "to": 404
+    },
+    {
+      "word": "casamos.",
+      "start": 13.48,
+      "end": 14.04,
+      "from": 404,
+      "to": 421
+    }
+  ],
+  "pauses": [
+    {
+      "after": "años.",
+      "start": 1.84,
+      "end": 2.16,
+      "dur": 0.32
+    },
+    {
+      "after": "después,",
+      "start": 8.0,
+      "end": 8.3,
+      "dur": 0.3
+    }
+  ]
+}

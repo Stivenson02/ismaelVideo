@@ -1,0 +1,196 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/06-lucia-L04-vacios.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 9.065,
+  "fps": 30,
+  "frames": 272,
+  "speechStart": 0.0,
+  "speechEnd": 8.54,
+  "text": "Empecé a ir, a ser de bota, pero por dentro sentía muchos vacíos y esos vacíos me volvieron rebelde. Si me decían blanco, yo escogía negro.",
+  "words": [
+    {
+      "word": "Empecé",
+      "start": 0.0,
+      "end": 0.48,
+      "from": 0,
+      "to": 14
+    },
+    {
+      "word": "a",
+      "start": 0.48,
+      "end": 0.64,
+      "from": 14,
+      "to": 19
+    },
+    {
+      "word": "ir,",
+      "start": 0.64,
+      "end": 0.84,
+      "from": 19,
+      "to": 25
+    },
+    {
+      "word": "a",
+      "start": 1.08,
+      "end": 1.16,
+      "from": 32,
+      "to": 35
+    },
+    {
+      "word": "ser",
+      "start": 1.16,
+      "end": 1.3,
+      "from": 35,
+      "to": 39
+    },
+    {
+      "word": "de",
+      "start": 1.3,
+      "end": 1.46,
+      "from": 39,
+      "to": 44
+    },
+    {
+      "word": "bota,",
+      "start": 1.46,
+      "end": 1.78,
+      "from": 44,
+      "to": 53
+    },
+    {
+      "word": "pero",
+      "start": 1.98,
+      "end": 2.14,
+      "from": 59,
+      "to": 64
+    },
+    {
+      "word": "por",
+      "start": 2.14,
+      "end": 2.34,
+      "from": 64,
+      "to": 70
+    },
+    {
+      "word": "dentro",
+      "start": 2.34,
+      "end": 2.64,
+      "from": 70,
+      "to": 79
+    },
+    {
+      "word": "sentía",
+      "start": 2.64,
+      "end": 3.1,
+      "from": 79,
+      "to": 93
+    },
+    {
+      "word": "muchos",
+      "start": 3.1,
+      "end": 3.38,
+      "from": 93,
+      "to": 101
+    },
+    {
+      "word": "vacíos",
+      "start": 3.38,
+      "end": 4.12,
+      "from": 101,
+      "to": 124
+    },
+    {
+      "word": "y",
+      "start": 4.12,
+      "end": 4.34,
+      "from": 124,
+      "to": 130
+    },
+    {
+      "word": "esos",
+      "start": 4.34,
+      "end": 4.54,
+      "from": 130,
+      "to": 136
+    },
+    {
+      "word": "vacíos",
+      "start": 4.54,
+      "end": 5.06,
+      "from": 136,
+      "to": 152
+    },
+    {
+      "word": "me",
+      "start": 5.06,
+      "end": 5.16,
+      "from": 152,
+      "to": 155
+    },
+    {
+      "word": "volvieron",
+      "start": 5.16,
+      "end": 5.56,
+      "from": 155,
+      "to": 167
+    },
+    {
+      "word": "rebelde.",
+      "start": 5.56,
+      "end": 6.18,
+      "from": 167,
+      "to": 185
+    },
+    {
+      "word": "Si",
+      "start": 6.34,
+      "end": 6.42,
+      "from": 190,
+      "to": 193
+    },
+    {
+      "word": "me",
+      "start": 6.42,
+      "end": 6.56,
+      "from": 193,
+      "to": 197
+    },
+    {
+      "word": "decían",
+      "start": 6.56,
+      "end": 6.88,
+      "from": 197,
+      "to": 206
+    },
+    {
+      "word": "blanco,",
+      "start": 6.88,
+      "end": 7.44,
+      "from": 206,
+      "to": 223
+    },
+    {
+      "word": "yo",
+      "start": 7.68,
+      "end": 7.74,
+      "from": 230,
+      "to": 232
+    },
+    {
+      "word": "escogía",
+      "start": 7.74,
+      "end": 8.2,
+      "from": 232,
+      "to": 246
+    },
+    {
+      "word": "negro.",
+      "start": 8.2,
+      "end": 8.54,
+      "from": 246,
+      "to": 256
+    }
+  ],
+  "pauses": []
+}

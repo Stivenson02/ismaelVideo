@@ -1,0 +1,108 @@
+{
+  "set": "lucia-adulta-s1",
+  "source": "art-inbox/hist-006/LA/sprite-s1.png",
+  "generated": "2026-11-25",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 761,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    49,
+    18,
+    464,
+    761
+  ],
+  "base": {
+    "name": "serena",
+    "file": "lucia-adulta-s1-serena.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "lucia-adulta-s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "serena",
+      "changedVsPrev": 0.1323,
+      "changedVsBase": 0.1293,
+      "bbox": [
+        119,
+        7,
+        416,
+        724
+      ],
+      "align": {
+        "dx": -0.57,
+        "dy": 0.92,
+        "scale": 0.999,
+        "rotDeg": -0.017,
+        "cc": 0.9984
+      },
+      "warnings": []
+    },
+    {
+      "name": "asiente",
+      "file": "lucia-adulta-s1-asiente.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.2241,
+      "changedVsBase": 0.2295,
+      "bbox": [
+        37,
+        7,
+        416,
+        768
+      ],
+      "align": {
+        "dx": 11.17,
+        "dy": 1.29,
+        "scale": 0.9986,
+        "rotDeg": 0.038,
+        "cc": 0.9986
+      },
+      "warnings": []
+    },
+    {
+      "name": "abierta",
+      "file": "lucia-adulta-s1-abierta.png",
+      "key": "key-chroma",
+      "pinnedTo": "asiente",
+      "changedVsPrev": 0.2238,
+      "changedVsBase": 0.1816,
+      "bbox": [
+        122,
+        8,
+        452,
+        768
+      ],
+      "align": {
+        "dx": -0.26,
+        "dy": -0.7,
+        "scale": 1.0014,
+        "rotDeg": 0.05,
+        "cc": 0.9986
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "serena",
+      "parpadeo",
+      "asiente",
+      "abierta"
+    ]
+  }
+}

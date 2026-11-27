@@ -1,0 +1,98 @@
+{
+  "audio": "C:/Users/StivenAndresMaldonad/Documents/lk/ismaelVideo/public/assets/audio/narration/06-lucia-L01-gancho.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.336,
+  "fps": 30,
+  "frames": 131,
+  "speechStart": 0.0,
+  "speechEnd": 3.64,
+  "text": "Fui de iglesia en iglesia buscando a Dios y Dios no estaba.",
+  "words": [
+    {
+      "word": "Fui",
+      "start": 0.0,
+      "end": 0.3,
+      "from": 0,
+      "to": 9
+    },
+    {
+      "word": "de",
+      "start": 0.3,
+      "end": 0.38,
+      "from": 9,
+      "to": 11
+    },
+    {
+      "word": "iglesia",
+      "start": 0.38,
+      "end": 0.82,
+      "from": 11,
+      "to": 25
+    },
+    {
+      "word": "en",
+      "start": 0.82,
+      "end": 0.96,
+      "from": 25,
+      "to": 29
+    },
+    {
+      "word": "iglesia",
+      "start": 0.96,
+      "end": 1.48,
+      "from": 29,
+      "to": 44
+    },
+    {
+      "word": "buscando",
+      "start": 1.48,
+      "end": 1.86,
+      "from": 44,
+      "to": 56
+    },
+    {
+      "word": "a",
+      "start": 1.86,
+      "end": 2.22,
+      "from": 56,
+      "to": 67
+    },
+    {
+      "word": "Dios",
+      "start": 2.22,
+      "end": 2.42,
+      "from": 67,
+      "to": 73
+    },
+    {
+      "word": "y",
+      "start": 2.42,
+      "end": 2.86,
+      "from": 73,
+      "to": 86
+    },
+    {
+      "word": "Dios",
+      "start": 2.86,
+      "end": 3.12,
+      "from": 86,
+      "to": 94
+    },
+    {
+      "word": "no",
+      "start": 3.12,
+      "end": 3.36,
+      "from": 94,
+      "to": 101
+    },
+    {
+      "word": "estaba.",
+      "start": 3.36,
+      "end": 3.64,
+      "from": 101,
+      "to": 109
+    }
+  ],
+  "pauses": []
+}

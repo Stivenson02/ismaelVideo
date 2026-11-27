@@ -1,0 +1,162 @@
+{
+  "set": "lj-espaldas",
+  "source": "art-inbox/hist-006/P2/lj-espaldas.png",
+  "generated": "2026-11-26",
+  "canvas": {
+    "width": 418,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 214,
+    "y": 587,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    121,
+    29,
+    307,
+    587
+  ],
+  "base": {
+    "name": "paso1",
+    "file": "lj-espaldas-paso1.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "paso2",
+      "file": "lj-espaldas-paso2.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso1",
+      "changedVsPrev": 0.2939,
+      "changedVsBase": 0.2939,
+      "bbox": [
+        107,
+        18,
+        317,
+        598
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": []
+    },
+    {
+      "name": "paso3",
+      "file": "lj-espaldas-paso3.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso2",
+      "changedVsPrev": 0.3034,
+      "changedVsBase": 0.3196,
+      "bbox": [
+        102,
+        12,
+        317,
+        598
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso4",
+      "file": "lj-espaldas-paso4.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso3",
+      "changedVsPrev": 0.3233,
+      "changedVsBase": 0.2816,
+      "bbox": [
+        111,
+        13,
+        318,
+        598
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso5",
+      "file": "lj-espaldas-paso5.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso4",
+      "changedVsPrev": 0.3022,
+      "changedVsBase": 0.2979,
+      "bbox": [
+        103,
+        18,
+        317,
+        598
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso6",
+      "file": "lj-espaldas-paso6.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso5",
+      "changedVsPrev": 0.3039,
+      "changedVsBase": 0.3196,
+      "bbox": [
+        103,
+        5,
+        317,
+        598
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 418x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "lj-espaldas.png",
+    "grid": "3x2",
+    "frames": [
+      "paso1",
+      "paso2",
+      "paso3",
+      "paso4",
+      "paso5",
+      "paso6"
+    ]
+  }
+}

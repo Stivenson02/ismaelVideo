@@ -1,0 +1,41 @@
+{
+  "set": "hist-006-iglesia-barrio",
+  "source": "art-inbox/hist-006/F9",
+  "generated": "2026-11-26",
+  "size": {
+    "width": 1440,
+    "height": 2560
+  },
+  "layers": [
+    {
+      "file": "hist-006-iglesia-barrio-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-006-iglesia-barrio-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.409,
+      "align": {
+        "dx": -0.6,
+        "dy": -0.06,
+        "scale": 1.0001,
+        "rotDeg": 0.016,
+        "cc": 0.9977
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.0301
+}

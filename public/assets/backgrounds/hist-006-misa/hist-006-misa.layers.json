@@ -1,0 +1,41 @@
+{
+  "set": "hist-006-misa",
+  "source": "art-inbox/hist-006/F7",
+  "generated": "2026-11-25",
+  "size": {
+    "width": 1440,
+    "height": 2560
+  },
+  "layers": [
+    {
+      "file": "hist-006-misa-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-006-misa-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.333,
+      "align": {
+        "dx": -0.41,
+        "dy": 0.52,
+        "scale": 0.9992,
+        "rotDeg": -0.006,
+        "cc": 0.9843
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.0349
+}

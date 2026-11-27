@@ -1,0 +1,108 @@
+{
+  "set": "lucia-adulta-s2",
+  "source": "art-inbox/hist-006/LA/sprite-s2.png",
+  "generated": "2026-11-25",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 767,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    52,
+    16,
+    460,
+    767
+  ],
+  "base": {
+    "name": "pensativa",
+    "file": "lucia-adulta-s2-pensativa.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "lucia-adulta-s2-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "pensativa",
+      "changedVsPrev": 0.0151,
+      "changedVsBase": 0.0119,
+      "bbox": [
+        186,
+        117,
+        323,
+        172
+      ],
+      "align": {
+        "dx": 0.32,
+        "dy": -0.05,
+        "scale": 0.9997,
+        "rotDeg": 0.015,
+        "cc": 0.9994
+      },
+      "warnings": []
+    },
+    {
+      "name": "pecho",
+      "file": "lucia-adulta-s2-pecho.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.2143,
+      "changedVsBase": 0.1975,
+      "bbox": [
+        35,
+        99,
+        451,
+        768
+      ],
+      "align": {
+        "dx": -0.58,
+        "dy": -1.67,
+        "scale": 1.002,
+        "rotDeg": -0.007,
+        "cc": 0.9989
+      },
+      "warnings": []
+    },
+    {
+      "name": "calma",
+      "file": "lucia-adulta-s2-calma.png",
+      "key": "key-chroma",
+      "pinnedTo": "pecho",
+      "changedVsPrev": 0.0148,
+      "changedVsBase": 0.2074,
+      "bbox": [
+        35,
+        97,
+        451,
+        768
+      ],
+      "align": {
+        "dx": -0.21,
+        "dy": -1.61,
+        "scale": 1.0016,
+        "rotDeg": 0.04,
+        "cc": 0.999
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "pensativa",
+      "parpadeo",
+      "pecho",
+      "calma"
+    ]
+  }
+}
