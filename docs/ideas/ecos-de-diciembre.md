@@ -3,7 +3,7 @@
 **Estado:** story-approved (2026-11-25)
 **Fecha de ingreso:** 2026-11-25
 **Origen:** idea personal (temporada) y referencia literaria (*Cuento de Navidad*, Charles Dickens, 1843)
-**Historias asociadas:** `HIST-007` (Eco del testimonio), `HIST-008`, `HIST-009`, `HIST-010` y `HIST-011`
+**Historias asociadas:** `HIST-007` (Eco del testimonio), `HIST-008`, `HIST-009`, `HIST-010`, `HIST-011` y `HIST-014` (María, propuesta del 2026-11-27)
 
 ## Idea original
 
@@ -32,3 +32,19 @@
 
 - **Simeón y Ana** (Lucas 2:25-38): esperaron toda la vida y vieron al niño. Sirve de cambio si José no convence, o para el inicio de enero.
 - **Labán y Jacob** (`HIST-003`): la comparación con Scrooge queda floja (Labán no se arrepiente). No entra en diciembre.
+
+## Calendario definitivo (decisión de la persona, 2026-11-27)
+
+Zaqueo (`HIST-008`) se publicó el viernes 27 de noviembre. Los Ecos siguen **cada viernes a las 5:00 p. m. hasta el 8 de enero**: quedan seis viernes, y con 009, 010 y 011 faltaban tres historias nuevas. El Eco de Esteban (`HIST-007`) sale de la parrilla: los Ecos de testimonios quedan locales (decisión del 2026-11-26).
+
+| Viernes, 5:00 p. m. | Código | Eco | Pasaje | Listo el domingo |
+|---|---|---|---|---|
+| 4 de diciembre | `HIST-014` | María: «He aquí la sierva del Señor» | Lucas 1:26-38 | 29 de noviembre |
+| 11 de diciembre | `HIST-015` | Los pastores: la noticia llegó al turno de noche | Lucas 2:8-20 | 6 de diciembre |
+| 18 de diciembre | `HIST-009` | La familia de Jesús no era de postal | Mateo 1:1-6, 16 | 13 de diciembre |
+| 25 de diciembre | `HIST-010` | José, el héroe callado de la Navidad | Mateo 1:18-25 | 20 de diciembre |
+| 1 de enero | `HIST-011` | Ebenezer: hasta aquí nos ayudó Jehová | 1 Samuel 7:2-13 | 27 de diciembre |
+| 8 de enero | `HIST-016` | Simeón y Ana: la espera que valió la pena | Lucas 2:25-38 | 3 de enero |
+
+El orden sigue el relato (anuncio, nacimiento, presentación en el templo) y deja José en Navidad y Ebenezer en Año Nuevo. María, los pastores y Simeón y Ana reutilizan los diseños compartidos de José, María y el niño de `HIST-010`.
+

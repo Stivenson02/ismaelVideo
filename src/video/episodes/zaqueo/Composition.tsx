@@ -37,7 +37,7 @@ const bandStyle = (band: Band): React.CSSProperties =>
 
 const BAND_SHADE: Record<Band, string> = {
   top: 'linear-gradient(180deg, rgba(14, 8, 6, 0.55) 0%, rgba(14, 8, 6, 0.35) 22%, rgba(0,0,0,0) 38%)',
-  mid: 'linear-gradient(180deg, rgba(14, 8, 6, 0.4) 0%, rgba(14, 8, 6, 0.4) 25%, rgba(14, 8, 6, 0.2) 40%, rgba(0,0,0,0) 50%)',
+  mid: 'linear-gradient(180deg, rgba(14, 8, 6, 0.45) 0%, rgba(14, 8, 6, 0.55) 26%, rgba(14, 8, 6, 0.5) 38%, rgba(0,0,0,0) 50%)',
   bottom: 'linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(14, 8, 6, 0.55) 60%, rgba(14, 8, 6, 0.25) 100%)',
 };
 
@@ -92,6 +92,7 @@ const TextLayer: React.FC = () => {
   if (caption) shades.add(capBand);
   if (quote) shades.add(quoteBand);
   if (showClosing) shades.add('mid');
+  if (label) shades.add('top');
 
   return (
     <AbsoluteFill style={{ pointerEvents: 'none' }}>
@@ -108,7 +109,7 @@ const TextLayer: React.FC = () => {
       <Bubbles frame={frame} />
 
       {label ? (
-        <div style={{ position: 'absolute', top: 300, left: 90, right: 120, textAlign: 'center', font: '700 36px Arial, sans-serif', letterSpacing: 8, textTransform: 'uppercase', color: ACCENT, textShadow: SHADOW, opacity: fade(frame, label.from, label.to, 8, 8) }}>
+        <div style={{ position: 'absolute', top: 300, left: 90, right: 120, textAlign: 'center', font: '700 46px Arial, sans-serif', letterSpacing: 10, textTransform: 'uppercase', color: ACCENT, textShadow: SHADOW, opacity: fade(frame, label.from, label.to, 8, 8) }}>
           {label.text}
         </div>
       ) : null}

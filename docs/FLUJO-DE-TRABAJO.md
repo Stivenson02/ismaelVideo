@@ -21,7 +21,7 @@ YouTube tiene entonces cuatro programas: Testimonios, Los Hilos de Dios, Dios oy
 | Día | Qué sale | Ritmo |
 |---|---|---|
 | **Martes** | Video largo de YouTube: **Los Hilos de Dios** y **Dios oye** ([`dios-oye/README.md`](dios-oye/README.md)), alternados | Cada programa cada 15 días: un martes uno y el siguiente el otro |
-| **Viernes** | **Ecos**: Reel de Instagram y Short de YouTube | Uno por semana |
+| **Viernes** | **Ecos**: Reel de Instagram y Short de YouTube, a las **5:00 p. m.** (decisión de la persona, 2026-11-27) | Uno por semana |
 | **Domingo** | No se publica: es el **día de producción** (audios en Fish y contenido en tanda) | Se trabaja con varios videos de adelanto, en local y programados |
 
 - Fecha límite de cada entrega: el domingo anterior a su día de publicación.

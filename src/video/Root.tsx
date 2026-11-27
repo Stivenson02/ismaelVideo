@@ -7,6 +7,7 @@ import { JudaTamar } from './episodes/juda-tamar/Composition';
 import { JudaTamarCover } from './episodes/juda-tamar/Cover';
 import { TOTAL_FRAMES as JUDA_TAMAR_FRAMES } from './episodes/juda-tamar/story';
 import { Zaqueo } from './episodes/zaqueo/Composition';
+import { ZaqueoCover } from './episodes/zaqueo/Cover';
 import { TOTAL_FRAMES as ZAQUEO_FRAMES } from './episodes/zaqueo/story';
 import { AppGuiaSantiago1, AppLecturaEzequiel36, AppLecturaSantiago1 } from './brand/app/Stills';
 import { EstebanDejeDeSenalar } from './testimonios/esteban-dejar-de-senalar/Composition';
@@ -82,6 +83,7 @@ export const RemotionRoot: React.FC = () => (
       width={1080}
       height={1920}
     />
+    <Still id="ZaqueoCover" component={ZaqueoCover} width={1080} height={1920} />
   </Folder>
   {/* Testimonios y Los Hilos de Dios (docs/testimonios/, docs/hilos/; el código sigue en src/video/testimonios/): versión larga para YouTube; los Ecos se sacan después de ella. */}
   <Folder name="Testimonios">

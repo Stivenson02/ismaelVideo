@@ -198,7 +198,7 @@ export const shots: LayeredShot[] = [
     from: 706,
     to: 734,
     bg: { src: FS.src, size: FS.size, camera: P5B_CAM },
-    layers: [fig(spriteArts(ZQ_S3), [[0, 'mira'], [6, 'sorpresa'], [16, 'yo']], { x: still(540), y: still(1980), k: still(2.0), breathe: true })],
+    layers: [fig(spriteArts(ZQ_S3), [[0, 'mira'], [6, 'sorpresa'], [16, 'yo']], { x: still(540), y: still(2060), k: still(2.0), breathe: true })],
   },
 
   // P5c · Jesús lo llama (734–850): `llama` antes de «desciende» (747); push-in muy lento con acento en «pose» (804).
@@ -225,7 +225,7 @@ export const shots: LayeredShot[] = [
     from: 893,
     to: 938,
     bg: { src: FS.src, size: FS.size, camera: P5B_CAM },
-    layers: [fig(spriteArts(ZQ_S3), [[0, 'yo'], [16, 'alegria']], { x: still(540), y: [[0, 1980], [32, 1980], [45, 2040]], k: still(2.0), breathe: true })],
+    layers: [fig(spriteArts(ZQ_S3), [[0, 'yo'], [16, 'alegria']], { x: still(540), y: [[0, 2060], [32, 2060], [45, 2120]], k: still(2.0), breathe: true })],
   },
 
   // P7 · la mitad de sus bienes (938–1098): de pie en su casa; el cofre detrás, a la derecha.
@@ -254,11 +254,12 @@ export const shots: LayeredShot[] = [
     layers: [fig(PAR, [[0, 'a']], { ...at(world(P8_REF, 540, 1990, 1.06)), breathe: true })],
   },
 
-  // M9 · remate (1216–1349): una mano pone el plato frente a la silla vacía; entra con disolvencia luminosa.
+  // M9 · remate (1216–1379): una mano pone el plato frente a la silla vacía; entra con disolvencia luminosa.
   {
     id: 'closing',
     from: 1216,
-    to: 1350,
+    // Sigue bajo el sting (1350–1379): el símbolo entra sobre el último cuadro de M9, sin negro.
+    to: 1380,
     crossfadeIn: 10,
     bg: { src: FN.src, size: FN.size, camera: [N(0, 720, 1300, 1.15), N(124, 720, 1500, 1.25)] },
     layers: [

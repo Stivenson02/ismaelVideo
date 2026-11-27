@@ -288,4 +288,56 @@ Los cambios de arte vuelven a preproducción. La previa del panel (`/historias/H
 
 ## Estado de aprobación
 
-`plan-draft` (2026-11-27). La persona debe aprobar el plan antes de `ismv-ejecute HIST-008`.
+`plan-approved` (2026-11-27, la persona: «Apruebo, ejecútalo»). Ejecutado el mismo día (ver «Registro de ejecución»). El episodio **no** está aprobado: el animatic espera la revisión de la persona.
+
+## Registro de ejecución (2026-11-27, `ismv-ejecute HIST-008`)
+
+**Resultado:** animatic `review-01` renderizado: `public/videos/ismael-008-zaqueo-review-01.mp4` (1080 × 1920, 30 fps, H.264 + AAC, **1380 cuadros, 46,0 s, 51,4 MB**). Hoja de contacto de 16 cuadros en `art-inbox/hist-008/_review/review-01-contacto.png` (fuera de git).
+
+**Tareas:**
+
+1. `AUDIO`: los 14 clips, la música M15, los 11 efectos usados y el sting existen. Las 14 transcripciones dicen la frase de su línea (errores de la transcripción solo en «saqueo», «bajo», «Jerico»; el texto de pantalla sale del guion). No se regeneró nada.
+2. `HISTORY`: `src/video/episodes/zaqueo/story.ts` (clips, 1350 + 30 = 1380 cuadros, 13 beats con narración y referencia, subtítulos, citas y textos en pantalla, del guion v1).
+3. `CODE`: `shots.ts` con los 13 planos y los ajustes de código (MULE partida en x = 608 con hueco de 200 px; anclas de ZQ-S2 desplazadas +179/+190 px de celda; MUL base duplicada y volteada; empujón y tilt de `empina`; `dissolve: 4` de MANO; sombra del plato; disolvencia luminosa). Sets copiados de los `*.set.json`; `src/video/stage/` sin cambios.
+4. `CODE`: `sound.ts` con 15 pistas (efectos y M15).
+5. `CODE`: `Composition.tsx` (composición `Zaqueo`, con `Bubbles` copiado y adaptado de HIST-004, etiqueta «ANIMATIC DE REVISIÓN» y `IsmaelSting`); `Root.tsx` con `Zaqueo` y `ZaqueoPublicacion` en `Folder "Instagram"`; `package.json` con `render:zaqueo` y `render:zaqueo-publicacion` (este no se ejecutó). `tsc --noEmit` y `eslint` limpios.
+6. `DOCS`: tres filas de HIST-008 en `docs/ASSET-CATALOG.md` (piezas, narración, música y efectos), en `animatic`.
+7. `RENDER`: `npm run render:zaqueo`, tres pasadas (la tercera es la entregada).
+8. `REVIEW`: se extrajeron y miraron los 38 cuadros de la lista, más 159/160, 507/508, 520/521 y 532/533 a tamaño completo.
+
+**Arreglos hechos tras mirar los cuadros:**
+
+- **Sting en negro:** M9 terminaba en 1350 y el sting caía sobre fondo negro. M9 sigue ahora hasta 1380 y el símbolo entra sobre la mesa, sin negro.
+- **Cita Lc 19:5 sobre el pelo de Zaqueo (P5b):** Zaqueo baja 80 px en P5b y P6b.
+- **«Lucas 19» casi invisible sobre el cielo:** más grande y con el degradado alto detrás.
+- **Frase remate y subtítulos de M1 sobre las velas:** degradado medio más oscuro.
+- **Efectos y música inaudibles:** con los niveles del plan (0,05–0,22) los ambientes quedaban a −50/−70 dBFS (los archivos no vienen normalizados). Se midió el RMS de cada archivo y se subieron los niveles (ambientes ≈ −44/−50 dBFS, M15 ≈ −40/−45, voz ≈ −21/−26). Además, `trimBefore` salta el silencio inicial de M15 (1,5 s: la primera nota cae en 776), cubiertos, monedas, hojas y el golpe del plato. Medido, no escuchado.
+
+**Desvíos respecto del plan:**
+
+- **Holgura de los fondos:** el plan suponía ±180 px horizontales en los fondos de 1440 × 2560 y ±260 en FJ a `z` 1,00; en realidad es 0 px y ±125 px (la cobertura la manda el alto). Los movimientos se ajustaron con algo más de zoom: P3a con `z` 1,05; P3b, P4, P5b y P6b con `z` 1,2; P6a con `z` 1,3 (paneo ±200 completo); P8 con `z` 1,3 → 1,365 (el ×1,05 del plan). **P7:** el paneo al cofre queda en +77 px con `z` 1,06 → 1,12 (el +150 no cabe sin acercar más la cara). `clampToCover` impide bordes en todos los casos.
+- **Bandas de subtítulos:** la tabla del plan ponía P5a, P6a y P6b abajo; con las figuras a tamaño de medio cuerpo las caras caen en el tercio medio-bajo, así que esos tramos van **arriba** (como prevé el plan: «se mueve a la otra banda»). P3a también va arriba (el grupo en primer término tiene las caras abajo).
+- **Risas S15 omitidas** (el plan lo permite si no se pueden comprobar). La cena lejana usa solo `s15-gente-interior-murmullo` y cubiertos.
+- **Lámpara de P8 omitida:** queda detrás de la pareja en el encuadre cerrado (el plan lo prevé).
+- **MANO:** el ancla del código es el centro del plato en `plato` (237, 548), no la del set, para apoyarlo en el hueco frente a la silla; el set no se toca.
+- **Sombra del plato:** es el mismo dibujo de `plato` en negro y difuminado (no una elipse dibujada), y aparece al apoyarse.
+- **Burbujas:** «¿Lo invitamos?» a la derecha y «Mejor no.» a la izquierda (dos personas del chat), sin nombres ni fotos.
+- **Etiqueta de revisión:** «ANIMATIC DE REVISIÓN» (sin «voz temporal»: la voz es la de Fish aprobada).
+
+**Comprobado en los cuadros:** sin bordes de fondo; sin cortes de cadera a la vista; la rama de ZQ-S2 casi quieta (salta ~10–20 px entre `rodilla` e `impulsa`, al ritmo del tilt; se leen dos ramas superpuestas, la fina del dibujo sobre la gruesa de FS); el hueco de MULE queda centrado (x 440–640) en el sitio del hueco de la silla; textos fuera de las franjas de seguridad; ningún subtítulo ni cita tapa una cara; citas con «», cursiva y referencia; frase remate escrita 1226–1349 antes del sting.
+
+**No verificado / problemas conocidos:**
+
+- **Nadie ha escuchado el render.** Los niveles salen de medir el RMS, no del oído; los efectos tampoco se habían escuchado nunca.
+- **P7:** en `abre` y `da` (1022–1098) la mano abierta de Zaqueo queda en parte bajo la cita Lc 19:8 (no tapa la cara, sí el gesto).
+- **P2 / match cut:** ZQE, de espaldas a la derecha, tapa al joven del grupo; la gente ocupa la mitad baja y la calle la alta. El hueco casa en posición con el de la silla, pero el hueco es más estrecho que la silla.
+- **P5a/P5c:** Jesús va a medio cuerpo grande, más cerca de lo que sugeriría un punto de vista desde el árbol.
+- **Bucle:** 1379 → 0 es un corte (con plato → sin plato, push-in → plano abierto), como pide el guion.
+- Fondos y hojas blandos (límite aceptado del animatic); la placa de FN se ve blanda en el push-in de M9.
+- El render solo funciona en esta máquina (música y efectos fuera de git).
+
+**Siguiente paso:** que la persona vea el MP4 con sonido, a tamaño de móvil → `ismv-revision HIST-008`. No se renderizó `ZaqueoPublicacion`.
+
+## Aprobación (2026-11-27)
+
+La persona aprobó el animatic `review-01` («apruebo zaqueo, renderiza la versión de publicación») y lo publica con el arte del animatic; las piezas B quedan fuera. Versión de publicación: `npm run render:zaqueo-publicacion` → `public/videos/ismael-008-zaqueo-publicacion.mp4` (composición `ZaqueoPublicacion`, sin etiqueta de revisión).
