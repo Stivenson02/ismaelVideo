@@ -98,4 +98,4 @@ Además de los criterios de §2: fácil de decir y no empieza ni termina como Ir
 
 Descartados en esta vuelta: **Elio** (la película de Pixar de 2025), **Iván** (empieza con *I*, como Iris), **Gael** y **León** (en subida entre los más registrados), **Darío** y **Ciro** (reyes de la Biblia), **Teo** (muy cerca de Mateo).
 
-Pendiente: la persona usuaria elige el nombre de él. Con los nombres elegidos se actualizan `PERSONAJES.md` (nombres, fichas con el diseño que sale del nombre, cuartos, rutas e inventario) y los documentos del Cap 1 (HIST-013).
+**Franco: aprobado** por la persona usuaria (2026-11-27): «Franco queda bien». Los protagonistas son **Iris y Franco**; `PERSONAJES.md` y el Cap 1 ya están actualizados. Con los nombres elegidos se actualizan `PERSONAJES.md` (nombres, fichas con el diseño que sale del nombre, cuartos, rutas e inventario) y los documentos del Cap 1 (HIST-013).

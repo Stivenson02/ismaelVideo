@@ -1,0 +1,119 @@
+{
+  "audio": "public/assets/audio/narration/09-familia-L01-gancho.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.65,
+  "fps": 30,
+  "frames": 140,
+  "speechStart": 0.0,
+  "speechEnd": 4.26,
+  "text": "Todos sonríen en la foto de Navidad, pero siempre hay alguien a quien recortamos.",
+  "words": [
+    {
+      "word": "Todos",
+      "start": 0.0,
+      "end": 0.24,
+      "from": 0,
+      "to": 7
+    },
+    {
+      "word": "sonríen",
+      "start": 0.24,
+      "end": 0.78,
+      "from": 7,
+      "to": 23
+    },
+    {
+      "word": "en",
+      "start": 0.78,
+      "end": 0.88,
+      "from": 23,
+      "to": 26
+    },
+    {
+      "word": "la",
+      "start": 0.88,
+      "end": 0.96,
+      "from": 26,
+      "to": 29
+    },
+    {
+      "word": "foto",
+      "start": 0.96,
+      "end": 1.2,
+      "from": 29,
+      "to": 36
+    },
+    {
+      "word": "de",
+      "start": 1.2,
+      "end": 1.34,
+      "from": 36,
+      "to": 40
+    },
+    {
+      "word": "Navidad,",
+      "start": 1.34,
+      "end": 1.82,
+      "from": 40,
+      "to": 55
+    },
+    {
+      "word": "pero",
+      "start": 2.12,
+      "end": 2.36,
+      "from": 64,
+      "to": 71
+    },
+    {
+      "word": "siempre",
+      "start": 2.36,
+      "end": 2.66,
+      "from": 71,
+      "to": 80
+    },
+    {
+      "word": "hay",
+      "start": 2.66,
+      "end": 2.94,
+      "from": 80,
+      "to": 88
+    },
+    {
+      "word": "alguien",
+      "start": 2.94,
+      "end": 3.24,
+      "from": 88,
+      "to": 97
+    },
+    {
+      "word": "a",
+      "start": 3.24,
+      "end": 3.44,
+      "from": 97,
+      "to": 103
+    },
+    {
+      "word": "quien",
+      "start": 3.44,
+      "end": 3.54,
+      "from": 103,
+      "to": 106
+    },
+    {
+      "word": "recortamos.",
+      "start": 3.54,
+      "end": 4.26,
+      "from": 106,
+      "to": 128
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Navidad,",
+      "start": 1.82,
+      "end": 2.12,
+      "dur": 0.3
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "set": "s2",
+  "source": "art-inbox/hist-011/SAM/sprite-s2.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 261,
+    "y": 757,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    15,
+    213,
+    507,
+    757
+  ],
+  "base": {
+    "name": "empuja",
+    "file": "s2-empuja.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "endereza",
+      "file": "s2-endereza.png",
+      "key": "key-chroma",
+      "pinnedTo": "empuja",
+      "changedVsPrev": 0.5236,
+      "changedVsBase": 0.5167,
+      "bbox": [
+        10,
+        136,
+        512,
+        768
+      ],
+      "align": {
+        "dx": -1.84,
+        "dy": -4.39,
+        "scale": 1.0002,
+        "rotDeg": 0.769,
+        "cc": 0.9852
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "apoya",
+      "file": "s2-apoya.png",
+      "key": "key-chroma",
+      "pinnedTo": "endereza",
+      "changedVsPrev": 0.4848,
+      "changedVsBase": 0.5248,
+      "bbox": [
+        10,
+        131,
+        512,
+        768
+      ],
+      "align": {
+        "dx": -0.4,
+        "dy": -5.74,
+        "scale": 1.0052,
+        "rotDeg": 0.208,
+        "cc": 0.9881
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "cielo",
+      "file": "s2-cielo.png",
+      "key": "key-chroma",
+      "pinnedTo": "apoya",
+      "changedVsPrev": 0.2717,
+      "changedVsBase": 0.5318,
+      "bbox": [
+        10,
+        118,
+        512,
+        768
+      ],
+      "align": {
+        "dx": -0.42,
+        "dy": -9.99,
+        "scale": 1.0062,
+        "rotDeg": 0.51,
+        "cc": 0.9863
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "empuja",
+      "endereza",
+      "apoya",
+      "cielo"
+    ]
+  }
+}

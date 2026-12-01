@@ -1,0 +1,49 @@
+{
+  "audio": "public/assets/audio/narration/11-ebenezer-L12-cita.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 1.541,
+  "fps": 30,
+  "frames": 47,
+  "speechStart": 0.0,
+  "speechEnd": 1.34,
+  "text": "Hasta aquí nos ayudo Jehová.",
+  "words": [
+    {
+      "word": "Hasta",
+      "start": 0.0,
+      "end": 0.28,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "aquí",
+      "start": 0.28,
+      "end": 0.46,
+      "from": 8,
+      "to": 14
+    },
+    {
+      "word": "nos",
+      "start": 0.46,
+      "end": 0.58,
+      "from": 14,
+      "to": 17
+    },
+    {
+      "word": "ayudo",
+      "start": 0.58,
+      "end": 0.96,
+      "from": 17,
+      "to": 29
+    },
+    {
+      "word": "Jehová.",
+      "start": 0.96,
+      "end": 1.34,
+      "from": 29,
+      "to": 40
+    }
+  ],
+  "pauses": []
+}

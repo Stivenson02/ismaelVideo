@@ -1,0 +1,84 @@
+{
+  "audio": "public/assets/audio/narration/10-jose-L10-jesus.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.37,
+  "fps": 30,
+  "frames": 102,
+  "speechStart": 0.0,
+  "speechEnd": 2.78,
+  "text": "Solo dice que obedeció y le puso por nombre Jesús.",
+  "words": [
+    {
+      "word": "Solo",
+      "start": 0.0,
+      "end": 0.26,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "dice",
+      "start": 0.26,
+      "end": 0.52,
+      "from": 8,
+      "to": 16
+    },
+    {
+      "word": "que",
+      "start": 0.52,
+      "end": 0.68,
+      "from": 16,
+      "to": 20
+    },
+    {
+      "word": "obedeció",
+      "start": 0.68,
+      "end": 1.24,
+      "from": 20,
+      "to": 37
+    },
+    {
+      "word": "y",
+      "start": 1.24,
+      "end": 1.66,
+      "from": 37,
+      "to": 50
+    },
+    {
+      "word": "le",
+      "start": 1.66,
+      "end": 1.78,
+      "from": 50,
+      "to": 53
+    },
+    {
+      "word": "puso",
+      "start": 1.78,
+      "end": 2.06,
+      "from": 53,
+      "to": 62
+    },
+    {
+      "word": "por",
+      "start": 2.06,
+      "end": 2.22,
+      "from": 62,
+      "to": 67
+    },
+    {
+      "word": "nombre",
+      "start": 2.22,
+      "end": 2.46,
+      "from": 67,
+      "to": 74
+    },
+    {
+      "word": "Jesús.",
+      "start": 2.46,
+      "end": 2.78,
+      "from": 74,
+      "to": 83
+    }
+  ],
+  "pauses": []
+}

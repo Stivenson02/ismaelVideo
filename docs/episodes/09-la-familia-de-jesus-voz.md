@@ -140,9 +140,9 @@ El texto aprobado no usa «morir», «muerte», «matar» ni «quemar». No se n
 
 | Dato | Valor |
 |---|---|
-| Voz de Fish (nombre y enlace o ID) | (por completar; sugerida Joss) |
+| Voz de Fish (nombre y enlace o ID) | Joss (la misma de HIST-004 y HIST-008), en los 13 audios |
 | Modelo / ajustes | (por completar) |
-| Fecha de generación | (por completar) |
+| Fecha de generación | 2026-11-27 (18:13–18:16), movidos a `public/assets/audio/narration/09-familia-L01…L13`. L13 tuvo dos tomas: se eligió la segunda (pausa más clara en el punto y coma, 0,44 s frente a 0,38 s, y «familias como la tuya» más pausado, como pide la interpretación); la otra quedó en `art-inbox/hist-009/_voz-descartada/`. Transcripción: los 13 dicen su frase («Ruth», «RAAB», «Urias» son errores de la transcripción, no del audio). **Medida: 40,7 s de audio con silencios** (`.words.json` junto a cada audio) |
 | Plan / cuenta | (por completar) |
 | ¿Permite uso comercial? | Según la decisión de la persona del 2026-11-20, el permiso de las voces públicas de Fish se da por resuelto. Registrar igual la voz y el plan, y dejar anotado el riesgo (ver `public/assets/audio/README.md`). El copy declara que la voz se generó con IA. |
 

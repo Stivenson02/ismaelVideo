@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-013/IS/sprite-s1.png",
+  "generated": "2026-11-28",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 255,
+    "y": 742,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    8,
+    77,
+    502,
+    742
+  ],
+  "base": {
+    "name": "debil",
+    "file": "s1-debil.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "debil",
+      "changedVsPrev": 0.0148,
+      "changedVsBase": 0.0142,
+      "bbox": [
+        67,
+        195,
+        318,
+        276
+      ],
+      "align": {
+        "dx": -0.26,
+        "dy": -0.11,
+        "scale": 1.0003,
+        "rotDeg": -0.001,
+        "cc": 0.9977
+      },
+      "warnings": []
+    },
+    {
+      "name": "levanta",
+      "file": "s1-levanta.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.2511,
+      "changedVsBase": 0.2489,
+      "bbox": [
+        48,
+        32,
+        388,
+        541
+      ],
+      "align": {
+        "dx": 2.68,
+        "dy": -2.2,
+        "scale": 1.0007,
+        "rotDeg": 0.032,
+        "cc": 0.9968
+      },
+      "warnings": []
+    },
+    {
+      "name": "mira-arriba",
+      "file": "s1-mira-arriba.png",
+      "key": "key-chroma",
+      "pinnedTo": "levanta",
+      "changedVsPrev": 0.1804,
+      "changedVsBase": 0.2538,
+      "bbox": [
+        48,
+        27,
+        388,
+        541
+      ],
+      "align": {
+        "dx": -0.32,
+        "dy": -0.48,
+        "scale": 1.0,
+        "rotDeg": -0.001,
+        "cc": 0.9958
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "debil",
+      "parpadeo",
+      "levanta",
+      "mira-arriba"
+    ]
+  }
+}

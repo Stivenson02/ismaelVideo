@@ -1,0 +1,221 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L11-agar-sin-nombre.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 10.8,
+  "fps": 30,
+  "frames": 324,
+  "speechStart": 0.0,
+  "speechEnd": 10.32,
+  "text": "Fíjate en algo. Cuando salgan y hablan de ella, nunca dicen su nombre. Dicen mi sierva, tu sierva, como si fuera una tarea, no una persona.",
+  "words": [
+    {
+      "word": "Fíjate",
+      "start": 0.0,
+      "end": 0.6,
+      "from": 0,
+      "to": 18
+    },
+    {
+      "word": "en",
+      "start": 0.6,
+      "end": 0.7,
+      "from": 18,
+      "to": 21
+    },
+    {
+      "word": "algo.",
+      "start": 0.7,
+      "end": 0.94,
+      "from": 21,
+      "to": 28
+    },
+    {
+      "word": "Cuando",
+      "start": 1.42,
+      "end": 1.6,
+      "from": 43,
+      "to": 48
+    },
+    {
+      "word": "salgan",
+      "start": 1.6,
+      "end": 2.0,
+      "from": 48,
+      "to": 60
+    },
+    {
+      "word": "y",
+      "start": 2.0,
+      "end": 2.1,
+      "from": 60,
+      "to": 63
+    },
+    {
+      "word": "hablan",
+      "start": 2.1,
+      "end": 2.5,
+      "from": 63,
+      "to": 75
+    },
+    {
+      "word": "de",
+      "start": 2.5,
+      "end": 3.34,
+      "from": 75,
+      "to": 100
+    },
+    {
+      "word": "ella,",
+      "start": 3.34,
+      "end": 3.62,
+      "from": 100,
+      "to": 109
+    },
+    {
+      "word": "nunca",
+      "start": 3.86,
+      "end": 4.1,
+      "from": 116,
+      "to": 123
+    },
+    {
+      "word": "dicen",
+      "start": 4.1,
+      "end": 4.46,
+      "from": 123,
+      "to": 134
+    },
+    {
+      "word": "su",
+      "start": 4.46,
+      "end": 4.62,
+      "from": 134,
+      "to": 139
+    },
+    {
+      "word": "nombre.",
+      "start": 4.62,
+      "end": 4.9,
+      "from": 139,
+      "to": 147
+    },
+    {
+      "word": "Dicen",
+      "start": 5.3,
+      "end": 5.74,
+      "from": 159,
+      "to": 172
+    },
+    {
+      "word": "mi",
+      "start": 5.74,
+      "end": 6.18,
+      "from": 172,
+      "to": 185
+    },
+    {
+      "word": "sierva,",
+      "start": 6.18,
+      "end": 6.58,
+      "from": 185,
+      "to": 197
+    },
+    {
+      "word": "tu",
+      "start": 6.98,
+      "end": 7.08,
+      "from": 209,
+      "to": 212
+    },
+    {
+      "word": "sierva,",
+      "start": 7.08,
+      "end": 7.86,
+      "from": 212,
+      "to": 236
+    },
+    {
+      "word": "como",
+      "start": 8.14,
+      "end": 8.32,
+      "from": 244,
+      "to": 250
+    },
+    {
+      "word": "si",
+      "start": 8.32,
+      "end": 8.46,
+      "from": 250,
+      "to": 254
+    },
+    {
+      "word": "fuera",
+      "start": 8.46,
+      "end": 8.68,
+      "from": 254,
+      "to": 260
+    },
+    {
+      "word": "una",
+      "start": 8.68,
+      "end": 8.78,
+      "from": 260,
+      "to": 263
+    },
+    {
+      "word": "tarea,",
+      "start": 8.78,
+      "end": 9.14,
+      "from": 263,
+      "to": 274
+    },
+    {
+      "word": "no",
+      "start": 9.68,
+      "end": 9.86,
+      "from": 290,
+      "to": 296
+    },
+    {
+      "word": "una",
+      "start": 9.86,
+      "end": 10.06,
+      "from": 296,
+      "to": 302
+    },
+    {
+      "word": "persona.",
+      "start": 10.06,
+      "end": 10.32,
+      "from": 302,
+      "to": 310
+    }
+  ],
+  "pauses": [
+    {
+      "after": "algo.",
+      "start": 0.94,
+      "end": 1.42,
+      "dur": 0.48
+    },
+    {
+      "after": "nombre.",
+      "start": 4.9,
+      "end": 5.3,
+      "dur": 0.4
+    },
+    {
+      "after": "sierva,",
+      "start": 6.58,
+      "end": 6.98,
+      "dur": 0.4
+    },
+    {
+      "after": "tarea,",
+      "start": 9.14,
+      "end": 9.68,
+      "dur": 0.54
+    }
+  ]
+}

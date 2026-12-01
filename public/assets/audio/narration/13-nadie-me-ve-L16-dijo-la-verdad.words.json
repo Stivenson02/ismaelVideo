@@ -1,0 +1,49 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L16-dijo-la-verdad.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 1.64,
+  "fps": 30,
+  "frames": 50,
+  "speechStart": 0.0,
+  "speechEnd": 1.12,
+  "text": "Y ya dejo la verdad",
+  "words": [
+    {
+      "word": "Y",
+      "start": 0.0,
+      "end": 0.38,
+      "from": 0,
+      "to": 11
+    },
+    {
+      "word": "ya",
+      "start": 0.38,
+      "end": 0.52,
+      "from": 11,
+      "to": 16
+    },
+    {
+      "word": "dejo",
+      "start": 0.52,
+      "end": 0.74,
+      "from": 16,
+      "to": 22
+    },
+    {
+      "word": "la",
+      "start": 0.74,
+      "end": 0.88,
+      "from": 22,
+      "to": 26
+    },
+    {
+      "word": "verdad",
+      "start": 0.88,
+      "end": 1.12,
+      "from": 26,
+      "to": 34
+    }
+  ],
+  "pauses": []
+}

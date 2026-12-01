@@ -3,7 +3,7 @@
 **Estado:** `script-approved` (2026-11-25) — enfoque y guion v1 aprobados por la persona («Sí, apruebo los 4»); siguiente paso `$ismv-recursos`
 **Idea original:** `docs/ideas/ecos-de-diciembre.md`
 **Pasaje principal:** 1 Samuel 7:2-13, RVR1960; contexto en 1 Samuel 4:1-11
-**Objetivo de entrega:** Eco (Reel y Short) para el 31 de diciembre
+**Objetivo de entrega:** Eco (Reel y Short) para publicar el **viernes 1 de enero de 2027, 5:00 p. m.** (calendario del 2026-11-27)
 **Ángulo de temporada:** cerrar el año mirando atrás; el nombre de Scrooge, sin fantasmas
 
 ## Contexto del pasaje
@@ -107,6 +107,23 @@ Enfoque aprobado por la persona el 2026-11-25.
 - **Sin fantasmas:** el avaro solo aparece en el gancho y en el bucle.
 - «Lejos de Dios» resume 7:2-4 (lamentaban en pos de Jehová y servían a dioses ajenos). «Dios tronó con gran estruendo» sigue 7:10; «el enemigo fue vencido» atenúa 7:10-11 («hiriéndolos»). Sin combate en pantalla.
 - **Si hay que recortar:** primero «Y viene de la Biblia.» (−5); después «lejos de Dios» (−3).
+
+## Preparación para plan (gate `ismv-preparar`, 2026-11-28)
+
+**Resultado: `ready-for-plan` para `animatic`.** No habilita el video final ni la publicación: el avaro se rehace antes (ver abajo).
+
+- **Código:** HIST-011 · Eco «Ebenezer: hasta aquí nos ayudó Jehová» (Reel + Short). **Objetivo:** `animatic`.
+- **Fuentes aprobadas:** enfoque y guion v1 (2026-11-25); artes A (2026-11-26); piezas procesadas aprobadas para el animatic con las decisiones por defecto de [`11-ebenezer-preproduccion.md`](11-ebenezer-preproduccion.md) §4 (2026-11-28, «Apruebo, rehacer avaro»); voz medida (§6) y hoja de animación por cuadro (§7), que es la fuente de los tiempos: **45,5 s (1365 cuadros)**.
+- **Recursos por estado:**
+  - `animatic`: cuatro fondos con capas (F1 reprocesado a 1584 × 2240 con el encuadre corrido a la derecha; F2 con 3 capas; F3 y F4 con 2); AV (base y S1, **solo para el animatic**), SAM (S1, S2), PUEC (S1), PUEL, PIE, LLAMA, FIL, MAN-S1 (pantalla con doble recorte de alfa) y MAN-S2; 14 audios de Fish (Joss) con `.words.json`; música M15 y efectos de `docs/youtube/MUSICA.md` §10–§11.
+  - `final`: sting corto (`ismael-outro-sting-short.wav`) y símbolo claro de Ismael.
+  - `idea` (no existen): CANT (B; en el animatic, placeholder visible de 24 cuadros en E3b), FOTOS (B; rectángulos de color con la etiqueta «foto») y COVER (C).
+- **Límites conocidos:** hojas de 512 × 768 y fondos ampliados ×1,30–1,64 (se verán blandos); SAM-S1 `alza`/`clama`, SAM-S2 y MAN-S2 con redibujo o registro fallido (aceptados, con fundidos donde la hoja los pide); capas de los fondos sin registrar contra `full` (sin saltos visibles en la QA); esquinas de la pantalla del celular de F4 aproximadas; efectos sin escuchar; no hay soplo ni chisporroteo de vela (opcionales).
+- **Decisiones tomadas (§4, 2026-11-28):** F1 a 1584 × 2240; CANT como placeholder en E3b; un solo destello blanco en «tronó» (cuadro 718), sin estroboscopio; barrido de luz cálida de E5 a E6; música M15; 45,5 s sin recortes; MAN-S1 con el doble recorte; una sola voz; cita 1 S 7:12 (fragmento) con estilo de cita y referencia; frase remate dicha y escrita antes del sting; sin CTA.
+- **Avaro (decisión de la persona, 2026-11-28):** AV y AV-S1 se usan **solo en el animatic**. Se regeneran con el prompt «AV v2» de [`11-ebenezer-prompts.md`](11-ebenezer-prompts.md) (hombre corpulento, barba gris corta, anteojos redondos, gorro de lana mostaza, bufanda y saco tabaco) por el parecido con el Scrooge de Disney. El render de publicación exige AV v2 procesado (`key` sobre `base-v2.png` y `sprites` sobre `sprite-s1-v2b.png`).
+- **Comprobaciones:** no existe `src/video/episodes/ebenezer/` (ni `story.ts`), así que no hay discrepancias con el guion: crearlo desde el guion aprobado es tarea del plan. El guion define el gancho (el avaro y la vela que se apaga, título «¿Ebenezer?»), el puente (la piedra que revela la luz, «Eben-ezer = piedra de ayuda»), la imagen de enseñanza (la galería del celular y la piedra pequeña junto a él) y la entrada al cierre (frase remate, sting y bucle al avaro). Vocabulario sensible: resuelto en el guion («perdieron», «fue vencido»; sin combate ni heridas).
+- **Tareas pendientes para el plan:** crear `story.ts`, `shots.ts`, `sound.ts` y la composición; dejar el avaro en un solo lugar para cambiarlo por AV v2; registrar las piezas de HIST-011 en `docs/ASSET-CATALOG.md` (todavía no están); completar el registro de Fish (modelo y plan), que no bloquea el animatic.
+- **Para el video final (no bloquea el animatic):** AV v2; CANT y FOTOS (B); hojas y fondos ampliados ×2; portada (C). Fecha: el documento dice 31 de diciembre y `sonido-ecos-009-010-011.md` dice viernes 1 de enero; la persona la confirma.
 
 ## Fuentes
 

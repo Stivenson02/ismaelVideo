@@ -1,0 +1,106 @@
+{
+  "set": "s2",
+  "source": "art-inbox/hist-015/VIG/sprite-s2.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 1024,
+    "height": 1536
+  },
+  "scale": 2.0,
+  "anchor": {
+    "x": 514,
+    "y": 1407,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    12,
+    157,
+    1016,
+    1407
+  ],
+  "base": {
+    "name": "mira-figura",
+    "file": "s2-mira-figura.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "sonrie",
+      "file": "s2-sonrie.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira-figura",
+      "changedVsPrev": 0.02,
+      "changedVsBase": 0.0196,
+      "bbox": [
+        427,
+        427,
+        687,
+        663
+      ],
+      "align": {
+        "dx": -0.4,
+        "dy": 0.01,
+        "scale": 1.001,
+        "rotDeg": -0.007,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "ventana",
+      "file": "s2-ventana.png",
+      "key": "key-chroma",
+      "pinnedTo": "sonrie",
+      "changedVsPrev": 0.1672,
+      "changedVsBase": 0.165,
+      "bbox": [
+        1,
+        115,
+        988,
+        1101
+      ],
+      "align": {
+        "dx": 6.69,
+        "dy": -4.25,
+        "scale": 1.001,
+        "rotDeg": 0.039,
+        "cc": 0.9989
+      },
+      "warnings": []
+    },
+    {
+      "name": "ventana-blink",
+      "file": "s2-ventana-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "ventana",
+      "changedVsPrev": 0.0646,
+      "changedVsBase": 0.1565,
+      "bbox": [
+        231,
+        117,
+        988,
+        1009
+      ],
+      "align": {
+        "dx": 3.95,
+        "dy": -6.5,
+        "scale": 1.0033,
+        "rotDeg": -0.016,
+        "cc": 0.998
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "mira-figura",
+      "sonrie",
+      "ventana",
+      "ventana-blink"
+    ]
+  }
+}

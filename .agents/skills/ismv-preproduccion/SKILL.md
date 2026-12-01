@@ -25,7 +25,8 @@ Toma lo que la persona generó con el documento de prompts y lo deja listo para 
 2. **Procesar personajes** hacia la ruta del checklist (`public/assets/characters/<personaje>/<set>/`):
    - **hojas de sprites** con `sprites --grid CxF --names …`, con los nombres de la tabla de entrega;
    - **bases de diseño** con `key`;
-   - **ediciones**, si las hay, con `set`.
+   - **ediciones**, si las hay, con `set`;
+   - **hojas de ciclo** (`docs/technical/ANIMACION-POR-CAPAS.md` §8): carrera, caminata, giro y elementos en bucle con `sprites --no-align --no-stabilize`; bucles de viento con `sprites` normal, para que el cuerpo quede fijo. Revisa cada ciclo con `preview` repitiendo sus cuadros 3–4 veces: un salto al volver al cuadro 1 se le muestra a la persona con la propuesta de regenerar la hoja.
 
    Lee el resumen. Un cuadro que cambia más del 30 % respecto del anterior, un registro fallido o un cuadro chico (< ~1100 px de alto) se muestran a la persona con la propuesta concreta: ampliar la hoja, regenerarla o limitar con `regions`. Nunca lo escondas.
 3. **Procesar fondos** con `layers --size <lienzo calculado> --depths <p por capa>` y revisa la prueba de parallax: el magenta indica huecos de cobertura o de solape. **Props** con `key`.
@@ -34,7 +35,7 @@ Toma lo que la persona generó con el documento de prompts y lo deja listo para 
 6. **Voz.** Con los audios de `<slug>-voz.md` en disco, ejecuta `voz <audios…>`, que deja un `.words.json` junto a cada audio. Comprueba que estén todos y que cada uno diga su frase. En un **testimonio** es igual. Si la persona grabó todo en una sola toma, primero corta las frases con `montar` (una línea por frase en `cortes.txt`, con los tiempos que da `voz` sobre la toma completa) y luego mide el resultado. Usa los **tiempos**; el texto de subtítulos y citas sale del guion aprobado, no de la transcripción. Registra duración, pausas y datos de Fish en el checklist.
 7. **Hoja de animación.** Crea o actualiza `docs/episodes/<slug>-preproduccion.md` con:
    - registro de procesamiento (comando, salida, avisos, estado de revisión);
-   - por plano: rango de cuadros (30 fps) anclado a las palabras de la voz, fondo/capas y claves de cámara, poses del sprite con su cuadro de entrada (12 fps), parches de expresión, parpadeos, textos en pantalla y transición;
+   - por plano: rango de cuadros (30 fps) anclado a las palabras de la voz, fondo/capas y claves de cámara, poses del sprite con su cuadro de entrada (12 fps), ciclos con su `hold` y zancada, parches de expresión, parpadeos, textos en pantalla, **ambiente** (efecto de `docs/technical/EFECTOS-DE-AMBIENTE.md`) y transición;
    - un evento visual cada 2–3 s y el cierre de marca reservado, según `docs/FLUJO-DE-TRABAJO.md`;
    - pendientes y riesgos (piezas por regenerar, derechos de voz o música).
 8. Actualiza estados en el checklist de recursos y `docs/episodes/INDEX.md`. Deriva a `ismv-preparar` cuando las piezas necesarias para el objetivo estén aprobadas.

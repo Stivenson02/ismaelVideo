@@ -1,0 +1,114 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-013/AGIS/sprite-s1.png",
+  "generated": "2026-11-28",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 753,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    0,
+    60,
+    512,
+    753
+  ],
+  "base": {
+    "name": "acerca",
+    "file": "s1-acerca.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "bebe",
+      "file": "s1-bebe.png",
+      "key": "key-chroma",
+      "pinnedTo": "acerca",
+      "changedVsPrev": 0.1559,
+      "changedVsBase": 0.1543,
+      "bbox": [
+        0,
+        129,
+        512,
+        472
+      ],
+      "align": {
+        "dx": 0.53,
+        "dy": 0.06,
+        "scale": 0.999,
+        "rotDeg": 0.005,
+        "cc": 0.9983
+      },
+      "warnings": []
+    },
+    {
+      "name": "mano",
+      "file": "s1-mano.png",
+      "key": "key-chroma",
+      "pinnedTo": "bebe",
+      "changedVsPrev": 0.4577,
+      "changedVsBase": 0.8344,
+      "bbox": [
+        0,
+        46,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "alivio",
+      "file": "s1-alivio.png",
+      "key": "key-chroma",
+      "pinnedTo": "mano",
+      "changedVsPrev": 0.4572,
+      "changedVsBase": 0.832,
+      "bbox": [
+        0,
+        43,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "acerca",
+      "bebe",
+      "mano",
+      "alivio"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L14-cita-gn16-8.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.2,
+  "fps": 30,
+  "frames": 156,
+  "speechStart": 0.0,
+  "speechEnd": 4.72,
+  "text": "Agar, cierva esa raí, de donde vienes y adónde vas.",
+  "words": [
+    {
+      "word": "Agar,",
+      "start": 0.0,
+      "end": 0.62,
+      "from": 0,
+      "to": 19
+    },
+    {
+      "word": "cierva",
+      "start": 1.12,
+      "end": 1.62,
+      "from": 34,
+      "to": 49
+    },
+    {
+      "word": "esa",
+      "start": 1.62,
+      "end": 1.8,
+      "from": 49,
+      "to": 54
+    },
+    {
+      "word": "raí,",
+      "start": 1.8,
+      "end": 2.16,
+      "from": 54,
+      "to": 65
+    },
+    {
+      "word": "de",
+      "start": 2.58,
+      "end": 2.82,
+      "from": 77,
+      "to": 85
+    },
+    {
+      "word": "donde",
+      "start": 2.82,
+      "end": 2.96,
+      "from": 85,
+      "to": 89
+    },
+    {
+      "word": "vienes",
+      "start": 2.96,
+      "end": 3.78,
+      "from": 89,
+      "to": 113
+    },
+    {
+      "word": "y",
+      "start": 3.78,
+      "end": 4.12,
+      "from": 113,
+      "to": 124
+    },
+    {
+      "word": "adónde",
+      "start": 4.12,
+      "end": 4.48,
+      "from": 124,
+      "to": 134
+    },
+    {
+      "word": "vas.",
+      "start": 4.48,
+      "end": 4.72,
+      "from": 134,
+      "to": 142
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Agar,",
+      "start": 0.62,
+      "end": 1.12,
+      "dur": 0.5
+    },
+    {
+      "after": "raí,",
+      "start": 2.16,
+      "end": 2.58,
+      "dur": 0.42
+    }
+  ]
+}

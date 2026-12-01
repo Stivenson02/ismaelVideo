@@ -1,0 +1,167 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L34-dios-oye-cumple.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 8.3,
+  "fps": 30,
+  "frames": 250,
+  "speechStart": 0.0,
+  "speechEnd": 7.84,
+  "text": "y el nombre que el ángel labiado al niño años antes se cumplía ahí, en medio del desierto, Dios oye.",
+  "words": [
+    {
+      "word": "y",
+      "start": 0.0,
+      "end": 0.2,
+      "from": 0,
+      "to": 6
+    },
+    {
+      "word": "el",
+      "start": 0.2,
+      "end": 0.32,
+      "from": 6,
+      "to": 10
+    },
+    {
+      "word": "nombre",
+      "start": 0.32,
+      "end": 0.58,
+      "from": 10,
+      "to": 17
+    },
+    {
+      "word": "que",
+      "start": 0.58,
+      "end": 0.88,
+      "from": 17,
+      "to": 26
+    },
+    {
+      "word": "el",
+      "start": 0.88,
+      "end": 1.26,
+      "from": 26,
+      "to": 38
+    },
+    {
+      "word": "ángel",
+      "start": 1.26,
+      "end": 1.66,
+      "from": 38,
+      "to": 50
+    },
+    {
+      "word": "labiado",
+      "start": 1.66,
+      "end": 2.12,
+      "from": 50,
+      "to": 64
+    },
+    {
+      "word": "al",
+      "start": 2.12,
+      "end": 2.4,
+      "from": 64,
+      "to": 72
+    },
+    {
+      "word": "niño",
+      "start": 2.4,
+      "end": 2.68,
+      "from": 72,
+      "to": 80
+    },
+    {
+      "word": "años",
+      "start": 2.68,
+      "end": 3.02,
+      "from": 80,
+      "to": 91
+    },
+    {
+      "word": "antes",
+      "start": 3.02,
+      "end": 3.42,
+      "from": 91,
+      "to": 103
+    },
+    {
+      "word": "se",
+      "start": 3.42,
+      "end": 3.84,
+      "from": 103,
+      "to": 115
+    },
+    {
+      "word": "cumplía",
+      "start": 3.84,
+      "end": 4.32,
+      "from": 115,
+      "to": 130
+    },
+    {
+      "word": "ahí,",
+      "start": 4.32,
+      "end": 4.54,
+      "from": 130,
+      "to": 136
+    },
+    {
+      "word": "en",
+      "start": 5.22,
+      "end": 5.38,
+      "from": 157,
+      "to": 161
+    },
+    {
+      "word": "medio",
+      "start": 5.38,
+      "end": 5.6,
+      "from": 161,
+      "to": 168
+    },
+    {
+      "word": "del",
+      "start": 5.6,
+      "end": 5.84,
+      "from": 168,
+      "to": 175
+    },
+    {
+      "word": "desierto,",
+      "start": 5.84,
+      "end": 6.36,
+      "from": 175,
+      "to": 191
+    },
+    {
+      "word": "Dios",
+      "start": 6.92,
+      "end": 7.26,
+      "from": 208,
+      "to": 218
+    },
+    {
+      "word": "oye.",
+      "start": 7.26,
+      "end": 7.84,
+      "from": 218,
+      "to": 235
+    }
+  ],
+  "pauses": [
+    {
+      "after": "ahí,",
+      "start": 4.54,
+      "end": 5.22,
+      "dur": 0.68
+    },
+    {
+      "after": "desierto,",
+      "start": 6.36,
+      "end": 6.92,
+      "dur": 0.56
+    }
+  ]
+}

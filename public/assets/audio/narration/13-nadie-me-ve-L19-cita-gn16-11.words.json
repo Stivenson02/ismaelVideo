@@ -1,0 +1,91 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L19-cita-gn16-11.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.92,
+  "fps": 30,
+  "frames": 148,
+  "speechStart": 0.0,
+  "speechEnd": 4.4,
+  "text": "Llamarás un hombre Ismael, porque Jehová ha oído tu aflicción.",
+  "words": [
+    {
+      "word": "Llamarás",
+      "start": 0.0,
+      "end": 0.68,
+      "from": 0,
+      "to": 20
+    },
+    {
+      "word": "un",
+      "start": 0.68,
+      "end": 0.84,
+      "from": 20,
+      "to": 25
+    },
+    {
+      "word": "hombre",
+      "start": 0.84,
+      "end": 1.1,
+      "from": 25,
+      "to": 33
+    },
+    {
+      "word": "Ismael,",
+      "start": 1.1,
+      "end": 1.64,
+      "from": 33,
+      "to": 49
+    },
+    {
+      "word": "porque",
+      "start": 1.94,
+      "end": 2.54,
+      "from": 58,
+      "to": 76
+    },
+    {
+      "word": "Jehová",
+      "start": 2.54,
+      "end": 3.14,
+      "from": 76,
+      "to": 94
+    },
+    {
+      "word": "ha",
+      "start": 3.14,
+      "end": 3.48,
+      "from": 94,
+      "to": 104
+    },
+    {
+      "word": "oído",
+      "start": 3.48,
+      "end": 3.8,
+      "from": 104,
+      "to": 114
+    },
+    {
+      "word": "tu",
+      "start": 3.8,
+      "end": 3.96,
+      "from": 114,
+      "to": 119
+    },
+    {
+      "word": "aflicción.",
+      "start": 3.96,
+      "end": 4.4,
+      "from": 119,
+      "to": 132
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Ismael,",
+      "start": 1.64,
+      "end": 1.94,
+      "dur": 0.3
+    }
+  ]
+}

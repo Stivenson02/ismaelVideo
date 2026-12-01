@@ -1,0 +1,84 @@
+{
+  "audio": "public/assets/audio/narration/10-jose-L11-remate.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.788,
+  "fps": 30,
+  "frames": 114,
+  "speechStart": 0.0,
+  "speechEnd": 3.56,
+  "text": "Ser justo no siempre es exponer, a veces es proteger.",
+  "words": [
+    {
+      "word": "Ser",
+      "start": 0.0,
+      "end": 0.24,
+      "from": 0,
+      "to": 7
+    },
+    {
+      "word": "justo",
+      "start": 0.24,
+      "end": 0.56,
+      "from": 7,
+      "to": 17
+    },
+    {
+      "word": "no",
+      "start": 0.56,
+      "end": 0.82,
+      "from": 17,
+      "to": 25
+    },
+    {
+      "word": "siempre",
+      "start": 0.82,
+      "end": 1.24,
+      "from": 25,
+      "to": 37
+    },
+    {
+      "word": "es",
+      "start": 1.24,
+      "end": 1.42,
+      "from": 37,
+      "to": 43
+    },
+    {
+      "word": "exponer,",
+      "start": 1.42,
+      "end": 2.02,
+      "from": 43,
+      "to": 61
+    },
+    {
+      "word": "a",
+      "start": 2.26,
+      "end": 2.36,
+      "from": 68,
+      "to": 71
+    },
+    {
+      "word": "veces",
+      "start": 2.36,
+      "end": 2.6,
+      "from": 71,
+      "to": 78
+    },
+    {
+      "word": "es",
+      "start": 2.6,
+      "end": 3.04,
+      "from": 78,
+      "to": 91
+    },
+    {
+      "word": "proteger.",
+      "start": 3.04,
+      "end": 3.56,
+      "from": 91,
+      "to": 107
+    }
+  ],
+  "pauses": []
+}

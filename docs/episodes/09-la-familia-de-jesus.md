@@ -1,6 +1,6 @@
 # HIST-009 — La familia de Jesús no era de postal
 
-**Estado:** `script-approved` (2026-11-25) — enfoque y guion v1 aprobados por la persona («Sí, apruebo los 4»); siguiente paso `$ismv-recursos`
+**Estado:** `script-approved` (2026-11-25) — enfoque y guion v1 aprobados por la persona («Sí, apruebo los 4»). Gate `ready-for-plan` para el animatic (2026-11-28); plan en `plan-draft`: [`../plans/HIST-009-plan.md`](../plans/HIST-009-plan.md)
 **Idea original:** `docs/ideas/ecos-de-diciembre.md`
 **Pasaje principal:** Mateo 1:1-6, 16, RVR1960; contexto en Génesis 38, Josué 2 y 6:25, Rut 1–4 y 2 Samuel 11–12
 **Objetivo de entrega:** Eco (Reel y Short) para diciembre
@@ -110,6 +110,21 @@ Enfoque aprobado por la persona el 2026-11-25.
 - **No se afirma** que las cuatro fueran pecadoras: el guion dice «historias que cualquiera habría escondido», que vale para las cuatro. «Rut, viuda y sin nada» resume Rut 1.
 - **José y María con el niño** se pueden compartir con HIST-010 (mismos diseños de personaje): conviene generar sus bases una sola vez.
 - **Si hay que recortar:** primero «Mateo hizo lo contrario.» (−3); después «viuda y sin nada» → «viuda» (−3).
+
+## Preparación para plan (gate `ismv-preparar`, 2026-11-28)
+
+**Resultado: `ready-for-plan` para `animatic`.** No habilita el video final.
+
+- **Código:** HIST-009 · Eco «La familia de Jesús no era de postal» (Reel + Short). **Objetivo:** `animatic`.
+- **Fuentes aprobadas:** enfoque y guion v1 (2026-11-25, citas Mt 1:6 y Mt 1:16 confirmadas en RVR1960 como fragmentos); artes A y B (2026-11-27, «Apruebo todo»); piezas procesadas aprobadas para el animatic con las decisiones por defecto de [`09-la-familia-de-jesus-preproduccion.md`](09-la-familia-de-jesus-preproduccion.md) §4 (2026-11-28, «Apruebo, rehacer avaro»); voz medida (13 `.words.json`) y hoja de animación por cuadro (§6–§7), que es la fuente de los tiempos.
+- **Recursos por estado:**
+  - `animatic`: fondos ARBOL, FN y FNAC como placa fija; FJ, FC y FA con capas `l0`/`l1`; F2 `tamar-father-house` (capas de HIST-004); MANOS (base y S1), RAHAB-S1, RUT-S1, JM-S1, DAVID (base), `tamar-portrait` (base y parpadeo); FOTO y ROLLO; 13 audios de Fish (Joss); música M15 y efectos registrados en `docs/youtube/MUSICA.md` §10–§11.
+  - `final`: sting corto (`ismael-outro-sting-short.wav`) y símbolo claro de Ismael.
+  - Pendientes (solo video final): hojas MANOS, RAHAB, RUT y JM ampliadas ×2; portada (C, no generada).
+- **Límites conocidos:** hojas de 512 × 768 (blandas); fondos ampliados ×1,30–1,71 (blandos en los acercamientos a medallones); FJ/l1 con suelo (aceptado); FA sin paneo lateral (solo tilt vertical y push-in); contraluz cálido aceptado (no es halo); recorte de la foto en x = 980, justo; sonrisa de JM `sonrien` con la boca entreabierta (aceptada); medidas de medallones a ojo (±15 px); los efectos no se han escuchado y los archivos de la biblioteca no vienen normalizados.
+- **Decisiones tomadas (§4):** 46,3 s (1390 cuadros) sin recortes; una sola voz; música M15; disolvencia luminosa de P6b a P7; Tamar con `tamar-portrait` sobre F2; asignación de medallones de §3, con el de la mujer de Urías vacío (sin cara ni nombre); frase remate dicha y escrita antes del sting; sin CTA. Interfaz de recorte compuesta en Remotion, sin marcas de apps reales.
+- **Comprobaciones:** no existe `src/video/episodes/la-familia-de-jesus/story.ts`, así que no hay discrepancias con el guion: crearlo desde el guion aprobado es tarea del plan. Las 13 transcripciones dicen la frase de su línea («RAAB», «Ruth», «Urias», «mateo» son errores de la transcripción, no del audio). El guion define el gancho (la foto que se recorta), el puente (match cut del marco al pergamino), la imagen de enseñanza (los nombres escritos y José y María con el niño) y la entrada al cierre (se deshace el recorte; bucle). Vocabulario sensible atenuado y anotado (Rahab, la mujer de Urías).
+- **Tareas pendientes para el plan:** crear `story.ts`, `shots.ts`, `sound.ts` y la composición; registrar las piezas de HIST-009 en `docs/ASSET-CATALOG.md` (todavía no están); completar el registro de Fish (modelo y plan), que no bloquea el animatic.
 
 ## Fuentes
 

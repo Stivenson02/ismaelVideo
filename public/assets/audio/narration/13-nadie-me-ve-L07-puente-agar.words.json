@@ -1,0 +1,154 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L07-puente-agar.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 7.66,
+  "fps": 30,
+  "frames": 230,
+  "speechStart": 0.0,
+  "speechEnd": 7.22,
+  "text": "Hace miles de años una mujer vivió algo así se llamaba Agar aunque casi nadie la llamaba por su nombre",
+  "words": [
+    {
+      "word": "Hace",
+      "start": 0.0,
+      "end": 0.82,
+      "from": 0,
+      "to": 25
+    },
+    {
+      "word": "miles",
+      "start": 0.82,
+      "end": 1.02,
+      "from": 25,
+      "to": 31
+    },
+    {
+      "word": "de",
+      "start": 1.02,
+      "end": 1.26,
+      "from": 31,
+      "to": 38
+    },
+    {
+      "word": "años",
+      "start": 1.26,
+      "end": 1.56,
+      "from": 38,
+      "to": 47
+    },
+    {
+      "word": "una",
+      "start": 1.56,
+      "end": 2.14,
+      "from": 47,
+      "to": 64
+    },
+    {
+      "word": "mujer",
+      "start": 2.14,
+      "end": 2.44,
+      "from": 64,
+      "to": 73
+    },
+    {
+      "word": "vivió",
+      "start": 2.44,
+      "end": 2.92,
+      "from": 73,
+      "to": 88
+    },
+    {
+      "word": "algo",
+      "start": 2.92,
+      "end": 3.12,
+      "from": 88,
+      "to": 94
+    },
+    {
+      "word": "así",
+      "start": 3.12,
+      "end": 3.34,
+      "from": 94,
+      "to": 100
+    },
+    {
+      "word": "se",
+      "start": 3.34,
+      "end": 3.84,
+      "from": 100,
+      "to": 115
+    },
+    {
+      "word": "llamaba",
+      "start": 3.84,
+      "end": 4.26,
+      "from": 115,
+      "to": 128
+    },
+    {
+      "word": "Agar",
+      "start": 4.26,
+      "end": 4.68,
+      "from": 128,
+      "to": 140
+    },
+    {
+      "word": "aunque",
+      "start": 4.68,
+      "end": 5.54,
+      "from": 140,
+      "to": 166
+    },
+    {
+      "word": "casi",
+      "start": 5.54,
+      "end": 5.8,
+      "from": 166,
+      "to": 174
+    },
+    {
+      "word": "nadie",
+      "start": 5.8,
+      "end": 6.14,
+      "from": 174,
+      "to": 184
+    },
+    {
+      "word": "la",
+      "start": 6.14,
+      "end": 6.28,
+      "from": 184,
+      "to": 188
+    },
+    {
+      "word": "llamaba",
+      "start": 6.28,
+      "end": 6.64,
+      "from": 188,
+      "to": 199
+    },
+    {
+      "word": "por",
+      "start": 6.64,
+      "end": 6.82,
+      "from": 199,
+      "to": 205
+    },
+    {
+      "word": "su",
+      "start": 6.82,
+      "end": 6.96,
+      "from": 205,
+      "to": 209
+    },
+    {
+      "word": "nombre",
+      "start": 6.96,
+      "end": 7.22,
+      "from": 209,
+      "to": 217
+    }
+  ],
+  "pauses": []
+}

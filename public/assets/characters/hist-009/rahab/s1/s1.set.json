@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-009/RAHAB/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 260,
+    "y": 750,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    16,
+    19,
+    504,
+    750
+  ],
+  "base": {
+    "name": "lejos",
+    "file": "s1-lejos.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "lejos-blink",
+      "file": "s1-lejos-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "lejos",
+      "changedVsPrev": 0.0082,
+      "changedVsBase": 0.0081,
+      "bbox": [
+        169,
+        97,
+        269,
+        151
+      ],
+      "align": {
+        "dx": -0.11,
+        "dy": 0.16,
+        "scale": 0.9998,
+        "rotDeg": -0.01,
+        "cc": 0.999
+      },
+      "warnings": []
+    },
+    {
+      "name": "camara",
+      "file": "s1-camara.png",
+      "key": "key-chroma",
+      "pinnedTo": "lejos-blink",
+      "changedVsPrev": 0.184,
+      "changedVsBase": 0.1833,
+      "bbox": [
+        119,
+        0,
+        478,
+        389
+      ],
+      "align": {
+        "dx": -0.05,
+        "dy": -0.7,
+        "scale": 1.0002,
+        "rotDeg": -0.003,
+        "cc": 0.9989
+      },
+      "warnings": []
+    },
+    {
+      "name": "camara-blink",
+      "file": "s1-camara-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "camara",
+      "changedVsPrev": 0.0119,
+      "changedVsBase": 0.1833,
+      "bbox": [
+        119,
+        0,
+        478,
+        389
+      ],
+      "align": {
+        "dx": -0.04,
+        "dy": -0.68,
+        "scale": 1.0,
+        "rotDeg": 0.004,
+        "cc": 0.9986
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "lejos",
+      "lejos-blink",
+      "camara",
+      "camara-blink"
+    ]
+  }
+}

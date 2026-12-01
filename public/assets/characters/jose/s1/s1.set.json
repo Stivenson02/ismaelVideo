@@ -1,0 +1,113 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-010/JOSE/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 250,
+    "y": 764,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    5,
+    33,
+    494,
+    764
+  ],
+  "base": {
+    "name": "trabaja",
+    "file": "s1-trabaja.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "detiene",
+      "file": "s1-detiene.png",
+      "key": "key-chroma",
+      "pinnedTo": "trabaja",
+      "changedVsPrev": 0.2826,
+      "changedVsBase": 0.2706,
+      "bbox": [
+        0,
+        15,
+        504,
+        768
+      ],
+      "align": {
+        "dx": 6.66,
+        "dy": -0.02,
+        "scale": 1.0035,
+        "rotDeg": -0.067,
+        "cc": 0.9972
+      },
+      "warnings": []
+    },
+    {
+      "name": "dolido",
+      "file": "s1-dolido.png",
+      "key": "key-chroma",
+      "pinnedTo": "detiene",
+      "changedVsPrev": 0.5942,
+      "changedVsBase": 0.6905,
+      "bbox": [
+        0,
+        14,
+        505,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "dolido-blink",
+      "file": "s1-dolido-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "dolido",
+      "changedVsPrev": 0.0191,
+      "changedVsBase": 0.6905,
+      "bbox": [
+        0,
+        14,
+        505,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "trabaja",
+      "detiene",
+      "dolido",
+      "dolido-blink"
+    ]
+  }
+}

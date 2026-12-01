@@ -1,0 +1,42 @@
+{
+  "audio": "public/assets/audio/narration/11-ebenezer-L10-vencido.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 1.463,
+  "fps": 30,
+  "frames": 44,
+  "speechStart": 0.0,
+  "speechEnd": 1.14,
+  "text": "El enemigo fue vencido.",
+  "words": [
+    {
+      "word": "El",
+      "start": 0.0,
+      "end": 0.18,
+      "from": 0,
+      "to": 5
+    },
+    {
+      "word": "enemigo",
+      "start": 0.18,
+      "end": 0.54,
+      "from": 5,
+      "to": 16
+    },
+    {
+      "word": "fue",
+      "start": 0.54,
+      "end": 0.72,
+      "from": 16,
+      "to": 22
+    },
+    {
+      "word": "vencido.",
+      "start": 0.72,
+      "end": 1.14,
+      "from": 22,
+      "to": 34
+    }
+  ],
+  "pauses": []
+}

@@ -1,0 +1,161 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L27-otra-vez-desierto.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 8.62,
+  "fps": 30,
+  "frames": 259,
+  "speechStart": 0.0,
+  "speechEnd": 8.2,
+  "text": "Otra vez en el desierto y esta vez en el de Berceba y esta vez a Garno Villa, la habían echado.",
+  "words": [
+    {
+      "word": "Otra",
+      "start": 0.0,
+      "end": 0.78,
+      "from": 0,
+      "to": 23
+    },
+    {
+      "word": "vez",
+      "start": 0.78,
+      "end": 0.94,
+      "from": 23,
+      "to": 28
+    },
+    {
+      "word": "en",
+      "start": 0.94,
+      "end": 1.08,
+      "from": 28,
+      "to": 32
+    },
+    {
+      "word": "el",
+      "start": 1.08,
+      "end": 1.18,
+      "from": 32,
+      "to": 35
+    },
+    {
+      "word": "desierto",
+      "start": 1.18,
+      "end": 1.7,
+      "from": 35,
+      "to": 51
+    },
+    {
+      "word": "y",
+      "start": 1.7,
+      "end": 2.4,
+      "from": 51,
+      "to": 72
+    },
+    {
+      "word": "esta",
+      "start": 2.4,
+      "end": 2.62,
+      "from": 72,
+      "to": 79
+    },
+    {
+      "word": "vez",
+      "start": 2.62,
+      "end": 2.84,
+      "from": 79,
+      "to": 85
+    },
+    {
+      "word": "en",
+      "start": 2.84,
+      "end": 3.26,
+      "from": 85,
+      "to": 98
+    },
+    {
+      "word": "el",
+      "start": 3.26,
+      "end": 3.36,
+      "from": 98,
+      "to": 101
+    },
+    {
+      "word": "de",
+      "start": 3.36,
+      "end": 3.46,
+      "from": 101,
+      "to": 104
+    },
+    {
+      "word": "Berceba",
+      "start": 3.46,
+      "end": 4.04,
+      "from": 104,
+      "to": 121
+    },
+    {
+      "word": "y",
+      "start": 4.04,
+      "end": 4.92,
+      "from": 121,
+      "to": 148
+    },
+    {
+      "word": "esta",
+      "start": 4.92,
+      "end": 5.2,
+      "from": 148,
+      "to": 156
+    },
+    {
+      "word": "vez",
+      "start": 5.2,
+      "end": 5.48,
+      "from": 156,
+      "to": 164
+    },
+    {
+      "word": "a",
+      "start": 5.48,
+      "end": 6.18,
+      "from": 164,
+      "to": 185
+    },
+    {
+      "word": "Garno",
+      "start": 6.18,
+      "end": 6.54,
+      "from": 185,
+      "to": 196
+    },
+    {
+      "word": "Villa,",
+      "start": 6.54,
+      "end": 6.8,
+      "from": 196,
+      "to": 204
+    },
+    {
+      "word": "la",
+      "start": 7.0,
+      "end": 7.5,
+      "from": 210,
+      "to": 225
+    },
+    {
+      "word": "habían",
+      "start": 7.5,
+      "end": 7.72,
+      "from": 225,
+      "to": 232
+    },
+    {
+      "word": "echado.",
+      "start": 7.72,
+      "end": 8.2,
+      "from": 232,
+      "to": 246
+    }
+  ],
+  "pauses": []
+}

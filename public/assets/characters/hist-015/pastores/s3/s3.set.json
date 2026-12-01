@@ -1,0 +1,111 @@
+{
+  "set": "s3",
+  "source": "art-inbox/hist-015/PAST/sprite-s3-v2.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 1254,
+    "height": 1254
+  },
+  "scale": 2.0,
+  "anchor": {
+    "x": 636,
+    "y": 1236,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    19,
+    208,
+    1254,
+    1236
+  ],
+  "base": {
+    "name": "alegres",
+    "file": "s3-alegres.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "alzan",
+      "file": "s3-alzan.png",
+      "key": "key-chroma",
+      "pinnedTo": "alegres",
+      "changedVsPrev": 0.7602,
+      "changedVsBase": 0.7594,
+      "bbox": [
+        8,
+        5,
+        1254,
+        1248
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "alaban",
+      "file": "s3-alaban.png",
+      "key": "key-chroma",
+      "pinnedTo": "alzan",
+      "changedVsPrev": 0.7581,
+      "changedVsBase": 0.347,
+      "bbox": [
+        7,
+        192,
+        1250,
+        1247
+      ],
+      "align": {
+        "dx": -1.99,
+        "dy": -6.0,
+        "scale": 1.0019,
+        "rotDeg": 0.211,
+        "cc": 0.9957
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "alaban-blink",
+      "file": "s3-alaban-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "alaban",
+      "changedVsPrev": 0.0618,
+      "changedVsBase": 0.35,
+      "bbox": [
+        7,
+        192,
+        1252,
+        1247
+      ],
+      "align": {
+        "dx": -3.03,
+        "dy": -6.14,
+        "scale": 1.0022,
+        "rotDeg": 0.23,
+        "cc": 0.9948
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [],
+  "sheet": {
+    "file": "sprite-s3-v2.png",
+    "grid": "2x2",
+    "frames": [
+      "alegres",
+      "alzan",
+      "alaban",
+      "alaban-blink"
+    ]
+  }
+}

@@ -2,16 +2,17 @@
 
 **Historia:** [`nadie-me-ve.md`](nadie-me-ve.md), ajustada al **guion v1** `script-approved` (2026-11-27). **Prompts:** [`nadie-me-ve-prompts.md`](nadie-me-ve-prompts.md) · **Voz:** [`nadie-me-ve-voz.md`](nadie-me-ve-voz.md).
 **Etapa:** recursos levantados el 2026-11-27. Nada está en `animatic` ni en `final`, salvo lo que se reutiliza de HIST-001 y la marca.
-**Objetivo de entrega:** episodio piloto de **Dios oye** (YouTube, 16:9) para el martes 12 de enero de 2027. De su tramo de Génesis 21 sale después un **Eco vertical**, con su propio código.
+**Objetivo de entrega:** episodio piloto de **Dios oye** (YouTube, 16:9) para el martes 12 de enero de 2027. ~~De su tramo de Génesis 21 sale después un **Eco vertical**, con su propio código.~~ **Ya no aplica (2026-12-01):** de Dios oye no se sacan Ecos; el capítulo se anuncia con un carrusel ([`../redes/CARRUSELES.md`](../redes/CARRUSELES.md)).
 **Técnica:** animación por capas desde una base ([`../technical/ANIMACION-POR-CAPAS.md`](../technical/ANIMACION-POR-CAPAS.md)): una base por personaje, una **hoja de sprites por movimiento** y fondos separados en capas por edición de la escena completa. Dirección bíblica de [`../DIRECCION-VISUAL.md`](../DIRECCION-VISUAL.md), con una excepción moderna solo en las escenas del presente. Reglas del programa en [`README.md`](README.md).
 
 **Decisiones de este levantamiento (2026-11-27), para aprobar con los artes:**
 - **Lienzo 1920 × 1080.** Los fondos se piden en 3:2 (la proporción horizontal más ancha que ofrecen los generadores) y con la acción en el centro. Los de Génesis 21 llevan además la altura del corte vertical del Eco (§4).
 - **Agar se rediseña a partir de su arte de HIST-001.** Las dos imágenes de HIST-001 son piezas únicas sin hojas, y el método de capas necesita una base sobre croma. La nueva base se genera adjuntando `agar-weary-traveler-full-body.png` como **diseño del personaje** (no como referencia de estilo), para que sea la misma Agar. Lo mismo con Abraham y su arte de HIST-002.
 - **Agar en Génesis 21 es la misma mujer, unos quince años mayor:** una edición de su base (AG2), no un diseño nuevo.
+- **Cambio (2026-11-30, revisión del animatic, decisión de la persona):** ahora sí se ilustra C1 con Sara e Isaac, la burla de Ismael y Sara pidiéndole a Abraham que eche a la sierva (prompts, fase 8: SA, ISA, SAIS, JUEGO, DISC). Sara molesta y firme, nunca villana; bocas cerradas. Lo que sigue era la decisión anterior.
 - **Sara no se dibuja aparte.** Sarai y Abram aparecen pequeños, pintados dentro del campamento, con caras sencillas. Así el foco queda en Agar y nadie se vuelve villano. En Génesis 21 la misma pintura sirve, con otra luz.
 - **El ángel** es la silueta a contraluz de HIST-001, tal cual. En Génesis 21 llama «desde el cielo»: ahí no hay figura, solo luz que baja (se hace en Remotion).
-- **La protagonista del presente es Camila** (decisión de la persona usuaria, 2026-11-27): la serie tiene dos protagonistas fijos, Camila y Sebastián, que se turnan por capítulo. Su ficha, la de su cuarto y el inventario de sus piezas viven en [`PERSONAJES.md`](PERSONAJES.md), la única fuente de su diseño. Nunca se le ve la cara de frente.
+- **La protagonista del presente es Iris** (decisión de la persona usuaria, 2026-11-27): la serie tiene dos protagonistas fijos, Iris y Franco, que se turnan por capítulo. Su ficha, la de su cuarto y el inventario de sus piezas viven en [`PERSONAJES.md`](PERSONAJES.md), la única fuente de su diseño. Nunca se le ve la cara de frente.
 - **La app:** solo la pantalla de **lectura** (Génesis 16), que la réplica ya tiene. La de Planes no hace falta: el guion invita a leer, no a un plan.
 - **Burbujas de chat y foto del grupo:** las burbujas se componen en Remotion; la foto grupal es una ilustración (FOTO) que se pone dentro de la pantalla del celular.
 
@@ -43,7 +44,7 @@ Tiempos estimados a 140 palabras por minuto, con las pausas del guion; se ajusta
 | C3 | 3:24–3:36 | L27, L28 | El desierto de Beerseba: Agar e Ismael caminan, pequeños. Agar sacude el odre: vacío. | General; luego plano medio | **FB**, **AG2-S1**, IS (pequeño) | Corte |
 | C4 | 3:36–3:49 | L29 | Ismael, débil, sentado bajo el arbusto. Agar se aleja y se sienta lejos, de perfil. | Plano general que los separa en los extremos del cuadro | FB, **IS-S1** (1–2), **AG2-S2** (1–2) | Corte |
 | C5 | 3:49–3:50 | L30 | Agar se cubre la cara. | Plano medio, fijo | FB, AG2-S2 (3–4) | **Corte al presente** |
-| C6 | 3:51–3:57 | L31 | Camila, de espaldas en la oscuridad, la cabeza baja. | Fijo | FH, PR-S1 (3) | Corte de vuelta al desierto |
+| C6 | 3:51–3:57 | L31 | Iris, de espaldas en la oscuridad, la cabeza baja. | Fijo | FH, PR-S1 (3) | Corte de vuelta al desierto |
 | C7 | 3:58–4:14 | L32–L34 | Ismael levanta la cabeza. La luz cambia apenas. Cita 21:17 en pantalla. | Push-in lento a Ismael | FB, IS-S1 (3–4) | Corte |
 | C8 | 4:14–4:24 | L35, L36 | Luz cálida que baja desde arriba, sin figura. Agar baja las manos y alza la vista. Cita en pantalla. | Tilt de la luz hacia Agar | FB, **AG2-S3** (1–3); luz en Remotion | Corte por mirada |
 | C9 | 4:24–4:38 | L37, L38 | Agar mira a un lado: **la fuente, que siempre estuvo entre las rocas**. | **Paneo de revelación** de Agar a la fuente | FB, AG2-S3 (4–6) | Corte |
@@ -60,7 +61,7 @@ Tiempos estimados a 140 palabras por minuto, con las pausas del guion; se ajusta
 - **PR-S1** se usa en H1, H2, H5 y C6; **PR-S2** en T3 y R1, separados por un corte.
 - **AG** (base) camina pequeña en B1; **AG2** e **IS** (bases) caminan pequeños en C3 y T2.
 
-**El Eco vertical** (viernes, con su propio código cuando entre al flujo): planos C2–C10 (unos 95 s de este montaje), recortados a 40–45 s con la frase remate del Eco. Usa las mismas capas de FA y FB, encuadradas en vertical (§4).
+**El Eco vertical** (**Ya no aplica (2026-12-01):** de Dios oye no se sacan Ecos; el capítulo se anuncia con un carrusel ([`../redes/CARRUSELES.md`](../redes/CARRUSELES.md)).) Lo previsto era (viernes, con su propio código cuando entre al flujo): planos C2–C10 (unos 95 s de este montaje), recortados a 40–45 s con la frase remate del Eco. Usa las mismas capas de FA y FB, encuadradas en vertical (§4).
 
 ---
 
@@ -74,7 +75,7 @@ Se copian **sin cambios** en cada prompt donde aparece el personaje (ya están a
 - **Abraham (Génesis 21):** anciano vigoroso de unos cien años, piel morena curtida, barba y cabello canosos y ondulados, mirada bondadosa y cansada; tocado de tela crema con una cinta marrón, túnica de lino crema, un manto ocre dorado sobre un hombro y otro terracota sobre el otro, faja de tela parda y sandalias de cuero. Paleta: crema, ocre dorado, terracota y piel curtida. Nada verde.
 - **Abram y Sarai (pintados en FA):** un hombre mayor de barba canosa con manto terracota y una mujer madura con manto azul apagado sobre la cabeza, pequeños, con caras sencillas, sin ficha propia.
 - **El ángel:** la silueta a contraluz de HIST-001, sin cambios.
-- **Camila (protagonista del presente en este capítulo):** su ficha visual y la de su cuarto están en [`PERSONAJES.md`](PERSONAJES.md) y se copian de ahí sin cambios. No se repiten aquí para que no haya dos versiones.
+- **Iris (protagonista del presente en este capítulo):** su ficha visual y la de su cuarto están en [`PERSONAJES.md`](PERSONAJES.md) y se copian de ahí sin cambios. No se repiten aquí para que no haya dos versiones.
 
 ---
 
@@ -94,10 +95,10 @@ Auditoría de `public/assets/` del 2026-11-27.
 | AB | Abraham: base + hoja S1 (preocupado) | `characters/hist-013/abraham/` | No | `idea` | A. |
 | DESP | Abraham y Agar en la despedida: base + hoja S1 | `characters/hist-013/despedida/` | No | `idea` | A. |
 | AGIS | Agar le da de beber a Ismael: base + hoja S1 | `characters/hist-013/agar-ismael/` | No | `idea` | A. |
-| PR | Camila: base + hojas S1 (el chat sin respuesta) y S2 (levanta el celular) | `characters/dios-oye/camila/` | No | `idea` | A. **Carpeta de la serie**, no del episodio: se reutiliza en sus capítulos. Inventario en `PERSONAJES.md`. |
-| PRM | Manos de Camila con el celular, vistas por encima del hombro (pantalla negra lisa) | `props/dios-oye/camila-manos-celular.png` | No | `idea` | A. De la serie. Remotion pone el chat, la foto o la app sobre la pantalla. |
-| FOTO | Foto del grupo con Camila cortada en la orilla | `props/hist-013/foto-grupo.png` | No | `idea` | A. Caras sencillas e inventadas; Camila de perfil perdido. |
-| FH | El cuarto de Camila: escena + 2 capas | `backgrounds/dios-oye-cuarto-camila/` | No | `idea` | A (full) y B (capas). De la serie: su fondo fijo. |
+| PR | Iris: base + hojas S1 (el chat sin respuesta) y S2 (levanta el celular) | `characters/dios-oye/iris/` | No | `idea` | A. **Carpeta de la serie**, no del episodio: se reutiliza en sus capítulos. Inventario en `PERSONAJES.md`. |
+| PRM | Manos de Iris con el celular, vistas por encima del hombro (pantalla negra lisa) | `props/dios-oye/iris-manos-celular.png` | No | `idea` | A. De la serie. Remotion pone el chat, la foto o la app sobre la pantalla. |
+| FOTO | Foto del grupo con Iris cortada en la orilla | `props/hist-013/foto-grupo.png` | No | `idea` | A. Caras sencillas e inventadas; Iris de perfil perdido. |
+| FH | El cuarto de Iris: escena + 2 capas | `backgrounds/dios-oye-cuarto-iris/` | No | `idea` | A (full) y B (capas). De la serie: su fondo fijo. |
 | FS | Camino y fuente de Shur, 16:9: escena + 2 capas | `backgrounds/hist-013-shur/` | No | `idea` | A (full) y B (capas). Mismo lugar que HIST-001, rehecho en horizontal. |
 | FA | Campamento de Abram: escena + 2 capas | `backgrounds/hist-013-campamento/` | No | `idea` | A (full) y B (capas). Lienzo con la altura del Eco. |
 | FB | Desierto de Beerseba con arbusto y fuente escondida: escena + 2 capas | `backgrounds/hist-013-beerseba/` | No | `idea` | A (full) y B (capas). Lienzo con la altura del Eco. La fuente va pintada pequeña entre rocas, a la derecha: se descubre con un paneo. |
@@ -109,7 +110,7 @@ Auditoría de `public/assets/` del 2026-11-27.
 | STING | Sting de marca de ~1 s | `audio/sfx/ismael-outro-sting-short.wav` | Sí | `final` | El mismo cierre de los Ecos (`IsmaelSting.tsx`), sobre un lienzo 16:9. |
 | LOGO | Símbolo claro de Ismael | `brand/ismael-symbol-light-variant.png` | Sí | `final` | Para el sting y la miniatura. |
 | TXT | Título, «mi sierva» / «tu sierva», citas, «Ismael = Dios oye», versículos, «Para estos días», subtítulos, frase remate y «Dios oye» | Composición en Remotion | — | `no requerido` como arte | Las citas con su referencia (RVR1960). Subtítulos abajo y centrados, sin tapar caras. |
-| THUMB | Miniatura 1280 × 720 | `concepts/dios-oye/nadie-me-ve/thumb-guia.png` → `social/hist-013/youtube-thumbnail.png` | No | `idea` | C. Guía con Agar sola en el desierto y espacio para el dolor en letras grandes; el texto y el logo se componen después. |
+| PORTADA | Dos artes de portada, sin texto: Agar en la luz (PORTADA-AG) e Iris de espaldas en la luz (PORTADA-IR) | `concepts/dios-oye/nadie-me-ve/` → `social/hist-013/youtube-miniatura.png` (1280 × 720) y `social/hist-013/app-portada.png` (1920 × 1080) | No | `idea` | C. Plantilla fija del programa en [`PORTADAS.md`](PORTADAS.md): el texto, la onda y el símbolo se componen en Remotion. La persona elige cuál de los dos artes lleva el Cap 1. |
 | — | Sara aparte, Isaac, la fiesta, la burla, Agar embarazada de forma visible | — | — | `no requerido` | El guion no los muestra en primer plano; se evita volver villana a Sara y se cuenta la burla solo con la voz. |
 
 **Para el animatic** bastan las **26 imágenes A** (las escenas completas como placas fijas), la pantalla APP-1 y la voz. **Para el video final** hacen falta además las 8 capas B, las hojas ampliadas ×2, música y efectos con licencia registrada, y la revisión de arte.
@@ -161,14 +162,14 @@ Ventana del episodio: **1920 × 1080**. Ventana del Eco (solo FA y FB): **1080 �
 - **Agar en HIST-001 y en HIST-013:** la base AG se genera con el arte de HIST-001 adjunto, pero no saldrá idéntica. Es aceptable: es otro programa y otro formato. Lo importante es que AG, AG2 y sus hojas coincidan entre sí.
 - **AG2 frente a AG:** AG2 es una edición de AG; si el generador redibuja de más, se pide de nuevo con edición por zonas (cara y vestuario).
 - **Las parejas (DESP, AGIS):** son bases nuevas con las dos bases adjuntas. Si una cara no se parece, se regenera con la base de ese personaje como adjunto principal.
-- **PR, Camila:** que no se vea la cara es parte del diseño; si el generador la muestra, se regenera. Al aprobarla, se actualiza su inventario en `PERSONAJES.md`.
+- **PR, Iris:** que no se vea la cara es parte del diseño; si el generador la muestra, se regenera. Al aprobarla, se actualiza su inventario en `PERSONAJES.md`.
 - **La pantalla de PRM** tiene que salir negra, lisa y de frente, para poner encima el chat, la foto o la app.
 
 ---
 
 ## 6. Prompts
 
-Todos los prompts están en [`nadie-me-ve-prompts.md`](nadie-me-ve-prompts.md) (v1, formato v2), con la «Lista de generación», la ficha de la pantalla de la app y la tabla de entrega. Ese documento es la única fuente; este checklist no los repite. Lote: **35 imágenes** (26 A, 8 B, 1 C) más la pantalla APP-1, con salidas en `art-inbox/hist-013/`.
+Todos los prompts están en [`nadie-me-ve-prompts.md`](nadie-me-ve-prompts.md) (v1, formato v2), con la «Lista de generación», la ficha de la pantalla de la app y la tabla de entrega. Ese documento es la única fuente; este checklist no los repite. Lote: **36 imágenes** (26 A, 8 B, 2 C) más la pantalla APP-1, con salidas en `art-inbox/hist-013/`.
 
 ---
 
@@ -203,24 +204,26 @@ La música y los efectos los elige y baja la persona; todo lo nuevo se registra 
 
 | Momento | Efecto | Fuente |
 |---|---|---|
-| H1–H5, C6, T3, R1 | Silencio de cuarto de noche, un zumbido lejano de ciudad | **Nuevo** («night room ambience», «distant city night») |
+| H1–H5, C6, T3, R1 | Silencio de cuarto de noche, un zumbido lejano de ciudad | **S37** «night ambience 01» (2026-11-30, elegido por la persona); reservas: calle de noche con autos y ventilador |
 | H1 | Aviso suave de mensajes del grupo; el último se queda sin respuesta | **S14** o **S13** (reutilizados, bajos) |
-| B1, B5, C3, T2 | Viento del desierto | **Nuevo** o reutilizado de HIST-001 si lo hay («desert wind soft») |
-| B6–B10, T1 | Agua de la fuente | **Nuevo** («small spring water trickle») |
-| C2 | Madrugada en el campamento: tela de tienda, un pájaro lejano | **Nuevo** |
-| C3 | El odre vacío que se sacude | **Nuevo** («leather bag empty shake») |
-| C9–C10 | El agua que aparece y llena el odre | **Nuevo** («water pour leather») |
+| B1, B5, C3, T2 | Viento del desierto | **S32** (viento, viento noche; 2026-11-30) o **S06** «sonido de viento» (ya existía) |
+| B6–B10, T1 | Agua de la fuente | **S33** «agua de una fuente» (2026-11-30); «olas del mar» solo como reserva |
+| C2 | Madrugada en el campamento: tela de tienda, un pájaro lejano | **S34** «amanecer» y «dawn chorus», más **S38** «canvas tent» para la tela (2026-11-30) |
+| C3 | El odre vacío que se sacude | **S36** botellas y vasos como sustituto (2026-11-30): elegir el más sordo y bajarle los agudos |
+| C9–C10 | El agua que aparece y llena el odre | **S35** agua en vaso (2026-11-30), con los agudos bajos para que suene a cuero |
 | R1 | Sting de marca | `ismael-outro-sting-short.wav` (existente) |
 
 ---
 
 ## 9. Bloqueos, decisiones y siguiente paso
 
-1. **Protagonistas (aprueba la persona):** revisar las fichas de Camila y Sebastián en [`PERSONAJES.md`](PERSONAJES.md) antes de generar PR: la de Camila es la base de sus capítulos.
+**Artes de redes:** R1–R5 del carrusel de HIST-013 aprobados por la persona usuaria el 2026-12-01 y copiados a `public/assets/concepts/dios-oye/nadie-me-ve/redes/`. Registro de generación y aprobación: [`art-inbox/hist-013/_artes-log.md`](../../art-inbox/hist-013/_artes-log.md). Esta aprobación cubre los cinco artes del carrusel; el resto de los artes del episodio conserva el estado indicado abajo.
+
+1. **Protagonistas:** fichas y lote de referencia de Iris y Franco aprobados por la persona usuaria (2026-11-27); quedan registrados en [`PERSONAJES.md`](PERSONAJES.md). La generación del lote del capítulo reutiliza las piezas de Iris ya aprobadas.
 2. **Voz (la persona):** probar 2 o 3 voces de Fish con L01–L03, elegir la de la serie y generar los 50 audios. Registrar voz, fecha, plan y derechos.
 3. **Citas:** confirmar en una RVR1960 las citas marcadas en el documento del episodio antes de grabar.
 4. **Música y efectos (la persona):** elegir la cama del programa y bajar los efectos nuevos; registrarlos en `docs/youtube/MUSICA.md`.
-5. **Artes:** el lote lo genera `$ismv-artes HIST-013` de corrido y se aprueba al final. Revisar sobre todo que AG se parezca a la Agar de HIST-001, que AG2 sea la misma mujer mayor, que a Camila nunca se le vea la cara y que la pantalla de PRM salga negra y lisa.
+5. **Artes:** lote completo generado el 2026-11-27 y pendiente de aprobación final. Revisar sobre todo que AG se parezca a la Agar de HIST-001, que AG2 sea la misma mujer mayor, que a Iris nunca se le vea la cara, que PRM tenga la pantalla negra y lisa, y comparar las capas nuevas `FH/l0-v2.png` y `FH/l1-v2.png` con las versiones aprobadas anteriores. Registro: [`art-inbox/hist-013/_artes-log.md`](../../art-inbox/hist-013/_artes-log.md).
 6. **Catálogo e índice:** este levantamiento no toca `docs/ASSET-CATALOG.md`; se actualiza cuando lleguen y se procesen las piezas.
 
-**Siguiente paso:** `$ismv-artes HIST-013` (artes) y, en paralelo, la prueba de voces y los 50 audios a mano con [`nadie-me-ve-voz.md`](nadie-me-ve-voz.md). Con los artes aprobados y la voz, `$ismv-preproduccion HIST-013`.
+**Siguiente paso:** aprobar o pedir ajustes del lote de artes generado; en paralelo, la persona prueba las voces y genera los audios con [`nadie-me-ve-voz.md`](nadie-me-ve-voz.md). Con los artes aprobados y la voz, `$ismv-preproduccion HIST-013`.

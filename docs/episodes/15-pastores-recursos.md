@@ -1,9 +1,9 @@
 # HIST-015 — Recursos (checklist v1)
 
-> **Guion aprobado por la persona el 2026-11-27 («Apruebo todo»).** Donde abajo dice `script-draft` o «pendiente de aprobación», ya no aplica: se puede generar arte y voz.
+> **Guion y artes aprobados por la persona el 2026-11-27.** La aprobación de artes cubre las 24 imágenes de la lista de generación; se conservan siete variantes `-v2` seleccionadas tras corregir recortes.
 
-**Historia:** [`15-pastores.md`](15-pastores.md), guion v1 en `script-draft` (2026-11-27), **pendiente de aprobación de la persona**. **Prompts:** [`15-pastores-prompts.md`](15-pastores-prompts.md) · **Voz:** [`15-pastores-voz.md`](15-pastores-voz.md).
-**Etapa:** recursos (2026-11-27), preparados sobre el guion en borrador porque la persona pidió hoy historias y recursos de una vez para generar arte y voz enseguida. Si cambia el guion, se ajusta este checklist antes de generar. Nada de este episodio existe todavía salvo lo que se reutiliza; ninguna pieza está aprobada.
+**Historia:** [`15-pastores.md`](15-pastores.md), guion v1 aprobado (`script-approved`, 2026-11-27). **Prompts:** [`15-pastores-prompts.md`](15-pastores-prompts.md) · **Voz:** [`15-pastores-voz.md`](15-pastores-voz.md).
+**Etapa:** recursos preparados el 2026-11-27 sobre el guion aprobado. **Artes crudos aprobados el 2026-11-27**; archivos crudos y registro en `art-inbox/hist-015/`. Preproducción ejecutada el 2026-11-27: derivados guardados en `public/assets/`, en estado `review` hasta aprobar la QA visual.
 **Objetivo de entrega:** Eco (Reel de Instagram y Short de YouTube), viernes 11 de diciembre de 2026, 5:00 p. m. Este checklist dice qué hace falta para el **animatic** (prioridad A + voz) y qué para el **video final** (A + B, con hojas ampliadas ×2) y la publicación (C).
 **Técnica:** animación por capas desde una base ([`../technical/ANIMACION-POR-CAPAS.md`](../technical/ANIMACION-POR-CAPAS.md)): una base por personaje, una hoja de sprites por movimiento, fondos por escena completa + capas editadas, croma liso y preproducción con `tools/ismv_prep.py`. Dirección en [`../DIRECCION-VISUAL.md`](../DIRECCION-VISUAL.md). Modo narrador: una sola voz, nadie habla en cuadro.
 
@@ -67,20 +67,20 @@ Biblioteca revisada el 2026-11-27. Carpetas y nombres exactos: [tabla de entrega
 
 | ID | Recurso | Ruta en `public/assets/` | Existe | Estado | Prioridad y nota |
 |---|---|---|---|---|---|
-| VIG | Vigilante (base, medio cuerpo sentado) + hojas **S1** y **S2** | `characters/hist-015/vigilante/` (`s1/`, `s2/`) | No | `idea` | **A.** |
-| PAST | Los tres pastores (base de grupo, medio cuerpo) + hojas **S1** temor, **S2** asombro, **S3** alaban | `characters/hist-015/pastores/` (`s1/`, `s2/`, `s3/`) | No | `idea` | **A.** |
-| PASTL | Los pastores de perfil, caminando deprisa + hoja **S1** pasos | `characters/hist-015/pastores/camino/` (`s1/`) | No | `idea` | Base **A**; hoja **B** (en el animatic, base con balanceo y paneo). |
-| PASTA | Los pastores arrodillados, de espaldas en tres cuartos | `characters/hist-015/pastores/` | No | `idea` | **A.** |
-| JMP | María y José arrodillados junto al pesebre (sin pesebre dibujado) + hoja **S1** | `characters/hist-015/jose-maria-pesebre/` (`s1/`) | No | `idea` | Base **A** (adjunta las bases de HIST-010); hoja **B**. |
+| VIG | Vigilante (base, medio cuerpo sentado) + hojas **S1** y **S2** | `characters/hist-015/vigilante/` (`s1/`, `s2/`) | Sí (2026-11-27) | `review` | **A.** Hojas ×2 en preproducción; QA de S1 avisa cambio >30 %. |
+| PAST | Los tres pastores (base de grupo, medio cuerpo) + hojas **S1** temor, **S2** asombro, **S3** alaban | `characters/hist-015/pastores/` (`s1/`, `s2/`, `s3/`) | Sí (2026-11-27) | `review` | **A.** Base y tres hojas seleccionan v2; hojas ×2; saltos grandes en poses extremas. |
+| PASTL | Los pastores de perfil, caminando deprisa + hoja **S1** pasos | `characters/hist-015/pastores/camino/` (`s1/`) | Sí (2026-11-27) | `review` | Base **A**; hoja **B**, ampliada ×2 y procesada sin alinear. |
+| PASTA | Los pastores arrodillados, de espaldas en tres cuartos | `characters/hist-015/pastores/` | Sí (2026-11-27) | `review` | **A.** Base v2 con alfa. |
+| JMP | María y José arrodillados junto al pesebre (sin pesebre dibujado) + hoja **S1** | `characters/hist-015/jose-maria-pesebre/` (`s1/`) | Sí (2026-11-27) | `review` | Base **A** (adjunta las bases de HIST-010); hoja **B**, ×2. |
 | JOSE · MARIA · JMN | Bases de HIST-010 | `art-inbox/hist-010/…` (sin procesar aún en `public/assets/`) | Sí | `disponible` como referencia (aprobadas 2026-11-26) | Solo se adjuntan; no se generan de nuevo. |
-| ANG | Ángel del Señor, presencia de luz sobre negro | `characters/angel/angel-luz-hist-015.png` | No | `idea` | **A.** Se compone como luz («screen»), sin recorte. |
+| ANG | Ángel del Señor, presencia de luz sobre negro | `characters/angel/angel-luz-hist-015.png` | Sí (2026-11-27) | `review` | **A.** Copiado sin recorte; se compone como luz («screen»). |
 | ANGEL-ref | Mensajero a contraluz (HIST-001) | `characters/angel/angel-warm-backlit-silhouette.png` | Sí | `disponible` (solo placeholder) | Más detallado que lo pedido; solo como placeholder desenfocado si ANG no llega. |
-| HUESTES | Cielo lleno de luces (sin figuras), sobre negro | `characters/angel/huestes-luz-hist-015.png` | No | `idea` | **B.** En el animatic, partículas de luz en Remotion. |
-| FV | Portería de hoy: full + l0 (exterior por la ventana) + l1 (caseta) + l2 (escritorio) | `backgrounds/hist-015-porteria/` | No | `idea` | full y l2 **A**; l0 y l1 **B**. Única escena con excepción moderna. |
-| FC | Campo de pastores de noche: full + l0 (cielo, colinas y Belén lejano) + l1 (campo, redil, ovejas y fogata) | `backgrounds/hist-015-campo-pastores/` | No | `idea` | full **A**; capas **B**. Noche, luz del ángel y amanecer por gradación. |
-| BELEN-N | Interior de Belén con el niño en el pesebre (edición de `FNAC` de HIST-009) | `backgrounds/hist-015-belen-pesebre/` | No | `idea` | **A.** Base: `art-inbox/hist-009/FNAC/full.png` (941 × 1672, generado el 2026-11-26, **todavía en el lote de HIST-009 sin aprobar**). |
+| HUESTES | Cielo lleno de luces (sin figuras), sobre negro | `characters/angel/huestes-luz-hist-015.png` | Sí (2026-11-27) | `review` | **B.** Copiado sin recorte; en el animatic se puede sustituir por partículas de luz. |
+| FV | Portería de hoy: full + l0 (exterior por la ventana) + l1 (caseta) + l2 (escritorio) | `backgrounds/hist-015-porteria/` | Sí (2026-11-27) | `review` | Full y l2 **A**; l0 y l1 **B**. Registro de l0/l1 falló; capas conservadas sin mover. |
+| FC | Campo de pastores de noche: full + l0 (cielo, colinas y Belén lejano) + l1 (campo, redil, ovejas y fogata) | `backgrounds/hist-015-campo-pastores/` | Sí (2026-11-27) | `review` | Full **A**; capas **B**. l0 no registró; composición apilada diferencia 0,023. |
+| BELEN-N | Interior de Belén con el niño en el pesebre (edición de `FNAC` de HIST-009) | `backgrounds/hist-015-belen-pesebre/` | Sí (2026-11-27) | `review` | **A.** Placa opaca a 1224 × 2176; `FNAC` de HIST-009 ya fue aprobado. |
 | CALLE | Calle del pueblo (= `F1/l0.png` de HIST-010, atardecer) usada como amanecer | `backgrounds/hist-015-calle-amanecer/` | Sí (1086 × 1448) | `disponible` (HIST-010, aprobada 2026-11-26) | Sin prompt. El sol bajo del atardecer se lee como amanecer; el registro de HIST-010 avisa de follaje no pedido (no estorba aquí). |
-| PUEBLO-M | Hoja de los vecinos de HIST-010 que se maravillan | `characters/hist-015/pueblo-maravillado/` | No | `idea` | **A.** Adjunta `art-inbox/hist-010/PUEBLO/base.png`. |
+| PUEBLO-M | Hoja de los vecinos de HIST-010 que se maravillan | `characters/hist-015/pueblo-maravillado/` | Sí (2026-11-27) | `review` | **A.** Hoja ×2; `se-miran` cambia 35,3 %. |
 | FIG (pastor) | Pastorcito del pesebre de mesa | `props/hist-010/figuras/` (celda «pastor») | Sí en `art-inbox/hist-010/PROPS/figuras.png` | `disponible` (HIST-010, aprobada) | Sin prompt; se procesa con el comando de HIST-010. |
 | VOZ | Narración Fish en 12 audios + tiempos por palabra | `audio/narration/15-pastores-L01-gancho.mp3` … `-L12-remate.mp3` (+ `.words.json`) | No | `idea` | **A.** Guion en [`15-pastores-voz.md`](15-pastores-voz.md): 591 caracteres, el audio más largo de 87. |
 | MUS | Música (ver §8) | `audio/music/` | Parcial | `disponible` / `idea` | M15 y M06 registradas; el villancico instrumental falta (lo comparte con HIST-010). |
@@ -88,7 +88,7 @@ Biblioteca revisada el 2026-11-27. Carpetas y nombres exactos: [tabla de entrega
 | STING | Sting de marca de ~1 s | `audio/sfx/ismael-outro-sting-short.wav` | Sí (1,00 s) | `disponible` | Con `IsmaelSting.tsx`. |
 | LOGO | Símbolo claro de Ismael | `brand/ismael-symbol-light-variant.png` | Sí | `final` | Para el sting. |
 | TXT | Título, «Lucas 2», Lc 2:10-11, Lc 2:14, subtítulos y frase remate | Composición en Remotion | — | `no requerido` como arte | Subtítulos fuera de las caras. |
-| COVER | Portada vertical (guía) | `concepts/episodes/pastores/instagram-cover-guide.png` → `social/hist-015/instagram-reel-cover.png` | No | `idea` | **C.** Sin texto; el título y el símbolo se componen en Remotion. |
+| COVER | Portada vertical (guía) | `concepts/episodes/pastores/instagram-cover-guide.png` → `social/hist-015/instagram-reel-cover.png` | Sí (2026-11-27) | `review` | **C.** Guía copiada sin texto; el título y el símbolo se componen en Remotion. |
 | — | Estrella, magos, establo con buey y mula, ángeles alados, nombres de pastores | — | — | `no requerido` | Fuera del texto de Lucas 2:8-20. |
 
 **Para el animatic** bastan las 16 imágenes A, lo reutilizado (bases de HIST-010, `FNAC`, `F1/l0`, `PUEBLO`, la figura del pastor) y la voz. **Para el video final** hacen falta además las 7 B, las hojas ampliadas ×2, música y efectos con licencia, y la revisión de arte. **Para publicar**, la portada C.
@@ -134,6 +134,10 @@ Estimación conservadora de `SPIKE-001`: `(1080 + p·|Δx|)/s_min + 2m` × `(192
 
 Todos los prompts están en [`15-pastores-prompts.md`](15-pastores-prompts.md) (v1, formato v2): «Lista de generación» con ID · Salida · Adjuntar · Prioridad, un bloque `text` por imagen, sin aprobaciones intermedias y con la tabla de entrega. **24 imágenes: 16 A, 7 B y 1 C.** Las 18 de generación llevan la Dirección común completa; las 6 ediciones (capas de FV y FC, y BELEN-N), no.
 
+### Artes generados y aprobados (2026-11-27)
+
+Se generaron y aprobaron las 24 imágenes del lote (16 A, 7 B y 1 C), guardadas bajo `art-inbox/hist-015/` y registradas en [`_artes-log.md`](../../art-inbox/hist-015/_artes-log.md). Se aprobaron las versiones vigentes indicadas allí: `PAST/base-v2.png`, `PASTL/base-v2.png`, `PASTA/base-v2.png`, `PAST/sprite-s1-v2.png`, `PAST/sprite-s2-v2.png`, `PAST/sprite-s3-v2.png` y `PASTL/sprite-s1-v2.png`; sus primeras versiones se conservaron. La hoja de contacto está en `art-inbox/hist-015/_review/artes-contacto.png`. **Preproducción ejecutada (2026-11-27):** derivados en `public/assets/`, registro y QA en [`15-pastores-preproduccion.md`](15-pastores-preproduccion.md); siguen en `review` hasta que la persona apruebe esas piezas derivadas. La voz, la música y los sonidos siguen a cargo de la persona.
+
 ---
 
 ## 7. Transiciones elegidas
@@ -170,13 +174,13 @@ La voz, la música y los efectos los elige la persona. Toda pista nueva se regis
 
 ## 9. Bloqueos y decisiones para la persona
 
-1. **Aprobar el guion:** sigue en `script-draft`. Si la persona cambia el texto, se ajustan voz y recursos antes de generar.
+1. **Guion:** aprobado el 2026-11-27; no hay cambios pendientes.
 2. **Ángel y huestes como luz:** el ángel es una presencia de luz sin alas ni halo y la multitud celestial es un cielo de luces, no figuras aladas. Decidir si los ángeles de diciembre (HIST-010, HIST-014 y HIST-015) comparten una sola presencia.
-3. **Interior de Belén:** BELEN-N edita `FNAC` de HIST-009, que todavía está en el lote de HIST-009 **sin aprobar**. Si la persona lo rechaza, se regenera allí primero y BELEN-N se rehace sobre el nuevo.
+3. **Interior de Belén:** BELEN-N edita `FNAC` de HIST-009, aprobado el 2026-11-27.
 4. **Vecinos reutilizados:** los vecinos de Nazaret de HIST-010 aparecen aquí como gente que se maravilla (sin decir el pueblo). Alternativa: un grupo nuevo (una imagen A más).
 5. **Calle de HIST-010 como amanecer:** se reutiliza `F1/l0.png` (atardecer, con sol bajo) como el amanecer del regreso. Si se ve demasiado anaranjada, se corrige con gradación.
 6. **Voz:** elegir la voz de Fish (propuesta: Joss, la de HIST-004 y HIST-008) y generar los 12 audios.
 7. **Música y efectos:** el villancico instrumental con licencia y los efectos que faltan. Bloquea el video final, no el animatic.
-8. **Revisión de arte:** todo el lote se aprueba junto al final de `$ismv-artes`.
+8. **Arte crudo:** aprobado por la persona el 2026-11-27 (24 imágenes; siete regeneraciones seleccionadas). **Piezas procesadas:** quedan en `review` hasta que la persona vea la QA y apruebe su uso en el animatic.
 
-**Siguiente paso:** con el guion aprobado (o ajustado), `$ismv-artes HIST-015` genera el lote de [`15-pastores-prompts.md`](15-pastores-prompts.md) y pide una sola aprobación al final. La persona genera la voz. Con los artes aprobados, sigue `$ismv-preproduccion HIST-015`.
+**Siguiente paso:** revisar las hojas QA y los videos de [`15-pastores-preproduccion.md`](15-pastores-preproduccion.md); decidir si los saltos grandes se aceptan como cortes o se regeneran. La persona todavía prepara la voz, la música y los sonidos. Cuando las piezas derivadas y la voz estén listas, sigue `$ismv-preparar HIST-015`.

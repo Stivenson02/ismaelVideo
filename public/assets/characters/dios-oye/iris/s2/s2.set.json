@@ -1,0 +1,110 @@
+{
+  "set": "s2",
+  "source": "art-inbox/hist-013/PR/sprite-s2.png",
+  "generated": "2026-11-28",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 750,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    20,
+    48,
+    493,
+    750
+  ],
+  "base": {
+    "name": "regazo",
+    "file": "s2-regazo.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "levanta",
+      "file": "s2-levanta.png",
+      "key": "key-chroma",
+      "pinnedTo": "regazo",
+      "changedVsPrev": 0.2638,
+      "changedVsBase": 0.2553,
+      "bbox": [
+        0,
+        57,
+        507,
+        764
+      ],
+      "align": {
+        "dx": 1.89,
+        "dy": -6.53,
+        "scale": 0.9828,
+        "rotDeg": 0.611,
+        "cc": 0.9339
+      },
+      "warnings": []
+    },
+    {
+      "name": "mira",
+      "file": "s2-mira.png",
+      "key": "key-chroma",
+      "pinnedTo": "levanta",
+      "changedVsPrev": 0.2951,
+      "changedVsBase": 0.3084,
+      "bbox": [
+        0,
+        26,
+        504,
+        768
+      ],
+      "align": {
+        "dx": -7.17,
+        "dy": -2.18,
+        "scale": 0.9739,
+        "rotDeg": 1.917,
+        "cc": 0.83
+      },
+      "warnings": []
+    },
+    {
+      "name": "relaja",
+      "file": "s2-relaja.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.3112,
+      "changedVsBase": 0.3173,
+      "bbox": [
+        0,
+        41,
+        504,
+        761
+      ],
+      "align": {
+        "dx": -23.19,
+        "dy": -2.09,
+        "scale": 1.0151,
+        "rotDeg": -0.474,
+        "cc": 0.9173
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "regazo",
+      "levanta",
+      "mira",
+      "relaja"
+    ]
+  }
+}

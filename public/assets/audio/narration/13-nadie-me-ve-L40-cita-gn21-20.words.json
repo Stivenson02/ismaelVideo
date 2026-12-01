@@ -1,0 +1,56 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L40-cita-gn21-20.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.02,
+  "fps": 30,
+  "frames": 91,
+  "speechStart": 0.0,
+  "speechEnd": 2.28,
+  "text": "y Dios estaba con el muchacho.",
+  "words": [
+    {
+      "word": "y",
+      "start": 0.0,
+      "end": 0.34,
+      "from": 0,
+      "to": 10
+    },
+    {
+      "word": "Dios",
+      "start": 0.34,
+      "end": 0.62,
+      "from": 10,
+      "to": 19
+    },
+    {
+      "word": "estaba",
+      "start": 0.62,
+      "end": 1.44,
+      "from": 19,
+      "to": 43
+    },
+    {
+      "word": "con",
+      "start": 1.44,
+      "end": 1.72,
+      "from": 43,
+      "to": 52
+    },
+    {
+      "word": "el",
+      "start": 1.72,
+      "end": 1.84,
+      "from": 52,
+      "to": 55
+    },
+    {
+      "word": "muchacho.",
+      "start": 1.84,
+      "end": 2.28,
+      "from": 55,
+      "to": 68
+    }
+  ],
+  "pauses": []
+}

@@ -9,7 +9,7 @@ Antes, la persona copiaba cada prompt en el generador de imágenes, miraba el re
 
 ## Entrada
 
-- El código `HIST-###` (se resuelve en `docs/episodes/INDEX.md`) o la ruta del documento de prompts, por ejemplo `docs/testimonios/<slug>-prompts.md` o `docs/episodes/<slug>-prompts.md`.
+- El código `HIST-###` (se resuelve en `docs/episodes/INDEX.md`) o la ruta del documento de prompts, por ejemplo `docs/testimonios/<slug>-prompts.md` o `docs/episodes/<slug>-prompts.md`. También acepta el documento de **recursos finales de redes** de Hilos y Dios oye (`docs/<hilos|dios-oye>/<slug>-redes.md`): sus artes (R1–R5 y AP) son imágenes terminadas, con fondo y **sin croma**, y se guardan en `art-inbox/<hist>/REDES/`. En la revisión rápida, en lugar del croma comprueba lo que pide `docs/redes/PLANTILLAS-CODEX.md` (sin texto, sin hilos ni ondas dibujadas, la zona de texto lisa y oscura).
 - Opcional: solo una prioridad (`A`, `B` o `C`), o una lista de IDs para regenerar.
 
 ## Antes de empezar

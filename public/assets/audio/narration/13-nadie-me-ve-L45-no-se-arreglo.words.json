@@ -1,0 +1,221 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L45-no-se-arreglo.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 10.37,
+  "fps": 30,
+  "frames": 312,
+  "speechStart": 0.0,
+  "speechEnd": 9.9,
+  "text": "A ver, no se la reclutó de un día para otro, siguió siendo la extranjera, la echaron de la casa, el desierto siguió siendo el desierto.",
+  "words": [
+    {
+      "word": "A",
+      "start": 0.0,
+      "end": 0.38,
+      "from": 0,
+      "to": 11
+    },
+    {
+      "word": "ver,",
+      "start": 0.38,
+      "end": 0.64,
+      "from": 11,
+      "to": 19
+    },
+    {
+      "word": "no",
+      "start": 1.54,
+      "end": 1.76,
+      "from": 46,
+      "to": 53
+    },
+    {
+      "word": "se",
+      "start": 1.76,
+      "end": 1.88,
+      "from": 53,
+      "to": 56
+    },
+    {
+      "word": "la",
+      "start": 1.88,
+      "end": 1.96,
+      "from": 56,
+      "to": 59
+    },
+    {
+      "word": "reclutó",
+      "start": 1.96,
+      "end": 2.54,
+      "from": 59,
+      "to": 76
+    },
+    {
+      "word": "de",
+      "start": 2.54,
+      "end": 2.9,
+      "from": 76,
+      "to": 87
+    },
+    {
+      "word": "un",
+      "start": 2.9,
+      "end": 3.06,
+      "from": 87,
+      "to": 92
+    },
+    {
+      "word": "día",
+      "start": 3.06,
+      "end": 3.24,
+      "from": 92,
+      "to": 97
+    },
+    {
+      "word": "para",
+      "start": 3.24,
+      "end": 3.48,
+      "from": 97,
+      "to": 104
+    },
+    {
+      "word": "otro,",
+      "start": 3.48,
+      "end": 3.84,
+      "from": 104,
+      "to": 115
+    },
+    {
+      "word": "siguió",
+      "start": 4.36,
+      "end": 4.66,
+      "from": 131,
+      "to": 140
+    },
+    {
+      "word": "siendo",
+      "start": 4.66,
+      "end": 4.86,
+      "from": 140,
+      "to": 146
+    },
+    {
+      "word": "la",
+      "start": 4.86,
+      "end": 5.04,
+      "from": 146,
+      "to": 151
+    },
+    {
+      "word": "extranjera,",
+      "start": 5.04,
+      "end": 5.66,
+      "from": 151,
+      "to": 170
+    },
+    {
+      "word": "la",
+      "start": 6.22,
+      "end": 6.46,
+      "from": 187,
+      "to": 194
+    },
+    {
+      "word": "echaron",
+      "start": 6.46,
+      "end": 6.8,
+      "from": 194,
+      "to": 204
+    },
+    {
+      "word": "de",
+      "start": 6.8,
+      "end": 6.94,
+      "from": 204,
+      "to": 208
+    },
+    {
+      "word": "la",
+      "start": 6.94,
+      "end": 7.06,
+      "from": 208,
+      "to": 212
+    },
+    {
+      "word": "casa,",
+      "start": 7.06,
+      "end": 7.36,
+      "from": 212,
+      "to": 221
+    },
+    {
+      "word": "el",
+      "start": 8.14,
+      "end": 8.24,
+      "from": 244,
+      "to": 247
+    },
+    {
+      "word": "desierto",
+      "start": 8.24,
+      "end": 8.72,
+      "from": 247,
+      "to": 262
+    },
+    {
+      "word": "siguió",
+      "start": 8.72,
+      "end": 9.06,
+      "from": 262,
+      "to": 272
+    },
+    {
+      "word": "siendo",
+      "start": 9.06,
+      "end": 9.3,
+      "from": 272,
+      "to": 279
+    },
+    {
+      "word": "el",
+      "start": 9.3,
+      "end": 9.46,
+      "from": 279,
+      "to": 284
+    },
+    {
+      "word": "desierto.",
+      "start": 9.46,
+      "end": 9.9,
+      "from": 284,
+      "to": 297
+    }
+  ],
+  "pauses": [
+    {
+      "after": "ver,",
+      "start": 0.64,
+      "end": 1.54,
+      "dur": 0.9
+    },
+    {
+      "after": "otro,",
+      "start": 3.84,
+      "end": 4.36,
+      "dur": 0.52
+    },
+    {
+      "after": "extranjera,",
+      "start": 5.66,
+      "end": 6.22,
+      "dur": 0.56
+    },
+    {
+      "after": "casa,",
+      "start": 7.36,
+      "end": 8.14,
+      "dur": 0.78
+    }
+  ]
+}

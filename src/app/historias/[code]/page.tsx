@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Storyboard from './storyboard';
 import { storyboardCodes } from './storyboards';
 import { extractScript, getStory, getVideos, readRepoFile, statusLabel } from '@/lib/stories';
+import { getStudio } from '@/lib/takes';
 
 const views = [
   { id: 'guion', label: 'Guion' },
@@ -13,6 +14,9 @@ type View = (typeof views)[number]['id'];
 
 const storyboards = new Set(storyboardCodes);
 
+// Lee docs/ en cada carga (herramienta local): puede bloquear.
+export const instant = false;
+
 export default async function StoryPage({ params, searchParams }: PageProps<'/historias/[code]'>) {
   const { code } = await params;
   const query = await searchParams;
@@ -20,6 +24,9 @@ export default async function StoryPage({ params, searchParams }: PageProps<'/hi
   if (!story) notFound();
 
   const videos = await getVideos(code);
+  const studio = await getStudio(code);
+  // Dios oye es horizontal (16:9); el resto de los programas son verticales.
+  const wide = story.document.startsWith('docs/dios-oye/');
   const requested = typeof query.vista === 'string' ? query.vista : '';
   const view: View = (views.find((v) => v.id === requested)?.id ?? (videos.length ? 'video' : 'guion')) as View;
   const selectedFile = typeof query.v === 'string' ? query.v : undefined;
@@ -54,6 +61,7 @@ export default async function StoryPage({ params, searchParams }: PageProps<'/hi
                 <Link key={item.id} href={href(item.id)} className={`story-tab ${view === item.id ? 'story-tab-active' : ''}`}>{item.label}{count}</Link>
               );
             })}
+            {studio && <Link href={`/grabar/${code}`} className="story-tab">● Grabar voz</Link>}
           </nav>
         </div>
 
@@ -87,8 +95,8 @@ export default async function StoryPage({ params, searchParams }: PageProps<'/hi
           <section className="story-panel">
             <div className="section-heading"><div><span className="section-kicker">RENDER LOCAL</span><h2>Video</h2></div><span className="source-note">Animatic de revisión · voz temporal · no es el video final</span></div>
             {video ? (
-              <div className="video-layout">
-                <div className="video-frame">
+              <div className={`video-layout ${wide ? 'video-layout-wide' : ''}`}>
+                <div className={`video-frame ${wide ? 'video-frame-wide' : ''}`}>
                   <video key={video.file} controls preload="metadata" playsInline src={video.url} />
                 </div>
                 <aside className="video-side">

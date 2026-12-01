@@ -1,0 +1,56 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L22-cita-gn16-13.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 1.92,
+  "fps": 30,
+  "frames": 58,
+  "speechStart": 0.0,
+  "speechEnd": 1.36,
+  "text": "Tú eres, Dios, que me ve.",
+  "words": [
+    {
+      "word": "Tú",
+      "start": 0.0,
+      "end": 0.4,
+      "from": 0,
+      "to": 12
+    },
+    {
+      "word": "eres,",
+      "start": 0.4,
+      "end": 0.62,
+      "from": 12,
+      "to": 19
+    },
+    {
+      "word": "Dios,",
+      "start": 0.76,
+      "end": 0.92,
+      "from": 23,
+      "to": 28
+    },
+    {
+      "word": "que",
+      "start": 1.06,
+      "end": 1.1,
+      "from": 32,
+      "to": 33
+    },
+    {
+      "word": "me",
+      "start": 1.1,
+      "end": 1.22,
+      "from": 33,
+      "to": 37
+    },
+    {
+      "word": "ve.",
+      "start": 1.22,
+      "end": 1.36,
+      "from": 37,
+      "to": 41
+    }
+  ],
+  "pauses": []
+}

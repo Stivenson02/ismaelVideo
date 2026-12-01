@@ -1,0 +1,118 @@
+{
+  "audio": "public/assets/audio/narration/10-jose-L05-cita-mt-1-19.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.407,
+  "fps": 30,
+  "frames": 163,
+  "speechStart": 0.0,
+  "speechEnd": 5.14,
+  "text": "José, su marido, como era justo y no quería infamarla, quiso dejarla secretamente.",
+  "words": [
+    {
+      "word": "José,",
+      "start": 0.0,
+      "end": 0.28,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "su",
+      "start": 0.4,
+      "end": 0.5,
+      "from": 12,
+      "to": 15
+    },
+    {
+      "word": "marido,",
+      "start": 0.5,
+      "end": 0.9,
+      "from": 15,
+      "to": 27
+    },
+    {
+      "word": "como",
+      "start": 1.24,
+      "end": 1.38,
+      "from": 37,
+      "to": 41
+    },
+    {
+      "word": "era",
+      "start": 1.38,
+      "end": 1.54,
+      "from": 41,
+      "to": 46
+    },
+    {
+      "word": "justo",
+      "start": 1.54,
+      "end": 1.88,
+      "from": 46,
+      "to": 56
+    },
+    {
+      "word": "y",
+      "start": 1.88,
+      "end": 2.38,
+      "from": 56,
+      "to": 71
+    },
+    {
+      "word": "no",
+      "start": 2.38,
+      "end": 2.5,
+      "from": 71,
+      "to": 75
+    },
+    {
+      "word": "quería",
+      "start": 2.5,
+      "end": 2.74,
+      "from": 75,
+      "to": 82
+    },
+    {
+      "word": "infamarla,",
+      "start": 2.74,
+      "end": 3.4,
+      "from": 82,
+      "to": 102
+    },
+    {
+      "word": "quiso",
+      "start": 3.82,
+      "end": 4.0,
+      "from": 115,
+      "to": 120
+    },
+    {
+      "word": "dejarla",
+      "start": 4.0,
+      "end": 4.44,
+      "from": 120,
+      "to": 133
+    },
+    {
+      "word": "secretamente.",
+      "start": 4.44,
+      "end": 5.14,
+      "from": 133,
+      "to": 154
+    }
+  ],
+  "pauses": [
+    {
+      "after": "marido,",
+      "start": 0.9,
+      "end": 1.24,
+      "dur": 0.34
+    },
+    {
+      "after": "infamarla,",
+      "start": 3.4,
+      "end": 3.82,
+      "dur": 0.42
+    }
+  ]
+}

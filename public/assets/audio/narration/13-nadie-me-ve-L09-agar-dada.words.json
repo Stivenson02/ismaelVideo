@@ -1,0 +1,175 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L09-agar-dada.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 6.7,
+  "fps": 30,
+  "frames": 201,
+  "speechStart": 0.0,
+  "speechEnd": 6.24,
+  "text": "Salahí no podía tener hijos, así que le dio a Bran a su sierva para tener un hijo por medio de ella.",
+  "words": [
+    {
+      "word": "Salahí",
+      "start": 0.0,
+      "end": 0.84,
+      "from": 0,
+      "to": 25
+    },
+    {
+      "word": "no",
+      "start": 0.84,
+      "end": 1.1,
+      "from": 25,
+      "to": 33
+    },
+    {
+      "word": "podía",
+      "start": 1.1,
+      "end": 1.28,
+      "from": 33,
+      "to": 38
+    },
+    {
+      "word": "tener",
+      "start": 1.28,
+      "end": 1.52,
+      "from": 38,
+      "to": 46
+    },
+    {
+      "word": "hijos,",
+      "start": 1.52,
+      "end": 1.78,
+      "from": 46,
+      "to": 53
+    },
+    {
+      "word": "así",
+      "start": 2.46,
+      "end": 2.68,
+      "from": 74,
+      "to": 80
+    },
+    {
+      "word": "que",
+      "start": 2.68,
+      "end": 2.86,
+      "from": 80,
+      "to": 86
+    },
+    {
+      "word": "le",
+      "start": 2.86,
+      "end": 2.98,
+      "from": 86,
+      "to": 89
+    },
+    {
+      "word": "dio",
+      "start": 2.98,
+      "end": 3.18,
+      "from": 89,
+      "to": 95
+    },
+    {
+      "word": "a",
+      "start": 3.18,
+      "end": 3.32,
+      "from": 95,
+      "to": 100
+    },
+    {
+      "word": "Bran",
+      "start": 3.32,
+      "end": 3.46,
+      "from": 100,
+      "to": 104
+    },
+    {
+      "word": "a",
+      "start": 3.46,
+      "end": 3.66,
+      "from": 104,
+      "to": 110
+    },
+    {
+      "word": "su",
+      "start": 3.66,
+      "end": 3.74,
+      "from": 110,
+      "to": 112
+    },
+    {
+      "word": "sierva",
+      "start": 3.74,
+      "end": 4.16,
+      "from": 112,
+      "to": 125
+    },
+    {
+      "word": "para",
+      "start": 4.16,
+      "end": 4.72,
+      "from": 125,
+      "to": 142
+    },
+    {
+      "word": "tener",
+      "start": 4.72,
+      "end": 4.92,
+      "from": 142,
+      "to": 148
+    },
+    {
+      "word": "un",
+      "start": 4.92,
+      "end": 5.1,
+      "from": 148,
+      "to": 153
+    },
+    {
+      "word": "hijo",
+      "start": 5.1,
+      "end": 5.34,
+      "from": 153,
+      "to": 160
+    },
+    {
+      "word": "por",
+      "start": 5.34,
+      "end": 5.56,
+      "from": 160,
+      "to": 167
+    },
+    {
+      "word": "medio",
+      "start": 5.56,
+      "end": 5.8,
+      "from": 167,
+      "to": 174
+    },
+    {
+      "word": "de",
+      "start": 5.8,
+      "end": 6.04,
+      "from": 174,
+      "to": 181
+    },
+    {
+      "word": "ella.",
+      "start": 6.04,
+      "end": 6.24,
+      "from": 181,
+      "to": 187
+    }
+  ],
+  "pauses": [
+    {
+      "after": "hijos,",
+      "start": 1.78,
+      "end": 2.46,
+      "dur": 0.68
+    }
+  ]
+}

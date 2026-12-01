@@ -1,0 +1,161 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L10-agar-tension.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 8.5,
+  "fps": 30,
+  "frames": 255,
+  "speechStart": 0.0,
+  "speechEnd": 8.14,
+  "text": "Agar quedó embarazada y la casa se llenó de tensión. Agar miró con desprecio a Zaraí y Zaraí la obligó.",
+  "words": [
+    {
+      "word": "Agar",
+      "start": 0.0,
+      "end": 0.7,
+      "from": 0,
+      "to": 21
+    },
+    {
+      "word": "quedó",
+      "start": 0.7,
+      "end": 1.0,
+      "from": 21,
+      "to": 30
+    },
+    {
+      "word": "embarazada",
+      "start": 1.0,
+      "end": 1.6,
+      "from": 30,
+      "to": 48
+    },
+    {
+      "word": "y",
+      "start": 1.6,
+      "end": 2.18,
+      "from": 48,
+      "to": 65
+    },
+    {
+      "word": "la",
+      "start": 2.18,
+      "end": 2.3,
+      "from": 65,
+      "to": 69
+    },
+    {
+      "word": "casa",
+      "start": 2.3,
+      "end": 2.46,
+      "from": 69,
+      "to": 74
+    },
+    {
+      "word": "se",
+      "start": 2.46,
+      "end": 2.6,
+      "from": 74,
+      "to": 78
+    },
+    {
+      "word": "llenó",
+      "start": 2.6,
+      "end": 2.9,
+      "from": 78,
+      "to": 87
+    },
+    {
+      "word": "de",
+      "start": 2.9,
+      "end": 3.0,
+      "from": 87,
+      "to": 90
+    },
+    {
+      "word": "tensión.",
+      "start": 3.0,
+      "end": 3.54,
+      "from": 90,
+      "to": 106
+    },
+    {
+      "word": "Agar",
+      "start": 4.16,
+      "end": 4.28,
+      "from": 125,
+      "to": 128
+    },
+    {
+      "word": "miró",
+      "start": 4.28,
+      "end": 4.64,
+      "from": 128,
+      "to": 139
+    },
+    {
+      "word": "con",
+      "start": 4.64,
+      "end": 4.92,
+      "from": 139,
+      "to": 148
+    },
+    {
+      "word": "desprecio",
+      "start": 4.92,
+      "end": 5.74,
+      "from": 148,
+      "to": 172
+    },
+    {
+      "word": "a",
+      "start": 5.74,
+      "end": 5.92,
+      "from": 172,
+      "to": 178
+    },
+    {
+      "word": "Zaraí",
+      "start": 5.92,
+      "end": 6.34,
+      "from": 178,
+      "to": 190
+    },
+    {
+      "word": "y",
+      "start": 6.34,
+      "end": 6.74,
+      "from": 190,
+      "to": 202
+    },
+    {
+      "word": "Zaraí",
+      "start": 6.74,
+      "end": 7.24,
+      "from": 202,
+      "to": 217
+    },
+    {
+      "word": "la",
+      "start": 7.24,
+      "end": 7.56,
+      "from": 217,
+      "to": 227
+    },
+    {
+      "word": "obligó.",
+      "start": 7.56,
+      "end": 8.14,
+      "from": 227,
+      "to": 244
+    }
+  ],
+  "pauses": [
+    {
+      "after": "tensión.",
+      "start": 3.54,
+      "end": 4.16,
+      "dur": 0.62
+    }
+  ]
+}

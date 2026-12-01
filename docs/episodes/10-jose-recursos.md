@@ -1,7 +1,7 @@
 # HIST-010 — Recursos (checklist v1)
 
 **Historia:** [`10-jose.md`](10-jose.md), guion v1 `script-approved` (2026-11-25). **Prompts:** [`10-jose-prompts.md`](10-jose-prompts.md) · **Voz:** [`10-jose-voz.md`](10-jose-voz.md).
-**Etapa:** recursos (2026-11-25). Nada de este episodio existe todavía salvo lo que se reutiliza; ninguna pieza está aprobada.
+**Etapa:** preproducción (2026-11-27). Las 18 piezas A (aprobadas por la persona el 2026-11-26) y la voz están procesadas en `public/assets/` y quedan en `review` hasta que la persona vea las hojas de QA y los videos: [`10-jose-preproduccion.md`](10-jose-preproduccion.md). Reel de **47,2 s** con sting.
 **Objetivo de entrega:** Eco (Reel de Instagram y Short de YouTube) para diciembre. Este checklist dice qué hace falta para el **animatic** (prioridad A + voz) y qué para el **video final** (A + B, con hojas ampliadas ×2) y la publicación (C).
 **Técnica:** animación por capas desde una base ([`../technical/ANIMACION-POR-CAPAS.md`](../technical/ANIMACION-POR-CAPAS.md)): una base por personaje, una hoja de sprites por movimiento, fondos por escena completa + capas editadas, croma liso y preproducción con `tools/ismv_prep.py`. Dirección en [`../DIRECCION-VISUAL.md`](../DIRECCION-VISUAL.md). Modo narrador: una sola voz, nadie habla en cuadro.
 
@@ -70,26 +70,26 @@ Biblioteca revisada el 2026-11-25. Carpetas y nombres exactos: [tabla de entrega
 
 | ID | Recurso | Ruta en `public/assets/` | Existe | Estado | Prioridad y nota |
 |---|---|---|---|---|---|
-| JOSE | Base de José (medio cuerpo) + hojas **S1** noticia y **S2** decide | `characters/jose/` (`s1/`, `s2/`) | No | `idea` | **A.** Compartida con HIST-009. |
-| JOSED | José dormido (base 1:1) + hoja **S3** despierta | `characters/jose/dormido/` (`s3/`) | No | `idea` | **A.** Otra base: un cuerpo acostado no sale de editar la de pie. |
-| MARIA | Base de María + hoja **S1** en la puerta | `characters/maria/` (`s1/`) | No | `idea` | Base **A** (compartida con HIST-009); hoja **B**. |
-| JMN | José y María con el niño (base 1:1) + hoja **S1** | `characters/jose-maria-nino/` (`s1/`) | No | `idea` | Base **A** (compartida con HIST-009); hoja **B**. |
+| JOSE | Base de José (medio cuerpo) + hojas **S1** noticia y **S2** decide | `characters/jose/` (`s1/`, `s2/`) | Sí (2026-11-27) | `animatic` | **A.** Compartida con HIST-009, 014, 015 y 016. Base, S1 y S2 procesadas ([preproducción](10-jose-preproduccion.md)). |
+| JOSED | José dormido (base 1:1) + hoja **S3** despierta | `characters/jose/dormido/` (`s3/`) | Sí (2026-11-27) | `animatic` | **A.** Base y S3 procesadas; en pantalla va `s3-dormido`. |
+| MARIA | Base de María + hoja **S1** en la puerta | `characters/maria/` (`s1/`) | Base sí (2026-11-27) | Base `animatic`; hoja `idea` | Base **A** (compartida con HIST-009, 014, 015 y 016); hoja **B**. |
+| JMN | José y María con el niño (base 1:1) + hoja **S1** | `characters/jose-maria-nino/` (`s1/`) | Base sí (2026-11-27) | Base `animatic`; hoja `idea` | Base **A** (compartida con HIST-009, 014, 015 y 016); hoja **B**. |
 | JM | José recibe a María (base 1:1) + hoja **S1** | `characters/jose-maria/` (`s1/`) | No | `idea` | **B.** En el animatic se usan las bases de José y María enfrentadas. |
-| PUEBLO | Vecinos que murmuran (base 1:1) + hoja **S1** | `characters/hist-010/pueblo/` (`s1/`) | No | `idea` | Base **A**; hoja **B**. Caras sencillas, nunca siluetas. |
+| PUEBLO | Vecinos que murmuran (base 1:1) + hoja **S1** | `characters/hist-010/pueblo/` (`s1/`) | Base sí (2026-11-27) | Base `animatic`; hoja `idea` | Base **A**; hoja **B**. Caras sencillas, nunca siluetas. |
 | ANGEL | Presencia luminosa sobre negro | `characters/angel/angel-luz-hist-010.png` | No | `idea` | **B.** Se compone como luz («screen»), sin recorte. |
 | ANGEL-ref | Mensajero a contraluz (HIST-001) | `characters/angel/angel-warm-backlit-silhouette.png` | Sí (1024 × 1536, RGBA) | `disponible` (solo placeholder) | Figura humana con rasgos, más detallada que lo pedido aquí: sirve solo de placeholder del animatic, desenfocada y aclarada, o se omite y queda solo la luz. |
-| FM | Sala de hoy con pesebre de mesa: full + l0 (pared, ventana, luces y árbol) + l1 (mesa y establo) | `backgrounds/hist-010-sala-navidad/` | No | `idea` | full **A**; capas **B** (el animatic usa `full` como placa con push-in). Única escena con excepción moderna. |
-| F1 | Taller de José al atardecer: full + l0 (calle) + l1 (taller) + l2 (banco) | `backgrounds/nazaret-taller-jose/` | No | `idea` | **A** completo: María va entre l0 y l1 (en la puerta), José detrás del banco l2, y l0 se usa sola como la calle de P4a. |
-| F2 | Casa de José, una habitación de noche: full + l0 (cielo por la ventana) + l1 (habitación) | `backgrounds/nazaret-casa-jose/` | No | `idea` | full **A**; capas **B**. Noche, mañana y luz cálida por gradación. |
-| FIG | Figuras del pesebre de mesa: niño, María, pastor, José (una hoja que se corta en cuatro) | `props/hist-010/figuras/` | No | `idea` | **A.** |
-| CAJA | Caja de adornos con la figura de José olvidada | `props/hist-010/caja.png` | No | `idea` | **A.** La figura va de pie, apoyada, para que el match cut con José de pie funcione. |
-| MANO-S1 | Mano que pone a María (gancho) | `props/hist-010/mano-s1/` | No | `idea` | **A.** |
-| MANO-S3 | Mano que pone a José junto a María (bucle) | `props/hist-010/mano-s3/` | No | `idea` | **A.** |
+| FM | Sala de hoy con pesebre de mesa: full + l0 (pared, ventana, luces y árbol) + l1 (mesa y establo) | `backgrounds/hist-010-sala-navidad/` | `full` sí (2026-11-27) | `full` `animatic`; capas `idea` | full **A**; capas **B** (el animatic usa `full` como placa con push-in). Única escena con excepción moderna. |
+| F1 | Taller de José al atardecer: full + l0 (calle) + l1 (taller) + l2 (banco) | `backgrounds/nazaret-taller-jose/` | Sí (2026-11-27) | `animatic` | **A** completo: María va entre l0 y l1 (en la puerta), José detrás del banco l2, y l0 se usa sola como la calle de P4a. |
+| F2 | Casa de José, una habitación de noche: full + l0 (cielo por la ventana) + l1 (habitación) | `backgrounds/nazaret-casa-jose/` | `full` sí (2026-11-27) | `full` `animatic`; capas `idea` | full **A**; capas **B**. Noche, mañana y luz cálida por gradación. |
+| FIG | Figuras del pesebre de mesa: niño, María, pastor, José (una hoja que se corta en cuatro) | `props/hist-010/figuras/` | Sí (2026-11-27) | `animatic` | **A.** |
+| CAJA | Caja de adornos con la figura de José olvidada | `props/hist-010/caja.png` | Sí (2026-11-27) | `animatic` | **A.** La figura va de pie, apoyada, para que el match cut con José de pie funcione. |
+| MANO-S1 | Mano que pone a María (gancho) | `props/hist-010/mano-s1/` | Sí (2026-11-27) | `animatic` | **A.** La figura cambia de altura entre cuadros: se corrige desplazando `baja` −14 px en Y ([preproducción §3](10-jose-preproduccion.md)). |
+| MANO-S3 | Mano que pone a José junto a María (bucle) | `props/hist-010/mano-s3/` | Sí (2026-11-27) | `animatic` | **A.** Mismo fallo de altura: `baja` −22 px en Y. |
 | MANO-S2 | Mano que saca a José de la caja (bucle) | `props/hist-010/mano-s2/` | No | `idea` | **B.** En el animatic: corte de la caja quieta a MANO-S3. |
 | LAMP | Lámpara de aceite con la llama aparte | `props/hist-004/oil-lamp/` (1254 × 1254, RGBA + `oil-lamp.set.json`) | Sí | `animatic` (HIST-004) | Reutilizada en P4b y en el fundido a P5. Para el video final, revisar su escala frente a José. |
-| VOZ | Narración Fish en 11 audios + tiempos por palabra | `audio/narration/10-jose-L01-gancho.mp3` … `-L11-remate.mp3` (+ `.words.json`) | No | `idea` | **A.** Guion listo en [`10-jose-voz.md`](10-jose-voz.md): 646 caracteres, el audio más largo de 92. Citas Mt 1:19 y 1:20 en audios propios, con la misma voz. |
-| MUS | Música (ver §8) | `audio/music/` | Parcial | `disponible` / `idea` | M15 y M06 ya registradas; el villancico instrumental falta. |
-| SFX | Efectos (ver §8) | `audio/sfx/terceros/` | Parcial | `disponible` / `idea` | Murmullo S08 y puerta S09 ya registrados; papel, madera y brillo faltan. |
+| VOZ | Narración Fish en 11 audios + tiempos por palabra | `audio/narration/10-jose-L01-gancho.mp3` … `-L11-remate.mp3` (+ `.words.json`) | Sí (2026-11-27, Joss) | `animatic` | **A.** Guion listo en [`10-jose-voz.md`](10-jose-voz.md): 646 caracteres, el audio más largo de 92. Citas Mt 1:19 y 1:20 en audios propios, con la misma voz. |
+| MUS | Música (ver §8) | `audio/music/` | Sí | `disponible` | M15 (relato) y M18 `m18-villancico-that-christmas-176114.mp3` (sala de hoy), registradas en `docs/youtube/MUSICA.md`. |
+| SFX | Efectos (ver §8) | `audio/sfx/terceros/` | Parcial | `disponible` / `idea` | Disponibles: S08, S09, S12 golpe suave, S20 (papel), S23 golpes de madera, S29 respiración dormido. Faltan (opcionales): chisporroteo de lámpara y brillo del ángel; no hay cepillo de carpintero. |
 | STING | Sting de marca de ~1 s | `audio/sfx/ismael-outro-sting-short.wav` | Sí (1,00 s) | `disponible` | En uso en HIST-004 con `IsmaelSting.tsx`. |
 | LOGO | Símbolo claro de Ismael | `brand/ismael-symbol-light-variant.png` | Sí | `final` | Para el sting. |
 | TXT | Título, «Mateo 1», Mt 1:19, Mt 1:20, subtítulos y frase remate | Composición en Remotion | — | `no requerido` como arte | Subtítulos fuera de las caras (arriba o abajo según el plano). |
@@ -194,3 +194,5 @@ Una sola familia sonora: si el villancico de la sala y la cama del relato no com
 7. **Revisión de arte:** todo el lote se aprueba junto al final de `$ismv-artes`; nada se da por bueno solo porque existe.
 
 **Siguiente paso:** `$ismv-artes HIST-010` genera el lote de [`10-jose-prompts.md`](10-jose-prompts.md) y pide una sola aprobación al final. La persona genera la voz. Con los artes aprobados, sigue `$ismv-preproduccion HIST-010`.
+
+**Actualización (2026-11-27):** preproducción hecha ([`10-jose-preproduccion.md`](10-jose-preproduccion.md)). Duración medida: 47,2 s, sin recortes de texto. Falta que la persona apruebe las piezas procesadas y las decisiones de su §4; después, `$ismv-preparar` / `$ismv-plan HIST-010`.

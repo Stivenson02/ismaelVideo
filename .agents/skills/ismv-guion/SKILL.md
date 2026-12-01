@@ -59,9 +59,9 @@ Si el código es un episodio de **Dios oye** (nombre «Dios oye · Cap N —», 
 - **Estructura** (README §2): gancho con el dolor dicho a quien mira (0–25 s, sin presentación ni logo) → el dolor con nombre, sin juzgar → historia 1 → historia 2 opcional → «lo que dice el texto» (dos o tres versículos en pantalla con su referencia) → «Para estos días» (el plan de lectura en la app) → frase remate → «Dios oye» → sting. Escribe primero el gancho y la frase remate.
 - **Una sola voz, en segunda persona** («Tú también le prometiste…»). Lo que dicen Jesús u otros personajes va como **cita bíblica** marcada (RVR1960) dicha por el narrador. **Jesús solo dice lo que dice la Biblia**: no inventes palabras de Jesús ni de Dios.
 - **«Para estos días» es la única invitación hablada:** una o dos frases que invitan a leer los pasajes en la app, sin prometer lo que la app no hace. No añadas otro CTA.
-- **Desglose en 16:9:** propone planos horizontales, con la acción en el centro para el corte vertical del Eco. Marca en el desglose qué tramo de la historia bíblica sirve como Eco (de 30 a 45 s, con su propia frase remate).
+- **Desglose en 16:9:** propone planos horizontales, con la acción en el centro. **No se marca tramo de Eco:** de Dios oye no se sacan Ecos (decisión de la persona usuaria, 2026-12-01); el capítulo se anuncia con un carrusel (`docs/redes/CARRUSELES.md`).
 - **Temas delicados:** sin consejo médico ni psicológico y sin promesas de sanidad. Si el tema es agotamiento o desesperanza, deja anotada la línea de ayuda para la descripción.
-- **El presente es de un protagonista fijo** (Camila o Sebastián, `docs/dios-oye/PERSONAJES.md`): usa su vida tal como está definida ahí y no le añadas rasgos ni hechos que contradigan su ficha. El narrador le habla a quien mira, no al personaje.
+- **El presente es de un protagonista fijo** (Iris o Franco, `docs/dios-oye/PERSONAJES.md`): usa su vida tal como está definida ahí y no le añadas rasgos ni hechos que contradigan su ficha. El narrador le habla a quien mira, no al personaje.
 - Guarda el guion en `docs/dios-oye/<slug>.md`. Las reglas de citas, paráfrasis y palabras delicadas de arriba siguen valiendo.
 
 Entrega junto al texto narrado un desglose compacto para revisión:

@@ -1,0 +1,77 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L12-agar-huye.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.44,
+  "fps": 30,
+  "frames": 134,
+  "speechStart": 0.0,
+  "speechEnd": 3.96,
+  "text": "Así que agar, huyo, embarazada por el desierto.",
+  "words": [
+    {
+      "word": "Así",
+      "start": 0.0,
+      "end": 0.8,
+      "from": 0,
+      "to": 24
+    },
+    {
+      "word": "que",
+      "start": 0.8,
+      "end": 0.96,
+      "from": 24,
+      "to": 29
+    },
+    {
+      "word": "agar,",
+      "start": 0.96,
+      "end": 1.36,
+      "from": 29,
+      "to": 41
+    },
+    {
+      "word": "huyo,",
+      "start": 1.46,
+      "end": 1.76,
+      "from": 44,
+      "to": 53
+    },
+    {
+      "word": "embarazada",
+      "start": 2.4,
+      "end": 3.18,
+      "from": 72,
+      "to": 95
+    },
+    {
+      "word": "por",
+      "start": 3.18,
+      "end": 3.4,
+      "from": 95,
+      "to": 102
+    },
+    {
+      "word": "el",
+      "start": 3.4,
+      "end": 3.52,
+      "from": 102,
+      "to": 106
+    },
+    {
+      "word": "desierto.",
+      "start": 3.52,
+      "end": 3.96,
+      "from": 106,
+      "to": 119
+    }
+  ],
+  "pauses": [
+    {
+      "after": "huyo,",
+      "start": 1.76,
+      "end": 2.4,
+      "dur": 0.64
+    }
+  ]
+}

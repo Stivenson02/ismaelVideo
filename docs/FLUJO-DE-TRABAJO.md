@@ -6,15 +6,15 @@ Este flujo convierte una idea en un Reel bíblico aprobado y reproducible. Las s
 
 | Tipo | Dónde se publica | Duración | Código y documentos |
 |---|---|---|---|
-| **Los Hilos de Dios** (inspirados en historias reales, en un universo compartido) | **Programa de YouTube**, en versión larga; sus Ecos quedan locales | Larga: **más de 3:00** (la fija el texto; menos de 3:00 es Short) | `HIST-###`, `docs/hilos/` |
-| **Dios oye** (un dolor de quien mira, respondido con historias bíblicas; **16:9**) | **Programa de YouTube**; el Eco vertical de su historia bíblica sale un viernes | 6–9 min (16:9: no cae como Short) | `HIST-###`, `docs/dios-oye/` |
+| **Los Hilos de Dios** (inspirados en historias reales, en un universo compartido) | **Programa de YouTube**, en versión larga; sin Ecos: se anuncia en Instagram con un carrusel (2026-12-01) | Larga: **más de 3:00** (la fija el texto; menos de 3:00 es Short) | `HIST-###`, `docs/hilos/` |
+| **Dios oye** (un dolor de quien mira, respondido con historias bíblicas; **16:9**) | **Programa de YouTube**; sin Ecos: se anuncia en Instagram con un carrusel (2026-12-01) | 6–9 min (16:9: no cae como Short) | `HIST-###`, `docs/dios-oye/` |
 | **Ecos** (los Reels bíblicos: gancho, historia corta y cierre) | Instagram (Reels) y YouTube (Shorts) | 30–45 s | `HIST-###`, `docs/episodes/` |
 | **Testimonios** (historias reales, con una sola voz: la de quien cuenta) | **Programa de YouTube**, siempre en versión larga; ya producida y aprobada, de ella se saca un guion base para Ecos (Reels y Shorts) | Larga: de 3 a 8 min, **siempre más de 3:00** (propuesta, la fija el texto). Eco: 45–60 s | `HIST-###`, `docs/testimonios/` |
 | **Las historias de la abuela Ana** (historias bíblicas y humanas, en formato familiar) | **Programa de YouTube** | 6–9 min | `YT-###`, `docs/youtube/` |
 
 YouTube tiene entonces cuatro programas: Testimonios, Los Hilos de Dios, Dios oye y Ana (esta última en construcción); Ecos sale como Reels y Shorts. Cada tipo tiene su carpeta y no se mezclan. Este documento describe el flujo completo de Ecos y de los testimonios. Ana es un sueño en construcción que se lleva de a poco con `$ismv-ana` ([`youtube/README.md`](youtube/README.md)).
 
-**Short o video normal (lección de HIST-006, 2026-11-27).** YouTube clasifica como Short todo video **vertical o cuadrado de hasta 3:00**, y un Short ya subido no se puede convertir. Por eso toda versión larga vertical (Hilos, Testimonios, Ana) debe durar **más de 3:00; apunta a 3:03 o más** (Lucía, con 3:03,94, quedó como video normal). Dios oye es 16:9 y no corre este riesgo; su Eco vertical sí es Short a propósito. `$ismv-cerrar` mide la duración del MP4 antes de entregar. Detalle en [`hilos/README.md`](hilos/README.md) § Duración y [`dios-oye/README.md`](dios-oye/README.md) §5.
+**Short o video normal (lección de HIST-006, 2026-11-27).** YouTube clasifica como Short todo video **vertical o cuadrado de hasta 3:00**, y un Short ya subido no se puede convertir. Por eso toda versión larga vertical (Hilos, Testimonios, Ana) debe durar **más de 3:00; apunta a 3:03 o más** (Lucía, con 3:03,94, quedó como video normal). Dios oye es 16:9 y no corre este riesgo; no tiene Eco (2026-12-01). `$ismv-cerrar` mide la duración del MP4 antes de entregar. Detalle en [`hilos/README.md`](hilos/README.md) § Duración y [`dios-oye/README.md`](dios-oye/README.md) §5.
 
 ### Calendario de publicación (decisión de la persona, 2026-11-26)
 
@@ -51,7 +51,8 @@ Las skills viven en `.agents/skills/`. Basta con escribir el comando de la tabla
 | 7. Plan | agente | `$ismv-plan HIST-###` | Plan técnico y storyboard en el panel | Aprobar el plan |
 | 8. Animación | agente | `$ismv-ejecute HIST-###` | Composición en Remotion (sprites, cámara, textos, voz, sting) y MP4 | — |
 | 9. Revisión | agente | `$ismv-revision HIST-###` | Correcciones concretas | Aprobar el video |
-| 10. Cierre | agente | `$ismv-cerrar HIST-###` | MP4 de publicación (sin etiqueta), portada, copy de Instagram y título + descripción de YouTube Shorts, y pendientes de publicación | Aprobar portada y copy; publicar (la persona) |
+| 10. Cierre | agente | `$ismv-cerrar HIST-###` | MP4 de publicación (sin etiqueta), portada, copy de Instagram y título + descripción de YouTube Shorts, y pendientes de publicación. En **Hilos y Dios oye**, además, los recursos finales de redes (`<slug>-redes.md`): las 8 láminas del carrusel de Instagram (la última invita a seguir la cuenta y a descargar la app en Google Play), el pie de foto, el primer comentario y los prompts de Codex para el carrusel y la portada de la app ([`redes/CARRUSELES.md`](redes/CARRUSELES.md), aprobado el 2026-12-01) | Aprobar portada y copy; publicar (la persona) |
+| 10b. Artes de redes (Hilos y Dios oye) | agente (Codex) | `$ismv-artes docs/<programa>/<slug>-redes.md` | Los 6 artes de redes (5 láminas y la portada de la app) en `art-inbox/hist-###/REDES/`; después se componen en Remotion las 8 láminas y la portada de la app | Aprobar los artes y las láminas; publicar el carrusel el martes del capítulo (la persona) |
 
 En cualquier momento, `$ismv-producciones` muestra en qué paso va cada historia y qué la desbloquea.
 

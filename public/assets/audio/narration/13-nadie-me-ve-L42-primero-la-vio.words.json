@@ -1,0 +1,56 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L42-primero-la-vio.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.66,
+  "fps": 30,
+  "frames": 80,
+  "speechStart": 0.0,
+  "speechEnd": 2.24,
+  "text": "En el primero, Dios tabió.",
+  "words": [
+    {
+      "word": "En",
+      "start": 0.0,
+      "end": 0.6,
+      "from": 0,
+      "to": 18
+    },
+    {
+      "word": "el",
+      "start": 0.6,
+      "end": 0.7,
+      "from": 18,
+      "to": 21
+    },
+    {
+      "word": "primero,",
+      "start": 0.7,
+      "end": 1.06,
+      "from": 21,
+      "to": 32
+    },
+    {
+      "word": "Dios",
+      "start": 1.48,
+      "end": 1.74,
+      "from": 44,
+      "to": 52
+    },
+    {
+      "word": "tabió.",
+      "start": 1.74,
+      "end": 2.24,
+      "from": 52,
+      "to": 67
+    }
+  ],
+  "pauses": [
+    {
+      "after": "primero,",
+      "start": 1.06,
+      "end": 1.48,
+      "dur": 0.42
+    }
+  ]
+}

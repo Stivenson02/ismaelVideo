@@ -1,0 +1,56 @@
+{
+  "audio": "public/assets/audio/narration/09-familia-L08-cita-urias.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 1.541,
+  "fps": 30,
+  "frames": 47,
+  "speechStart": 0.0,
+  "speechEnd": 1.18,
+  "text": "la que fue mujer de Urias.",
+  "words": [
+    {
+      "word": "la",
+      "start": 0.0,
+      "end": 0.18,
+      "from": 0,
+      "to": 5
+    },
+    {
+      "word": "que",
+      "start": 0.18,
+      "end": 0.3,
+      "from": 5,
+      "to": 9
+    },
+    {
+      "word": "fue",
+      "start": 0.3,
+      "end": 0.46,
+      "from": 9,
+      "to": 14
+    },
+    {
+      "word": "mujer",
+      "start": 0.46,
+      "end": 0.74,
+      "from": 14,
+      "to": 22
+    },
+    {
+      "word": "de",
+      "start": 0.74,
+      "end": 0.92,
+      "from": 22,
+      "to": 28
+    },
+    {
+      "word": "Urias.",
+      "start": 0.92,
+      "end": 1.18,
+      "from": 28,
+      "to": 35
+    }
+  ],
+  "pauses": []
+}

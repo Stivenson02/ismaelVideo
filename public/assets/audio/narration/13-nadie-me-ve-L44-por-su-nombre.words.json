@@ -1,0 +1,77 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L44-por-su-nombre.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.53,
+  "fps": 30,
+  "frames": 76,
+  "speechStart": 0.0,
+  "speechEnd": 2.04,
+  "text": "y las dos veces la llamó por su nombre",
+  "words": [
+    {
+      "word": "y",
+      "start": 0.0,
+      "end": 0.44,
+      "from": 0,
+      "to": 13
+    },
+    {
+      "word": "las",
+      "start": 0.44,
+      "end": 0.56,
+      "from": 13,
+      "to": 17
+    },
+    {
+      "word": "dos",
+      "start": 0.56,
+      "end": 0.72,
+      "from": 17,
+      "to": 22
+    },
+    {
+      "word": "veces",
+      "start": 0.72,
+      "end": 0.98,
+      "from": 22,
+      "to": 29
+    },
+    {
+      "word": "la",
+      "start": 0.98,
+      "end": 1.18,
+      "from": 29,
+      "to": 35
+    },
+    {
+      "word": "llamó",
+      "start": 1.18,
+      "end": 1.5,
+      "from": 35,
+      "to": 45
+    },
+    {
+      "word": "por",
+      "start": 1.5,
+      "end": 1.64,
+      "from": 45,
+      "to": 49
+    },
+    {
+      "word": "su",
+      "start": 1.64,
+      "end": 1.76,
+      "from": 49,
+      "to": 53
+    },
+    {
+      "word": "nombre",
+      "start": 1.76,
+      "end": 2.04,
+      "from": 53,
+      "to": 61
+    }
+  ],
+  "pauses": []
+}

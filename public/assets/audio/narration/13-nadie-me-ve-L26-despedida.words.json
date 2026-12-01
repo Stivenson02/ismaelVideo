@@ -1,0 +1,175 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L26-despedida.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 8.02,
+  "fps": 30,
+  "frames": 241,
+  "speechStart": 0.0,
+  "speechEnd": 7.58,
+  "text": "ahora le volvió mucho pero se levantó muy de mañana le dio a dar pan y un odre de agua y la despidió",
+  "words": [
+    {
+      "word": "ahora",
+      "start": 0.0,
+      "end": 0.52,
+      "from": 0,
+      "to": 16
+    },
+    {
+      "word": "le",
+      "start": 0.52,
+      "end": 0.8,
+      "from": 16,
+      "to": 24
+    },
+    {
+      "word": "volvió",
+      "start": 0.8,
+      "end": 1.06,
+      "from": 24,
+      "to": 32
+    },
+    {
+      "word": "mucho",
+      "start": 1.06,
+      "end": 1.32,
+      "from": 32,
+      "to": 40
+    },
+    {
+      "word": "pero",
+      "start": 1.32,
+      "end": 2.12,
+      "from": 40,
+      "to": 64
+    },
+    {
+      "word": "se",
+      "start": 2.12,
+      "end": 2.28,
+      "from": 64,
+      "to": 68
+    },
+    {
+      "word": "levantó",
+      "start": 2.28,
+      "end": 2.68,
+      "from": 68,
+      "to": 80
+    },
+    {
+      "word": "muy",
+      "start": 2.68,
+      "end": 2.82,
+      "from": 80,
+      "to": 85
+    },
+    {
+      "word": "de",
+      "start": 2.82,
+      "end": 2.94,
+      "from": 85,
+      "to": 88
+    },
+    {
+      "word": "mañana",
+      "start": 2.94,
+      "end": 3.24,
+      "from": 88,
+      "to": 97
+    },
+    {
+      "word": "le",
+      "start": 3.24,
+      "end": 4.08,
+      "from": 97,
+      "to": 122
+    },
+    {
+      "word": "dio",
+      "start": 4.08,
+      "end": 4.26,
+      "from": 122,
+      "to": 128
+    },
+    {
+      "word": "a",
+      "start": 4.26,
+      "end": 4.38,
+      "from": 128,
+      "to": 131
+    },
+    {
+      "word": "dar",
+      "start": 4.38,
+      "end": 4.52,
+      "from": 131,
+      "to": 136
+    },
+    {
+      "word": "pan",
+      "start": 4.52,
+      "end": 4.9,
+      "from": 136,
+      "to": 147
+    },
+    {
+      "word": "y",
+      "start": 4.9,
+      "end": 5.5,
+      "from": 147,
+      "to": 165
+    },
+    {
+      "word": "un",
+      "start": 5.5,
+      "end": 5.62,
+      "from": 165,
+      "to": 169
+    },
+    {
+      "word": "odre",
+      "start": 5.62,
+      "end": 5.9,
+      "from": 169,
+      "to": 177
+    },
+    {
+      "word": "de",
+      "start": 5.9,
+      "end": 6.06,
+      "from": 177,
+      "to": 182
+    },
+    {
+      "word": "agua",
+      "start": 6.06,
+      "end": 6.32,
+      "from": 182,
+      "to": 190
+    },
+    {
+      "word": "y",
+      "start": 6.32,
+      "end": 6.96,
+      "from": 190,
+      "to": 209
+    },
+    {
+      "word": "la",
+      "start": 6.96,
+      "end": 7.06,
+      "from": 209,
+      "to": 212
+    },
+    {
+      "word": "despidió",
+      "start": 7.06,
+      "end": 7.58,
+      "from": 212,
+      "to": 227
+    }
+  ],
+  "pauses": []
+}

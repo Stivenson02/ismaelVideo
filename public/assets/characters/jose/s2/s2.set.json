@@ -1,0 +1,113 @@
+{
+  "set": "s2",
+  "source": "art-inbox/hist-010/JOSE/sprite-s2.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 251,
+    "y": 760,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    11,
+    41,
+    491,
+    760
+  ],
+  "base": {
+    "name": "frente",
+    "file": "s2-frente.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "barba",
+      "file": "s2-barba.png",
+      "key": "key-chroma",
+      "pinnedTo": "frente",
+      "changedVsPrev": 0.6328,
+      "changedVsBase": 0.6298,
+      "bbox": [
+        1,
+        44,
+        502,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "decide",
+      "file": "s2-decide.png",
+      "key": "key-chroma",
+      "pinnedTo": "barba",
+      "changedVsPrev": 0.6576,
+      "changedVsBase": 0.4677,
+      "bbox": [
+        4,
+        15,
+        502,
+        768
+      ],
+      "align": {
+        "dx": 15.45,
+        "dy": 5.66,
+        "scale": 0.9942,
+        "rotDeg": 0.184,
+        "cc": 0.999
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "decide-blink",
+      "file": "s2-decide-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "decide",
+      "changedVsPrev": 0.1532,
+      "changedVsBase": 0.4689,
+      "bbox": [
+        4,
+        14,
+        502,
+        768
+      ],
+      "align": {
+        "dx": 13.05,
+        "dy": 7.08,
+        "scale": 0.9912,
+        "rotDeg": 0.178,
+        "cc": 0.9989
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "frente",
+      "barba",
+      "decide",
+      "decide-blink"
+    ]
+  }
+}

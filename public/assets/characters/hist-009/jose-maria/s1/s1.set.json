@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-009/JM/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 741,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    10,
+    43,
+    502,
+    741
+  ],
+  "base": {
+    "name": "miran-nino",
+    "file": "s1-miran-nino.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "miran-nino",
+      "changedVsPrev": 0.0309,
+      "changedVsBase": 0.0272,
+      "bbox": [
+        155,
+        124,
+        353,
+        308
+      ],
+      "align": {
+        "dx": -0.02,
+        "dy": 0.13,
+        "scale": 0.9998,
+        "rotDeg": 0.014,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "se-miran",
+      "file": "s1-se-miran.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.1962,
+      "changedVsBase": 0.1894,
+      "bbox": [
+        1,
+        36,
+        356,
+        424
+      ],
+      "align": {
+        "dx": -0.44,
+        "dy": -5.13,
+        "scale": 1.0043,
+        "rotDeg": 0.044,
+        "cc": 0.9987
+      },
+      "warnings": []
+    },
+    {
+      "name": "sonrien",
+      "file": "s1-sonrien.png",
+      "key": "key-chroma",
+      "pinnedTo": "se-miran",
+      "changedVsPrev": 0.113,
+      "changedVsBase": 0.2252,
+      "bbox": [
+        1,
+        51,
+        420,
+        424
+      ],
+      "align": {
+        "dx": -0.03,
+        "dy": -4.79,
+        "scale": 1.0039,
+        "rotDeg": 0.035,
+        "cc": 0.9991
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "miran-nino",
+      "parpadeo",
+      "se-miran",
+      "sonrien"
+    ]
+  }
+}

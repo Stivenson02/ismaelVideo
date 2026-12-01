@@ -1,0 +1,41 @@
+{
+  "set": "hist-015-campo-pastores",
+  "source": "art-inbox/hist-015/FC",
+  "generated": "2026-11-27",
+  "size": {
+    "width": 1680,
+    "height": 2520
+  },
+  "layers": [
+    {
+      "file": "hist-015-campo-pastores-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-015-campo-pastores-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.488,
+      "align": {
+        "dx": -0.17,
+        "dy": -0.26,
+        "scale": 1.0,
+        "rotDeg": -0.002,
+        "cc": 0.9953
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.0231
+}

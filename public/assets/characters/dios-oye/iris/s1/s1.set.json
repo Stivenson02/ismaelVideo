@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-013/PR/sprite-s1.png",
+  "generated": "2026-11-28",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 230,
+    "y": 722,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    44,
+    33,
+    416,
+    722
+  ],
+  "base": {
+    "name": "mira",
+    "file": "s1-mira.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "regazo",
+      "file": "s1-regazo.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.1463,
+      "changedVsBase": 0.144,
+      "bbox": [
+        108,
+        89,
+        457,
+        733
+      ],
+      "align": {
+        "dx": 4.71,
+        "dy": -2.76,
+        "scale": 0.9944,
+        "rotDeg": 0.605,
+        "cc": 0.9855
+      },
+      "warnings": []
+    },
+    {
+      "name": "cabeza-baja",
+      "file": "s1-cabeza-baja.png",
+      "key": "key-chroma",
+      "pinnedTo": "regazo",
+      "changedVsPrev": 0.2747,
+      "changedVsBase": 0.2953,
+      "bbox": [
+        29,
+        22,
+        477,
+        736
+      ],
+      "align": {
+        "dx": 6.78,
+        "dy": -17.04,
+        "scale": 0.9719,
+        "rotDeg": 2.985,
+        "cc": 0.9581
+      },
+      "warnings": []
+    },
+    {
+      "name": "ventana",
+      "file": "s1-ventana.png",
+      "key": "key-chroma",
+      "pinnedTo": "cabeza-baja",
+      "changedVsPrev": 0.2077,
+      "changedVsBase": 0.2835,
+      "bbox": [
+        30,
+        22,
+        474,
+        735
+      ],
+      "align": {
+        "dx": 7.94,
+        "dy": -15.55,
+        "scale": 0.975,
+        "rotDeg": 2.817,
+        "cc": 0.9369
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "mira",
+      "regazo",
+      "cabeza-baja",
+      "ventana"
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L28-sin-agua.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.84,
+  "fps": 30,
+  "frames": 86,
+  "speechStart": 0.0,
+  "speechEnd": 2.38,
+  "text": "Anduvo sin rumbo hasta que se acabó el agua.",
+  "words": [
+    {
+      "word": "Anduvo",
+      "start": 0.0,
+      "end": 0.64,
+      "from": 0,
+      "to": 19
+    },
+    {
+      "word": "sin",
+      "start": 0.64,
+      "end": 0.82,
+      "from": 19,
+      "to": 25
+    },
+    {
+      "word": "rumbo",
+      "start": 0.82,
+      "end": 1.3,
+      "from": 25,
+      "to": 39
+    },
+    {
+      "word": "hasta",
+      "start": 1.3,
+      "end": 1.5,
+      "from": 39,
+      "to": 45
+    },
+    {
+      "word": "que",
+      "start": 1.5,
+      "end": 1.66,
+      "from": 45,
+      "to": 50
+    },
+    {
+      "word": "se",
+      "start": 1.66,
+      "end": 1.76,
+      "from": 50,
+      "to": 53
+    },
+    {
+      "word": "acabó",
+      "start": 1.76,
+      "end": 2.1,
+      "from": 53,
+      "to": 63
+    },
+    {
+      "word": "el",
+      "start": 2.1,
+      "end": 2.18,
+      "from": 63,
+      "to": 65
+    },
+    {
+      "word": "agua.",
+      "start": 2.18,
+      "end": 2.38,
+      "from": 65,
+      "to": 71
+    }
+  ],
+  "pauses": []
+}

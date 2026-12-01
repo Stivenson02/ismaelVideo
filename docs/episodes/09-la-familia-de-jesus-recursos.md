@@ -1,7 +1,7 @@
 # HIST-009 — Recursos (checklist v1)
 
 **Historia:** [`09-la-familia-de-jesus.md`](09-la-familia-de-jesus.md), guion v1 `script-approved` (2026-11-25). **Prompts:** [`09-la-familia-de-jesus-prompts.md`](09-la-familia-de-jesus-prompts.md). **Voz:** [`09-la-familia-de-jesus-voz.md`](09-la-familia-de-jesus-voz.md).
-**Etapa:** recursos (2026-11-25). Nada se generó todavía; ningún recurso nuevo está aprobado.
+**Etapa:** preproducción (2026-11-27). Artes A y B aprobados por la persona (2026-11-27) y procesados en `public/assets/`; las piezas procesadas están en `review` hasta que la persona vea el QA ([`09-la-familia-de-jesus-preproduccion.md`](09-la-familia-de-jesus-preproduccion.md)). Ninguna está en `final`.
 **Objetivo de entrega:** Eco (Reel de Instagram y Short de YouTube) para diciembre. Este checklist dice qué hace falta para el **animatic** (prioridad A + voz) y qué para el **video final** (A + B).
 **Técnica:** animación por capas desde una base ([`../technical/ANIMACION-POR-CAPAS.md`](../technical/ANIMACION-POR-CAPAS.md)): base por personaje, una hoja de sprites por gesto y fondos separados por edición de la escena completa. Dirección bíblica de [`../DIRECCION-VISUAL.md`](../DIRECCION-VISUAL.md); el gancho y el bucle llevan la excepción moderna solo en sus piezas.
 
@@ -58,30 +58,30 @@ Copiar **sin cambios** en cada prompt donde aparezca el personaje. Son decisione
 
 | ID | Recurso | Ruta propuesta | Existe | Estado | Prioridad | Nota |
 |---|---|---|---|---|---|---|
-| FN | Sala de hoy de noche con árbol de Navidad (capa única opaca) | `public/assets/backgrounds/hist-009-sala-navidad/` | No | `idea` | A | Excepción moderna. Se desenfoca en Remotion detrás de las manos. |
-| MANOS | Manos con celular: base + hoja MANOS-S1 (4 cuadros: reposo, toca la esquina, arrastra, pulgar arriba) | `public/assets/characters/hist-009/manos/` | No | `idea` | A | La pantalla se pide en verde `#00FF00` para que quede transparente: la FOTO va debajo y el pulgar encima. |
-| FOTO | Foto familiar ilustrada (1:1) con el primo al borde | `public/assets/props/hist-009/foto-familiar.png` | No | `idea` | A | Arte opaco. El recorte y el «deshacer» son máscaras en Remotion sobre la misma imagen. |
+| FN | Sala de hoy de noche con árbol de Navidad (capa única opaca) | `public/assets/backgrounds/hist-009-sala-navidad/` | Sí | `animatic` | A | Excepción moderna. Se desenfoca en Remotion detrás de las manos. Procesado 2026-11-27 (placa 1224 × 2176). |
+| MANOS | Manos con celular: base + hoja MANOS-S1 (4 cuadros: reposo, toca la esquina, arrastra, pulgar arriba) | `public/assets/characters/hist-009/manos/` | Sí | `animatic` | A | La pantalla queda transparente: la FOTO va debajo y el pulgar encima. Hoja en `manos/s1/` (512 × 768 por cuadro). |
+| FOTO | Foto familiar ilustrada (1:1) con el primo al borde | `public/assets/props/hist-009/foto-familiar.png` | Sí | `animatic` | A | Arte opaco. El recorte y el «deshacer» son máscaras en Remotion sobre la misma imagen. Línea de recorte propuesta: x = 980 de 1254. |
 | UI | Marco de recorte, esquinas, botón de deshacer | Composición en Remotion | — | `no requerido` como arte | — | Sin marcas de apps reales. |
-| ARBOL | Pergamino con árbol familiar y ~15 medallones vacíos + uno mayor en la copa, sin letras | `public/assets/backgrounds/hist-009-arbol/` | No | `idea` | A | Recurso central de la genealogía. Las posiciones de los medallones se miden en preproducción (para el brillo, los nombres y el iris). |
-| ROLLO | Vara con el pergamino enrollado | `public/assets/props/hist-009/rollo.png` | No | `idea` | B | Acompaña el desenrollado. En el animatic, la máscara de revelado sola. |
+| ARBOL | Pergamino con árbol familiar y ~15 medallones vacíos + uno mayor en la copa, sin letras | `public/assets/backgrounds/hist-009-arbol/` | Sí | `animatic` | A | Recurso central de la genealogía. Placa 1530 × 2720; centros y radios de los 15 medallones en la preproducción §3. |
+| ROLLO | Vara con el pergamino enrollado | `public/assets/props/hist-009/rollo.png` | Sí | `animatic` | B | Acompaña el desenrollado. En el animatic, la máscara de revelado sola. |
 | T-BASE | Tamar medio cuerpo, ropa de viuda | `public/assets/characters/tamar/tamar-half-body-base.png` (1024 × 1536, RGBA) | Sí | `animatic` | — | Revisada: manto índigo sobre la cabeza (lee como velo), mirada serena, mismo estilo de la serie. **No se pide nueva.** |
 | T-HOUSE | Tamar: cuadros espera / espera-blink | `public/assets/characters/tamar/tamar-house/` (418 × 627) | Sí | `animatic` | — | Sirven para el parpadeo del animatic; a pantalla completa quedan blandos. |
-| TAMAR-BLINK | Parpadeo de Tamar como edición de la base de HIST-004, a resolución completa | `public/assets/characters/tamar/tamar-portrait/` | No | `idea` | B | Edición de `art-inbox/hist-004/TAMAR/base.png` (original sobre verde). Da el parpadeo a 1024 × 1536 para el video final. |
+| TAMAR-BLINK | Parpadeo de Tamar como edición de la base de HIST-004, a resolución completa | `public/assets/characters/tamar/tamar-portrait/` | Sí | `animatic` | B | Edición de `art-inbox/hist-004/TAMAR/base.png`. Base + parche `blink` a 1024 × 1536; se propone usarla ya en el animatic. |
 | F2 | Casa del padre de Tamar, 2 capas | `public/assets/backgrounds/tamar-father-house/` (1400 × 2100) | Sí | `animatic` | — | Cubre un push-in lento de 1,0 a ~1,08. De día; se calienta con gradación. |
 | J-* | Judá (bases y hojas) | `public/assets/characters/judah/` | Sí | `no requerido` | — | El guion no lo muestra. |
 | T-VEIL / T-SEATED | Tamar velada (terracota) | `public/assets/characters/tamar/tamar-veil/`, `tamar-veiled-seated.png` | Sí | `no requerido` | — | Ver ficha de Tamar. |
-| RAHAB | Rahab: base + hoja RAHAB-S1 (4 cuadros) | `public/assets/characters/hist-009/rahab/` | No | `idea` | A | Con el cordón escarlata en las manos. |
-| FJ | Muralla de Jericó al atardecer: full + l0 + l1 | `public/assets/backgrounds/hist-009-jerico/` | No | `idea` | A (full) · B (capas) | En el animatic, el full como capa única. |
-| RUT | Rut: base + hoja RUT-S1 (4 cuadros) | `public/assets/characters/hist-009/rut/` | No | `idea` | A | Con el manojo de espigas. |
-| FC | Campo de cebada al atardecer: full + l0 + l1 | `public/assets/backgrounds/hist-009-campo-cebada/` | No | `idea` | A (full) · B (capas) | Capa l1 en magenta `#FF00FF` (vegetación). |
-| DAVID | David de espaldas, cabizbajo (base, pose sostenida) | `public/assets/characters/hist-009/david/` | No | `idea` | A | Sin hoja: respiración y cámara. |
-| FA | Azotea del palacio al atardecer: full + l0 + l1 | `public/assets/backgrounds/hist-009-azotea/` | No | `idea` | A (full) · B (capas) | Ciudad sin figuras. |
-| JM | José y María con el niño: base de grupo + hoja JM-S1 (4 cuadros) | `public/assets/characters/hist-009/jose-maria/` | No | `idea` | A | **Adjunta las bases de HIST-010.** Bloqueado hasta que existan. |
-| FNAC | Interior humilde de Belén de noche (capa única) | `public/assets/backgrounds/hist-009-belen-noche/` | No | `idea` | B | En el animatic, un resplandor cálido de Remotion. |
+| RAHAB | Rahab: base + hoja RAHAB-S1 (4 cuadros) | `public/assets/characters/hist-009/rahab/` | Sí | `animatic` | A | Con el cordón escarlata en las manos. Hoja en `rahab/s1/`. |
+| FJ | Muralla de Jericó al atardecer: full + l0 + l1 | `public/assets/backgrounds/hist-009-jerico/` | Sí | `animatic` | A (full) · B (capas) | Capas `l0`/`l1` procesadas (1368 × 2432); `l1` incluye el suelo del primer término, sin huecos. |
+| RUT | Rut: base + hoja RUT-S1 (4 cuadros) | `public/assets/characters/hist-009/rut/` | Sí | `animatic` | A | Con el manojo de espigas. Hoja en `rut/s1/`. |
+| FC | Campo de cebada al atardecer: full + l0 + l1 | `public/assets/backgrounds/hist-009-campo-cebada/` | Sí | `animatic` | A (full) · B (capas) | Capas procesadas (1512 × 2016); paneo de 300 px sin huecos. |
+| DAVID | David de espaldas, cabizbajo (base, pose sostenida) | `public/assets/characters/hist-009/david/` | Sí | `animatic` | A | Sin hoja: respiración y cámara. |
+| FA | Azotea del palacio al atardecer: full + l0 + l1 | `public/assets/backgrounds/hist-009-azotea/` | Sí | `animatic` | A (full) · B (capas) | Ciudad sin figuras. Capas procesadas (1224 × 2176); muro residual a la izquierda: solo tilt vertical, sin paneo en X. |
+| JM | José y María con el niño: base de grupo + hoja JM-S1 (4 cuadros) | `public/assets/characters/hist-009/jose-maria/` | Sí | `animatic` | A | Generado con las bases de HIST-010. Hoja en `jose-maria/s1/`. |
+| FNAC | Interior humilde de Belén de noche (capa única) | `public/assets/backgrounds/hist-009-belen-noche/` | Sí | `animatic` | B | Placa 1224 × 2176; se propone usarla ya en el animatic. |
 | COVER | Portada vertical (imagen guía) | `public/assets/concepts/episodes/la-familia-de-jesus/cover-guide.png` | No | `idea` | C | Título y símbolo se componen después (Remotion `Still`). |
-| VOZ | 13 audios de Fish + tiempos | `public/assets/audio/narration/09-familia-L01-gancho.mp3` … `-L13-remate.mp3` | No | `idea` | A | Guion de voz listo. Una sola voz narradora. |
-| MUS | Cama musical | `public/assets/audio/music/09-familia-*.mp3` | No | `idea` | B | Licencia comercial registrada antes de usarla. Tono: cálido navideño contenido; baja en el tramo 5, sube en la revelación. |
-| SFX | Efectos | `public/assets/audio/sfx/` | No | `idea` | B | Clic de recorte y golpe suave (G1), papel que se desenrolla (P2), cuatro notas o campanitas (P3), un acento por nombre (P4), deshacer (P7). Solo con licencia. |
+| VOZ | 13 audios de Fish + tiempos | `public/assets/audio/narration/09-familia-L01-gancho.mp3` … `-L13-remate.mp3` | Sí | `animatic` | A | Joss, 2026-11-27. 13 `.words.json`; 36,9 s de habla, 40,7 s con silencios; Reel de 46,3 s con sting. Falta registrar modelo y plan de Fish. |
+| MUS | Cama musical | `public/assets/audio/music/m15-nostalgia-autumn-memory-165948.mp3` (alternativa `m06-esperanza-melodic-piano.mp3`) | Sí | `animatic` | B | Ya registradas en `docs/youtube/MUSICA.md`. Baja en el tramo 5, sube en la revelación. Decide la persona. |
+| SFX | Efectos | `public/assets/audio/sfx/terceros/` (`s13-*`, `s12-golpe-corto-suave`, `s21-*`, `s22-campanita`/`cascabeles`, `s18-sincopa-suave`) | Sí | `animatic` | B | Registrados con licencia en `docs/youtube/MUSICA.md` §10–§11; no se han escuchado. Uso por plano en la preproducción §7. |
 | STING | Sting de marca de ~1 s | derivado de `sfx/mixkit-orchestral-happy-prompt-636.wav` | Original sí | `disponible` | A | Igual que en los Ecos anteriores. |
 | LOGO | Símbolo claro de Ismael | `public/assets/brand/ismael-symbol-light-variant.png` | Sí | `final` | A | Sting. |
 | TXT | Título, nombres, citas, referencias y frase remate | Composición | — | `no requerido` como arte | — | Ningún texto dentro del arte. |
@@ -158,4 +158,4 @@ Según [`../technical/TRANSICIONES-VISUALES.md`](../technical/TRANSICIONES-VISUA
 5. **Música y efectos:** elegir pistas con licencia y registrarlas.
 6. **Bucle:** el primo vuelve a la foto con «deshacer». La imagen no explica por qué se le recortó, para que no se lea como acusación a nadie.
 
-**Siguiente paso:** `$ismv-artes HIST-009` (después de HIST-010). La voz la genera la persona en Fish. Con los artes aprobados, `$ismv-preproduccion HIST-009`.
+**Siguiente paso:** la persona revisa el QA y las decisiones de [`09-la-familia-de-jesus-preproduccion.md`](09-la-familia-de-jesus-preproduccion.md) §4; con las piezas aprobadas, `$ismv-preparar HIST-009`.

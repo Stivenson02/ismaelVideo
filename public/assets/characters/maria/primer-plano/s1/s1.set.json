@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-014/MARIAC/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 752,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    16,
+    46,
+    496,
+    752
+  ],
+  "base": {
+    "name": "piensa",
+    "file": "s1-piensa.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "pregunta",
+      "file": "s1-pregunta.png",
+      "key": "key-chroma",
+      "pinnedTo": "piensa",
+      "changedVsPrev": 0.222,
+      "changedVsBase": 0.2131,
+      "bbox": [
+        38,
+        35,
+        478,
+        623
+      ],
+      "align": {
+        "dx": -1.73,
+        "dy": -2.17,
+        "scale": 1.0012,
+        "rotDeg": 0.068,
+        "cc": 0.9995
+      },
+      "warnings": []
+    },
+    {
+      "name": "pregunta-blink",
+      "file": "s1-pregunta-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "pregunta",
+      "changedVsPrev": 0.0782,
+      "changedVsBase": 0.2039,
+      "bbox": [
+        38,
+        35,
+        426,
+        623
+      ],
+      "align": {
+        "dx": -0.65,
+        "dy": -1.96,
+        "scale": 1.0011,
+        "rotDeg": 0.062,
+        "cc": 0.9996
+      },
+      "warnings": []
+    },
+    {
+      "name": "escucha",
+      "file": "s1-escucha.png",
+      "key": "key-chroma",
+      "pinnedTo": "pregunta-blink",
+      "changedVsPrev": 0.0952,
+      "changedVsBase": 0.2102,
+      "bbox": [
+        38,
+        35,
+        426,
+        623
+      ],
+      "align": {
+        "dx": -1.49,
+        "dy": -2.2,
+        "scale": 1.0012,
+        "rotDeg": 0.047,
+        "cc": 0.9994
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "piensa",
+      "pregunta",
+      "pregunta-blink",
+      "escucha"
+    ]
+  }
+}

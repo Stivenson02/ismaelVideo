@@ -1,0 +1,70 @@
+{
+  "audio": "public/assets/audio/narration/11-ebenezer-L05-lamento.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.918,
+  "fps": 30,
+  "frames": 118,
+  "speechStart": 0.0,
+  "speechEnd": 3.56,
+  "text": "Israel llevaba 20 años lamentándose, lejos de Dios.",
+  "words": [
+    {
+      "word": "Israel",
+      "start": 0.0,
+      "end": 0.44,
+      "from": 0,
+      "to": 13
+    },
+    {
+      "word": "llevaba",
+      "start": 0.44,
+      "end": 0.86,
+      "from": 13,
+      "to": 26
+    },
+    {
+      "word": "20",
+      "start": 0.86,
+      "end": 1.28,
+      "from": 26,
+      "to": 38
+    },
+    {
+      "word": "años",
+      "start": 1.28,
+      "end": 1.66,
+      "from": 38,
+      "to": 50
+    },
+    {
+      "word": "lamentándose,",
+      "start": 1.66,
+      "end": 2.5,
+      "from": 50,
+      "to": 75
+    },
+    {
+      "word": "lejos",
+      "start": 2.76,
+      "end": 3.22,
+      "from": 83,
+      "to": 97
+    },
+    {
+      "word": "de",
+      "start": 3.22,
+      "end": 3.36,
+      "from": 97,
+      "to": 101
+    },
+    {
+      "word": "Dios.",
+      "start": 3.36,
+      "end": 3.56,
+      "from": 101,
+      "to": 107
+    }
+  ],
+  "pauses": []
+}

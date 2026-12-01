@@ -1,0 +1,56 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L02-gancho-primera-vez.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 1.52,
+  "fps": 30,
+  "frames": 46,
+  "speechStart": 0.0,
+  "speechEnd": 1.02,
+  "text": "¿Y no es la primera vez?",
+  "words": [
+    {
+      "word": "¿Y",
+      "start": 0.0,
+      "end": 0.36,
+      "from": 0,
+      "to": 11
+    },
+    {
+      "word": "no",
+      "start": 0.36,
+      "end": 0.46,
+      "from": 11,
+      "to": 14
+    },
+    {
+      "word": "es",
+      "start": 0.46,
+      "end": 0.52,
+      "from": 14,
+      "to": 16
+    },
+    {
+      "word": "la",
+      "start": 0.52,
+      "end": 0.56,
+      "from": 16,
+      "to": 17
+    },
+    {
+      "word": "primera",
+      "start": 0.56,
+      "end": 0.72,
+      "from": 17,
+      "to": 22
+    },
+    {
+      "word": "vez?",
+      "start": 0.72,
+      "end": 1.02,
+      "from": 22,
+      "to": 31
+    }
+  ],
+  "pauses": []
+}

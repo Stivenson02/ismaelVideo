@@ -1,0 +1,84 @@
+{
+  "audio": "public/assets/audio/narration/11-ebenezer-L09-trueno.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.631,
+  "fps": 30,
+  "frames": 109,
+  "speechStart": 0.0,
+  "speechEnd": 3.36,
+  "text": "Samuel clamó a Dios y Dios tronó con gran estruendo.",
+  "words": [
+    {
+      "word": "Samuel",
+      "start": 0.0,
+      "end": 0.34,
+      "from": 0,
+      "to": 10
+    },
+    {
+      "word": "clamó",
+      "start": 0.34,
+      "end": 0.82,
+      "from": 10,
+      "to": 25
+    },
+    {
+      "word": "a",
+      "start": 0.82,
+      "end": 0.9,
+      "from": 25,
+      "to": 27
+    },
+    {
+      "word": "Dios",
+      "start": 0.9,
+      "end": 1.08,
+      "from": 27,
+      "to": 32
+    },
+    {
+      "word": "y",
+      "start": 1.08,
+      "end": 1.68,
+      "from": 32,
+      "to": 50
+    },
+    {
+      "word": "Dios",
+      "start": 1.68,
+      "end": 1.92,
+      "from": 50,
+      "to": 58
+    },
+    {
+      "word": "tronó",
+      "start": 1.92,
+      "end": 2.38,
+      "from": 58,
+      "to": 71
+    },
+    {
+      "word": "con",
+      "start": 2.38,
+      "end": 2.58,
+      "from": 71,
+      "to": 77
+    },
+    {
+      "word": "gran",
+      "start": 2.58,
+      "end": 2.82,
+      "from": 77,
+      "to": 85
+    },
+    {
+      "word": "estruendo.",
+      "start": 2.82,
+      "end": 3.36,
+      "from": 85,
+      "to": 101
+    }
+  ],
+  "pauses": []
+}

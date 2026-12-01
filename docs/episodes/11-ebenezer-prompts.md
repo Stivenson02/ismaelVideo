@@ -530,3 +530,47 @@ Carpeta de entrada: `art-inbox/hist-011/<carpeta>/`. Destinos en `public/assets/
 | COVER | `COVER/cover-guia.png` | `concepts/episodes/ebenezer/` | Guía; la portada final se compone en Remotion |
 
 Cuando lleguen las imágenes y la persona apruebe el lote, el siguiente paso es `$ismv-preproduccion HIST-011`.
+
+## AV v2 — Avaro rediseñado para que no se parezca a Scrooge (propuesta, 2026-11-27)
+
+En la preproducción, el avaro de la primera versión se ve como el Scrooge de las películas, sobre todo el animado de Disney de 2009: calvo en la coronilla, mechones canosos lacios, nariz y mentón afilados, levita negra. El parecido sale de la ficha misma, que juntaba todos esos rasgos típicos. Esta versión cambia la silueta entera. Se generan de nuevo **dos imágenes**: la base y su hoja, y las dos reemplazan a AV y AV-S1. Las salidas nuevas son `art-inbox/hist-011/AV/base-v2.png` y `AV/sprite-s1-v2b.png`; los archivos anteriores no se borran.
+
+**AV v2 · Base** (sin adjuntos; mismo bloque de «Dirección común» y de excepción victoriana que AV):
+
+```text
+Dirección común = Animación 2D minimalista de recortes, apariencia de ilustración tradicional hecha con formas planas y capas separables. Atmósfera bíblica cinematográfica, misteriosa y emotiva, contraste de sombras profundas con acentos de luz cálida. Detalle sencillo, siluetas claras, composición legible en pantalla vertical. Sin realismo fotográfico, sin 3D, sin anime, sin texto, sin letras, sin logotipos, sin elementos modernos. Mantener coherencia visual con las imágenes de referencia.
+
+Excepción aprobada solo para este personaje del gancho, que no es una escena bíblica: época victoriana (Inglaterra, siglo XIX), con el mismo lenguaje 2D de recortes, la misma luz y la misma paleta sobria del episodio. Nada actual.
+Diseño original e inventado: no debe parecerse a ninguna versión de cine, televisión ni animación de «A Christmas Carol» ni a ningún Scrooge conocido (ni Disney, ni los Muppets, ni ninguna otra adaptación), ni a ningún actor. Evitar a propósito los rasgos típicos de ese personaje: nada de calvicie con mechones canosos lacios, nada de nariz larga y ganchuda, nada de mentón puntiagudo, nada de cuerpo esquelético, nada de levita negra larga. Sin gorro de dormir, sin bata y sin sombrero de copa. Sin espíritus, fantasmas, apariciones, cadenas ni figuras translúcidas.
+Personaje: El avaro (diseño propio): hombre mayor, de unos 65 años, corpulento y de hombros anchos, rostro ancho y cuadrado con mejillas caídas, nariz corta y gruesa, papada leve, barba gris corta, espesa y bien recortada que le cubre la mandíbula, cejas oscuras gruesas y rectas, ojos pequeños y desconfiados detrás de unos anteojos redondos de montura metálica fina; pelo gris oscuro, corto y tupido, peinado hacia atrás. Lleva un gorro de lana tejido color mostaza apagado, una bufanda de lana verde botella oscuro enrollada al cuello, un saco corto de paño marrón tabaco con botones de hueso y mitones de lana gris oscuro sin dedos. Paleta: marrón tabaco, mostaza apagado, verde botella muy oscuro (no verde croma), gris, piel cálida rojiza y el dorado opaco de las monedas.
+Pose: sentado, de frente, medio cuerpo con un corte recto a la altura de la cintura (un escritorio lo tapará por delante); los hombros un poco encogidos; las dos manos a la altura del pecho, la izquierda en cuenco con un puñado de monedas doradas sin inscripciones y la derecha sosteniendo una moneda entre el pulgar y el índice; mirada baja hacia las monedas, expresión seria y desconfiada.
+Fondo: verde liso #00FF00 en toda la imagen, sin sombras, degradados ni suelo. El verde de la bufanda es muy oscuro y apagado, nunca parecido al fondo.
+Formato: vertical 2:3 a la mayor resolución disponible
+```
+
+**AV-S1 v2 · Hoja** (adjuntar `art-inbox/hist-011/AV/base-v2.png`): usar el mismo prompt de AV-S1 de arriba, con la misma cuadrícula 2 × 2 y los mismos cuatro cuadros (cuenta → mira → levanta la vista → parpadeo), cambiando solo la ficha del personaje por la de AV v2 y pidiendo la misma altura y el mismo encuadre en las cuatro celdas.
+
+Después de generarlas, se vuelven a procesar con los mismos comandos de la tabla de entrega, apuntando a `base-v2.png` y `sprite-s1-v2b.png`.
+
+## AV v3 — Avaro tomado del libro de Dickens (2026-11-28)
+
+**Por qué otra versión:** la persona vio el v2 (`base-v2.png`, con barba, anteojos y gorro) y no le convenció del todo: ya no se parece a Disney, pero tampoco recuerda a Scrooge, y el gancho «¿Ebenezer?» necesita que el público lo reconozca. El v3 sale de la descripción de Scrooge en *A Christmas Carol* (Dickens, 1843, estrofa 1), que es de dominio público. De ahí se toman la nariz puntiaguda, las mejillas marchitas, el andar rígido, los ojos enrojecidos, los labios finos y azulados y la «escarcha» en la cabeza, las cejas y el mentón. Lo que sale de las películas no se usa: la calvicie con mechones largos y lacios y la cara muy alargada, que vienen de la versión de Disney de 2009, ni la levita negra.
+
+**Salidas nuevas:** `art-inbox/hist-011/AV/base-v3.png` y `AV/sprite-s1-v3b.png`. Las versiones anteriores no se borran.
+
+**AV v3 · Base** (sin adjuntos):
+
+```text
+Dirección común = Animación 2D minimalista de recortes, apariencia de ilustración tradicional hecha con formas planas y capas separables. Atmósfera bíblica cinematográfica, misteriosa y emotiva, contraste de sombras profundas con acentos de luz cálida. Detalle sencillo, siluetas claras, composición legible en pantalla vertical. Sin realismo fotográfico, sin 3D, sin anime, sin texto, sin letras, sin logotipos, sin elementos modernos. Mantener coherencia visual con las imágenes de referencia.
+
+Excepción aprobada solo para este personaje del gancho, que no es una escena bíblica: época victoriana (Inglaterra, siglo XIX), con el mismo lenguaje 2D de recortes, la misma luz y la misma paleta sobria del episodio. Nada actual.
+Diseño original basado solo en la descripción del libro de Charles Dickens (1843), no en ninguna película, serie ni animación de «A Christmas Carol»: no debe parecerse a la versión de Disney ni a la de los Muppets ni a ningún actor. Prohibido: calvicie con mechones largos y lacios a los lados, cara muy alargada, levita negra, sombrero de copa, gorro de dormir y bata. Sin espíritus, fantasmas, apariciones, cadenas ni figuras translúcidas.
+Personaje: El avaro (diseño propio, según el libro): anciano delgado y de espalda rígida, hombros angostos y tiesos. Rostro anguloso y seco, más ancho en los pómulos que largo, mejillas marchitas y hundidas, nariz fina y puntiaguda, labios muy finos de tono azulado por el frío, ojos pequeños y enrojecidos de mirada fría bajo cejas blancas, tupidas y ásperas como escarcha. Pelo blanco corto, tupido y áspero en toda la cabeza, peinado hacia atrás sin raya (nada de calvicie), y una barba blanca de pocos días, rala y áspera, en un mentón firme. Ropa gastada y sobria: un saco cruzado de lana gris pizarra, raído en los puños, cerrado hasta arriba; debajo, un cuello alto blanco hueso con una corbata de lazo estrecha gris oscuro; una bufanda delgada de lana gris ceniza al cuello; mitones de lana gris oscuro sin dedos. Paleta: gris pizarra, gris ceniza, blanco escarcha, piel pálida grisácea y el dorado opaco de las monedas.
+Pose: sentado, de frente, medio cuerpo con un corte recto a la altura de la cintura (un escritorio lo tapará por delante); la espalda recta y rígida, sin encorvarse; las dos manos a la altura del pecho, la izquierda en cuenco con un puñado de monedas doradas sin inscripciones y la derecha sosteniendo una moneda entre el pulgar y el índice; mirada baja hacia las monedas, expresión fría, seria y desconfiada.
+Fondo: verde liso #00FF00 en toda la imagen, sin sombras, degradados ni suelo. Nada del sujeto es verde.
+Formato: vertical 2:3 a la mayor resolución disponible
+```
+
+**AV-S1 v3 · Hoja** (adjuntar `art-inbox/hist-011/AV/base-v3.png`): el mismo prompt de AV-S1 de arriba, con la misma cuadrícula 2 × 2 y los mismos cuatro cuadros (cuenta → mira → levanta la vista → parpadeo), cambiando solo la ficha del personaje por la de AV v3. La altura, la escala y el encuadre tienen que ser iguales en las cuatro celdas.
+
+**Al elegir versión:** la persona compara v2 y v3 y elige una. La elegida se procesa en `characters/hist-011/avaro-v2/` (o `avaro-v3/`), como pide el plan, y se activa con una línea en `src/video/episodes/ebenezer/avaro.ts`.

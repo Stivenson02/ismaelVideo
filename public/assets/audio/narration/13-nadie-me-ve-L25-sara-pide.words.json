@@ -1,0 +1,264 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L25-sara-pide.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 11.74,
+  "fps": 30,
+  "frames": 353,
+  "speechStart": 0.0,
+  "speechEnd": 11.3,
+  "text": "Sara también tuvo un hijo, Isaac, y el día de la fiesta del niño, Sara vio a Ismael burlándose de él y le pidió a Abraán que echará la sierva a su hijo.",
+  "words": [
+    {
+      "word": "Sara",
+      "start": 0.0,
+      "end": 0.4,
+      "from": 0,
+      "to": 12
+    },
+    {
+      "word": "también",
+      "start": 0.4,
+      "end": 0.78,
+      "from": 12,
+      "to": 23
+    },
+    {
+      "word": "tuvo",
+      "start": 0.78,
+      "end": 1.04,
+      "from": 23,
+      "to": 31
+    },
+    {
+      "word": "un",
+      "start": 1.04,
+      "end": 1.24,
+      "from": 31,
+      "to": 37
+    },
+    {
+      "word": "hijo,",
+      "start": 1.24,
+      "end": 1.38,
+      "from": 37,
+      "to": 41
+    },
+    {
+      "word": "Isaac,",
+      "start": 2.12,
+      "end": 2.42,
+      "from": 64,
+      "to": 73
+    },
+    {
+      "word": "y",
+      "start": 3.24,
+      "end": 3.54,
+      "from": 97,
+      "to": 106
+    },
+    {
+      "word": "el",
+      "start": 3.54,
+      "end": 3.62,
+      "from": 106,
+      "to": 109
+    },
+    {
+      "word": "día",
+      "start": 3.62,
+      "end": 3.72,
+      "from": 109,
+      "to": 112
+    },
+    {
+      "word": "de",
+      "start": 3.72,
+      "end": 3.82,
+      "from": 112,
+      "to": 115
+    },
+    {
+      "word": "la",
+      "start": 3.82,
+      "end": 3.86,
+      "from": 115,
+      "to": 116
+    },
+    {
+      "word": "fiesta",
+      "start": 3.86,
+      "end": 4.2,
+      "from": 116,
+      "to": 126
+    },
+    {
+      "word": "del",
+      "start": 4.2,
+      "end": 4.42,
+      "from": 126,
+      "to": 133
+    },
+    {
+      "word": "niño,",
+      "start": 4.42,
+      "end": 4.66,
+      "from": 133,
+      "to": 140
+    },
+    {
+      "word": "Sara",
+      "start": 5.36,
+      "end": 5.64,
+      "from": 161,
+      "to": 169
+    },
+    {
+      "word": "vio",
+      "start": 5.64,
+      "end": 5.92,
+      "from": 169,
+      "to": 178
+    },
+    {
+      "word": "a",
+      "start": 5.92,
+      "end": 6.08,
+      "from": 178,
+      "to": 182
+    },
+    {
+      "word": "Ismael",
+      "start": 6.08,
+      "end": 6.58,
+      "from": 182,
+      "to": 197
+    },
+    {
+      "word": "burlándose",
+      "start": 6.58,
+      "end": 7.42,
+      "from": 197,
+      "to": 223
+    },
+    {
+      "word": "de",
+      "start": 7.42,
+      "end": 7.6,
+      "from": 223,
+      "to": 228
+    },
+    {
+      "word": "él",
+      "start": 7.6,
+      "end": 7.82,
+      "from": 228,
+      "to": 235
+    },
+    {
+      "word": "y",
+      "start": 7.82,
+      "end": 8.58,
+      "from": 235,
+      "to": 257
+    },
+    {
+      "word": "le",
+      "start": 8.58,
+      "end": 8.72,
+      "from": 257,
+      "to": 262
+    },
+    {
+      "word": "pidió",
+      "start": 8.72,
+      "end": 9.04,
+      "from": 262,
+      "to": 271
+    },
+    {
+      "word": "a",
+      "start": 9.04,
+      "end": 9.14,
+      "from": 271,
+      "to": 274
+    },
+    {
+      "word": "Abraán",
+      "start": 9.14,
+      "end": 9.56,
+      "from": 274,
+      "to": 287
+    },
+    {
+      "word": "que",
+      "start": 9.56,
+      "end": 10.06,
+      "from": 287,
+      "to": 302
+    },
+    {
+      "word": "echará",
+      "start": 10.06,
+      "end": 10.3,
+      "from": 302,
+      "to": 309
+    },
+    {
+      "word": "la",
+      "start": 10.3,
+      "end": 10.38,
+      "from": 309,
+      "to": 311
+    },
+    {
+      "word": "sierva",
+      "start": 10.38,
+      "end": 10.76,
+      "from": 311,
+      "to": 323
+    },
+    {
+      "word": "a",
+      "start": 10.76,
+      "end": 10.86,
+      "from": 323,
+      "to": 326
+    },
+    {
+      "word": "su",
+      "start": 10.86,
+      "end": 11.04,
+      "from": 326,
+      "to": 331
+    },
+    {
+      "word": "hijo.",
+      "start": 11.04,
+      "end": 11.3,
+      "from": 331,
+      "to": 339
+    }
+  ],
+  "pauses": [
+    {
+      "after": "hijo,",
+      "start": 1.38,
+      "end": 2.12,
+      "dur": 0.74
+    },
+    {
+      "after": "Isaac,",
+      "start": 2.42,
+      "end": 3.24,
+      "dur": 0.82
+    },
+    {
+      "after": "niño,",
+      "start": 4.66,
+      "end": 5.36,
+      "dur": 0.7
+    }
+  ]
+}

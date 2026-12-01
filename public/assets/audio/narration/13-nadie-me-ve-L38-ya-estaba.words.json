@@ -1,0 +1,112 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L38-ya-estaba.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.96,
+  "fps": 30,
+  "frames": 179,
+  "speechStart": 0.0,
+  "speechEnd": 5.52,
+  "text": "fíjate la fuente no pareció era nada ya estaba ahí ya no podía verla",
+  "words": [
+    {
+      "word": "fíjate",
+      "start": 0.0,
+      "end": 0.82,
+      "from": 0,
+      "to": 25
+    },
+    {
+      "word": "la",
+      "start": 0.82,
+      "end": 1.46,
+      "from": 25,
+      "to": 44
+    },
+    {
+      "word": "fuente",
+      "start": 1.46,
+      "end": 1.82,
+      "from": 44,
+      "to": 55
+    },
+    {
+      "word": "no",
+      "start": 1.82,
+      "end": 1.96,
+      "from": 55,
+      "to": 59
+    },
+    {
+      "word": "pareció",
+      "start": 1.96,
+      "end": 2.34,
+      "from": 59,
+      "to": 70
+    },
+    {
+      "word": "era",
+      "start": 2.34,
+      "end": 2.5,
+      "from": 70,
+      "to": 75
+    },
+    {
+      "word": "nada",
+      "start": 2.5,
+      "end": 2.74,
+      "from": 75,
+      "to": 82
+    },
+    {
+      "word": "ya",
+      "start": 2.74,
+      "end": 3.22,
+      "from": 82,
+      "to": 97
+    },
+    {
+      "word": "estaba",
+      "start": 3.22,
+      "end": 3.56,
+      "from": 97,
+      "to": 107
+    },
+    {
+      "word": "ahí",
+      "start": 3.56,
+      "end": 3.86,
+      "from": 107,
+      "to": 116
+    },
+    {
+      "word": "ya",
+      "start": 3.86,
+      "end": 4.58,
+      "from": 116,
+      "to": 137
+    },
+    {
+      "word": "no",
+      "start": 4.58,
+      "end": 4.74,
+      "from": 137,
+      "to": 142
+    },
+    {
+      "word": "podía",
+      "start": 4.74,
+      "end": 5.02,
+      "from": 142,
+      "to": 151
+    },
+    {
+      "word": "verla",
+      "start": 5.02,
+      "end": 5.52,
+      "from": 151,
+      "to": 166
+    }
+  ],
+  "pauses": []
+}

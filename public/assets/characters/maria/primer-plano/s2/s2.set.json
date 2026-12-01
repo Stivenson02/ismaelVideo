@@ -1,0 +1,110 @@
+{
+  "set": "s2",
+  "source": "art-inbox/hist-014/MARIAC/sprite-s2.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 258,
+    "y": 729,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    12,
+    67,
+    503,
+    729
+  ],
+  "base": {
+    "name": "inclina",
+    "file": "s2-inclina.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "levanta",
+      "file": "s2-levanta.png",
+      "key": "key-chroma",
+      "pinnedTo": "inclina",
+      "changedVsPrev": 0.4558,
+      "changedVsBase": 0.4477,
+      "bbox": [
+        19,
+        56,
+        512,
+        739
+      ],
+      "align": {
+        "dx": 8.49,
+        "dy": -25.36,
+        "scale": 1.0089,
+        "rotDeg": 0.949,
+        "cc": 0.8263
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sonrie",
+      "file": "s2-sonrie.png",
+      "key": "key-chroma",
+      "pinnedTo": "levanta",
+      "changedVsPrev": 0.0168,
+      "changedVsBase": 0.4478,
+      "bbox": [
+        19,
+        56,
+        512,
+        739
+      ],
+      "align": {
+        "dx": 8.4,
+        "dy": -25.66,
+        "scale": 1.0089,
+        "rotDeg": 0.903,
+        "cc": 0.8245
+      },
+      "warnings": []
+    },
+    {
+      "name": "sonrie-blink",
+      "file": "s2-sonrie-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "sonrie",
+      "changedVsPrev": 0.0623,
+      "changedVsBase": 0.4187,
+      "bbox": [
+        19,
+        56,
+        512,
+        739
+      ],
+      "align": {
+        "dx": 8.82,
+        "dy": -25.88,
+        "scale": 1.0093,
+        "rotDeg": 0.93,
+        "cc": 0.8315
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "inclina",
+      "levanta",
+      "sonrie",
+      "sonrie-blink"
+    ]
+  }
+}

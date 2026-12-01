@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-009/RUT/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 266,
+    "y": 736,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    31,
+    14,
+    500,
+    736
+  ],
+  "base": {
+    "name": "espigas",
+    "file": "s1-espigas.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "sube",
+      "file": "s1-sube.png",
+      "key": "key-chroma",
+      "pinnedTo": "espigas",
+      "changedVsPrev": 0.1871,
+      "changedVsBase": 0.184,
+      "bbox": [
+        24,
+        1,
+        397,
+        411
+      ],
+      "align": {
+        "dx": -0.16,
+        "dy": -0.1,
+        "scale": 1.0,
+        "rotDeg": 0.021,
+        "cc": 0.999
+      },
+      "warnings": []
+    },
+    {
+      "name": "camara",
+      "file": "s1-camara.png",
+      "key": "key-chroma",
+      "pinnedTo": "sube",
+      "changedVsPrev": 0.19,
+      "changedVsBase": 0.2017,
+      "bbox": [
+        24,
+        0,
+        397,
+        411
+      ],
+      "align": {
+        "dx": 0.19,
+        "dy": -0.21,
+        "scale": 1.0,
+        "rotDeg": 0.037,
+        "cc": 0.999
+      },
+      "warnings": []
+    },
+    {
+      "name": "camara-blink",
+      "file": "s1-camara-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "camara",
+      "changedVsPrev": 0.0119,
+      "changedVsBase": 0.2017,
+      "bbox": [
+        24,
+        0,
+        397,
+        411
+      ],
+      "align": {
+        "dx": 0.09,
+        "dy": -0.27,
+        "scale": 0.9998,
+        "rotDeg": 0.046,
+        "cc": 0.9986
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "espigas",
+      "sube",
+      "camara",
+      "camara-blink"
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L23-la-veia.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 7.61,
+  "fps": 30,
+  "frames": 229,
+  "speechStart": 0.0,
+  "speechEnd": 7.16,
+  "text": "La mujer era quien ahí llamaba por su nombre, le dio un nombre a Dios porque descubrió que él la veía.",
+  "words": [
+    {
+      "word": "La",
+      "start": 0.0,
+      "end": 0.82,
+      "from": 0,
+      "to": 25
+    },
+    {
+      "word": "mujer",
+      "start": 0.82,
+      "end": 1.02,
+      "from": 25,
+      "to": 31
+    },
+    {
+      "word": "era",
+      "start": 1.02,
+      "end": 1.18,
+      "from": 31,
+      "to": 35
+    },
+    {
+      "word": "quien",
+      "start": 1.18,
+      "end": 1.36,
+      "from": 35,
+      "to": 41
+    },
+    {
+      "word": "ahí",
+      "start": 1.36,
+      "end": 1.54,
+      "from": 41,
+      "to": 46
+    },
+    {
+      "word": "llamaba",
+      "start": 1.54,
+      "end": 1.96,
+      "from": 46,
+      "to": 59
+    },
+    {
+      "word": "por",
+      "start": 1.96,
+      "end": 2.12,
+      "from": 59,
+      "to": 64
+    },
+    {
+      "word": "su",
+      "start": 2.12,
+      "end": 2.26,
+      "from": 64,
+      "to": 68
+    },
+    {
+      "word": "nombre,",
+      "start": 2.26,
+      "end": 2.62,
+      "from": 68,
+      "to": 79
+    },
+    {
+      "word": "le",
+      "start": 3.1,
+      "end": 3.18,
+      "from": 93,
+      "to": 95
+    },
+    {
+      "word": "dio",
+      "start": 3.18,
+      "end": 3.34,
+      "from": 95,
+      "to": 100
+    },
+    {
+      "word": "un",
+      "start": 3.34,
+      "end": 3.5,
+      "from": 100,
+      "to": 105
+    },
+    {
+      "word": "nombre",
+      "start": 3.5,
+      "end": 3.84,
+      "from": 105,
+      "to": 115
+    },
+    {
+      "word": "a",
+      "start": 3.84,
+      "end": 3.96,
+      "from": 115,
+      "to": 119
+    },
+    {
+      "word": "Dios",
+      "start": 3.96,
+      "end": 4.2,
+      "from": 119,
+      "to": 126
+    },
+    {
+      "word": "porque",
+      "start": 4.2,
+      "end": 5.08,
+      "from": 126,
+      "to": 152
+    },
+    {
+      "word": "descubrió",
+      "start": 5.08,
+      "end": 5.76,
+      "from": 152,
+      "to": 173
+    },
+    {
+      "word": "que",
+      "start": 5.76,
+      "end": 6.26,
+      "from": 173,
+      "to": 188
+    },
+    {
+      "word": "él",
+      "start": 6.26,
+      "end": 6.52,
+      "from": 188,
+      "to": 196
+    },
+    {
+      "word": "la",
+      "start": 6.52,
+      "end": 6.84,
+      "from": 196,
+      "to": 205
+    },
+    {
+      "word": "veía.",
+      "start": 6.84,
+      "end": 7.16,
+      "from": 205,
+      "to": 215
+    }
+  ],
+  "pauses": [
+    {
+      "after": "nombre,",
+      "start": 2.62,
+      "end": 3.1,
+      "dur": 0.48
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L03-gancho-nadie-te-ve.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.68,
+  "fps": 30,
+  "frames": 141,
+  "speechStart": 0.0,
+  "speechEnd": 4.22,
+  "text": "puedes estar rodeado de gente y aún así sentir que nadie te ve",
+  "words": [
+    {
+      "word": "puedes",
+      "start": 0.0,
+      "end": 0.48,
+      "from": 0,
+      "to": 14
+    },
+    {
+      "word": "estar",
+      "start": 0.48,
+      "end": 0.8,
+      "from": 14,
+      "to": 24
+    },
+    {
+      "word": "rodeado",
+      "start": 0.8,
+      "end": 1.28,
+      "from": 24,
+      "to": 38
+    },
+    {
+      "word": "de",
+      "start": 1.28,
+      "end": 1.44,
+      "from": 38,
+      "to": 43
+    },
+    {
+      "word": "gente",
+      "start": 1.44,
+      "end": 1.74,
+      "from": 43,
+      "to": 52
+    },
+    {
+      "word": "y",
+      "start": 1.74,
+      "end": 2.34,
+      "from": 52,
+      "to": 70
+    },
+    {
+      "word": "aún",
+      "start": 2.34,
+      "end": 2.46,
+      "from": 70,
+      "to": 74
+    },
+    {
+      "word": "así",
+      "start": 2.46,
+      "end": 2.72,
+      "from": 74,
+      "to": 82
+    },
+    {
+      "word": "sentir",
+      "start": 2.72,
+      "end": 3.06,
+      "from": 82,
+      "to": 92
+    },
+    {
+      "word": "que",
+      "start": 3.06,
+      "end": 3.62,
+      "from": 92,
+      "to": 109
+    },
+    {
+      "word": "nadie",
+      "start": 3.62,
+      "end": 3.86,
+      "from": 109,
+      "to": 116
+    },
+    {
+      "word": "te",
+      "start": 3.86,
+      "end": 4.12,
+      "from": 116,
+      "to": 124
+    },
+    {
+      "word": "ve",
+      "start": 4.12,
+      "end": 4.22,
+      "from": 124,
+      "to": 127
+    }
+  ],
+  "pauses": []
+}

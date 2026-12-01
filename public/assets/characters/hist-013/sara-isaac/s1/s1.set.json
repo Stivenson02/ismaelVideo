@@ -1,0 +1,110 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-013/SAIS/sprite-s1.png",
+  "generated": "2026-11-30",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 751,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    9,
+    44,
+    503,
+    751
+  ],
+  "base": {
+    "name": "mira",
+    "file": "s1-mira.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "acaricia",
+      "file": "s1-acaricia.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.2804,
+      "changedVsBase": 0.2744,
+      "bbox": [
+        2,
+        190,
+        468,
+        760
+      ],
+      "align": {
+        "dx": 0.49,
+        "dy": 0.35,
+        "scale": 0.999,
+        "rotDeg": -0.032,
+        "cc": 0.9978
+      },
+      "warnings": []
+    },
+    {
+      "name": "orgullo",
+      "file": "s1-orgullo.png",
+      "key": "key-chroma",
+      "pinnedTo": "acaricia",
+      "changedVsPrev": 0.5136,
+      "changedVsBase": 0.2199,
+      "bbox": [
+        0,
+        29,
+        404,
+        446
+      ],
+      "align": {
+        "dx": 0.23,
+        "dy": -0.67,
+        "scale": 0.9998,
+        "rotDeg": 0.054,
+        "cc": 0.9983
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "parpadeo",
+      "file": "s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "orgullo",
+      "changedVsPrev": 0.0179,
+      "changedVsBase": 0.2199,
+      "bbox": [
+        0,
+        29,
+        404,
+        446
+      ],
+      "align": {
+        "dx": 0.03,
+        "dy": -0.74,
+        "scale": 0.9995,
+        "rotDeg": 0.06,
+        "cc": 0.9981
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "mira",
+      "acaricia",
+      "orgullo",
+      "parpadeo"
+    ]
+  }
+}

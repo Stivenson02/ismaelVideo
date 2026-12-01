@@ -63,3 +63,25 @@ Si un efecto no aparece o no convence, el Eco se puede hacer sin él: ninguno es
 ## 4. Después
 
 Con la voz de cada Eco: `$ismv-preproduccion` de ese Eco, plan, borrador y publicación. Orden por fecha: **009** (listo el 13 de diciembre), **010** (20 de diciembre), **011** (27 de diciembre).
+
+## 5. Estado (2026-11-27, tarde)
+
+Llegaron el villancico y 27 efectos; están movidos y registrados con licencia en [`../youtube/MUSICA.md`](../youtube/MUSICA.md) §6 y §11 (no se han escuchado).
+
+| # | Efecto | Quedó como | Estado |
+|---|---|---|---|
+| 1 | Pergamino | `s21-pergamino-crujir-57668.mp3`, `s21-paginas-libro-640957.mp3` | Listo |
+| 2 | Campanitas | `s22-cascabeles-navidad-451852.mp3`, `s22-campanita-mano-45292.mp3` (y campanas de iglesia `s22-campanas-iglesia-72261.mp3`) | Listo |
+| 3 | Cepillo de carpintero | — | **Falta:** «Cepillo1» era un cepillo de dientes (`s31`). Mientras tanto, golpes de trabajo: `s23-golpes-madera-89420.mp3` |
+| 4 | Chisporroteo de lámpara o vela | — | Falta (opcional) |
+| 5 | Brillo suave del ángel | — | Falta (opcional). Para el sueño de José hay respiración de alguien dormido: `s29-respiracion-dormido-98931.mp3` |
+| 6 | Reloj de péndulo | 5 relojes `s24-*` | Listo |
+| 7 | Soplo de vela | — | Falta (opcional): «Vento na vela» es viento en la vela de un barco |
+| 8 | Viento suave | `s06-viento-ambiente-159611.mp3`, `s06-viento-rafagas-45272.mp3` | Listo |
+| 9 | Tambores lejanos | `s25-tambores-guerra-103870.mp3`, `s25-tambores-tribales-443144.mp3` | Listo |
+| 10 | Trueno fuerte | `s11-trueno-fuerte-521194.mp3` (+ refuerzo grave opcional `s27-*`) | Listo |
+| 11 | Pirotecnia lejana | `s26-pirotecnia-207366.mp3` | Listo |
+| 12 | Piedra sobre madera | `s28-piedra-sobre-madera-82327.mp3` (1 s, piedra que se arrastra; lo más cercano) | Listo |
+| — | Villancico | `music/m18-villancico-that-christmas-176114.mp3` | Listo |
+
+Voz: llegaron los primeros audios de HIST-009 (Joss); se mueven cuando estén los 13.

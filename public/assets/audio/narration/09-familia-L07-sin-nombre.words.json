@@ -1,0 +1,63 @@
+{
+  "audio": "public/assets/audio/narration/09-familia-L07-sin-nombre.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 1.933,
+  "fps": 30,
+  "frames": 58,
+  "speechStart": 0.0,
+  "speechEnd": 1.68,
+  "text": "y una que mateo ni siquiera nombra.",
+  "words": [
+    {
+      "word": "y",
+      "start": 0.0,
+      "end": 0.18,
+      "from": 0,
+      "to": 5
+    },
+    {
+      "word": "una",
+      "start": 0.18,
+      "end": 0.32,
+      "from": 5,
+      "to": 10
+    },
+    {
+      "word": "que",
+      "start": 0.32,
+      "end": 0.46,
+      "from": 10,
+      "to": 14
+    },
+    {
+      "word": "mateo",
+      "start": 0.46,
+      "end": 0.82,
+      "from": 14,
+      "to": 25
+    },
+    {
+      "word": "ni",
+      "start": 0.82,
+      "end": 0.96,
+      "from": 25,
+      "to": 29
+    },
+    {
+      "word": "siquiera",
+      "start": 0.96,
+      "end": 1.28,
+      "from": 29,
+      "to": 38
+    },
+    {
+      "word": "nombra.",
+      "start": 1.28,
+      "end": 1.68,
+      "from": 38,
+      "to": 50
+    }
+  ],
+  "pauses": []
+}

@@ -1,0 +1,105 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L18-anuncio.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.82,
+  "fps": 30,
+  "frames": 115,
+  "speechStart": 0.0,
+  "speechEnd": 3.36,
+  "text": "Entonces, el águil le anunció un hijo y le dio su nombre.",
+  "words": [
+    {
+      "word": "Entonces,",
+      "start": 0.0,
+      "end": 0.78,
+      "from": 0,
+      "to": 23
+    },
+    {
+      "word": "el",
+      "start": 1.16,
+      "end": 1.28,
+      "from": 35,
+      "to": 38
+    },
+    {
+      "word": "águil",
+      "start": 1.28,
+      "end": 1.56,
+      "from": 38,
+      "to": 47
+    },
+    {
+      "word": "le",
+      "start": 1.56,
+      "end": 1.64,
+      "from": 47,
+      "to": 49
+    },
+    {
+      "word": "anunció",
+      "start": 1.64,
+      "end": 2.04,
+      "from": 49,
+      "to": 61
+    },
+    {
+      "word": "un",
+      "start": 2.04,
+      "end": 2.14,
+      "from": 61,
+      "to": 64
+    },
+    {
+      "word": "hijo",
+      "start": 2.14,
+      "end": 2.3,
+      "from": 64,
+      "to": 69
+    },
+    {
+      "word": "y",
+      "start": 2.3,
+      "end": 2.74,
+      "from": 69,
+      "to": 82
+    },
+    {
+      "word": "le",
+      "start": 2.74,
+      "end": 2.84,
+      "from": 82,
+      "to": 85
+    },
+    {
+      "word": "dio",
+      "start": 2.84,
+      "end": 2.98,
+      "from": 85,
+      "to": 89
+    },
+    {
+      "word": "su",
+      "start": 2.98,
+      "end": 3.08,
+      "from": 89,
+      "to": 92
+    },
+    {
+      "word": "nombre.",
+      "start": 3.08,
+      "end": 3.36,
+      "from": 92,
+      "to": 101
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Entonces,",
+      "start": 0.78,
+      "end": 1.16,
+      "dur": 0.38
+    }
+  ]
+}

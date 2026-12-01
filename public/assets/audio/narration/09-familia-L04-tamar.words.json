@@ -1,0 +1,63 @@
+{
+  "audio": "public/assets/audio/narration/09-familia-L04-tamar.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.064,
+  "fps": 30,
+  "frames": 62,
+  "speechStart": 0.0,
+  "speechEnd": 1.86,
+  "text": "Tamar, a quien su suegro le falló.",
+  "words": [
+    {
+      "word": "Tamar,",
+      "start": 0.0,
+      "end": 0.42,
+      "from": 0,
+      "to": 13
+    },
+    {
+      "word": "a",
+      "start": 0.62,
+      "end": 0.72,
+      "from": 19,
+      "to": 22
+    },
+    {
+      "word": "quien",
+      "start": 0.72,
+      "end": 0.82,
+      "from": 22,
+      "to": 25
+    },
+    {
+      "word": "su",
+      "start": 0.82,
+      "end": 1.02,
+      "from": 25,
+      "to": 31
+    },
+    {
+      "word": "suegro",
+      "start": 1.02,
+      "end": 1.38,
+      "from": 31,
+      "to": 41
+    },
+    {
+      "word": "le",
+      "start": 1.38,
+      "end": 1.5,
+      "from": 41,
+      "to": 45
+    },
+    {
+      "word": "falló.",
+      "start": 1.5,
+      "end": 1.86,
+      "from": 45,
+      "to": 56
+    }
+  ],
+  "pauses": []
+}

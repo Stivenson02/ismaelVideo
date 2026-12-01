@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-011/AV/sprite-s1-v2b.png",
+  "generated": "2026-11-28",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 747,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    10,
+    33,
+    503,
+    747
+  ],
+  "base": {
+    "name": "cuenta",
+    "file": "s1-cuenta.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "mira",
+      "file": "s1-mira.png",
+      "key": "key-chroma",
+      "pinnedTo": "cuenta",
+      "changedVsPrev": 0.0081,
+      "changedVsBase": 0.0079,
+      "bbox": [
+        206,
+        217,
+        335,
+        256
+      ],
+      "align": {
+        "dx": 0.03,
+        "dy": 0.11,
+        "scale": 0.9995,
+        "rotDeg": -0.021,
+        "cc": 0.9987
+      },
+      "warnings": []
+    },
+    {
+      "name": "levanta",
+      "file": "s1-levanta.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.1876,
+      "changedVsBase": 0.1875,
+      "bbox": [
+        112,
+        15,
+        396,
+        359
+      ],
+      "align": {
+        "dx": 0.46,
+        "dy": -0.45,
+        "scale": 1.0001,
+        "rotDeg": -0.006,
+        "cc": 0.9975
+      },
+      "warnings": []
+    },
+    {
+      "name": "parpadeo",
+      "file": "s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "levanta",
+      "changedVsPrev": 0.0101,
+      "changedVsBase": 0.1875,
+      "bbox": [
+        112,
+        15,
+        396,
+        359
+      ],
+      "align": {
+        "dx": 0.61,
+        "dy": -0.41,
+        "scale": 0.9999,
+        "rotDeg": -0.052,
+        "cc": 0.9968
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1-v2b.png",
+    "grid": "2x2",
+    "frames": [
+      "cuenta",
+      "mira",
+      "levanta",
+      "parpadeo"
+    ]
+  }
+}

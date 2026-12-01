@@ -20,6 +20,9 @@ const documents: Record<string, Record<string, string>> = {
   },
 };
 
+// Lee docs/ en cada carga (herramienta local): puede bloquear.
+export const instant = false;
+
 export default async function DocumentPage({ params }: PageProps<'/documento/[tipo]/[code]'>) {
   const { tipo, code } = await params;
   const file = documents[tipo]?.[code];

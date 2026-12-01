@@ -1,0 +1,55 @@
+{
+  "set": "nazaret-casa-maria",
+  "source": "art-inbox/hist-014/FC",
+  "generated": "2026-11-27",
+  "size": {
+    "width": 1680,
+    "height": 2240
+  },
+  "layers": [
+    {
+      "file": "nazaret-casa-maria-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "nazaret-casa-maria-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.886,
+      "align": {
+        "dx": 0.11,
+        "dy": -0.34,
+        "scale": 1.0003,
+        "rotDeg": -0.006,
+        "cc": 0.9701
+      },
+      "depth": null
+    },
+    {
+      "file": "nazaret-casa-maria-l2.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.064,
+      "align": {
+        "dx": 2.85,
+        "dy": 4.79,
+        "scale": 0.9998,
+        "rotDeg": 0.001,
+        "cc": 0.9957
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.0276
+}

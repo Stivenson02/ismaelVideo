@@ -6,6 +6,9 @@ const studyLabel = (status: string) => {
   return stage === 'idea' ? 'Idea' : stage;
 };
 
+// Lee docs/ en cada carga (herramienta local): puede bloquear.
+export const instant = false;
+
 export default async function Home() {
   const stories = await getStories();
   const youtube = await getYoutubeProductions();

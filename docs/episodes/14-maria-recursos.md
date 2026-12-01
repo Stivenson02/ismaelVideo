@@ -2,8 +2,8 @@
 
 > **Guion aprobado por la persona el 2026-11-27 («Apruebo todo»).** Donde abajo dice `script-draft` o «pendiente de aprobación», ya no aplica: se puede generar arte y voz.
 
-**Historia:** [`14-maria.md`](14-maria.md), guion v1 en `script-draft` (2026-11-27) — **propuesta, pendiente de aprobación de la persona**. **Prompts:** [`14-maria-prompts.md`](14-maria-prompts.md) · **Voz:** [`14-maria-voz.md`](14-maria-voz.md).
-**Etapa:** recursos (2026-11-27), preparados sobre el borrador porque la persona pidió empezar artes y voz hoy. Si el guion cambia, se revisan los planos y prompts afectados. Ninguna pieza nueva está aprobada.
+**Historia:** [`14-maria.md`](14-maria.md), guion v1 `script-approved` (2026-11-27). **Prompts:** [`14-maria-prompts.md`](14-maria-prompts.md) · **Voz:** [`14-maria-voz.md`](14-maria-voz.md).
+**Etapa:** artes aprobados por la persona el 2026-11-27. Se generaron los 17 recursos listados (10 A, 6 B, 1 C); además, se conserva un segundo intento de MANO-S2 para comparación. Los artes crudos permanecen en `art-inbox/hist-014/`; las piezas procesadas están en `public/assets/` en estado `review`, no `final`, hasta revisar los avisos de preproducción. Registro: [`14-maria-preproduccion.md`](14-maria-preproduccion.md) y [`art-inbox/hist-014/_artes-log.md`](../../art-inbox/hist-014/_artes-log.md).
 **Objetivo de entrega:** Eco (Reel de Instagram y Short de YouTube) para el **viernes 4 de diciembre de 2026, 5:00 p. m.** (listo el domingo 29 de noviembre). Este checklist dice qué hace falta para el **animatic** (prioridad A + voz) y qué para el **video final** (A + B, con hojas ampliadas ×2) y la publicación (C).
 **Técnica:** animación por capas desde una base ([`../technical/ANIMACION-POR-CAPAS.md`](../technical/ANIMACION-POR-CAPAS.md)): una base por personaje, una hoja de sprites por movimiento, fondos por escena completa + capas editadas, croma liso y preproducción con `tools/ismv_prep.py`. Dirección en [`../DIRECCION-VISUAL.md`](../DIRECCION-VISUAL.md). Modo narrador: una sola voz, nadie habla en cuadro.
 
@@ -53,7 +53,7 @@ Son decisiones de arte; el texto bíblico no describe el aspecto de nadie. Se co
 
 - «Gabriel: ángel con apariencia de varón, alto y de complexión serena, de edad indefinida; rostro sobrio de rasgos sencillos y nobles, piel morena cálida, cabello oscuro corto, sin barba, mirada tranquila y bondadosa; túnica larga de lino blanco marfil, sin adornos, con un manto del mismo tono que cae de los hombros; sandalias sencillas de cuero claro. Una luz cálida dorada lo recorta desde atrás: una línea fina de luz en el contorno de los hombros, el cabello y la túnica, y el frente en una penumbra suave que deja ver el rostro. Sin alas, sin halo, sin aureola, sin resplandor alrededor de la figura, sin armadura, sin rasgos de querubín. Paleta: marfil, oro pálido y piel morena cálida.»
 
-**Por qué así (decisión razonada, pendiente de aprobación):**
+**Por qué así (decisión razonada, aprobada por la persona el 2026-11-27):**
 - **Lucas no lo describe.** Solo dice que fue enviado, que «entrando el ángel en donde ella estaba» le habló (1:28) y que «se fue de su presencia» (1:38): entra, habla y se va, como alguien presente en el cuarto, no como una visión en sueños (distinto del ángel de José en HIST-010, que es solo luz).
 - **Donde la Biblia sí describe a Gabriel**, aparece como «uno con apariencia de hombre» (Dn 8:15-16) y «el varón Gabriel» (Dn 9:21). Por eso se dibuja como varón, con rostro, y no como una silueta sin rasgos.
 - **Sin alas ni halo:** ningún texto sobre Gabriel menciona alas (Dn 9:21 dice que vino «volando con presteza», pero no describe alas; las alas de la Biblia son de serafines y querubines, Is 6:2; Ez 1). El halo es convención de la pintura posterior. Seguimos «Seres celestiales» de `DIRECCION-VISUAL.md`: decidir por relato y evitar la solución automática.
@@ -72,29 +72,29 @@ Biblioteca revisada el 2026-11-27. Carpetas y nombres exactos: [tabla de entrega
 
 | ID | Recurso | Ruta en `public/assets/` | Existe | Estado | Prioridad y nota |
 |---|---|---|---|---|---|
-| MARIA | Base de María (medio cuerpo) | `characters/maria/` | En `art-inbox/hist-010/MARIA/base.png` (1024 × 1536); sin procesar | `disponible` (A de HIST-010 aprobado) | **Reutilizada.** Se procesa una vez con el comando de HIST-010; como HIST-014 se publica antes, lo más probable es que se procese en esta preproducción. |
-| MARIA-S1 | Hoja: el paño → mira → se inquieta → parpadeo | `characters/maria/hist-014/s1/` | No | `idea` | **A.** |
-| MARIA-S2 | Hoja: el ángel se fue (mira la puerta → manos al pecho → paz) | `characters/maria/hist-014/s2/` | No | `idea` | **B.** En el animatic, la base con respiración. |
-| MARIAC | Primer plano de María + hojas **S1** (pregunta) y **S2** (el sí) | `characters/maria/primer-plano/` (`s1/`, `s2/`) | No | `idea` | **A.** Nueva pieza de María, editada desde su base. |
-| GAB | Gabriel (cuerpo entero) + hoja **S1** «no temas» + **GABE** de espaldas | `characters/gabriel/` (`s1/`) | No | `idea` | **A.** Diseño nuevo (ver §2). |
-| LUZ | Resplandor cálido sobre negro | `characters/gabriel/luz-hist-014.png` | No | `idea` | **B.** Se compone con «screen» detrás de Gabriel. En el animatic, un degradado animado en Remotion. |
+| MARIA | Base de María (medio cuerpo) | `characters/maria/` | Sí, `public/assets/characters/maria/base.png` (reutilizada) | `review` (A de HIST-010 aprobado) | **Reutilizada.** No se volvió a procesar ni sobrescribir en HIST-014. |
+| MARIA-S1 | Hoja: el paño → mira → se inquieta → parpadeo | `characters/maria/hist-014/s1/` | Sí | `review` | **A.** Celdas 512 × 768; dos cambios superan 30 %. QA: `art-inbox/hist-014/MARIA/_qa/s1-qa.png`. |
+| MARIA-S2 | Hoja: el ángel se fue (mira la puerta → manos al pecho → paz) | `characters/maria/hist-014/s2/` | Sí | `review` | **B.** Celdas 512 × 768; cambios de 33 % y 49 %. El vestuario procesado conserva un cinturón ocre añadido por el generador. QA en `art-inbox/hist-014/MARIA/_qa/s2-qa.png`. |
+| MARIAC | Primer plano de María + hojas **S1** (pregunta) y **S2** (el sí) | `characters/maria/primer-plano/` (`s1/`, `s2/`) | Sí | `review` | **A.** Nueva pieza recortada desde croma; hojas de 512 × 768 por cuadro. S2 tiene un salto de 46 % en «levanta». |
+| GAB | Gabriel (cuerpo entero) + hoja **S1** «no temas» + **GABE** de espaldas | `characters/gabriel/` (`s1/`) | Sí | `review` | **A.** Base y espalda con alfa; celda de S1 512 × 768. |
+| LUZ | Resplandor cálido sobre negro | `characters/gabriel/luz-hist-014.png` | Sí | `review` | **B.** Se conserva sobre negro para composición «screen» detrás de Gabriel. |
 | ANGEL-ref | Mensajero a contraluz (HIST-001) | `characters/angel/angel-warm-backlit-silhouette.png` | Sí (1024 × 1536, RGBA) | `no requerido` | Otro diseño de ángel; no se mezcla con Gabriel. |
-| FH | Escritorio de noche visto desde arriba (escena completa) | `backgrounds/hist-014-escritorio-noche/` | No | `idea` | **A.** Placa fija; no lleva capas (plano cenital sin profundidad). Única escena con excepción moderna. |
-| FC | Casa de María: full + l0 (patio y cielo por la puerta) + l1 (habitación) + l2 (taburete y vasijas) | `backgrounds/nazaret-casa-maria/` | No | `idea` | full **A**; capas **B** (el animatic usa `full` como placa con push-in). |
-| F1-l0 | Calle de Nazaret al atardecer (capa lejana del taller de HIST-010) | `backgrounds/nazaret-taller-jose/` | En `art-inbox/hist-010/F1/l0.png` y `l0-v2.png` (1086 × 1448); sin procesar | `disponible` (A de HIST-010 aprobado) | **Reutilizada** en P3a. Aviso del log de HIST-010: mantiene follaje no pedido; resolución por debajo del lienzo (sirve para el animatic, revisar para el final). |
-| MANO-S1 | Mano que escribe y duda (gancho) | `props/hist-014/mano-s1/` | No | `idea` | **A.** |
-| MANO-S2 | Mano que vuelve y escribe «sí» (bucle) | `props/hist-014/mano-s2/` | No | `idea` | **B.** En el animatic, cuadros 1–2 de MANO-S1. |
-| VOZ | Narración Fish en 11 audios + tiempos por palabra | `audio/narration/14-maria-L01-gancho.mp3` … `-L11-remate.mp3` (+ `.words.json`) | No | `idea` | **A.** Guion listo en [`14-maria-voz.md`](14-maria-voz.md): 591 caracteres, el audio más largo de 88. Citas Lc 1:34, 1:37 y 1:38 en audios propios, con la misma voz. **Pendiente de aprobar el guion antes de grabar.** |
+| FH | Escritorio de noche visto desde arriba (escena completa) | `backgrounds/hist-014-escritorio-noche/` | Sí | `review` | **A.** Placa fija, escalada a 1440 × 2560; fuente 941 × 1672 (por debajo del tamaño pedido). |
+| FC | Casa de María: full + l0 (patio y cielo por la puerta) + l1 (habitación) + l2 (taburete y vasijas) | `backgrounds/nazaret-casa-maria/` | Sí | `review` | Full y capas escaladas a 1680 × 2240; fuente 1086 × 1448. `l0` no pudo registrarse contra `full`; cobertura apilada vs referencia: 2,8 %. |
+| F1-l0 | Calle de Nazaret al atardecer (capa lejana del taller de HIST-010) | `backgrounds/nazaret-taller-jose/` | Sí, reutilizada desde HIST-010 | `review` (A de HIST-010 aprobado) | **Reutilizada** en P3a. Mantiene follaje no pedido y resolución menor al lienzo; sirve para el animatic, revisar para el final. |
+| MANO-S1 | Mano que escribe y duda (gancho) | `props/hist-014/mano-s1/` | Sí | `review` | **A.** Celdas 512 × 768; falló el registro en «duda» y «suelta». |
+| MANO-S2 | Mano que vuelve y escribe «sí» (bucle) | `props/hist-014/mano-s2/` | Sí | `review` | **B.** Celdas 512 × 768; falló el registro en 3 cuadros y el movimiento no enlaza del todo con S1. Se usa `mano-s2.png`; `mano-s2-v2.png` queda solo para comparar. |
+| VOZ | Narración Fish en 11 audios + tiempos por palabra | `audio/narration/14-maria-L01-gancho.mp3` … `-L11-remate.mp3` (+ `.words.json`) | No | `idea` | **A.** Guion aprobado. Falta generar los 11 audios en Fish y medirlos; propuesta de voz: Joss. |
 | MUS | Música (ver §8) | `audio/music/` | Parcial | `disponible` / `idea` | M15 y M06 registradas. |
 | SFX | Efectos (ver §8) | `audio/sfx/terceros/` | No | `idea` | Lápiz sobre papel, viento suave, brillo. |
 | STING | Sting de marca de ~1 s | `audio/sfx/ismael-outro-sting-short.wav` | Sí (1,00 s) | `disponible` | En uso desde HIST-004. |
 | LOGO | Símbolo claro de Ismael | `brand/ismael-symbol-light-variant.png` | Sí | `final` | Para el sting. |
 | TXT | Título, letra manuscrita del cuaderno, «Lucas 1», Lc 1:34 · 1:37 · 1:38, subtítulos y frase remate | Composición en Remotion | — | `no requerido` como arte | Subtítulos fuera de las caras (arriba o abajo según el plano). Fuente manuscrita con licencia libre, por elegir en el plan. |
-| COVER | Portada vertical (guía) | `concepts/episodes/maria/instagram-cover-guide.png` → `social/hist-014/instagram-reel-cover.png` | No | `idea` | **C.** Sin texto; título, «Lucas 1» y símbolo en Remotion a 1080 × 1920. Sirve también de miniatura del Short. |
+| COVER | Portada vertical (guía) | `concepts/episodes/maria/instagram-cover-guide.png` → `social/hist-014/instagram-reel-cover.png` | Guía sí; portada final no | `review` | **C.** Guía copiada a conceptos; fuente 992 × 1586 (por debajo de 9:16 y del tamaño final). Falta componer título, «Lucas 1» y símbolo oficial a 1080 × 1920. |
 | — | María concepto antiguo | `concepts/biblical-stories/mary-quiet-strength-and-faith.png` | Sí | `no requerido` | Diseño distinto de la ficha fija; no se usa para no mezclar dos Marías. |
 | — | José, el niño, `JMN`, Zacarías, Elisabet | — | — | `no requerido` | El guion no los muestra. |
 
-**Para el animatic** bastan las 10 imágenes A, la base de María y la calle de HIST-010, y la voz. **Para el video final** hacen falta además las 6 B, las hojas ampliadas ×2, música y efectos con licencia, y la revisión de arte. **Para publicar**, la portada C.
+**Artes crudos aprobados por la persona (2026-11-27).** Los derivados de `tools/ismv_prep.py` están guardados en las rutas de la tabla y siguen en `review`: los sprites tienen celdas de 512 × 768; hay registros fallidos y saltos mayores del 30 % anotados en el documento de preproducción. **Para armar el animatic** también falta la voz de 11 frases. Para video final siguen pendientes la revisión de los derivados, resolución apta para pantalla completa, música y efectos con licencia. La guía C está guardada; la portada final aún debe componerse.
 
 ---
 
@@ -174,14 +174,19 @@ Una sola familia sonora: mejor una sola pista que cambie de intensidad que dos q
 
 ## 9. Bloqueos y decisiones para la persona
 
-1. **Aprobar historia y guion.** Todo esto se preparó sobre el `script-draft` (propuesta del 2026-11-27). Conviene aprobar o ajustar el texto **antes de generar la voz**; los artes se pueden generar ya, porque casi no dependen de las palabras exactas.
-2. **Gabriel:** aprobar el diseño propuesto (varón con rostro sereno, lino marfil, luz de borde; sin alas ni halo) o pedir la alternativa de solo luz.
+1. **Historia y guion:** aprobados por la persona el 2026-11-27 (`script-approved`).
+2. **Artes crudos:** lote aprobado por la persona el 2026-11-27. Gabriel quedó aprobado como varón de rostro sereno, lino marfil y luz de borde, sin alas ni halo.
 3. **Dos inferencias del guion:** «no entendía cómo» y «el ángel no la regañó». Si prefiere no inferir, está el recorte de L07 (ver `14-maria-voz.md`).
 4. **Línea opcional de Zacarías** (enfoque B, +11 palabras): fuera por ahora para no pasar de ~110 palabras.
-5. **Voz:** elegir la voz de Fish (propuesta: Joss) y generar los 11 audios cuando el guion esté aprobado.
-6. **Orden con HIST-010:** HIST-014 se publica el 4 de diciembre y HIST-010 el 25; la base de María y la calle de Nazaret se procesan en la preproducción que llegue primero (probablemente esta). Si la persona rechaza después la base de María en HIST-010, también cambia este Eco.
-7. **Calle de Nazaret:** elegir entre `l0.png` y `l0-v2.png` de HIST-010 (las dos con algo de follaje no pedido).
+5. **Voz:** generar los 11 audios en Fish con la voz elegida (propuesta: Joss); aún no están en disco, así que falta construir la hoja de animación con tiempos reales.
+6. **Orden con HIST-010:** la base de María y el fondo de la calle ya están procesados en la biblioteca desde HIST-010 y se reutilizan. No se sobrescribieron.
+7. **Revisión de preproducción:** las piezas procesadas están en `review`. Celdas de sprites a 512 × 768; avisos de registro y continuidad están en [`14-maria-preproduccion.md`](14-maria-preproduccion.md) y sus hojas QA en `art-inbox/hist-014/*/_qa/`.
 8. **Música y efectos:** elegir y registrar los que faltan. Bloquea el video final, no el animatic.
-9. **Revisión de arte:** todo el lote se aprueba junto al final de `$ismv-artes`; nada se da por bueno solo porque existe.
+9. **Revisión de arte crudo:** completada; derivados procesados aún en `review` según QA.
 
-**Siguiente paso:** `$ismv-artes HIST-014` genera el lote de [`14-maria-prompts.md`](14-maria-prompts.md) y pide una sola aprobación al final. La persona aprueba el guion y genera la voz. Con los artes aprobados, sigue `$ismv-preproduccion HIST-014`.
+## 10. Aprobación de artes y registro de preproducción
+
+- **Aprobación de artes crudos:** la persona aprobó todo el lote el 2026-11-27. Son 17 recursos de la lista (10 A, 6 B y 1 C); se mantiene `mano-s2-v2.png` como comparación y se usa como mejor intento `mano-s2.png`. La base de María y la calle de Nazaret se reutilizan desde HIST-010.
+- **Ubicación:** los recursos procesados están en `public/assets/` según la tabla de entrega. Los PNG crudos siguen en `art-inbox/hist-014/`.
+- **Estado de derivados:** `review`, no `final`. Las limitaciones de resolución y continuidad se detallan en [`14-maria-preproduccion.md`](14-maria-preproduccion.md).
+- **Siguiente:** revisión de los derivados; la persona prepara voz, música y efectos. Con la voz descargada se mide y se completa la hoja de animación.

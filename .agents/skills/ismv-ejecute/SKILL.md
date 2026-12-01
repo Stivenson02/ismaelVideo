@@ -18,6 +18,7 @@ Implementa un plan aprobado para **una sola historia**. La identidad de historia
 
 1. Limita el alcance a la historia y las tareas solicitadas. No ejecutes planes por lote ni elijas la siguiente historia automáticamente.
 2. Sigue el orden y criterios del plan. Si un requisito no coincide con el repositorio o aparece una decisión editorial/visual nueva, detén solo el tramo afectado, documenta el hallazgo y pide dirección.
-3. Respeta `docs/DIRECCION-VISUAL.md`, el catálogo, Next.js local docs cuando corresponda y las aprobaciones de guion/arte. No cambies contenido aprobado en silencio.
+3. Respeta `docs/DIRECCION-VISUAL.md` (con la regla de los tres movimientos), el catálogo, Next.js local docs cuando corresponda y las aprobaciones de guion/arte. No cambies contenido aprobado en silencio.
+   - Usa los efectos y ayudantes del motor (`src/video/stage/effects.tsx`, `sprites.ts`) en vez de reescribirlos por episodio; si falta uno genérico, agrégalo ahí y documéntalo en `docs/technical/EFECTOS-DE-AMBIENTE.md`.
 4. No arranques servidor (`npm run dev`), no hagas commits y no agregues/ejecutes pruebas salvo petición explícita. Ejecuta un render únicamente si forma parte del plan aprobado y su objetivo.
 5. Actualiza el estado y los pendientes del plan/índice sin declarar aprobado el episodio. Resume archivos afectados, criterios cumplidos, desvíos y el próximo paso de revisión.

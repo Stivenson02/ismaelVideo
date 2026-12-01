@@ -1,0 +1,111 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-015/PAST/sprite-s1-v2.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 1254,
+    "height": 1254
+  },
+  "scale": 2.0,
+  "anchor": {
+    "x": 626,
+    "y": 1224,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    7,
+    139,
+    1246,
+    1224
+  ],
+  "base": {
+    "name": "velan",
+    "file": "s1-velan.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "velan-blink",
+      "file": "s1-velan-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "velan",
+      "changedVsPrev": 0.0155,
+      "changedVsBase": 0.0145,
+      "bbox": [
+        390,
+        266,
+        1252,
+        1206
+      ],
+      "align": {
+        "dx": -0.38,
+        "dy": -0.57,
+        "scale": 1.0003,
+        "rotDeg": 0.017,
+        "cc": 0.9963
+      },
+      "warnings": []
+    },
+    {
+      "name": "alzan",
+      "file": "s1-alzan.png",
+      "key": "key-chroma",
+      "pinnedTo": "velan-blink",
+      "changedVsPrev": 0.4743,
+      "changedVsBase": 0.4677,
+      "bbox": [
+        7,
+        128,
+        1254,
+        1235
+      ],
+      "align": {
+        "dx": -0.05,
+        "dy": -9.55,
+        "scale": 1.0041,
+        "rotDeg": -0.07,
+        "cc": 0.9967
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "temor",
+      "file": "s1-temor.png",
+      "key": "key-chroma",
+      "pinnedTo": "alzan",
+      "changedVsPrev": 0.7476,
+      "changedVsBase": 0.7847,
+      "bbox": [
+        0,
+        128,
+        1254,
+        1254
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [],
+  "sheet": {
+    "file": "sprite-s1-v2.png",
+    "grid": "2x2",
+    "frames": [
+      "velan",
+      "velan-blink",
+      "alzan",
+      "temor"
+    ]
+  }
+}

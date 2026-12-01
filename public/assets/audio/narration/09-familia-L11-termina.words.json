@@ -1,0 +1,84 @@
+{
+  "audio": "public/assets/audio/narration/09-familia-L11-termina.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.978,
+  "fps": 30,
+  "frames": 90,
+  "speechStart": 0.0,
+  "speechEnd": 2.7,
+  "text": "Pero Mateo las escribió, y la lista termina así.",
+  "words": [
+    {
+      "word": "Pero",
+      "start": 0.0,
+      "end": 0.2,
+      "from": 0,
+      "to": 6
+    },
+    {
+      "word": "Mateo",
+      "start": 0.2,
+      "end": 0.54,
+      "from": 6,
+      "to": 16
+    },
+    {
+      "word": "las",
+      "start": 0.54,
+      "end": 0.64,
+      "from": 16,
+      "to": 19
+    },
+    {
+      "word": "escribió,",
+      "start": 0.64,
+      "end": 1.18,
+      "from": 19,
+      "to": 35
+    },
+    {
+      "word": "y",
+      "start": 1.52,
+      "end": 1.72,
+      "from": 46,
+      "to": 52
+    },
+    {
+      "word": "la",
+      "start": 1.72,
+      "end": 1.82,
+      "from": 52,
+      "to": 55
+    },
+    {
+      "word": "lista",
+      "start": 1.82,
+      "end": 2.04,
+      "from": 55,
+      "to": 61
+    },
+    {
+      "word": "termina",
+      "start": 2.04,
+      "end": 2.52,
+      "from": 61,
+      "to": 76
+    },
+    {
+      "word": "así.",
+      "start": 2.52,
+      "end": 2.7,
+      "from": 76,
+      "to": 81
+    }
+  ],
+  "pauses": [
+    {
+      "after": "escribió,",
+      "start": 1.18,
+      "end": 1.52,
+      "dur": 0.34
+    }
+  ]
+}

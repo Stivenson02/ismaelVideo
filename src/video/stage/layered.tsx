@@ -1,6 +1,7 @@
 import { Fragment } from 'react';
 import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { cameraAt, clampToCover, coverZoom, worldTransform, type Camera, type CameraKey, type Size } from './camera';
+import { HazeFilter, Particles, handheldTransform, useSvgId, type HandheldSpec, type HazeSpec, type ParticlesSpec } from './effects';
 
 // Planos en dos capas (fondo + figuras en coordenadas de pantalla). El fondo usa la cámara
 // de camera.ts; cada figura tiene su propio encuadre (x, y, k) para poder acercarse a
@@ -34,6 +35,8 @@ export type BgSpec = {
   blur?: Keys;
   /** Oscurecimiento 0–1. */
   dim?: Keys;
+  /** Desenfoque de las capas de primer plano (p > 1), aparte del fondo: permite el cambio de foco entre planos. */
+  frontBlur?: Keys;
 };
 
 /**
@@ -57,6 +60,12 @@ export type FigureArt = {
   anchor: { x: number; y: number };
   scale?: number;
   size?: Size;
+  /**
+   * Recorte horizontal en px de celda (HIST-010): `top` oculta lo que está por encima de esa fila y
+   * `bottom` lo que está por debajo. Sirve para separar una mano y la figura que suelta en dos piezas.
+   * Sin `clip` la figura se dibuja entera, como antes.
+   */
+  clip?: { top?: number; bottom?: number };
 };
 
 export type FigureLayer = {
@@ -85,6 +94,8 @@ export type FigureLayer = {
   dissolve?: number;
   /** Desaturación 0–1 de la figura (0 = color, 1 = gris), animable (HIST-007). */
   grade?: Keys;
+  /** Desenfoque en px de pantalla, animable: cambio de foco entre la figura y el fondo (EFECTOS-DE-AMBIENTE §4). */
+  blur?: Keys;
 };
 
 export type PropLayer = {
@@ -98,6 +109,8 @@ export type PropLayer = {
   rot?: Keys;
   opacity?: Keys;
   filter?: string;
+  /** Desenfoque en px de pantalla, animable. */
+  blur?: Keys;
 };
 
 export type Layer = FigureLayer | PropLayer;
@@ -135,6 +148,19 @@ export type LayeredShot = {
   label?: string;
   /** Desaturación 0–1 de todo el plano (0 = color, 1 = gris), animable (HIST-007). */
   grade?: Keys;
+  /**
+   * Dibujo libre entre el fondo y las figuras (HIST-011: la galería del celular, detrás de las manos o sobre la pantalla
+   * pintada en el fondo). Va después de las capas con p ≤ 1 y antes de las figuras, fuera del desenfoque del fondo.
+   * Recibe el cuadro relativo del plano, la cámara ya limitada a la cobertura y el tamaño de la ventana.
+   * Sin `underlay` no se dibuja nada: los planos existentes no cambian.
+   */
+  underlay?: (frame: number, camera: Camera, viewport: Size) => React.ReactNode;
+  /** Partículas de ambiente (polvo, arena, chispas, lluvia, destellos…); por defecto delante de las figuras. */
+  particles?: ParticlesSpec[];
+  /** Aire que ondula (calor del desierto, reflejo del agua) en una franja del fondo. */
+  haze?: HazeSpec;
+  /** Cámara en mano: deriva sutil de todo el plano. */
+  handheld?: HandheldSpec;
 };
 
 const FigureView: React.FC<{ layer: FigureLayer; frame: number; camera: Camera; viewport: Size }> = ({ layer, frame, camera, viewport }) => {
@@ -150,7 +176,9 @@ const FigureView: React.FC<{ layer: FigureLayer; frame: number; camera: Camera; 
   const rot = valueAt(frame, layer.rot) + (layer.breathe ? Math.sin((2 * Math.PI * frame) / 150) * 0.3 : 0);
   const breathe = layer.breathe ? 1 + Math.sin((2 * Math.PI * frame) / 96) * 0.004 : 1;
   const grade = valueAt(frame, layer.grade);
-  const filter = [layer.filter, grade > 0 ? `saturate(${1 - grade})` : undefined].filter(Boolean).join(' ') || undefined;
+  const blur = valueAt(frame, layer.blur);
+  const filter =
+    [layer.filter, grade > 0 ? `saturate(${1 - grade})` : undefined, blur > 0.05 ? `blur(${blur}px)` : undefined].filter(Boolean).join(' ') || undefined;
   const opacity = valueAt(frame, layer.opacity, 1);
 
   const draw = (name: string, alpha: number) => {
@@ -161,6 +189,9 @@ const FigureView: React.FC<{ layer: FigureLayer; frame: number; camera: Camera; 
     const size = art.size ?? { width: 1024, height: 1536 };
     const ox = art.anchor.x * k;
     const oy = art.anchor.y * k;
+    const clipPath = art.clip
+      ? `inset(${(art.clip.top ?? 0) * k}px 0px ${art.clip.bottom === undefined ? 0 : (size.height - art.clip.bottom) * k}px 0px)`
+      : undefined;
     return (
       <Img
         key={name}
@@ -175,6 +206,7 @@ const FigureView: React.FC<{ layer: FigureLayer; frame: number; camera: Camera; 
           transform: `rotate(${rot}deg) scale(${layer.flip ? -1 : 1}, ${breathe})`,
           opacity: alpha,
           filter,
+          clipPath,
         }}
       />
     );
@@ -195,6 +227,8 @@ const FigureView: React.FC<{ layer: FigureLayer; frame: number; camera: Camera; 
 const PropView: React.FC<{ layer: PropLayer; frame: number }> = ({ layer, frame }) => {
   const k = valueAt(frame, layer.k, 1);
   const { crop } = layer;
+  const blur = valueAt(frame, layer.blur);
+  const filter = [layer.filter, blur > 0.05 ? `blur(${blur}px)` : undefined].filter(Boolean).join(' ') || undefined;
   return (
     <div
       style={{
@@ -206,7 +240,7 @@ const PropView: React.FC<{ layer: PropLayer; frame: number }> = ({ layer, frame 
         overflow: 'hidden',
         transform: `rotate(${valueAt(frame, layer.rot)}deg)`,
         opacity: valueAt(frame, layer.opacity, 1),
-        filter: layer.filter,
+        filter,
       }}
     >
       <Img
@@ -253,6 +287,13 @@ export const LayeredShotView: React.FC<{ shot: LayeredShot; frameOffset?: number
   const back = planes.filter((p) => p.depth <= 1);
   const front = planes.filter((p) => p.depth > 1);
   const bgFilter = `blur(${blur}px) brightness(${1 - dim})`;
+  const frontBlur = shot.bg.frontBlur ? valueAt(frame, shot.bg.frontBlur) : blur;
+  const frontFilter = `blur(${frontBlur}px) brightness(${1 - dim})`;
+  const hazeId = useSvgId('haze');
+  const haze = shot.haze;
+  const particles = shot.particles ?? [];
+  const particleView = (behind: boolean) =>
+    particles.map((p, i) => ((p.behind ?? false) === behind ? <Particles key={`pt-${behind ? 'b' : 'f'}-${i}`} spec={p} frame={frame} viewport={viewport} /> : null));
   const renderLayer = (layer: Layer, i: number) =>
     layer.kind === 'figure' ? (
       <FigureView key={i} layer={layer} frame={frame} camera={camera} viewport={viewport} />
@@ -279,6 +320,7 @@ export const LayeredShotView: React.FC<{ shot: LayeredShot; frameOffset?: number
     <AbsoluteFill
       style={{ backgroundColor: transitionFrames > 0 ? 'transparent' : '#000', overflow: 'hidden', opacity, filter: grade > 0 ? `saturate(${1 - grade})` : undefined }}
     >
+      <AbsoluteFill style={{ transform: shot.handheld ? handheldTransform(shot.handheld, frame, viewport) : undefined }}>
       <AbsoluteFill style={{ filter: bgFilter }}>
         {back.map((plane) => (
           <Fragment key={plane.src}>
@@ -287,6 +329,22 @@ export const LayeredShotView: React.FC<{ shot: LayeredShot; frameOffset?: number
           </Fragment>
         ))}
       </AbsoluteFill>
+
+      {haze ? (
+        <>
+          <HazeFilter id={hazeId} spec={haze} frame={frame} />
+          {/* Copia del fondo con el aire ondulando, recortada a la franja y fundida en sus bordes. */}
+          <AbsoluteFill
+            style={{
+              filter: `url(#${hazeId}) ${bgFilter}`,
+              WebkitMaskImage: `linear-gradient(to bottom, transparent ${haze.y0}px, #000 ${haze.y0 + (haze.y1 - haze.y0) * 0.3}px, #000 ${haze.y1 - (haze.y1 - haze.y0) * 0.3}px, transparent ${haze.y1}px)`,
+              maskImage: `linear-gradient(to bottom, transparent ${haze.y0}px, #000 ${haze.y0 + (haze.y1 - haze.y0) * 0.3}px, #000 ${haze.y1 - (haze.y1 - haze.y0) * 0.3}px, transparent ${haze.y1}px)`,
+            }}
+          >
+            {back.map(planeView)}
+          </AbsoluteFill>
+        </>
+      ) : null}
 
       {shaft > 0 ? (
         <AbsoluteFill
@@ -299,9 +357,16 @@ export const LayeredShotView: React.FC<{ shot: LayeredShot; frameOffset?: number
         />
       ) : null}
 
+      {shot.underlay ? shot.underlay(frame, camera, viewport) : null}
+
+      {particleView(true)}
+
       {shot.layers.map((layer, i) => (layer.kind === 'figure' && layer.between ? null : renderLayer(layer, i)))}
 
-      {front.length > 0 ? <AbsoluteFill style={{ filter: bgFilter }}>{front.map(planeView)}</AbsoluteFill> : null}
+      {front.length > 0 ? <AbsoluteFill style={{ filter: frontFilter }}>{front.map(planeView)}</AbsoluteFill> : null}
+
+      {particleView(false)}
+      </AbsoluteFill>
 
       {(shot.tints ?? []).map((t, i) => (
         <AbsoluteFill

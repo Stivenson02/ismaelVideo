@@ -1,0 +1,41 @@
+{
+  "set": "hist-009-campo-cebada",
+  "source": "art-inbox/hist-009/FC",
+  "generated": "2026-11-27",
+  "size": {
+    "width": 1512,
+    "height": 2016
+  },
+  "layers": [
+    {
+      "file": "hist-009-campo-cebada-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-009-campo-cebada-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.53,
+      "align": {
+        "dx": 0.37,
+        "dy": 0.74,
+        "scale": 0.9992,
+        "rotDeg": -0.007,
+        "cc": 0.9918
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.0376
+}

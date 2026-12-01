@@ -1,0 +1,238 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L05-dolor-lista.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 11.4,
+  "fps": 30,
+  "frames": 342,
+  "speechStart": 0.0,
+  "speechEnd": 10.84,
+  "text": "de hablar y que la conversación siga como si no hubiera dicho nada de salir en la foto pero en la orilla de que te pregunten cómo estás sin esperar la respuesta",
+  "words": [
+    {
+      "word": "de",
+      "start": 0.0,
+      "end": 0.62,
+      "from": 0,
+      "to": 19
+    },
+    {
+      "word": "hablar",
+      "start": 0.62,
+      "end": 0.84,
+      "from": 19,
+      "to": 25
+    },
+    {
+      "word": "y",
+      "start": 0.84,
+      "end": 1.78,
+      "from": 25,
+      "to": 53
+    },
+    {
+      "word": "que",
+      "start": 1.78,
+      "end": 2.26,
+      "from": 53,
+      "to": 68
+    },
+    {
+      "word": "la",
+      "start": 2.26,
+      "end": 2.38,
+      "from": 68,
+      "to": 71
+    },
+    {
+      "word": "conversación",
+      "start": 2.38,
+      "end": 3.14,
+      "from": 71,
+      "to": 94
+    },
+    {
+      "word": "siga",
+      "start": 3.14,
+      "end": 3.62,
+      "from": 94,
+      "to": 109
+    },
+    {
+      "word": "como",
+      "start": 3.62,
+      "end": 3.82,
+      "from": 109,
+      "to": 115
+    },
+    {
+      "word": "si",
+      "start": 3.82,
+      "end": 3.98,
+      "from": 115,
+      "to": 119
+    },
+    {
+      "word": "no",
+      "start": 3.98,
+      "end": 4.12,
+      "from": 119,
+      "to": 124
+    },
+    {
+      "word": "hubiera",
+      "start": 4.12,
+      "end": 4.28,
+      "from": 124,
+      "to": 128
+    },
+    {
+      "word": "dicho",
+      "start": 4.28,
+      "end": 4.56,
+      "from": 128,
+      "to": 137
+    },
+    {
+      "word": "nada",
+      "start": 4.56,
+      "end": 4.88,
+      "from": 137,
+      "to": 146
+    },
+    {
+      "word": "de",
+      "start": 4.88,
+      "end": 5.58,
+      "from": 146,
+      "to": 167
+    },
+    {
+      "word": "salir",
+      "start": 5.58,
+      "end": 5.88,
+      "from": 167,
+      "to": 176
+    },
+    {
+      "word": "en",
+      "start": 5.88,
+      "end": 6.02,
+      "from": 176,
+      "to": 181
+    },
+    {
+      "word": "la",
+      "start": 6.02,
+      "end": 6.12,
+      "from": 181,
+      "to": 184
+    },
+    {
+      "word": "foto",
+      "start": 6.12,
+      "end": 6.46,
+      "from": 184,
+      "to": 194
+    },
+    {
+      "word": "pero",
+      "start": 6.46,
+      "end": 7.04,
+      "from": 194,
+      "to": 211
+    },
+    {
+      "word": "en",
+      "start": 7.04,
+      "end": 7.16,
+      "from": 211,
+      "to": 215
+    },
+    {
+      "word": "la",
+      "start": 7.16,
+      "end": 7.24,
+      "from": 215,
+      "to": 217
+    },
+    {
+      "word": "orilla",
+      "start": 7.24,
+      "end": 7.6,
+      "from": 217,
+      "to": 228
+    },
+    {
+      "word": "de",
+      "start": 7.6,
+      "end": 8.34,
+      "from": 228,
+      "to": 250
+    },
+    {
+      "word": "que",
+      "start": 8.34,
+      "end": 8.42,
+      "from": 250,
+      "to": 253
+    },
+    {
+      "word": "te",
+      "start": 8.42,
+      "end": 8.52,
+      "from": 253,
+      "to": 256
+    },
+    {
+      "word": "pregunten",
+      "start": 8.52,
+      "end": 8.98,
+      "from": 256,
+      "to": 269
+    },
+    {
+      "word": "cómo",
+      "start": 8.98,
+      "end": 9.24,
+      "from": 269,
+      "to": 277
+    },
+    {
+      "word": "estás",
+      "start": 9.24,
+      "end": 9.54,
+      "from": 277,
+      "to": 286
+    },
+    {
+      "word": "sin",
+      "start": 9.54,
+      "end": 10.1,
+      "from": 286,
+      "to": 303
+    },
+    {
+      "word": "esperar",
+      "start": 10.1,
+      "end": 10.42,
+      "from": 303,
+      "to": 313
+    },
+    {
+      "word": "la",
+      "start": 10.42,
+      "end": 10.6,
+      "from": 313,
+      "to": 318
+    },
+    {
+      "word": "respuesta",
+      "start": 10.6,
+      "end": 10.84,
+      "from": 318,
+      "to": 325
+    }
+  ],
+  "pauses": []
+}

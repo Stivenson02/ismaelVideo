@@ -1,0 +1,91 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L31-has-llorado.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.14,
+  "fps": 30,
+  "frames": 125,
+  "speechStart": 0.0,
+  "speechEnd": 3.68,
+  "text": "Si alguna vez has llorado en IGTV, conoces este lugar.",
+  "words": [
+    {
+      "word": "Si",
+      "start": 0.0,
+      "end": 0.42,
+      "from": 0,
+      "to": 13
+    },
+    {
+      "word": "alguna",
+      "start": 0.42,
+      "end": 0.64,
+      "from": 13,
+      "to": 19
+    },
+    {
+      "word": "vez",
+      "start": 0.64,
+      "end": 0.94,
+      "from": 19,
+      "to": 28
+    },
+    {
+      "word": "has",
+      "start": 0.94,
+      "end": 1.06,
+      "from": 28,
+      "to": 32
+    },
+    {
+      "word": "llorado",
+      "start": 1.06,
+      "end": 1.46,
+      "from": 32,
+      "to": 44
+    },
+    {
+      "word": "en",
+      "start": 1.46,
+      "end": 1.62,
+      "from": 44,
+      "to": 49
+    },
+    {
+      "word": "IGTV,",
+      "start": 1.62,
+      "end": 2.38,
+      "from": 49,
+      "to": 71
+    },
+    {
+      "word": "conoces",
+      "start": 2.68,
+      "end": 3.22,
+      "from": 80,
+      "to": 97
+    },
+    {
+      "word": "este",
+      "start": 3.22,
+      "end": 3.44,
+      "from": 97,
+      "to": 103
+    },
+    {
+      "word": "lugar.",
+      "start": 3.44,
+      "end": 3.68,
+      "from": 103,
+      "to": 110
+    }
+  ],
+  "pauses": [
+    {
+      "after": "IGTV,",
+      "start": 2.38,
+      "end": 2.68,
+      "dur": 0.3
+    }
+  ]
+}

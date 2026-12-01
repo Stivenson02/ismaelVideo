@@ -1,0 +1,77 @@
+{
+  "audio": "public/assets/audio/narration/11-ebenezer-L07-filisteos.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.631,
+  "fps": 30,
+  "frames": 109,
+  "speechStart": 0.0,
+  "speechEnd": 3.24,
+  "text": "Pero justo entonces, los filisteos subieron contra ellos.",
+  "words": [
+    {
+      "word": "Pero",
+      "start": 0.0,
+      "end": 0.18,
+      "from": 0,
+      "to": 5
+    },
+    {
+      "word": "justo",
+      "start": 0.18,
+      "end": 0.48,
+      "from": 5,
+      "to": 14
+    },
+    {
+      "word": "entonces,",
+      "start": 0.48,
+      "end": 0.96,
+      "from": 14,
+      "to": 29
+    },
+    {
+      "word": "los",
+      "start": 1.5,
+      "end": 1.6,
+      "from": 45,
+      "to": 48
+    },
+    {
+      "word": "filisteos",
+      "start": 1.6,
+      "end": 2.22,
+      "from": 48,
+      "to": 67
+    },
+    {
+      "word": "subieron",
+      "start": 2.22,
+      "end": 2.64,
+      "from": 67,
+      "to": 79
+    },
+    {
+      "word": "contra",
+      "start": 2.64,
+      "end": 2.94,
+      "from": 79,
+      "to": 88
+    },
+    {
+      "word": "ellos.",
+      "start": 2.94,
+      "end": 3.24,
+      "from": 88,
+      "to": 97
+    }
+  ],
+  "pauses": [
+    {
+      "after": "entonces,",
+      "start": 0.96,
+      "end": 1.5,
+      "dur": 0.54
+    }
+  ]
+}

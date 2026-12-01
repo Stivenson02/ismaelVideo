@@ -29,7 +29,7 @@ Si la historia es un episodio de **Dios oye** (`docs/dios-oye/README.md`), lee a
 - El punto de partida es **un dolor de quien mira**, no un pasaje. Conserva el dolor como la idea original y propone **una o dos historias bíblicas** que lo respondan (la del calendario y, si conviene, una alternativa). Explica por qué cada relato responde a ese dolor sin forzar el texto.
 - Para cada relato, separa como siempre los hechos del texto, las inferencias y la aplicación. La aplicación al dolor de hoy es interpretación y se marca como tal.
 - Señala qué artes de Ecos anteriores se pueden reutilizar.
-- Indica qué protagonista del presente lleva el capítulo (Camila o Sebastián, según la tabla de `docs/dios-oye/PERSONAJES.md`) y cómo vive ese dolor desde su propia vida, sin repartir los temas por género.
+- Indica qué protagonista del presente lleva el capítulo (Iris o Franco, según la tabla de `docs/dios-oye/PERSONAJES.md`) y cómo vive ese dolor desde su propia vida, sin repartir los temas por género.
 - El documento va en `docs/dios-oye/<slug>.md`, y en el índice con el nombre `Dios oye · Cap N — <el dolor>: <historia>`. No hace falta ficha en `docs/ideas/`: el dolor y el relato ya están en el calendario del README.
 
 No conviertas sufrimiento, trauma o una instrucción bíblica contextual en una regla general para la vida actual. Mantén la aplicación pastoral respetuosa y explícita como interpretación.

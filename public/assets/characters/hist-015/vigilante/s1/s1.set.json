@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-015/VIG/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 1024,
+    "height": 1536
+  },
+  "scale": 2.0,
+  "anchor": {
+    "x": 512,
+    "y": 1462,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    21,
+    122,
+    1003,
+    1462
+  ],
+  "base": {
+    "name": "reloj",
+    "file": "s1-reloj.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "afuera",
+      "file": "s1-afuera.png",
+      "key": "key-chroma",
+      "pinnedTo": "reloj",
+      "changedVsPrev": 0.3684,
+      "changedVsBase": 0.3625,
+      "bbox": [
+        0,
+        111,
+        1014,
+        1473
+      ],
+      "align": {
+        "dx": 12.88,
+        "dy": -5.61,
+        "scale": 0.9985,
+        "rotDeg": -0.257,
+        "cc": 0.8606
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "cansado",
+      "file": "s1-cansado.png",
+      "key": "key-chroma",
+      "pinnedTo": "afuera",
+      "changedVsPrev": 0.2286,
+      "changedVsBase": 0.3917,
+      "bbox": [
+        2,
+        111,
+        1014,
+        1473
+      ],
+      "align": {
+        "dx": 4.81,
+        "dy": -17.35,
+        "scale": 1.0068,
+        "rotDeg": -0.009,
+        "cc": 0.9212
+      },
+      "warnings": []
+    },
+    {
+      "name": "cansado-blink",
+      "file": "s1-cansado-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "cansado",
+      "changedVsPrev": 0.0977,
+      "changedVsBase": 0.3793,
+      "bbox": [
+        2,
+        111,
+        1014,
+        1473
+      ],
+      "align": {
+        "dx": 5.91,
+        "dy": -17.97,
+        "scale": 1.0089,
+        "rotDeg": 0.096,
+        "cc": 0.9356
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "reloj",
+      "afuera",
+      "cansado",
+      "cansado-blink"
+    ]
+  }
+}

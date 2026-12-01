@@ -1,0 +1,70 @@
+{
+  "audio": "public/assets/audio/narration/10-jose-L06-sueno.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.795,
+  "fps": 30,
+  "frames": 84,
+  "speechStart": 0.0,
+  "speechEnd": 2.62,
+  "text": "Entonces, en sueños, un ángel le habló.",
+  "words": [
+    {
+      "word": "Entonces,",
+      "start": 0.0,
+      "end": 0.42,
+      "from": 0,
+      "to": 13
+    },
+    {
+      "word": "en",
+      "start": 0.9,
+      "end": 1.1,
+      "from": 27,
+      "to": 33
+    },
+    {
+      "word": "sueños,",
+      "start": 1.1,
+      "end": 1.6,
+      "from": 33,
+      "to": 48
+    },
+    {
+      "word": "un",
+      "start": 1.8,
+      "end": 1.92,
+      "from": 54,
+      "to": 58
+    },
+    {
+      "word": "ángel",
+      "start": 1.92,
+      "end": 2.28,
+      "from": 58,
+      "to": 68
+    },
+    {
+      "word": "le",
+      "start": 2.28,
+      "end": 2.36,
+      "from": 68,
+      "to": 71
+    },
+    {
+      "word": "habló.",
+      "start": 2.36,
+      "end": 2.62,
+      "from": 71,
+      "to": 79
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Entonces,",
+      "start": 0.42,
+      "end": 0.9,
+      "dur": 0.48
+    }
+  ]
+}

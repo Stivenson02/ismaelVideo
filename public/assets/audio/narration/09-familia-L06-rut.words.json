@@ -1,0 +1,70 @@
+{
+  "audio": "public/assets/audio/narration/09-familia-L06-rut.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.769,
+  "fps": 30,
+  "frames": 84,
+  "speechStart": 0.0,
+  "speechEnd": 2.5,
+  "text": "Ruth, una moabita, viuda y sin nada.",
+  "words": [
+    {
+      "word": "Ruth,",
+      "start": 0.0,
+      "end": 0.38,
+      "from": 0,
+      "to": 11
+    },
+    {
+      "word": "una",
+      "start": 0.58,
+      "end": 0.68,
+      "from": 17,
+      "to": 20
+    },
+    {
+      "word": "moabita,",
+      "start": 0.68,
+      "end": 1.2,
+      "from": 20,
+      "to": 36
+    },
+    {
+      "word": "viuda",
+      "start": 1.52,
+      "end": 1.84,
+      "from": 46,
+      "to": 55
+    },
+    {
+      "word": "y",
+      "start": 1.84,
+      "end": 2.08,
+      "from": 55,
+      "to": 62
+    },
+    {
+      "word": "sin",
+      "start": 2.08,
+      "end": 2.22,
+      "from": 62,
+      "to": 67
+    },
+    {
+      "word": "nada.",
+      "start": 2.22,
+      "end": 2.5,
+      "from": 67,
+      "to": 75
+    }
+  ],
+  "pauses": [
+    {
+      "after": "moabita,",
+      "start": 1.2,
+      "end": 1.52,
+      "dur": 0.32
+    }
+  ]
+}

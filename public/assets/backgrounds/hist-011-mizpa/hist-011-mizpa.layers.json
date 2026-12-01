@@ -1,0 +1,56 @@
+{
+  "set": "hist-011-mizpa",
+  "source": "art-inbox/hist-011/F2",
+  "generated": "2026-11-27",
+  "size": {
+    "width": 1840,
+    "height": 2300
+  },
+  "layers": [
+    {
+      "file": "hist-011-mizpa-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-011-mizpa-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.611,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-011-mizpa-l2.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.475,
+      "align": {
+        "dx": -0.15,
+        "dy": -0.01,
+        "scale": 0.9996,
+        "rotDeg": 0.007,
+        "cc": 0.9979
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.0303
+}

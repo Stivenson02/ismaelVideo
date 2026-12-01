@@ -1,0 +1,126 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L47-quiza-hoy.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.7,
+  "fps": 30,
+  "frames": 171,
+  "speechStart": 0.0,
+  "speechEnd": 5.12,
+  "text": "Quizás hoy nadie te respondió en el grupo. Quizás en tu casa nadie te pregunta.",
+  "words": [
+    {
+      "word": "Quizás",
+      "start": 0.0,
+      "end": 0.78,
+      "from": 0,
+      "to": 23
+    },
+    {
+      "word": "hoy",
+      "start": 0.78,
+      "end": 1.44,
+      "from": 23,
+      "to": 43
+    },
+    {
+      "word": "nadie",
+      "start": 1.44,
+      "end": 1.7,
+      "from": 43,
+      "to": 51
+    },
+    {
+      "word": "te",
+      "start": 1.7,
+      "end": 1.9,
+      "from": 51,
+      "to": 57
+    },
+    {
+      "word": "respondió",
+      "start": 1.9,
+      "end": 2.5,
+      "from": 57,
+      "to": 75
+    },
+    {
+      "word": "en",
+      "start": 2.5,
+      "end": 2.76,
+      "from": 75,
+      "to": 83
+    },
+    {
+      "word": "el",
+      "start": 2.76,
+      "end": 2.84,
+      "from": 83,
+      "to": 85
+    },
+    {
+      "word": "grupo.",
+      "start": 2.84,
+      "end": 3.08,
+      "from": 85,
+      "to": 92
+    },
+    {
+      "word": "Quizás",
+      "start": 3.74,
+      "end": 3.98,
+      "from": 112,
+      "to": 119
+    },
+    {
+      "word": "en",
+      "start": 3.98,
+      "end": 4.1,
+      "from": 119,
+      "to": 123
+    },
+    {
+      "word": "tu",
+      "start": 4.1,
+      "end": 4.22,
+      "from": 123,
+      "to": 127
+    },
+    {
+      "word": "casa",
+      "start": 4.22,
+      "end": 4.44,
+      "from": 127,
+      "to": 133
+    },
+    {
+      "word": "nadie",
+      "start": 4.44,
+      "end": 4.68,
+      "from": 133,
+      "to": 140
+    },
+    {
+      "word": "te",
+      "start": 4.68,
+      "end": 4.84,
+      "from": 140,
+      "to": 145
+    },
+    {
+      "word": "pregunta.",
+      "start": 4.84,
+      "end": 5.12,
+      "from": 145,
+      "to": 154
+    }
+  ],
+  "pauses": [
+    {
+      "after": "grupo.",
+      "start": 3.08,
+      "end": 3.74,
+      "dur": 0.66
+    }
+  ]
+}

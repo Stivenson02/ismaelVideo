@@ -1,0 +1,159 @@
+{
+  "audio": "public/assets/audio/narration/10-jose-L01-gancho.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 6.008,
+  "fps": 30,
+  "frames": 181,
+  "speechStart": 0.0,
+  "speechEnd": 5.78,
+  "text": "Armamos el pesebre, el niño, María, los pastores y siempre hay uno que se queda en la caja.",
+  "words": [
+    {
+      "word": "Armamos",
+      "start": 0.0,
+      "end": 0.46,
+      "from": 0,
+      "to": 14
+    },
+    {
+      "word": "el",
+      "start": 0.46,
+      "end": 0.6,
+      "from": 14,
+      "to": 18
+    },
+    {
+      "word": "pesebre,",
+      "start": 0.6,
+      "end": 1.02,
+      "from": 18,
+      "to": 31
+    },
+    {
+      "word": "el",
+      "start": 1.32,
+      "end": 1.4,
+      "from": 40,
+      "to": 42
+    },
+    {
+      "word": "niño,",
+      "start": 1.4,
+      "end": 1.68,
+      "from": 42,
+      "to": 50
+    },
+    {
+      "word": "María,",
+      "start": 2.04,
+      "end": 2.38,
+      "from": 61,
+      "to": 71
+    },
+    {
+      "word": "los",
+      "start": 2.8,
+      "end": 2.92,
+      "from": 84,
+      "to": 88
+    },
+    {
+      "word": "pastores",
+      "start": 2.92,
+      "end": 3.44,
+      "from": 88,
+      "to": 103
+    },
+    {
+      "word": "y",
+      "start": 3.44,
+      "end": 4.06,
+      "from": 103,
+      "to": 122
+    },
+    {
+      "word": "siempre",
+      "start": 4.06,
+      "end": 4.36,
+      "from": 122,
+      "to": 131
+    },
+    {
+      "word": "hay",
+      "start": 4.36,
+      "end": 4.58,
+      "from": 131,
+      "to": 137
+    },
+    {
+      "word": "uno",
+      "start": 4.58,
+      "end": 4.72,
+      "from": 137,
+      "to": 142
+    },
+    {
+      "word": "que",
+      "start": 4.72,
+      "end": 4.88,
+      "from": 142,
+      "to": 146
+    },
+    {
+      "word": "se",
+      "start": 4.88,
+      "end": 5.0,
+      "from": 146,
+      "to": 150
+    },
+    {
+      "word": "queda",
+      "start": 5.0,
+      "end": 5.22,
+      "from": 150,
+      "to": 157
+    },
+    {
+      "word": "en",
+      "start": 5.22,
+      "end": 5.36,
+      "from": 157,
+      "to": 161
+    },
+    {
+      "word": "la",
+      "start": 5.36,
+      "end": 5.46,
+      "from": 161,
+      "to": 164
+    },
+    {
+      "word": "caja.",
+      "start": 5.46,
+      "end": 5.78,
+      "from": 164,
+      "to": 173
+    }
+  ],
+  "pauses": [
+    {
+      "after": "pesebre,",
+      "start": 1.02,
+      "end": 1.32,
+      "dur": 0.3
+    },
+    {
+      "after": "niño,",
+      "start": 1.68,
+      "end": 2.04,
+      "dur": 0.36
+    },
+    {
+      "after": "María,",
+      "start": 2.38,
+      "end": 2.8,
+      "dur": 0.42
+    }
+  ]
+}

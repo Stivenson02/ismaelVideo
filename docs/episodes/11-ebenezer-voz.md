@@ -137,9 +137,9 @@ Aplica los recortes ya aprobados en las notas del guion, en este orden. Como cad
 
 | Dato | Valor |
 |---|---|
-| Voz de Fish (nombre y enlace o ID) | (por completar) |
+| Voz de Fish (nombre y enlace o ID) | Joss (la misma de HIST-004, 008, 009 y 010), en los 14 audios |
 | Modelo / ajustes | (por completar) |
-| Fecha de generación | (por completar) |
+| Fecha de generación | 2026-11-27 (18:21–18:25), movidos a `public/assets/audio/narration/11-ebenezer-L01…L14`. **Medida: 39,1 s de audio con silencios** (`.words.json` junto a cada audio). Los 14 dicen su frase |
 | Plan / cuenta (gratis o pago) | (por completar) |
 | ¿Permite uso comercial? | Decisión de la persona (2026-11-20): el permiso de las voces públicas de Fish que usa se da por resuelto; se registra la voz y el plan y queda anotado el riesgo (ver `public/assets/audio/README.md`). El copy declara que la voz se hizo con IA. |
 

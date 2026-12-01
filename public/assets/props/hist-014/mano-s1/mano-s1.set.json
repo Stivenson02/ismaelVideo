@@ -1,0 +1,112 @@
+{
+  "set": "mano-s1",
+  "source": "art-inbox/hist-014/PROPS/mano-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 342,
+    "y": 768,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    171,
+    282,
+    512,
+    768
+  ],
+  "base": {
+    "name": "escribe",
+    "file": "mano-s1-escribe.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "detiene",
+      "file": "mano-s1-detiene.png",
+      "key": "key-chroma",
+      "pinnedTo": "escribe",
+      "changedVsPrev": 0.1479,
+      "changedVsBase": 0.1406,
+      "bbox": [
+        141,
+        271,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 17.17,
+        "dy": -60.85,
+        "scale": 1.0158,
+        "rotDeg": 4.986,
+        "cc": 0.8302
+      },
+      "warnings": []
+    },
+    {
+      "name": "duda",
+      "file": "mano-s1-duda.png",
+      "key": "key-chroma",
+      "pinnedTo": "detiene",
+      "changedVsPrev": 0.2346,
+      "changedVsBase": 0.2351,
+      "bbox": [
+        160,
+        271,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear"
+      ]
+    },
+    {
+      "name": "suelta",
+      "file": "mano-s1-suelta.png",
+      "key": "key-chroma",
+      "pinnedTo": "duda",
+      "changedVsPrev": 0.2713,
+      "changedVsBase": 0.2984,
+      "bbox": [
+        90,
+        271,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "mano-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "escribe",
+      "detiene",
+      "duda",
+      "suelta"
+    ]
+  }
+}

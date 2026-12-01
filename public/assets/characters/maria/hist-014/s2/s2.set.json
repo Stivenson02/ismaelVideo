@@ -1,0 +1,112 @@
+{
+  "set": "s2",
+  "source": "art-inbox/hist-014/MARIA/sprite-s2.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 267,
+    "y": 757,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    52,
+    23,
+    482,
+    757
+  ],
+  "base": {
+    "name": "mira",
+    "file": "s2-mira.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "pecho",
+      "file": "s2-pecho.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.3294,
+      "changedVsBase": 0.3244,
+      "bbox": [
+        32,
+        234,
+        490,
+        768
+      ],
+      "align": {
+        "dx": -0.34,
+        "dy": -0.32,
+        "scale": 1.001,
+        "rotDeg": 0.082,
+        "cc": 0.9992
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paz",
+      "file": "s2-paz.png",
+      "key": "key-chroma",
+      "pinnedTo": "pecho",
+      "changedVsPrev": 0.4878,
+      "changedVsBase": 0.1883,
+      "bbox": [
+        116,
+        5,
+        410,
+        573
+      ],
+      "align": {
+        "dx": -0.01,
+        "dy": 3.04,
+        "scale": 0.997,
+        "rotDeg": -0.141,
+        "cc": 0.9992
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paz-blink",
+      "file": "s2-paz-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "paz",
+      "changedVsPrev": 0.0733,
+      "changedVsBase": 0.1885,
+      "bbox": [
+        116,
+        6,
+        410,
+        573
+      ],
+      "align": {
+        "dx": 1.05,
+        "dy": 1.7,
+        "scale": 0.9969,
+        "rotDeg": -0.191,
+        "cc": 0.9992
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "mira",
+      "pecho",
+      "paz",
+      "paz-blink"
+    ]
+  }
+}

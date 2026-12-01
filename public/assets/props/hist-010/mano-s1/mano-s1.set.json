@@ -1,0 +1,116 @@
+{
+  "set": "mano-s1",
+  "source": "art-inbox/hist-010/PROPS/mano-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 297,
+    "y": 552,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    108,
+    0,
+    486,
+    552
+  ],
+  "base": {
+    "name": "sostiene",
+    "file": "mano-s1-sostiene.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "baja",
+      "file": "mano-s1-baja.png",
+      "key": "key-chroma",
+      "pinnedTo": "sostiene",
+      "changedVsPrev": 0.4543,
+      "changedVsBase": 0.4542,
+      "bbox": [
+        97,
+        0,
+        512,
+        658
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "suelta",
+      "file": "mano-s1-suelta.png",
+      "key": "key-chroma",
+      "pinnedTo": "baja",
+      "changedVsPrev": 0.438,
+      "changedVsBase": 0.4234,
+      "bbox": [
+        79,
+        0,
+        508,
+        650
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sale",
+      "file": "mano-s1-sale.png",
+      "key": "key-chroma",
+      "pinnedTo": "suelta",
+      "changedVsPrev": 0.1794,
+      "changedVsBase": 0.3929,
+      "bbox": [
+        97,
+        0,
+        497,
+        650
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "mano-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "sostiene",
+      "baja",
+      "suelta",
+      "sale"
+    ]
+  }
+}

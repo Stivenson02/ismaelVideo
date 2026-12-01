@@ -1,0 +1,356 @@
+{
+  "ganancia_db": 35.6,
+  "lufs_medido": -44.4,
+  "cortes": [
+    {
+      "L": "L01",
+      "toma": 1,
+      "desde": 1.09,
+      "hasta": 10.14,
+      "archivo": "13-nadie-me-ve-L01-gancho-grupo.mp3"
+    },
+    {
+      "L": "L02",
+      "toma": 1,
+      "desde": 10.35,
+      "hasta": 11.62,
+      "archivo": "13-nadie-me-ve-L02-gancho-primera-vez.mp3"
+    },
+    {
+      "L": "L03",
+      "toma": 1,
+      "desde": 11.85,
+      "hasta": 16.28,
+      "archivo": "13-nadie-me-ve-L03-gancho-nadie-te-ve.mp3"
+    },
+    {
+      "L": "L04",
+      "toma": 2,
+      "desde": 1.65,
+      "hasta": 8.11,
+      "archivo": "13-nadie-me-ve-L04-dolor-no-contar.mp3"
+    },
+    {
+      "L": "L05",
+      "toma": 2,
+      "desde": 8.13,
+      "hasta": 19.28,
+      "archivo": "13-nadie-me-ve-L05-dolor-lista.mp3"
+    },
+    {
+      "L": "L06",
+      "toma": 2,
+      "desde": 19.53,
+      "hasta": 26.3,
+      "archivo": "13-nadie-me-ve-L06-dolor-dios-tampoco.mp3"
+    },
+    {
+      "L": "L07",
+      "toma": 3,
+      "desde": 0.63,
+      "hasta": 8.04,
+      "archivo": "13-nadie-me-ve-L07-puente-agar.mp3"
+    },
+    {
+      "L": "L08",
+      "toma": 4,
+      "desde": 0.81,
+      "hasta": 6.29,
+      "archivo": "13-nadie-me-ve-L08-agar-sierva.mp3"
+    },
+    {
+      "L": "L09",
+      "toma": 4,
+      "desde": 6.37,
+      "hasta": 12.82,
+      "archivo": "13-nadie-me-ve-L09-agar-dada.mp3"
+    },
+    {
+      "L": "L10",
+      "toma": 4,
+      "desde": 13.01,
+      "hasta": 21.26,
+      "archivo": "13-nadie-me-ve-L10-agar-tension.mp3"
+    },
+    {
+      "L": "L11",
+      "toma": 4,
+      "desde": 21.35,
+      "hasta": 31.9,
+      "archivo": "13-nadie-me-ve-L11-agar-sin-nombre.mp3"
+    },
+    {
+      "L": "L12",
+      "toma": 5,
+      "desde": 2.51,
+      "hasta": 6.7,
+      "archivo": "13-nadie-me-ve-L12-agar-huye.mp3"
+    },
+    {
+      "L": "L13",
+      "toma": 5,
+      "desde": 7.19,
+      "hasta": 15.11,
+      "archivo": "13-nadie-me-ve-L13-angel-halla.mp3"
+    },
+    {
+      "L": "L14",
+      "toma": 5,
+      "desde": 15.25,
+      "hasta": 20.2,
+      "archivo": "13-nadie-me-ve-L14-cita-gn16-8.mp3"
+    },
+    {
+      "L": "L15",
+      "toma": 6,
+      "desde": 1.53,
+      "hasta": 10.12,
+      "archivo": "13-nadie-me-ve-L15-primera-pregunta.mp3"
+    },
+    {
+      "L": "L16",
+      "toma": 6,
+      "desde": 10.69,
+      "hasta": 12.08,
+      "archivo": "13-nadie-me-ve-L16-dijo-la-verdad.mp3"
+    },
+    {
+      "L": "L17",
+      "toma": 6,
+      "desde": 13.21,
+      "hasta": 15.82,
+      "archivo": "13-nadie-me-ve-L17-cita-gn16-8b.mp3"
+    },
+    {
+      "L": "L18",
+      "toma": 7,
+      "desde": 0.61,
+      "hasta": 4.18,
+      "archivo": "13-nadie-me-ve-L18-anuncio.mp3"
+    },
+    {
+      "L": "L19",
+      "toma": 7,
+      "desde": 4.83,
+      "hasta": 9.5,
+      "archivo": "13-nadie-me-ve-L19-cita-gn16-11.mp3"
+    },
+    {
+      "L": "L20",
+      "toma": 7,
+      "desde": 9.73,
+      "hasta": 12.98,
+      "archivo": "13-nadie-me-ve-L20-ismael-significa.mp3"
+    },
+    {
+      "L": "L21",
+      "toma": 7,
+      "desde": 12.98,
+      "hasta": 17.4,
+      "archivo": "13-nadie-me-ve-L21-nombre-a-dios.mp3"
+    },
+    {
+      "L": "L23",
+      "toma": 7,
+      "desde": 20.26,
+      "hasta": 27.62,
+      "archivo": "13-nadie-me-ve-L23-la-veia.mp3"
+    },
+    {
+      "L": "L24",
+      "toma": 8,
+      "desde": 1.41,
+      "hasta": 6.18,
+      "archivo": "13-nadie-me-ve-L24-pasaron-anos.mp3"
+    },
+    {
+      "L": "L25",
+      "toma": 8,
+      "desde": 6.45,
+      "hasta": 17.94,
+      "archivo": "13-nadie-me-ve-L25-sara-pide.mp3"
+    },
+    {
+      "L": "L26",
+      "toma": 8,
+      "desde": 18.37,
+      "hasta": 26.14,
+      "archivo": "13-nadie-me-ve-L26-despedida.mp3"
+    },
+    {
+      "L": "L27",
+      "toma": 9,
+      "desde": 1.11,
+      "hasta": 9.48,
+      "archivo": "13-nadie-me-ve-L27-otra-vez-desierto.mp3"
+    },
+    {
+      "L": "L28",
+      "toma": 9,
+      "desde": 9.83,
+      "hasta": 12.42,
+      "archivo": "13-nadie-me-ve-L28-sin-agua.mp3"
+    },
+    {
+      "L": "L29",
+      "toma": 9,
+      "desde": 12.73,
+      "hasta": 21.26,
+      "archivo": "13-nadie-me-ve-L29-arbusto.mp3"
+    },
+    {
+      "L": "L30",
+      "toma": 9,
+      "desde": 21.43,
+      "hasta": 22.42,
+      "archivo": "13-nadie-me-ve-L30-lloro.mp3"
+    },
+    {
+      "L": "L31",
+      "toma": 9,
+      "desde": 22.85,
+      "hasta": 26.74,
+      "archivo": "13-nadie-me-ve-L31-has-llorado.mp3"
+    },
+    {
+      "L": "L32",
+      "toma": 10,
+      "desde": 1.31,
+      "hasta": 2.84,
+      "archivo": "13-nadie-me-ve-L32-pero-el-texto.mp3"
+    },
+    {
+      "L": "L33",
+      "toma": 10,
+      "desde": 2.84,
+      "hasta": 7.11,
+      "archivo": "13-nadie-me-ve-L33-cita-gn21-17.mp3"
+    },
+    {
+      "L": "L34",
+      "toma": 10,
+      "desde": 7.11,
+      "hasta": 15.16,
+      "archivo": "13-nadie-me-ve-L34-dios-oye-cumple.mp3"
+    },
+    {
+      "L": "L35",
+      "toma": 10,
+      "desde": 15.48,
+      "hasta": 21.8,
+      "archivo": "13-nadie-me-ve-L35-desde-el-cielo.mp3"
+    },
+    {
+      "L": "L36",
+      "toma": 10,
+      "desde": 22.49,
+      "hasta": 25.0,
+      "archivo": "13-nadie-me-ve-L36-cita-gn21-17b.mp3"
+    },
+    {
+      "L": "L37",
+      "toma": 11,
+      "desde": 1.87,
+      "hasta": 5.9,
+      "archivo": "13-nadie-me-ve-L37-abrio-los-ojos.mp3"
+    },
+    {
+      "L": "L38",
+      "toma": 11,
+      "desde": 6.29,
+      "hasta": 12.0,
+      "archivo": "13-nadie-me-ve-L38-ya-estaba.mp3"
+    },
+    {
+      "L": "L39",
+      "toma": 11,
+      "desde": 12.33,
+      "hasta": 18.76,
+      "archivo": "13-nadie-me-ve-L39-le-dio-de-beber.mp3"
+    },
+    {
+      "L": "L40",
+      "toma": 11,
+      "desde": 18.99,
+      "hasta": 21.76,
+      "archivo": "13-nadie-me-ve-L40-cita-gn21-20.mp3"
+    },
+    {
+      "L": "L41",
+      "toma": 12,
+      "desde": 2.49,
+      "hasta": 4.735,
+      "archivo": "13-nadie-me-ve-L41-mira-lo-que-paso.mp3"
+    },
+    {
+      "L": "L42",
+      "toma": 12,
+      "desde": 4.735,
+      "hasta": 7.145,
+      "archivo": "13-nadie-me-ve-L42-primero-la-vio.mp3"
+    },
+    {
+      "L": "L22",
+      "toma": 12,
+      "desde": 7.27,
+      "hasta": 8.94,
+      "archivo": "13-nadie-me-ve-L22-cita-gn16-13.mp3"
+    },
+    {
+      "L": "L43",
+      "toma": 12,
+      "desde": 8.94,
+      "hasta": 10.83,
+      "archivo": "13-nadie-me-ve-L43-segundo-oyo.mp3"
+    },
+    {
+      "L": "L44",
+      "toma": 12,
+      "desde": 13.53,
+      "hasta": 15.81,
+      "archivo": "13-nadie-me-ve-L44-por-su-nombre.mp3"
+    },
+    {
+      "L": "L45",
+      "toma": 12,
+      "desde": 16.18,
+      "hasta": 26.3,
+      "archivo": "13-nadie-me-ve-L45-no-se-arreglo.mp3"
+    },
+    {
+      "L": "L46",
+      "toma": 12,
+      "desde": 26.45,
+      "hasta": 28.05,
+      "archivo": "13-nadie-me-ve-L46-no-estuvo-sola.mp3"
+    },
+    {
+      "L": "L47",
+      "toma": 12,
+      "desde": 28.65,
+      "hasta": 34.1,
+      "archivo": "13-nadie-me-ve-L47-quiza-hoy.mp3"
+    },
+    {
+      "L": "L48",
+      "toma": 12,
+      "desde": 34.31,
+      "hasta": 41.74,
+      "archivo": "13-nadie-me-ve-L48-sabe-tu-nombre.mp3"
+    },
+    {
+      "L": "L49",
+      "toma": 13,
+      "desde": 1.01,
+      "hasta": 12.44,
+      "archivo": "13-nadie-me-ve-L49-para-estos-dias.mp3"
+    },
+    {
+      "L": "L50",
+      "toma": 14,
+      "desde": 1.11,
+      "hasta": 5.66,
+      "archivo": "13-nadie-me-ve-L50-remate.mp3"
+    }
+  ]
+}

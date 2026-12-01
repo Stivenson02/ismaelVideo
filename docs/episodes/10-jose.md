@@ -1,6 +1,6 @@
 # HIST-010 — José, el héroe callado de la Navidad
 
-**Estado:** `script-approved` (2026-11-25) — enfoque y guion v1 aprobados por la persona («Sí, apruebo los 4»); siguiente paso `$ismv-recursos`
+**Estado:** `script-approved` (2026-11-25) — enfoque y guion v1 aprobados por la persona («Sí, apruebo los 4»). Gate `ready-for-plan` para `animatic` (2026-11-28) y plan en borrador: [`../plans/HIST-010-plan.md`](../plans/HIST-010-plan.md) (`plan-draft`)
 **Idea original:** `docs/ideas/ecos-de-diciembre.md`
 **Pasaje principal:** Mateo 1:18-25, RVR1960
 **Objetivo de entrega:** Eco (Reel y Short) para diciembre
@@ -109,3 +109,18 @@ Enfoque aprobado por la persona el 2026-11-25.
 - Checklist, lienzos, transiciones, sonido y bloqueos: [`10-jose-recursos.md`](10-jose-recursos.md).
 - Prompts para `$ismv-artes` (30 imágenes: 18 A, 11 B, 1 C; dueño de las bases de José, María y José y María con el niño, compartidas con HIST-009): [`10-jose-prompts.md`](10-jose-prompts.md).
 - Guion de voz para Fish (11 audios, una sola voz): [`10-jose-voz.md`](10-jose-voz.md).
+
+## Preparación para plan (gate `ismv-preparar`, 2026-11-28)
+
+**Resultado: `ready-for-plan` para `animatic`.** No habilita el video final.
+
+- **Código:** HIST-010 · Eco «José, el héroe callado de la Navidad» (Reel + Short). **Objetivo:** `animatic`.
+- **Fuentes aprobadas:** enfoque y guion v1 (2026-11-25); artes A (2026-11-26); piezas procesadas aprobadas para el animatic (2026-11-28, «Apruebo, rehacer avaro»), con las opciones por defecto de [`10-jose-preproduccion.md`](10-jose-preproduccion.md) §4; voz medida y hoja de animación por cuadro (§6–§7), que es la fuente de los tiempos.
+- **Recursos por estado:**
+  - `animatic`: FM y F2 como placas fijas; F1 en tres capas (`l0`, `l1`, `l2` = `l2-v2`); bases JOSE, MARIA y JMN (compartidas, no se tocan), JOSED, PUEBLO; hojas JOSE-S1, JOSE-S2, JOSED-S3, MANO-S1, MANO-S3; props FIG y CAJA; lámpara de HIST-004; 11 audios de Fish (Joss) con `.words.json`; música M15 y M18 y efectos de `docs/youtube/MUSICA.md` §10–§11.
+  - `final`: sting corto (`ismael-outro-sting-short.wav`) y símbolo claro de Ismael.
+  - Pendientes (solo video final): las 11 imágenes B (JM, JM-S1, capas de FM y F2, MARIA-S1, PUEBLO-S1, ANGEL, JMN-S1, MANO-S2), hojas y fondos ampliados ×2, portada (C).
+- **Límites conocidos:** FM y F2 sin parallax (placas con push-in); hojas de 512 × 768 y 627 × 627 y fondos ampliados ×1,5: se verán blandos; MANO-S1/S3 con la altura corregida en código (−14 y −22 px en `baja`, deslizamiento de `sostiene`, máscara del fantasma de `sale`); bucle sin MANO-S2 (barrido de cámara); el ángel es solo luz; sin JM, en P6b José y María van enfrentados sin la mano en el hombro; estera doble en P5–P6a, resuelta encuadrando más cerrado; efectos sin escuchar y sin chisporroteo de lámpara ni brillo del ángel.
+- **Decisiones tomadas:** 47,2 s (1416 cuadros) sin recortes de texto; una sola voz; citas Mt 1:19 (completa) y Mt 1:20 (fragmento) en RVR1960, con estilo de cita y referencia; frase remate dicha y escrita antes del sting; sin CTA; M18 solo en la sala de hoy y M15 en el relato.
+- **Comprobaciones:** no existe `src/video/episodes/jose/`, así que no hay discrepancias con el guion: crear `story.ts` desde el guion aprobado es tarea del plan. El guion define el gancho (el pesebre de casa y José olvidado en la caja), el puente (match cut de la figura a José en el taller), la imagen de enseñanza (José recibe a María y pone nombre al niño) y la entrada al cierre (la mano pone a José junto a María, bucle). Vocabulario sensible: «avergonzarla delante de todo el pueblo», sin la pena de Dt 22.
+- **Tareas pendientes para el plan:** crear `story.ts`, `shots.ts`, `sound.ts` y la composición; registrar las piezas de HIST-010 en `docs/ASSET-CATALOG.md` (todavía no están); completar el registro de Fish (modelo y plan), que no bloquea el animatic.

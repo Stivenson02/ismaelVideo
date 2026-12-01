@@ -1,6 +1,6 @@
 # HIST-014 — María: «He aquí la sierva del Señor»
 
-**Estado:** `script-approved` (2026-11-27, la persona: «Apruebo todo»). **Aprobado por la persona el 2026-11-27 («Apruebo todo»):** historia, guion v1 y las propuestas de recursos tal como están (incluidas las decisiones razonadas de diseño). Antes: `script-draft` — propuesta, pendiente de aprobación de la persona (2026-11-27). La historia (enfoque) también es una **propuesta** (`story-draft`): la persona pidió generar historia y recursos el mismo día para empezar artes y voz, así que se saltaron las paradas ✋, pero **nada de este documento está aprobado**. Recursos, prompts y voz se prepararon sobre este borrador; si el guion cambia, se ajustan.
+**Estado:** `script-approved` (2026-11-27, la persona: «Apruebo todo»). La historia, el guion v1 y las propuestas de recursos quedaron aprobados el 2026-11-27, incluidas las decisiones razonadas de diseño. Los artes crudos se aprobaron el 2026-11-27; los derivados procesados están en revisión según el registro de [`14-maria-preproduccion.md`](14-maria-preproduccion.md). La voz aún falta generarla y medirla; se ajustarán los tiempos de planos con esos datos reales.
 **Idea original:** `docs/ideas/ecos-de-diciembre.md` («Calendario definitivo», decisión de la persona del 2026-11-27)
 **Pasaje principal:** Lucas 1:26-38, RVR1960 (contraste con Lucas 1:18-20)
 **Objetivo de entrega:** Eco (Reel de Instagram y Short de YouTube). **Se publica el viernes 4 de diciembre de 2026, 5:00 p. m.**; listo el domingo 29 de noviembre.

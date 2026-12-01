@@ -1,0 +1,114 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-013/JUEGO/sprite-s1.png",
+  "generated": "2026-11-30",
+  "canvas": {
+    "width": 627,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 328,
+    "y": 603,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    49,
+    15,
+    607,
+    603
+  ],
+  "base": {
+    "name": "corren",
+    "file": "s1-corren.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "tropieza",
+      "file": "s1-tropieza.png",
+      "key": "key-chroma",
+      "pinnedTo": "corren",
+      "changedVsPrev": 0.5818,
+      "changedVsBase": 0.5818,
+      "bbox": [
+        11,
+        3,
+        617,
+        613
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "burla",
+      "file": "s1-burla.png",
+      "key": "key-chroma",
+      "pinnedTo": "tropieza",
+      "changedVsPrev": 0.5708,
+      "changedVsBase": 0.5725,
+      "bbox": [
+        19,
+        3,
+        617,
+        614
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "triste",
+      "file": "s1-triste.png",
+      "key": "key-chroma",
+      "pinnedTo": "burla",
+      "changedVsPrev": 0.4839,
+      "changedVsBase": 0.5958,
+      "bbox": [
+        14,
+        0,
+        617,
+        615
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 627x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "corren",
+      "tropieza",
+      "burla",
+      "triste"
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-011/PUEC/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 758,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    9,
+    185,
+    503,
+    758
+  ],
+  "base": {
+    "name": "cabizbajos",
+    "file": "s1-cabizbajos.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "levantan",
+      "file": "s1-levantan.png",
+      "key": "key-chroma",
+      "pinnedTo": "cabizbajos",
+      "changedVsPrev": 0.3036,
+      "changedVsBase": 0.2922,
+      "bbox": [
+        0,
+        173,
+        512,
+        767
+      ],
+      "align": {
+        "dx": -0.93,
+        "dy": -1.04,
+        "scale": 1.001,
+        "rotDeg": -0.064,
+        "cc": 0.996
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "miedo",
+      "file": "s1-miedo.png",
+      "key": "key-chroma",
+      "pinnedTo": "levantan",
+      "changedVsPrev": 0.4548,
+      "changedVsBase": 0.4706,
+      "bbox": [
+        0,
+        170,
+        512,
+        768
+      ],
+      "align": {
+        "dx": -1.56,
+        "dy": 0.38,
+        "scale": 0.9993,
+        "rotDeg": 0.112,
+        "cc": 0.9971
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "asombro",
+      "file": "s1-asombro.png",
+      "key": "key-chroma",
+      "pinnedTo": "miedo",
+      "changedVsPrev": 0.2256,
+      "changedVsBase": 0.4788,
+      "bbox": [
+        0,
+        170,
+        512,
+        768
+      ],
+      "align": {
+        "dx": -0.67,
+        "dy": -2.0,
+        "scale": 1.0018,
+        "rotDeg": 0.033,
+        "cc": 0.9964
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "cabizbajos",
+      "levantan",
+      "miedo",
+      "asombro"
+    ]
+  }
+}

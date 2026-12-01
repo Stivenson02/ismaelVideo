@@ -1,0 +1,108 @@
+{
+  "set": "v1",
+  "source": "art-inbox/hist-013/AG2/viento-s1.png",
+  "generated": "2026-11-30",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 254,
+    "y": 759,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    15,
+    17,
+    492,
+    759
+  ],
+  "base": {
+    "name": "viento-1",
+    "file": "v1-viento-1.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "viento-2",
+      "file": "v1-viento-2.png",
+      "key": "key-chroma",
+      "pinnedTo": "viento-1",
+      "changedVsPrev": 0.2385,
+      "changedVsBase": 0.2364,
+      "bbox": [
+        5,
+        56,
+        512,
+        645
+      ],
+      "align": {
+        "dx": -0.34,
+        "dy": -0.07,
+        "scale": 0.9999,
+        "rotDeg": 0.009,
+        "cc": 0.9966
+      },
+      "warnings": []
+    },
+    {
+      "name": "viento-3",
+      "file": "v1-viento-3.png",
+      "key": "key-chroma",
+      "pinnedTo": "viento-2",
+      "changedVsPrev": 0.2065,
+      "changedVsBase": 0.1605,
+      "bbox": [
+        5,
+        83,
+        503,
+        642
+      ],
+      "align": {
+        "dx": 0.39,
+        "dy": -0.47,
+        "scale": 1.0,
+        "rotDeg": -0.022,
+        "cc": 0.9972
+      },
+      "warnings": []
+    },
+    {
+      "name": "viento-4",
+      "file": "v1-viento-4.png",
+      "key": "key-chroma",
+      "pinnedTo": "viento-3",
+      "changedVsPrev": 0.2143,
+      "changedVsBase": 0.1849,
+      "bbox": [
+        2,
+        79,
+        511,
+        768
+      ],
+      "align": {
+        "dx": -0.92,
+        "dy": -0.89,
+        "scale": 1.0004,
+        "rotDeg": 0.054,
+        "cc": 0.9958
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "viento-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "viento-1",
+      "viento-2",
+      "viento-3",
+      "viento-4"
+    ]
+  }
+}

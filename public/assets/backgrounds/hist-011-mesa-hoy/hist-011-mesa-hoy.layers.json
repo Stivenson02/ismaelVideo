@@ -1,0 +1,41 @@
+{
+  "set": "hist-011-mesa-hoy",
+  "source": "art-inbox/hist-011/F4",
+  "generated": "2026-11-27",
+  "size": {
+    "width": 1224,
+    "height": 2176
+  },
+  "layers": [
+    {
+      "file": "hist-011-mesa-hoy-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-011-mesa-hoy-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.711,
+      "align": {
+        "dx": 0.38,
+        "dy": -0.46,
+        "scale": 1.0001,
+        "rotDeg": 0.014,
+        "cc": 0.9992
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.0191
+}

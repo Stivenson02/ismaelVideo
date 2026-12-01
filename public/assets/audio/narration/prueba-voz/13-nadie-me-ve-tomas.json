@@ -1,0 +1,165 @@
+{
+  "prefix": "13-nadie-me-ve",
+  "takes": {
+    "1": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-01-v1.wav",
+          "version": 1,
+          "seconds": 18.36,
+          "savedAt": "2026-11-30T22:02:59.580Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-01-v1.wav"
+    },
+    "2": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-02-v1.wav",
+          "version": 1,
+          "seconds": 28.02,
+          "savedAt": "2026-11-30T22:07:12.687Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-02-v1.wav"
+    },
+    "3": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-03-v1.wav",
+          "version": 1,
+          "seconds": 9,
+          "savedAt": "2026-11-30T22:07:55.113Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-03-v1.wav"
+    },
+    "4": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-04-v1.wav",
+          "version": 1,
+          "seconds": 32.58,
+          "savedAt": "2026-11-30T22:10:34.745Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-04-v1.wav"
+    },
+    "5": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-05-v1.wav",
+          "version": 1,
+          "seconds": 21.48,
+          "savedAt": "2026-11-30T22:12:01.509Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-05-v1.wav"
+    },
+    "6": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-06-v1.wav",
+          "version": 1,
+          "seconds": 16.86,
+          "savedAt": "2026-11-30T22:13:54.552Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-06-v1.wav"
+    },
+    "7": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-07-v1.wav",
+          "version": 1,
+          "seconds": 28.62,
+          "savedAt": "2026-11-30T22:16:17.297Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-07-v1.wav"
+    },
+    "8": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-08-v1.wav",
+          "version": 1,
+          "seconds": 28.08,
+          "savedAt": "2026-11-30T22:18:13.145Z"
+        },
+        {
+          "file": "13-nadie-me-ve-toma-08-v2.wav",
+          "version": 2,
+          "seconds": 26.76,
+          "savedAt": "2026-11-30T22:18:45.375Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-08-v2.wav"
+    },
+    "9": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-09-v1.wav",
+          "version": 1,
+          "seconds": 27.66,
+          "savedAt": "2026-11-30T22:20:18.547Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-09-v1.wav"
+    },
+    "10": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-10-v1.wav",
+          "version": 1,
+          "seconds": 25.92,
+          "savedAt": "2026-11-30T22:21:29.708Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-10-v1.wav"
+    },
+    "11": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-11-v1.wav",
+          "version": 1,
+          "seconds": 22.14,
+          "savedAt": "2026-11-30T22:22:41.138Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-11-v1.wav"
+    },
+    "12": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-12-v1.wav",
+          "version": 1,
+          "seconds": 42.9,
+          "savedAt": "2026-11-30T22:24:23.143Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-12-v1.wav"
+    },
+    "13": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-13-v1.wav",
+          "version": 1,
+          "seconds": 13.44,
+          "savedAt": "2026-11-30T22:24:56.978Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-13-v1.wav"
+    },
+    "14": {
+      "versions": [
+        {
+          "file": "13-nadie-me-ve-toma-14-v1.wav",
+          "version": 1,
+          "seconds": 6.78,
+          "savedAt": "2026-11-30T22:25:18.273Z"
+        }
+      ],
+      "approved": "13-nadie-me-ve-toma-14-v1.wav"
+    }
+  }
+}

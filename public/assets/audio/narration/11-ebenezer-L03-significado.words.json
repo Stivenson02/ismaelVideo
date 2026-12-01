@@ -1,0 +1,56 @@
+{
+  "audio": "public/assets/audio/narration/11-ebenezer-L03-significado.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.534,
+  "fps": 30,
+  "frames": 77,
+  "speechStart": 0.0,
+  "speechEnd": 2.32,
+  "text": "Ebenezer quiere decir Piedra de Ayuda.",
+  "words": [
+    {
+      "word": "Ebenezer",
+      "start": 0.0,
+      "end": 0.56,
+      "from": 0,
+      "to": 17
+    },
+    {
+      "word": "quiere",
+      "start": 0.56,
+      "end": 0.8,
+      "from": 17,
+      "to": 24
+    },
+    {
+      "word": "decir",
+      "start": 0.8,
+      "end": 1.2,
+      "from": 24,
+      "to": 36
+    },
+    {
+      "word": "Piedra",
+      "start": 1.2,
+      "end": 1.82,
+      "from": 36,
+      "to": 55
+    },
+    {
+      "word": "de",
+      "start": 1.82,
+      "end": 1.94,
+      "from": 55,
+      "to": 58
+    },
+    {
+      "word": "Ayuda.",
+      "start": 1.94,
+      "end": 2.32,
+      "from": 58,
+      "to": 70
+    }
+  ],
+  "pauses": []
+}

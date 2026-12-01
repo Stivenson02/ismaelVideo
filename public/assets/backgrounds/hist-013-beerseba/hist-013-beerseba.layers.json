@@ -1,0 +1,42 @@
+{
+  "set": "hist-013-beerseba",
+  "source": "art-inbox/hist-013/FB",
+  "generated": "2026-11-28",
+  "size": {
+    "width": 3072,
+    "height": 2048
+  },
+  "layers": [
+    {
+      "file": "hist-013-beerseba-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-013-beerseba-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.633,
+      "align": {
+        "dx": -1.06,
+        "dy": -0.76,
+        "scale": 1.0005,
+        "rotDeg": 0.004,
+        "cc": 0.9979
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.1133,
+  "note": "l0 opaca forzada en la preproducción: el detector tomó el cielo liso por croma (2026-11-28)"
+}

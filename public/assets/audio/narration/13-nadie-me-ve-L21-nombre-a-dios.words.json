@@ -1,0 +1,133 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L21-nombre-a-dios.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.67,
+  "fps": 30,
+  "frames": 141,
+  "speechStart": 0.0,
+  "speechEnd": 4.2,
+  "text": "Yagar hizo algo que nadie más hacía en toda la Biblia, le puso un nombre a Dios.",
+  "words": [
+    {
+      "word": "Yagar",
+      "start": 0.0,
+      "end": 0.36,
+      "from": 0,
+      "to": 11
+    },
+    {
+      "word": "hizo",
+      "start": 0.36,
+      "end": 0.66,
+      "from": 11,
+      "to": 20
+    },
+    {
+      "word": "algo",
+      "start": 0.66,
+      "end": 0.9,
+      "from": 20,
+      "to": 27
+    },
+    {
+      "word": "que",
+      "start": 0.9,
+      "end": 1.12,
+      "from": 27,
+      "to": 34
+    },
+    {
+      "word": "nadie",
+      "start": 1.12,
+      "end": 1.38,
+      "from": 34,
+      "to": 41
+    },
+    {
+      "word": "más",
+      "start": 1.38,
+      "end": 1.66,
+      "from": 41,
+      "to": 50
+    },
+    {
+      "word": "hacía",
+      "start": 1.66,
+      "end": 1.88,
+      "from": 50,
+      "to": 56
+    },
+    {
+      "word": "en",
+      "start": 1.88,
+      "end": 2.02,
+      "from": 56,
+      "to": 61
+    },
+    {
+      "word": "toda",
+      "start": 2.02,
+      "end": 2.18,
+      "from": 61,
+      "to": 65
+    },
+    {
+      "word": "la",
+      "start": 2.18,
+      "end": 2.34,
+      "from": 65,
+      "to": 70
+    },
+    {
+      "word": "Biblia,",
+      "start": 2.34,
+      "end": 3.04,
+      "from": 70,
+      "to": 91
+    },
+    {
+      "word": "le",
+      "start": 3.14,
+      "end": 3.26,
+      "from": 94,
+      "to": 98
+    },
+    {
+      "word": "puso",
+      "start": 3.26,
+      "end": 3.54,
+      "from": 98,
+      "to": 106
+    },
+    {
+      "word": "un",
+      "start": 3.54,
+      "end": 3.66,
+      "from": 106,
+      "to": 110
+    },
+    {
+      "word": "nombre",
+      "start": 3.66,
+      "end": 3.94,
+      "from": 110,
+      "to": 118
+    },
+    {
+      "word": "a",
+      "start": 3.94,
+      "end": 4.08,
+      "from": 118,
+      "to": 122
+    },
+    {
+      "word": "Dios.",
+      "start": 4.08,
+      "end": 4.2,
+      "from": 122,
+      "to": 126
+    }
+  ],
+  "pauses": []
+}

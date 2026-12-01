@@ -1,0 +1,112 @@
+{
+  "audio": "public/assets/audio/narration/09-familia-L13-remate.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.467,
+  "fps": 30,
+  "frames": 135,
+  "speechStart": 0.0,
+  "speechEnd": 4.24,
+  "text": "Jesús no nació en una familia perfecta, nació para familias como la tuya.",
+  "words": [
+    {
+      "word": "Jesús",
+      "start": 0.0,
+      "end": 0.28,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "no",
+      "start": 0.28,
+      "end": 0.56,
+      "from": 8,
+      "to": 17
+    },
+    {
+      "word": "nació",
+      "start": 0.56,
+      "end": 0.88,
+      "from": 17,
+      "to": 26
+    },
+    {
+      "word": "en",
+      "start": 0.88,
+      "end": 0.96,
+      "from": 26,
+      "to": 29
+    },
+    {
+      "word": "una",
+      "start": 0.96,
+      "end": 1.1,
+      "from": 29,
+      "to": 33
+    },
+    {
+      "word": "familia",
+      "start": 1.1,
+      "end": 1.42,
+      "from": 33,
+      "to": 43
+    },
+    {
+      "word": "perfecta,",
+      "start": 1.42,
+      "end": 2.1,
+      "from": 43,
+      "to": 63
+    },
+    {
+      "word": "nació",
+      "start": 2.54,
+      "end": 2.88,
+      "from": 76,
+      "to": 86
+    },
+    {
+      "word": "para",
+      "start": 2.88,
+      "end": 3.06,
+      "from": 86,
+      "to": 92
+    },
+    {
+      "word": "familias",
+      "start": 3.06,
+      "end": 3.58,
+      "from": 92,
+      "to": 107
+    },
+    {
+      "word": "como",
+      "start": 3.58,
+      "end": 3.76,
+      "from": 107,
+      "to": 113
+    },
+    {
+      "word": "la",
+      "start": 3.76,
+      "end": 3.88,
+      "from": 113,
+      "to": 116
+    },
+    {
+      "word": "tuya.",
+      "start": 3.88,
+      "end": 4.24,
+      "from": 116,
+      "to": 127
+    }
+  ],
+  "pauses": [
+    {
+      "after": "perfecta,",
+      "start": 2.1,
+      "end": 2.54,
+      "dur": 0.44
+    }
+  ]
+}

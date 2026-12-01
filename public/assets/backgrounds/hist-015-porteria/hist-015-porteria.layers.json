@@ -1,0 +1,56 @@
+{
+  "set": "hist-015-porteria",
+  "source": "art-inbox/hist-015/FV",
+  "generated": "2026-11-27",
+  "size": {
+    "width": 1440,
+    "height": 2560
+  },
+  "layers": [
+    {
+      "file": "hist-015-porteria-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-015-porteria-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.695,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-015-porteria-l2.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.316,
+      "align": {
+        "dx": -4.3,
+        "dy": -0.39,
+        "scale": 0.9981,
+        "rotDeg": -0.009,
+        "cc": 0.9988
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.0244
+}

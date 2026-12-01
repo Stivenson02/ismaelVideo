@@ -1,0 +1,140 @@
+{
+  "audio": "public/assets/audio/narration/09-familia-L02-puente.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.773,
+  "fps": 30,
+  "frames": 174,
+  "speechStart": 0.0,
+  "speechEnd": 5.5,
+  "text": "Mateo hizo lo contrario, abrió su evangelio con la familia de Jesús y no recortó a nadie.",
+  "words": [
+    {
+      "word": "Mateo",
+      "start": 0.0,
+      "end": 0.46,
+      "from": 0,
+      "to": 14
+    },
+    {
+      "word": "hizo",
+      "start": 0.46,
+      "end": 0.6,
+      "from": 14,
+      "to": 18
+    },
+    {
+      "word": "lo",
+      "start": 0.6,
+      "end": 0.74,
+      "from": 18,
+      "to": 22
+    },
+    {
+      "word": "contrario,",
+      "start": 0.74,
+      "end": 1.06,
+      "from": 22,
+      "to": 32
+    },
+    {
+      "word": "abrió",
+      "start": 1.74,
+      "end": 2.08,
+      "from": 52,
+      "to": 62
+    },
+    {
+      "word": "su",
+      "start": 2.08,
+      "end": 2.2,
+      "from": 62,
+      "to": 66
+    },
+    {
+      "word": "evangelio",
+      "start": 2.2,
+      "end": 2.72,
+      "from": 66,
+      "to": 82
+    },
+    {
+      "word": "con",
+      "start": 2.72,
+      "end": 2.82,
+      "from": 82,
+      "to": 85
+    },
+    {
+      "word": "la",
+      "start": 2.82,
+      "end": 2.94,
+      "from": 85,
+      "to": 88
+    },
+    {
+      "word": "familia",
+      "start": 2.94,
+      "end": 3.26,
+      "from": 88,
+      "to": 98
+    },
+    {
+      "word": "de",
+      "start": 3.26,
+      "end": 3.42,
+      "from": 98,
+      "to": 103
+    },
+    {
+      "word": "Jesús",
+      "start": 3.42,
+      "end": 3.78,
+      "from": 103,
+      "to": 113
+    },
+    {
+      "word": "y",
+      "start": 3.78,
+      "end": 4.46,
+      "from": 113,
+      "to": 134
+    },
+    {
+      "word": "no",
+      "start": 4.46,
+      "end": 4.64,
+      "from": 134,
+      "to": 139
+    },
+    {
+      "word": "recortó",
+      "start": 4.64,
+      "end": 5.16,
+      "from": 139,
+      "to": 155
+    },
+    {
+      "word": "a",
+      "start": 5.16,
+      "end": 5.24,
+      "from": 155,
+      "to": 157
+    },
+    {
+      "word": "nadie.",
+      "start": 5.24,
+      "end": 5.5,
+      "from": 157,
+      "to": 165
+    }
+  ],
+  "pauses": [
+    {
+      "after": "contrario,",
+      "start": 1.06,
+      "end": 1.74,
+      "dur": 0.68
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "set": "s3",
+  "source": "art-inbox/hist-013/AG2/sprite-s3.png",
+  "generated": "2026-11-28",
+  "canvas": {
+    "width": 418,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 200,
+    "y": 605,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    0,
+    24,
+    399,
+    605
+  ],
+  "base": {
+    "name": "manos",
+    "file": "s3-manos.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "alza",
+      "file": "s3-alza.png",
+      "key": "key-chroma",
+      "pinnedTo": "manos",
+      "changedVsPrev": 0.4079,
+      "changedVsBase": 0.4043,
+      "bbox": [
+        0,
+        13,
+        388,
+        544
+      ],
+      "align": {
+        "dx": -0.38,
+        "dy": 0.99,
+        "scale": 0.9993,
+        "rotDeg": 0.064,
+        "cc": 0.9928
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "escucha",
+      "file": "s3-escucha.png",
+      "key": "key-chroma",
+      "pinnedTo": "alza",
+      "changedVsPrev": 0.2345,
+      "changedVsBase": 0.4091,
+      "bbox": [
+        0,
+        13,
+        392,
+        544
+      ],
+      "align": {
+        "dx": -0.3,
+        "dy": 0.62,
+        "scale": 1.0001,
+        "rotDeg": 0.039,
+        "cc": 0.9928
+      },
+      "warnings": []
+    },
+    {
+      "name": "parpadeo",
+      "file": "s3-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "escucha",
+      "changedVsPrev": 0.0617,
+      "changedVsBase": 0.4091,
+      "bbox": [
+        0,
+        13,
+        392,
+        544
+      ],
+      "align": {
+        "dx": 0.95,
+        "dy": 0.84,
+        "scale": 0.9987,
+        "rotDeg": 0.032,
+        "cc": 0.9957
+      },
+      "warnings": []
+    },
+    {
+      "name": "gira",
+      "file": "s3-gira.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.3012,
+      "changedVsBase": 0.4049,
+      "bbox": [
+        0,
+        14,
+        389,
+        544
+      ],
+      "align": {
+        "dx": 0.17,
+        "dy": 0.4,
+        "scale": 1.0001,
+        "rotDeg": 0.006,
+        "cc": 0.9932
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "asombro",
+      "file": "s3-asombro.png",
+      "key": "key-chroma",
+      "pinnedTo": "gira",
+      "changedVsPrev": 0.825,
+      "changedVsBase": 0.8304,
+      "bbox": [
+        0,
+        13,
+        418,
+        627
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 418x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s3.png",
+    "grid": "3x2",
+    "frames": [
+      "manos",
+      "alza",
+      "escucha",
+      "parpadeo",
+      "gira",
+      "asombro"
+    ]
+  }
+}

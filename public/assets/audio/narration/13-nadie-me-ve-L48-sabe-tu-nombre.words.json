@@ -1,0 +1,161 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L48-sabe-tu-nombre.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 7.68,
+  "fps": 30,
+  "frames": 231,
+  "speechStart": 0.0,
+  "speechEnd": 7.22,
+  "text": "Pero el dios de Agar no mira tareas ni orillas de la foto, mira personas y sabe cómo te llamas.",
+  "words": [
+    {
+      "word": "Pero",
+      "start": 0.0,
+      "end": 0.5,
+      "from": 0,
+      "to": 15
+    },
+    {
+      "word": "el",
+      "start": 0.5,
+      "end": 0.66,
+      "from": 15,
+      "to": 20
+    },
+    {
+      "word": "dios",
+      "start": 0.66,
+      "end": 0.92,
+      "from": 20,
+      "to": 28
+    },
+    {
+      "word": "de",
+      "start": 0.92,
+      "end": 1.04,
+      "from": 28,
+      "to": 31
+    },
+    {
+      "word": "Agar",
+      "start": 1.04,
+      "end": 1.36,
+      "from": 31,
+      "to": 41
+    },
+    {
+      "word": "no",
+      "start": 1.36,
+      "end": 1.84,
+      "from": 41,
+      "to": 55
+    },
+    {
+      "word": "mira",
+      "start": 1.84,
+      "end": 2.0,
+      "from": 55,
+      "to": 60
+    },
+    {
+      "word": "tareas",
+      "start": 2.0,
+      "end": 2.48,
+      "from": 60,
+      "to": 74
+    },
+    {
+      "word": "ni",
+      "start": 2.48,
+      "end": 3.02,
+      "from": 74,
+      "to": 91
+    },
+    {
+      "word": "orillas",
+      "start": 3.02,
+      "end": 3.26,
+      "from": 91,
+      "to": 98
+    },
+    {
+      "word": "de",
+      "start": 3.26,
+      "end": 3.38,
+      "from": 98,
+      "to": 101
+    },
+    {
+      "word": "la",
+      "start": 3.38,
+      "end": 3.48,
+      "from": 101,
+      "to": 104
+    },
+    {
+      "word": "foto,",
+      "start": 3.48,
+      "end": 3.76,
+      "from": 104,
+      "to": 113
+    },
+    {
+      "word": "mira",
+      "start": 4.5,
+      "end": 4.82,
+      "from": 135,
+      "to": 145
+    },
+    {
+      "word": "personas",
+      "start": 4.82,
+      "end": 5.38,
+      "from": 145,
+      "to": 161
+    },
+    {
+      "word": "y",
+      "start": 5.38,
+      "end": 6.24,
+      "from": 161,
+      "to": 187
+    },
+    {
+      "word": "sabe",
+      "start": 6.24,
+      "end": 6.44,
+      "from": 187,
+      "to": 193
+    },
+    {
+      "word": "cómo",
+      "start": 6.44,
+      "end": 6.74,
+      "from": 193,
+      "to": 202
+    },
+    {
+      "word": "te",
+      "start": 6.74,
+      "end": 6.88,
+      "from": 202,
+      "to": 206
+    },
+    {
+      "word": "llamas.",
+      "start": 6.88,
+      "end": 7.22,
+      "from": 206,
+      "to": 217
+    }
+  ],
+  "pauses": [
+    {
+      "after": "foto,",
+      "start": 3.76,
+      "end": 4.5,
+      "dur": 0.74
+    }
+  ]
+}

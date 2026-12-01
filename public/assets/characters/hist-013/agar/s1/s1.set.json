@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-013/AG/sprite-s1.png",
+  "generated": "2026-11-28",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 757,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    9,
+    40,
+    502,
+    757
+  ],
+  "base": {
+    "name": "abajo",
+    "file": "s1-abajo.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "s1-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "abajo",
+      "changedVsPrev": 0.0068,
+      "changedVsBase": 0.0068,
+      "bbox": [
+        262,
+        168,
+        362,
+        208
+      ],
+      "align": {
+        "dx": -0.31,
+        "dy": 0.18,
+        "scale": 1.0,
+        "rotDeg": -0.025,
+        "cc": 0.9994
+      },
+      "warnings": []
+    },
+    {
+      "name": "reojo",
+      "file": "s1-reojo.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.1967,
+      "changedVsBase": 0.1948,
+      "bbox": [
+        0,
+        27,
+        387,
+        403
+      ],
+      "align": {
+        "dx": 0.16,
+        "dy": -0.37,
+        "scale": 1.0002,
+        "rotDeg": 0.002,
+        "cc": 0.9994
+      },
+      "warnings": []
+    },
+    {
+      "name": "herida",
+      "file": "s1-herida.png",
+      "key": "key-chroma",
+      "pinnedTo": "reojo",
+      "changedVsPrev": 0.1966,
+      "changedVsBase": 0.0828,
+      "bbox": [
+        209,
+        43,
+        387,
+        355
+      ],
+      "align": {
+        "dx": -0.05,
+        "dy": -0.15,
+        "scale": 1.0,
+        "rotDeg": -0.003,
+        "cc": 0.9992
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "abajo",
+      "parpadeo",
+      "reojo",
+      "herida"
+    ]
+  }
+}

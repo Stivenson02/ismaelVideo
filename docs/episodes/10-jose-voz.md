@@ -117,10 +117,10 @@ No recortar las citas (L05, L07) ni la frase remate (L11).
 
 | Dato | Valor |
 |---|---|
-| Voz de Fish (nombre y enlace o ID) | (por completar; propuesta: Joss, como HIST-004) |
+| Voz de Fish (nombre y enlace o ID) | Joss (la misma de HIST-004, 008 y 009), en los 11 audios |
 | Voz para las citas | La misma voz narradora (modo narrador) |
 | Modelo / ajustes | (por completar) |
-| Fecha de generación | (por completar) |
+| Fecha de generación | 2026-11-27 (18:18–18:20), movidos a `public/assets/audio/narration/10-jose-L01…L11`. **Medida: 41,1 s de audio con silencios** (`.words.json` junto a cada audio). Los 11 dicen su frase. **Revisar L07 (cita Mt 1:20):** dura 1,64 s, más rápida que el resto (~255 palabras por minuto frente a ~215), aunque el guion la pide lenta; además la transcripción oyó «María a tu mujer» (puede ser la «-a» final de «María» partida). Si al escucharla suena apurada o con una «a» de más, regenerarla más lenta |
 | Plan / cuenta (gratis o pago) | (por completar) |
 | ¿Permite uso comercial? | Decisión de la persona (2026-11-20): da por resuelto el permiso de las voces públicas de Fish que usa. Queda anotado el riesgo (ver `public/assets/audio/README.md`), sin bloquear la entrega. El copy declara que el contenido se hizo con IA. |
 
@@ -133,3 +133,26 @@ python tools/ismv_prep.py voz public/assets/audio/narration/10-jose-L*.mp3
 ```
 
 Eso deja un `.words.json` junto a cada audio, con el inicio y fin de cada palabra. Con esos tiempos se arma la hoja de animación en `10-jose-preproduccion.md`. El texto de los subtítulos sale de este guion, no de la transcripción automática.
+
+## L07: regenerar más lenta (2026-11-27)
+
+La persona notó que la cita L07 se oye muy rápida. La segunda toma (18:27) salió igual de rápida: 1,66 s para 7 palabras, frente a 1,64 s de la primera. Se guardó en `art-inbox/hist-010/_voz-descartada/10-jose-L07-toma-2-rapida.mp3`. Hasta que llegue la nueva, queda la primera toma en su lugar.
+
+**Cómo pedirle a Fish que vaya más despacio sin cambiar ninguna palabra de la cita:** pegar este texto, con pausas marcadas solo para Fish. En pantalla la cita sigue igual: «no temas recibir a María tu mujer».
+
+```text
+No temas… recibir a María… tu mujer.
+```
+
+- **Meta:** de 2,5 a 3 s de voz, con calma y calidez, como un consuelo.
+- **Si Fish sigue rápido:** bajar la velocidad solo en esta línea (por ejemplo, 0,85). Es la única excepción a «mismos ajustes en todos», y se permite porque las citas van más lentas.
+- **Opción más larga (cambia el guion):** la cita completa del ángel en RVR1960, «José hijo de David, no temas recibir a María tu mujer» (Mt 1:20). Suma 4 palabras y casi 1 s. Hay que aprobarla, porque cambia el texto en pantalla.
+
+```text
+José hijo de David… no temas recibir a María… tu mujer.
+```
+
+Nombre del archivo: `10-jose-L07-cita-mt-1-20.mp3`. Basta con dejarlo en Descargas.
+
+**Resuelto (2026-11-27, 18:41):** tercera toma con las pausas de Fish («No temas… recibir a María… tu mujer.»): 2,85 s de archivo, **2,5 s de voz** con pausas de 0,44 s y 0,52 s. Ya está en `10-jose-L07-cita-mt-1-20.mp3` y su `.words.json` está actualizado. La transcripción oye «recibirá María» porque la «a» se une a la palabra anterior al hablar; no es un error del audio. Las dos tomas rápidas quedaron en `art-inbox/hist-010/_voz-descartada/`. El total de la voz de HIST-010 pasa a ~42 s.
+

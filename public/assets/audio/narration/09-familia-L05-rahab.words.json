@@ -1,0 +1,84 @@
+{
+  "audio": "public/assets/audio/narration/09-familia-L05-rahab.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.736,
+  "fps": 30,
+  "frames": 113,
+  "speechStart": 0.0,
+  "speechEnd": 3.48,
+  "text": "RAAB, una extranjera de Jericó a la que todos señalaban.",
+  "words": [
+    {
+      "word": "RAAB,",
+      "start": 0.0,
+      "end": 0.54,
+      "from": 0,
+      "to": 16
+    },
+    {
+      "word": "una",
+      "start": 0.84,
+      "end": 1.0,
+      "from": 25,
+      "to": 30
+    },
+    {
+      "word": "extranjera",
+      "start": 1.0,
+      "end": 1.62,
+      "from": 30,
+      "to": 49
+    },
+    {
+      "word": "de",
+      "start": 1.62,
+      "end": 1.74,
+      "from": 49,
+      "to": 52
+    },
+    {
+      "word": "Jericó",
+      "start": 1.74,
+      "end": 2.2,
+      "from": 52,
+      "to": 66
+    },
+    {
+      "word": "a",
+      "start": 2.2,
+      "end": 2.34,
+      "from": 66,
+      "to": 70
+    },
+    {
+      "word": "la",
+      "start": 2.34,
+      "end": 2.38,
+      "from": 70,
+      "to": 71
+    },
+    {
+      "word": "que",
+      "start": 2.38,
+      "end": 2.54,
+      "from": 71,
+      "to": 76
+    },
+    {
+      "word": "todos",
+      "start": 2.54,
+      "end": 2.82,
+      "from": 76,
+      "to": 85
+    },
+    {
+      "word": "señalaban.",
+      "start": 2.82,
+      "end": 3.48,
+      "from": 85,
+      "to": 104
+    }
+  ],
+  "pauses": []
+}

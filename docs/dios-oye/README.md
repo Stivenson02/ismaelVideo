@@ -35,7 +35,8 @@ Señal del canal propio: el Short que más vistas tuvo es el de Agar, que parte 
 | Código | `HIST-###`, para usar el flujo y las skills de siempre |
 | Calendario | Los 12 episodios de §7, desde el 12 de enero de 2027 |
 | Producción | Los domingos, en tanda, con videos de adelanto en local y programados |
-| Protagonistas | **Dos personajes fijos del presente, Camila y Sebastián**, que viven su propio mundo y se turnan por capítulo (2026-11-27). Fichas, prompts e inventario en [`PERSONAJES.md`](PERSONAJES.md) |
+| Protagonistas | **Dos personajes fijos del presente, Iris y Franco**, que viven su propio mundo y se turnan por capítulo (2026-11-27). Fichas, prompts e inventario en [`PERSONAJES.md`](PERSONAJES.md); el porqué de los nombres en [`NOMBRES.md`](NOMBRES.md) |
+| Portadas | Plantilla fija para YouTube y para la app (2026-11-27), en [`PORTADAS.md`](PORTADAS.md) |
 
 Pendientes que se resuelven con el piloto: la voz de Fish (probar 2 o 3 voces con el gancho del Cap 1), la aprobación de los dos protagonistas ([`PERSONAJES.md`](PERSONAJES.md)) y la hora de publicación (cuando Studio muestre las horas del público).
 
@@ -58,7 +59,7 @@ Pendientes que se resuelven con el piloto: la voz de Fish (probar 2 o 3 voces co
 | Para estos días | 6:15–6:45 | La app: el plan de lectura con los pasajes del episodio (§6) |
 | Frase remate y cierre | 6:45–7:10 | Una frase, dicha y en pantalla; «Dios oye», como firma del programa; y el sting de marca de Ismael |
 
-Los tiempos son una guía; la duración la fija el texto, a unas 140 palabras por minuto. Lo que se repite en todos los episodios es el gancho, «Para estos días» y el cierre.
+Los tiempos son una guía; la duración la fija el texto. **Ritmo medido de la persona, que narra con su voz (HIST-013, 2026-11-30): unas 165 palabras por minuto**, no 140. Para 6–9 min el guion necesita **unas 1000–1400 palabras habladas** (Cap 1 tenía 756 y quedó en 5:29). La persona pidió contar y explicar un poco más en los próximos (2026-11-30): más contexto del pasaje, más detalle de la escena y del presente, sin añadir hechos al texto bíblico ni rellenar. Lo que se repite en todos los episodios es el gancho, «Para estos días» y el cierre.
 
 ## 3. Reglas del contenido
 
@@ -82,20 +83,19 @@ Lienzo de **1920 × 1080**, 30 fps, MP4 H.264. Es el único programa horizontal;
 **Por qué:** en un video vertical, YouTube cambia la miniatura por un cuadro 4:5 que elige del video en el inicio, explorar y suscripciones (comprobado el 2026-11-24, `docs/youtube/FORMATO.md`). En horizontal, la miniatura propia se ve en todas partes. Además, el video llena el televisor y el computador, entra en los recomendados junto a otros videos largos y es el formato de la competencia.
 
 **Cómo se hace sin duplicar trabajo:**
-- **Dos cortes desde las mismas capas.** Los fondos se piden anchos y la acción principal va en el centro, para sacar el Eco vertical de la historia bíblica sin arte nuevo. Ese Eco se publica un viernes, porque es una historia bíblica corta.
+- **Sin Eco vertical** (decisión de la persona, 2026-12-01): de Dios oye no se saca Eco; el capítulo se anuncia en Instagram con el carrusel. Los fondos se siguen pidiendo anchos y con la acción en el centro, por el recorrido de cámara en 16:9.
 - **La app:** como su pantalla es vertical, aparece en un celular a un lado del cuadro, y el pasaje en texto grande al otro lado.
 - **Subtítulos** abajo y centrados, sin tapar caras.
-- **Miniatura** de 1280 × 720 con el dolor escrito en grande.
+- **Portadas con plantilla fija** ([`PORTADAS.md`](PORTADAS.md)): miniatura de YouTube de 1280 × 720 y portada de la app de 1920 × 1080 con zona segura 3:4. El arte es del protagonista o del relato bíblico; la estructura (el dolor entre comillas a la derecha, la onda de sonido, el haz de luz) no cambia, para que no se confunda con Hilos ni con Ecos.
 
 **Short o video normal (regla de YouTube, lección de HIST-006 del 2026-11-27).** YouTube clasifica como Short todo video **vertical o cuadrado de hasta 3:00** ([ayuda](https://support.google.com/youtube/answer/15424877)). El capítulo 2 de Los Hilos de Dios, vertical y de 2:52, se cargó como Short y hubo que alargarlo y volver a subirlo; con 3:03,94 la persona usuaria lo subió y quedó como video normal. Un Short ya subido no se puede convertir. Para Dios oye:
-- **El episodio es 16:9 y dura de 6 a 9 min.** La regla solo cubre videos verticales o cuadrados, así que el formato y la duración lo protegen. **Nunca se exporta vertical ni cuadrado**, y el corte vertical del Eco nunca se sube como si fuera el episodio.
-- **El Eco vertical sí es un Short a propósito:** vertical y de menos de un minuto. Es el único corte de Dios oye que debe salir como Short.
-- **Al cerrar cada episodio**, `$ismv-cerrar` mide el MP4 y lo anota en la entrega: tamaño del lienzo, duración y cómo lo tratará YouTube (episodio: video normal; Eco: Short).
+- **El episodio es 16:9 y dura de 6 a 9 min.** La regla solo cubre videos verticales o cuadrados, así que el formato y la duración lo protegen. **Nunca se exporta vertical ni cuadrado.**
+- **Al cerrar cada episodio**, `$ismv-cerrar` mide el MP4 y lo anota en la entrega: tamaño del lienzo, duración y cómo lo tratará YouTube (video normal).
 - **Al subir:** quien publica confirma en YouTube Studio que el episodio quedó como video normal y el Eco como Short. Si alguno no, se avisa antes de volver a subir.
 
 ## 6. Arte
 
-- **El presente: dos protagonistas fijos** (decisión de la persona usuaria, 2026-11-27), **Camila y Sebastián**. Son dos personas que viven su propio mundo y no se conocen. Los dolores les pasan a los dos, cada uno a su manera, y cada capítulo lo cuenta desde uno de ellos: se turnan (Camila en los impares, Sebastián en los pares), sin repartir los temas por género. Se les ve de espaldas o en penumbra, nunca la cara de frente, para que cualquiera se identifique. Cada uno tiene su cuarto. **Su única fuente de diseño es [`PERSONAJES.md`](PERSONAJES.md)**: fichas fijas, plantillas de prompts, quién protagoniza cada capítulo y el inventario de lo que ya existe de cada uno. Todo prompt nuevo de ellos copia de ahí la ficha y adjunta su base aprobada.
+- **El presente: dos protagonistas fijos** (decisión de la persona usuaria, 2026-11-27), **Iris y Franco**. Son dos personas que viven su propio mundo y no se conocen. Los dolores les pasan a los dos, cada uno a su manera, y cada capítulo lo cuenta desde uno de ellos: se turnan (Iris en los impares, Franco en los pares), sin repartir los temas por género. Se les ve de espaldas o en penumbra, nunca la cara de frente, para que cualquiera se identifique. Cada uno tiene su cuarto. **Su única fuente de diseño es [`PERSONAJES.md`](PERSONAJES.md)**: fichas fijas, plantillas de prompts, quién protagoniza cada capítulo y el inventario de lo que ya existe de cada uno. Todo prompt nuevo de ellos copia de ahí la ficha y adjunta su base aprobada.
 - **Las historias bíblicas:** con el método de capas y sprites de los Ecos (`docs/DIRECCION-VISUAL.md`). Cuando el relato ya se contó en un Ecos, **se reutilizan sus artes**, ensanchando el fondo si hace falta.
 
 ## 7. La app de Ismael
@@ -143,5 +143,7 @@ El protagonista del presente de cada capítulo está en [`PERSONAJES.md`](PERSON
 | Cómo lo trata YouTube | **Short** (vertical y corto) | Video normal: debe durar **más de 3:00** (3:03 o más) | Video normal: debe durar **más de 3:00** | Video normal (6–9 min) | **Video normal**: es 16:9 y dura 6–9 min |
 
 ## 10. Flujo
+
+**Redes (aprobado el 2026-12-01):** cada capítulo se anuncia en Instagram con un **carrusel de 8 láminas** con el estilo «la onda que se completa». La última invita a seguir la cuenta y a descargar la app, con Iris o Franco en una pose nueva cada vez. La portada de la app con arte vertical propio sigue en propuesta. Formato en [`../redes/CARRUSELES.md`](../redes/CARRUSELES.md); ejemplo del Cap 1 en [`nadie-me-ve-redes.md`](nadie-me-ve-redes.md). `$ismv-cerrar` lo entrega en `docs/dios-oye/<slug>-redes.md`.
 
 El mismo de todos los videos (`docs/FLUJO-DE-TRABAJO.md`): `$ismv-historia` → `$ismv-guion` → `$ismv-recursos` → `$ismv-artes` → `$ismv-preproduccion` → `$ismv-preparar` → `$ismv-plan` → `$ismv-ejecute` → `$ismv-revision` → `$ismv-cerrar`. `ismv-historia`, `ismv-guion` e `ismv-recursos` tienen una sección «Dios oye» con lo que cambia; las demás etapas funcionan igual, con el lienzo de 1920 × 1080. Las composiciones van en `src/video/dios-oye/<slug>/` y los MP4 en `public/videos/ismael-###-<slug>-*.mp4`.

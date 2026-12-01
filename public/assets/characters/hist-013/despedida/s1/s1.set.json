@@ -1,0 +1,117 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-013/DESP/sprite-s1.png",
+  "generated": "2026-11-28",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 255,
+    "y": 759,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    5,
+    87,
+    505,
+    759
+  ],
+  "base": {
+    "name": "sostiene",
+    "file": "s1-sostiene.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "hombro",
+      "file": "s1-hombro.png",
+      "key": "key-chroma",
+      "pinnedTo": "sostiene",
+      "changedVsPrev": 0.7877,
+      "changedVsBase": 0.7872,
+      "bbox": [
+        0,
+        83,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "miran",
+      "file": "s1-miran.png",
+      "key": "key-chroma",
+      "pinnedTo": "hombro",
+      "changedVsPrev": 0.7786,
+      "changedVsBase": 0.746,
+      "bbox": [
+        0,
+        82,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "se-va",
+      "file": "s1-se-va.png",
+      "key": "key-chroma",
+      "pinnedTo": "miran",
+      "changedVsPrev": 0.6569,
+      "changedVsBase": 0.7736,
+      "bbox": [
+        0,
+        82,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "sostiene",
+      "hombro",
+      "miran",
+      "se-va"
+    ]
+  }
+}

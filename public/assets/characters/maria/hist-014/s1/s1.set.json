@@ -1,0 +1,112 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-014/MARIA/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 268,
+    "y": 760,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    39,
+    19,
+    496,
+    760
+  ],
+  "base": {
+    "name": "pano",
+    "file": "s1-pano.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "mira",
+      "file": "s1-mira.png",
+      "key": "key-chroma",
+      "pinnedTo": "pano",
+      "changedVsPrev": 0.2057,
+      "changedVsBase": 0.1961,
+      "bbox": [
+        33,
+        9,
+        492,
+        768
+      ],
+      "align": {
+        "dx": 1.76,
+        "dy": -3.35,
+        "scale": 1.0017,
+        "rotDeg": 0.108,
+        "cc": 0.9993
+      },
+      "warnings": []
+    },
+    {
+      "name": "inquieta",
+      "file": "s1-inquieta.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.4289,
+      "changedVsBase": 0.4591,
+      "bbox": [
+        28,
+        1,
+        508,
+        768
+      ],
+      "align": {
+        "dx": 1.92,
+        "dy": 7.06,
+        "scale": 0.9884,
+        "rotDeg": -0.073,
+        "cc": 0.9981
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "inquieta-blink",
+      "file": "s1-inquieta-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "inquieta",
+      "changedVsPrev": 0.3403,
+      "changedVsBase": 0.4666,
+      "bbox": [
+        28,
+        25,
+        510,
+        768
+      ],
+      "align": {
+        "dx": 4.28,
+        "dy": -2.45,
+        "scale": 1.0003,
+        "rotDeg": 0.259,
+        "cc": 0.9951
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "pano",
+      "mira",
+      "inquieta",
+      "inquieta-blink"
+    ]
+  }
+}

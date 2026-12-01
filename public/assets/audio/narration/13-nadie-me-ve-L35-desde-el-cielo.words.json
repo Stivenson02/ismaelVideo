@@ -1,0 +1,133 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L35-desde-el-cielo.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 6.57,
+  "fps": 30,
+  "frames": 198,
+  "speechStart": 0.0,
+  "speechEnd": 6.12,
+  "text": "Y el ángel de Dios llamó a dar desde el cielo, otra vez por su nombre.",
+  "words": [
+    {
+      "word": "Y",
+      "start": 0.0,
+      "end": 0.3,
+      "from": 0,
+      "to": 9
+    },
+    {
+      "word": "el",
+      "start": 0.3,
+      "end": 0.44,
+      "from": 9,
+      "to": 13
+    },
+    {
+      "word": "ángel",
+      "start": 0.44,
+      "end": 0.8,
+      "from": 13,
+      "to": 24
+    },
+    {
+      "word": "de",
+      "start": 0.8,
+      "end": 0.98,
+      "from": 24,
+      "to": 29
+    },
+    {
+      "word": "Dios",
+      "start": 0.98,
+      "end": 1.26,
+      "from": 29,
+      "to": 38
+    },
+    {
+      "word": "llamó",
+      "start": 1.26,
+      "end": 2.02,
+      "from": 38,
+      "to": 61
+    },
+    {
+      "word": "a",
+      "start": 2.02,
+      "end": 2.18,
+      "from": 61,
+      "to": 65
+    },
+    {
+      "word": "dar",
+      "start": 2.18,
+      "end": 2.34,
+      "from": 65,
+      "to": 70
+    },
+    {
+      "word": "desde",
+      "start": 2.34,
+      "end": 2.52,
+      "from": 70,
+      "to": 76
+    },
+    {
+      "word": "el",
+      "start": 2.52,
+      "end": 2.74,
+      "from": 76,
+      "to": 82
+    },
+    {
+      "word": "cielo,",
+      "start": 2.74,
+      "end": 3.06,
+      "from": 82,
+      "to": 92
+    },
+    {
+      "word": "otra",
+      "start": 4.02,
+      "end": 4.3,
+      "from": 121,
+      "to": 129
+    },
+    {
+      "word": "vez",
+      "start": 4.3,
+      "end": 4.7,
+      "from": 129,
+      "to": 141
+    },
+    {
+      "word": "por",
+      "start": 4.7,
+      "end": 5.62,
+      "from": 141,
+      "to": 169
+    },
+    {
+      "word": "su",
+      "start": 5.62,
+      "end": 5.8,
+      "from": 169,
+      "to": 174
+    },
+    {
+      "word": "nombre.",
+      "start": 5.8,
+      "end": 6.12,
+      "from": 174,
+      "to": 184
+    }
+  ],
+  "pauses": [
+    {
+      "after": "cielo,",
+      "start": 3.06,
+      "end": 4.02,
+      "dur": 0.96
+    }
+  ]
+}

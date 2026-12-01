@@ -1,0 +1,108 @@
+{
+  "set": "s2",
+  "source": "art-inbox/hist-015/PAST/sprite-s2-v2.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 1254,
+    "height": 1254
+  },
+  "scale": 2.0,
+  "anchor": {
+    "x": 625,
+    "y": 1192,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    21,
+    169,
+    1229,
+    1192
+  ],
+  "base": {
+    "name": "escuchan",
+    "file": "s2-escuchan.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "asombro",
+      "file": "s2-asombro.png",
+      "key": "key-chroma",
+      "pinnedTo": "escuchan",
+      "changedVsPrev": 0.4093,
+      "changedVsBase": 0.4041,
+      "bbox": [
+        39,
+        156,
+        1249,
+        1203
+      ],
+      "align": {
+        "dx": 4.23,
+        "dy": -1.24,
+        "scale": 0.9975,
+        "rotDeg": 0.085,
+        "cc": 0.9937
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "alegria",
+      "file": "s2-alegria.png",
+      "key": "key-chroma",
+      "pinnedTo": "asombro",
+      "changedVsPrev": 0.2589,
+      "changedVsBase": 0.3954,
+      "bbox": [
+        20,
+        213,
+        1246,
+        1205
+      ],
+      "align": {
+        "dx": 4.3,
+        "dy": -5.23,
+        "scale": 0.9983,
+        "rotDeg": 0.167,
+        "cc": 0.9942
+      },
+      "warnings": []
+    },
+    {
+      "name": "alegria-blink",
+      "file": "s2-alegria-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "alegria",
+      "changedVsPrev": 0.0883,
+      "changedVsBase": 0.4096,
+      "bbox": [
+        20,
+        213,
+        1246,
+        1205
+      ],
+      "align": {
+        "dx": 3.73,
+        "dy": -3.36,
+        "scale": 0.9977,
+        "rotDeg": 0.15,
+        "cc": 0.9941
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [],
+  "sheet": {
+    "file": "sprite-s2-v2.png",
+    "grid": "2x2",
+    "frames": [
+      "escuchan",
+      "asombro",
+      "alegria",
+      "alegria-blink"
+    ]
+  }
+}

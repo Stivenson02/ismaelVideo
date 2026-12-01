@@ -1,0 +1,133 @@
+{
+  "audio": "public/assets/audio/narration/10-jose-L03-conflicto.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.407,
+  "fps": 30,
+  "frames": 163,
+  "speechStart": 0.0,
+  "speechEnd": 5.2,
+  "text": "María estaba comprometida con él y antes de vivir juntos, esperaba un hijo que no era suyo.",
+  "words": [
+    {
+      "word": "María",
+      "start": 0.0,
+      "end": 0.3,
+      "from": 0,
+      "to": 9
+    },
+    {
+      "word": "estaba",
+      "start": 0.3,
+      "end": 0.58,
+      "from": 9,
+      "to": 17
+    },
+    {
+      "word": "comprometida",
+      "start": 0.58,
+      "end": 1.28,
+      "from": 17,
+      "to": 38
+    },
+    {
+      "word": "con",
+      "start": 1.28,
+      "end": 1.46,
+      "from": 38,
+      "to": 44
+    },
+    {
+      "word": "él",
+      "start": 1.46,
+      "end": 1.64,
+      "from": 44,
+      "to": 49
+    },
+    {
+      "word": "y",
+      "start": 1.64,
+      "end": 2.16,
+      "from": 49,
+      "to": 65
+    },
+    {
+      "word": "antes",
+      "start": 2.16,
+      "end": 2.38,
+      "from": 65,
+      "to": 71
+    },
+    {
+      "word": "de",
+      "start": 2.38,
+      "end": 2.5,
+      "from": 71,
+      "to": 75
+    },
+    {
+      "word": "vivir",
+      "start": 2.5,
+      "end": 2.66,
+      "from": 75,
+      "to": 80
+    },
+    {
+      "word": "juntos,",
+      "start": 2.66,
+      "end": 3.12,
+      "from": 80,
+      "to": 94
+    },
+    {
+      "word": "esperaba",
+      "start": 3.4,
+      "end": 3.84,
+      "from": 102,
+      "to": 115
+    },
+    {
+      "word": "un",
+      "start": 3.84,
+      "end": 4.0,
+      "from": 115,
+      "to": 120
+    },
+    {
+      "word": "hijo",
+      "start": 4.0,
+      "end": 4.22,
+      "from": 120,
+      "to": 127
+    },
+    {
+      "word": "que",
+      "start": 4.22,
+      "end": 4.44,
+      "from": 127,
+      "to": 133
+    },
+    {
+      "word": "no",
+      "start": 4.44,
+      "end": 4.66,
+      "from": 133,
+      "to": 140
+    },
+    {
+      "word": "era",
+      "start": 4.66,
+      "end": 4.84,
+      "from": 140,
+      "to": 145
+    },
+    {
+      "word": "suyo.",
+      "start": 4.84,
+      "end": 5.2,
+      "from": 145,
+      "to": 156
+    }
+  ],
+  "pauses": []
+}

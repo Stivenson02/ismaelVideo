@@ -1,0 +1,114 @@
+{
+  "set": "s3",
+  "source": "art-inbox/hist-010/JOSED/sprite-s3.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 627,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 314,
+    "y": 543,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    10,
+    304,
+    618,
+    543
+  ],
+  "base": {
+    "name": "dormido",
+    "file": "s3-dormido.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "abre",
+      "file": "s3-abre.png",
+      "key": "key-chroma",
+      "pinnedTo": "dormido",
+      "changedVsPrev": 0.0483,
+      "changedVsBase": 0.0476,
+      "bbox": [
+        30,
+        284,
+        289,
+        454
+      ],
+      "align": {
+        "dx": 1.08,
+        "dy": -0.35,
+        "scale": 1.0004,
+        "rotDeg": -0.0,
+        "cc": 0.9975
+      },
+      "warnings": []
+    },
+    {
+      "name": "incorpora",
+      "file": "s3-incorpora.png",
+      "key": "key-chroma",
+      "pinnedTo": "abre",
+      "changedVsPrev": 0.3442,
+      "changedVsBase": 0.3408,
+      "bbox": [
+        5,
+        106,
+        620,
+        496
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sentado",
+      "file": "s3-sentado.png",
+      "key": "key-chroma",
+      "pinnedTo": "incorpora",
+      "changedVsPrev": 0.4092,
+      "changedVsBase": 0.3693,
+      "bbox": [
+        5,
+        46,
+        618,
+        502
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 627x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s3.png",
+    "grid": "2x2",
+    "frames": [
+      "dormido",
+      "abre",
+      "incorpora",
+      "sentado"
+    ]
+  }
+}

@@ -129,10 +129,131 @@ Requisitos (una vez): `python -m pip install -r tools/requirements.txt`.
 
 ## 7. Límites conocidos
 
-- Un giro de cabeza o de cuerpo (perfil ↔ frente) no sale de editar la base: requiere otra base, con un corte, un movimiento de cámara o una oclusión que lo cubra.
+- Un giro de cabeza o de cuerpo (perfil ↔ frente) no sale de editar la base: se pide como **hoja de giro** (§8.4), en una sola imagen, o se cubre con un corte, un movimiento de cámara o una oclusión.
 - Cambios de topología (manos que se juntan o se separan, telas que se despliegan) necesitan más cuadros. Los intermedios automáticos solo suavizan desplazamientos pequeños.
 - La estabilización puede "congelar" un cambio sutil deseado, como un párpado que baja un poco, si queda bajo el umbral. Se arregla con un parche de cara o bajando `threshold`.
 - El reescalado con Lanczos no inventa detalle. Para primeros planos, pide la base a mayor resolución desde el generador.
 - En una hoja de sprites, cada cuadro mide una fracción de la imagen (una hoja 2 × 2 de 1024 × 1536 da cuadros de 512 × 768). Amplía la hoja en el generador antes de entregarla, o encuadra ese plano más pequeño en pantalla.
 - Dos hojas de un mismo personaje son generaciones distintas y no coinciden exactamente. El paso de una a otra debe caer en un corte de plano, no en medio de un movimiento continuo.
 - La transcripción de voz puede escribir mal una palabra; los **tiempos** son fiables, pero el texto de los subtítulos sale del guion aprobado, no de la transcripción.
+
+## 8. Movimientos continuos: ciclos y bucles
+
+**Desde 2026-11-30, para todos los programas** (decisión de la persona). Correr, caminar, el pelo o el manto al viento, una llama, el agua que cae o un giro de cuerpo se piden a Codex como **hojas de ciclo**: la misma técnica de las hojas de sprites, con un prompt hecho para que los cuadros se repitan sin salto. El recurso se declara en `$ismv-recursos` (una fila por ciclo, con su plantilla de abajo) y Remotion lo repite el tiempo que dure el plano. El ambiente sin personajes (polvo, arena, calor, destellos) no necesita arte: va en código ([`EFECTOS-DE-AMBIENTE.md`](EFECTOS-DE-AMBIENTE.md)).
+
+### 8.1 Qué técnica para cada movimiento
+
+| Movimiento | Técnica | Hoja | Preproducción | Remotion |
+|---|---|---|---|---|
+| **Correr / caminar** (cuerpo entero) | Ciclo **en el sitio**, de perfil; el avance lo hacen la cámara y `strideKeys` | 6 cuadros, 3 × 2 en 1:1 (o 8 cuadros, 4 × 2 en 3:2, para más suavidad) | `sprites --no-align --no-stabilize` (respeta pies y rebote) | `loopCuts` con `hold` 2 (correr) o 3–4 (caminar) + `strideKeys` + paneo con parallax |
+| **Correr en plano medio** | Mismo ciclo, encuadrado de cintura arriba; el fondo pasa rápido | Igual | Igual | `loopCuts` + `bob` si la hoja no trae rebote + `particles` de arena o polvo |
+| **Pelo, velo o manto al viento** | **Bucle de viento**: el cuerpo y la cara quietos, solo cambia la tela o el pelo | 4 cuadros, 2 × 2 en 2:3, dibujado como bucle (el 4 vuelve hacia el 1) | `sprites` normal (alinea y fija lo que no cambió: el cuerpo queda idéntico) | `loopCuts` con `hold` 3–4 y `dissolve` 2 en la capa (el fundido entre cuadros lo vuelve fluido) |
+| **Gesto + viento a la vez** | La hoja del gesto ya incluye el pelo movido; si no, un bucle de viento como **parche** sobre la pose | — | `set` con `regions` en el pelo | Dos capas con el mismo reloj (`clock0`) |
+| **Giro** (perfil → frente) | **Hoja de giro**: el mismo personaje rotando dentro de una imagen | 4 cuadros (2 × 2) o 6 (3 × 2) | `sprites --no-align` | Se reproduce una vez, `hold` 2–3; el último cuadro se sostiene |
+| **Elemento en bucle** (fuego, humo, cascada, bandera, agua que cae) | Prop en bucle sobre croma | 4–6 cuadros | `sprites --no-align --no-stabilize` | `loopCuts` con `pingpong` si no se dibujó cerrado; luz y `embers` en código |
+| **Animales en ciclo** (aves que vuelan, oveja que camina) | Ciclo pequeño, en plano general | 4 cuadros, 2 × 2 | `sprites --no-align` | `loopCuts` + trayectoria en `x`, `y` |
+| **Tela u objeto colgado que se mece** | Sin arte nuevo: el prop rota sobre su punto de cuelgue | — | — | `rot: sway(...)` |
+
+Reglas de las hojas de ciclo, además de las de §3:
+
+1. **Un ciclo, una hoja.** No se mezcla un ciclo con un gesto en la misma hoja: el gesto va en su hoja y el cambio cae en un corte o en el cuadro de contacto.
+2. **De perfil puro** para correr y caminar: la figura entra y sale del cuadro de lado. Tres cuartos se ve bien en un cuadro quieto, pero en un ciclo los pies patinan.
+3. **Línea de suelo fija:** el pie de apoyo toca la misma altura en todas las celdas. Esa línea es lo que hace que el ciclo no tiemble.
+4. **El último cuadro lleva al primero.** El prompt lo dice con palabras («el cuadro 6 enlaza con el 1 para repetirse sin salto»).
+5. **Amplía ×2 siempre** que el generador lo permita. En una hoja 3 × 2 de 1024 × 1024, cada cuadro mide 341 × 512: sin ampliar, solo sirve para una figura pequeña en plano general.
+6. **QA:** `preview` en bucle (repite los cuadros 3–4 veces). Si se ve un salto al volver al cuadro 1, se regenera la hoja; no se corrige mezclando cuadros de hojas distintas.
+
+### 8.2 Plantilla: ciclo de carrera o caminata
+
+Prompt de generación. Lleva la Dirección común del programa **literal** y la base del personaje adjunta.
+
+```text
+<Dirección común del programa, literal>
+
+Personaje: el de la imagen adjunta; no cambies su diseño. Ficha: <ficha literal del personaje>. Nada verde.
+Hoja de ciclo de <carrera | caminata> de 6 cuadros: cuadrícula de 3 × 2 celdas iguales, leídas de izquierda a derecha y de arriba abajo, cada celda en proporción 2:3. El mismo personaje, a la misma escala, cuerpo entero, de perfil puro, <corriendo | caminando> hacia la <izquierda | derecha> EN EL SITIO (no avanza dentro de la celda). Una línea de suelo invisible a la misma altura en todas las celdas: el pie de apoyo toca exactamente esa línea. La cabeza a la misma altura salvo el rebote natural del paso.
+Cuadros (un paso izquierdo y uno derecho; el 6 enlaza con el 1 para repetirse sin salto):
+1. contacto: el talón <derecho> toca el suelo delante, la pierna <izquierda> atrás; brazos opuestos a las piernas
+2. recepción: la rodilla de apoyo se dobla, el cuerpo baja
+3. paso: la pierna libre pasa junto a la de apoyo, el cuerpo en lo más alto
+4. contacto: el talón <izquierdo> toca el suelo delante (espejo del cuadro 1)
+5. recepción (espejo del 2)
+6. paso (espejo del 3), listo para volver al cuadro 1
+<Ropa y pelo: la túnica y el pelo se mueven con el paso, hacia atrás, de forma continua entre cuadros.>
+<Expresión: la misma en todos los cuadros: …>. Boca cerrada.
+Margen de verde liso entre celdas; nada cruza a otra celda; sin bordes, líneas, números, sombras ni texto. La luz no cambia entre cuadros.
+Fondo: verde liso #00FF00 en toda la imagen, sin sombras, degradados ni suelo. Nada del sujeto es verde.
+Formato: cuadrado 1:1 a la mayor resolución disponible; amplía ×2.
+```
+
+Para correr, el cuadro 3 tiene **los dos pies en el aire** y el torso inclinado hacia adelante; para caminar, siempre hay un pie en el suelo y el torso va erguido.
+
+### 8.3 Plantilla: bucle de viento (pelo, velo, manto)
+
+Prompt de generación con la base adjunta. El cuerpo y la cara no cambian: es lo que permite que la preproducción los fije y solo se mueva la tela.
+
+```text
+<Dirección común del programa, literal>
+
+Personaje: el de la imagen adjunta, en la misma pose, encuadre y escala; no cambies su diseño. Ficha: <ficha literal>. Nada verde.
+Hoja de bucle de viento de 4 cuadros: cuadrícula de 2 × 2 celdas iguales, leídas de izquierda a derecha y de arriba abajo, cada celda en proporción 2:3. En las 4 celdas el cuerpo, la cara, la expresión, las manos y la luz son EXACTAMENTE iguales, en la misma posición. Solo se mueve <el pelo | el velo | el manto | la túnica>, empujado por un viento <suave | fuerte> que viene de la <izquierda | derecha>:
+1. <la tela> ondula hacia <la derecha>, onda abierta
+2. la onda avanza hacia la punta; el borde se levanta un poco
+3. la tela se recoge, onda corta cerca del cuerpo
+4. la onda vuelve a abrirse, lista para enlazar con el cuadro 1 sin salto
+Boca cerrada. Margen de verde liso entre celdas; nada cruza a otra celda; sin bordes, líneas, números ni texto.
+Fondo: verde liso #00FF00 en toda la imagen, sin sombras, degradados ni suelo. Nada del sujeto es verde.
+Formato: vertical 2:3 a la mayor resolución disponible; amplía ×2.
+```
+
+Si la persona ya tiene la hoja de un gesto y quiere viento encima, el bucle se pide **adjuntando esa pose** en lugar de la base, con «la misma pose que la imagen adjunta».
+
+### 8.4 Plantilla: hoja de giro
+
+```text
+<Dirección común del programa, literal>
+
+Personaje: el de la imagen adjunta; no cambies su diseño. Ficha: <ficha literal>. Nada verde.
+Hoja de giro de <4 | 6> cuadros: cuadrícula de <2 × 2 | 3 × 2> celdas iguales, leídas de izquierda a derecha y de arriba abajo, cada celda en proporción 2:3. El mismo personaje, a la misma escala, <medio cuerpo cortado a la altura de la cadera | cuerpo entero con los pies en el mismo lugar>, que gira <la cabeza | todo el cuerpo> de <perfil mirando a la izquierda> a <de frente>:
+1. perfil
+2. tres cuartos de perfil
+3. tres cuartos de frente
+4. de frente, <expresión>
+El eje del cuello queda en el mismo punto de la celda en todos los cuadros. El pelo y la ropa acompañan el giro.
+Boca cerrada. Margen de verde liso entre celdas; nada cruza a otra celda; sin bordes, líneas, números ni texto. La luz no cambia entre cuadros.
+Fondo: verde liso #00FF00 en toda la imagen, sin sombras, degradados ni suelo. Nada del sujeto es verde.
+Formato: <vertical 2:3 | cuadrado 1:1> a la mayor resolución disponible; amplía ×2.
+```
+
+### 8.5 Plantilla: elemento en bucle (fuego, humo, agua, bandera)
+
+```text
+<Dirección común del programa, literal>
+
+Hoja de bucle de <una fogata | humo que sube | un chorro de agua que cae | una bandera de tela> de 6 cuadros: cuadrícula de 3 × 2 celdas iguales, leídas de izquierda a derecha y de arriba abajo. El mismo elemento, del mismo tamaño y con la misma base en el mismo punto de cada celda (<las brasas | el origen del humo | la boca del cántaro | el mástil> no se mueve). Solo cambia la forma de <las llamas | el humo | el agua | la tela>, de forma continua, y el cuadro 6 enlaza con el 1 sin salto.
+Estilo de formas planas, con 2–3 tonos; sin partículas sueltas (las chispas y el polvo se agregan en la animación).
+Margen de verde liso entre celdas; nada cruza a otra celda; sin bordes, líneas, números ni texto.
+Fondo: verde liso #00FF00 en toda la imagen, sin sombras, degradados ni suelo. <Nada del elemento es verde.>
+Formato: cuadrado 1:1 a la mayor resolución disponible; amplía ×2.
+```
+
+Humo blanco o agua clara: si el borde pierde transparencia al recortar el verde, se pide sobre magenta `#FF00FF`.
+
+### 8.6 En Remotion
+
+```ts
+import { loopCuts, spriteArts, strideKeys } from '../../stage/sprites';
+
+// Correr de derecha a izquierda durante 90 cuadros, a 12 fps (hold 2): 6 cuadros = 12 cuadros por ciclo.
+const run = {
+  kind: 'figure', arts: spriteArts(AG_RUN), ease: false,
+  cuts: loopCuts(AG_RUN.frames, 0, 90, { hold: 2 }),
+  x: strideKeys(1500, 0, 90, 260, 12, -1),   // 260 px de zancada por ciclo, en px de pantalla con esta escala
+  y: [[0, 820]], k: [[0, 1.1]],
+} satisfies FigureLayer;
+
+// Pelo al viento sobre la misma figura: mismo reloj, fundido de 2 cuadros entre dibujos.
+const wind = { ...base, arts: spriteArts(AG_WIND), cuts: loopCuts(AG_WIND.frames, 0, 300, { hold: 4 }), dissolve: 2 };
+```
+
+La zancada (`stride`) se ajusta mirando el `preview`: si los pies patinan hacia adelante, sube; si patinan hacia atrás, baja.

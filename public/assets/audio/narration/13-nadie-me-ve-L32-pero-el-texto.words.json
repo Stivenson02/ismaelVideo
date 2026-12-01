@@ -1,0 +1,49 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L32-pero-el-texto.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 1.78,
+  "fps": 30,
+  "frames": 54,
+  "speechStart": 0.0,
+  "speechEnd": 1.58,
+  "text": "Pero el que esto dice",
+  "words": [
+    {
+      "word": "Pero",
+      "start": 0.0,
+      "end": 0.82,
+      "from": 0,
+      "to": 25
+    },
+    {
+      "word": "el",
+      "start": 0.82,
+      "end": 0.96,
+      "from": 25,
+      "to": 29
+    },
+    {
+      "word": "que",
+      "start": 0.96,
+      "end": 1.1,
+      "from": 29,
+      "to": 33
+    },
+    {
+      "word": "esto",
+      "start": 1.1,
+      "end": 1.32,
+      "from": 33,
+      "to": 40
+    },
+    {
+      "word": "dice",
+      "start": 1.32,
+      "end": 1.58,
+      "from": 40,
+      "to": 47
+    }
+  ],
+  "pauses": []
+}

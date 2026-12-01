@@ -1,0 +1,84 @@
+{
+  "audio": "public/assets/audio/narration/09-familia-L03-conflicto.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.396,
+  "fps": 30,
+  "frames": 102,
+  "speechStart": 0.0,
+  "speechEnd": 3.0,
+  "text": "En una lista de padres e hijos aparecen cuatro mujeres.",
+  "words": [
+    {
+      "word": "En",
+      "start": 0.0,
+      "end": 0.18,
+      "from": 0,
+      "to": 5
+    },
+    {
+      "word": "una",
+      "start": 0.18,
+      "end": 0.32,
+      "from": 5,
+      "to": 10
+    },
+    {
+      "word": "lista",
+      "start": 0.32,
+      "end": 0.56,
+      "from": 10,
+      "to": 17
+    },
+    {
+      "word": "de",
+      "start": 0.56,
+      "end": 0.74,
+      "from": 17,
+      "to": 22
+    },
+    {
+      "word": "padres",
+      "start": 0.74,
+      "end": 1.0,
+      "from": 22,
+      "to": 30
+    },
+    {
+      "word": "e",
+      "start": 1.0,
+      "end": 1.22,
+      "from": 30,
+      "to": 37
+    },
+    {
+      "word": "hijos",
+      "start": 1.22,
+      "end": 1.5,
+      "from": 37,
+      "to": 45
+    },
+    {
+      "word": "aparecen",
+      "start": 1.5,
+      "end": 2.32,
+      "from": 45,
+      "to": 70
+    },
+    {
+      "word": "cuatro",
+      "start": 2.32,
+      "end": 2.6,
+      "from": 70,
+      "to": 78
+    },
+    {
+      "word": "mujeres.",
+      "start": 2.6,
+      "end": 3.0,
+      "from": 78,
+      "to": 90
+    }
+  ],
+  "pauses": []
+}

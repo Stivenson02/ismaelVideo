@@ -16,6 +16,15 @@
     "render:zaqueo": "remotion render src/video/index.ts Zaqueo public/videos/ismael-008-zaqueo-review-01.mp4",
     "render:zaqueo-publicacion": "remotion render src/video/index.ts ZaqueoPublicacion public/videos/ismael-008-zaqueo-publicacion.mp4",
     "render:zaqueo-portada": "remotion still src/video/index.ts ZaqueoCover public/assets/social/hist-008/instagram-reel-cover.png",
+    "render:la-familia-de-jesus": "remotion render src/video/index.ts LaFamiliaDeJesus public/videos/ismael-009-la-familia-de-jesus-review-01.mp4",
+    "render:la-familia-de-jesus-publicacion": "remotion render src/video/index.ts LaFamiliaDeJesusPublicacion public/videos/ismael-009-la-familia-de-jesus-publicacion.mp4",
+    "render:la-familia-de-jesus-portada": "remotion still src/video/index.ts LaFamiliaDeJesusCover public/assets/social/hist-009/instagram-reel-cover.png",
+    "render:jose": "remotion render src/video/index.ts Jose public/videos/ismael-010-jose-review-01.mp4",
+    "render:jose-publicacion": "remotion render src/video/index.ts JosePublicacion public/videos/ismael-010-jose-publicacion.mp4",
+    "render:jose-portada": "remotion still src/video/index.ts JoseCover public/assets/social/hist-010/instagram-reel-cover.png",
+    "render:ebenezer": "remotion render src/video/index.ts Ebenezer public/videos/ismael-011-ebenezer-review-02.mp4",
+    "render:ebenezer-publicacion": "remotion render src/video/index.ts EbenezerPublicacion public/videos/ismael-011-ebenezer-publicacion.mp4",
+    "render:ebenezer-portada": "remotion still src/video/index.ts EbenezerCover public/assets/social/hist-011/instagram-reel-cover.png",
     "render:esteban": "remotion render src/video/index.ts EstebanDejeDeSenalar public/videos/ismael-007-esteban-dejar-de-senalar-review-02.mp4",
     "render:esteban-publicacion": "remotion render src/video/index.ts EstebanDejeDeSenalarPublicacion public/videos/ismael-007-esteban-dejar-de-senalar-publicacion.mp4",
     "render:esteban-miniatura": "remotion still src/video/index.ts EstebanDejeDeSenalarMiniatura public/assets/social/hist-007/youtube-miniatura.png",
@@ -23,7 +32,9 @@
     "render:lucia-publicacion": "remotion render src/video/index.ts LuciaDiosNoMeSoltoPublicacion public/videos/ismael-006-lucia-dios-no-me-solto-publicacion.mp4",
     "render:lucia-miniatura": "remotion still src/video/index.ts LuciaDiosNoMeSoltoMiniatura public/assets/social/hist-006/youtube-miniatura.png",
     "render:esteban-eco": "remotion render src/video/index.ts EstebanEco public/videos/ismael-007-esteban-eco-review-01.mp4",
-    "render:esteban-eco-publicacion": "remotion render src/video/index.ts EstebanEcoPublicacion public/videos/ismael-007-esteban-eco-publicacion.mp4"
+    "render:esteban-eco-publicacion": "remotion render src/video/index.ts EstebanEcoPublicacion public/videos/ismael-007-esteban-eco-publicacion.mp4",
+    "render:nadie-me-ve": "remotion render src/video/index.ts DiosOyeNadieMeVe public/videos/ismael-013-nadie-me-ve-review-02.mp4",
+    "render:nadie-me-ve-publicacion": "remotion render src/video/index.ts DiosOyeNadieMeVePublicacion public/videos/ismael-013-nadie-me-ve-publicacion.mp4"
   },
   "dependencies": {
     "@remotion/google-fonts": "4.0.542",

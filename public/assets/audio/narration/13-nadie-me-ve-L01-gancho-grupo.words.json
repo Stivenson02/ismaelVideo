@@ -1,0 +1,175 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L01-gancho-grupo.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 9.3,
+  "fps": 30,
+  "frames": 279,
+  "speechStart": 0.0,
+  "speechEnd": 8.84,
+  "text": "Son las 11 de la noche, el grupo tiene 40 mensajes meos, tú escribiste algo hace dos horas y nadie te respondió.",
+  "words": [
+    {
+      "word": "Son",
+      "start": 0.0,
+      "end": 0.82,
+      "from": 0,
+      "to": 25
+    },
+    {
+      "word": "las",
+      "start": 0.82,
+      "end": 0.96,
+      "from": 25,
+      "to": 29
+    },
+    {
+      "word": "11",
+      "start": 0.96,
+      "end": 1.36,
+      "from": 29,
+      "to": 41
+    },
+    {
+      "word": "de",
+      "start": 1.36,
+      "end": 1.56,
+      "from": 41,
+      "to": 47
+    },
+    {
+      "word": "la",
+      "start": 1.56,
+      "end": 1.64,
+      "from": 47,
+      "to": 49
+    },
+    {
+      "word": "noche,",
+      "start": 1.64,
+      "end": 1.88,
+      "from": 49,
+      "to": 56
+    },
+    {
+      "word": "el",
+      "start": 2.54,
+      "end": 2.66,
+      "from": 76,
+      "to": 80
+    },
+    {
+      "word": "grupo",
+      "start": 2.66,
+      "end": 2.9,
+      "from": 80,
+      "to": 87
+    },
+    {
+      "word": "tiene",
+      "start": 2.9,
+      "end": 3.3,
+      "from": 87,
+      "to": 99
+    },
+    {
+      "word": "40",
+      "start": 3.3,
+      "end": 3.76,
+      "from": 99,
+      "to": 113
+    },
+    {
+      "word": "mensajes",
+      "start": 3.76,
+      "end": 4.26,
+      "from": 113,
+      "to": 128
+    },
+    {
+      "word": "meos,",
+      "start": 4.26,
+      "end": 4.94,
+      "from": 128,
+      "to": 148
+    },
+    {
+      "word": "tú",
+      "start": 5.18,
+      "end": 5.42,
+      "from": 155,
+      "to": 163
+    },
+    {
+      "word": "escribiste",
+      "start": 5.42,
+      "end": 6.0,
+      "from": 163,
+      "to": 180
+    },
+    {
+      "word": "algo",
+      "start": 6.0,
+      "end": 6.32,
+      "from": 180,
+      "to": 190
+    },
+    {
+      "word": "hace",
+      "start": 6.32,
+      "end": 6.72,
+      "from": 190,
+      "to": 202
+    },
+    {
+      "word": "dos",
+      "start": 6.72,
+      "end": 6.96,
+      "from": 202,
+      "to": 209
+    },
+    {
+      "word": "horas",
+      "start": 6.96,
+      "end": 7.22,
+      "from": 209,
+      "to": 217
+    },
+    {
+      "word": "y",
+      "start": 7.22,
+      "end": 7.96,
+      "from": 217,
+      "to": 239
+    },
+    {
+      "word": "nadie",
+      "start": 7.96,
+      "end": 8.2,
+      "from": 239,
+      "to": 246
+    },
+    {
+      "word": "te",
+      "start": 8.2,
+      "end": 8.38,
+      "from": 246,
+      "to": 251
+    },
+    {
+      "word": "respondió.",
+      "start": 8.38,
+      "end": 8.84,
+      "from": 251,
+      "to": 265
+    }
+  ],
+  "pauses": [
+    {
+      "after": "noche,",
+      "start": 1.88,
+      "end": 2.54,
+      "dur": 0.66
+    }
+  ]
+}

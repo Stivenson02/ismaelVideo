@@ -1,0 +1,51 @@
+{
+  "set": "tamar-portrait",
+  "source": "art-inbox/hist-009/TAMAR",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 1024,
+    "height": 1536
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 517,
+    "y": 1529,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    38,
+    11,
+    996,
+    1529
+  ],
+  "base": {
+    "name": "base",
+    "file": "tamar-portrait-base.png",
+    "key": "key-chroma"
+  },
+  "poses": [],
+  "patches": [
+    {
+      "name": "blink",
+      "on": "base",
+      "file": "tamar-portrait-blink.png",
+      "key": "key-chroma",
+      "changed": 0.0088,
+      "bbox": [
+        477,
+        185,
+        1004,
+        1301
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.05,
+        "scale": 0.9995,
+        "rotDeg": 0.001,
+        "cc": 0.9986
+      },
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

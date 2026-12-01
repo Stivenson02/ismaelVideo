@@ -1,0 +1,230 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L29-arbusto.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 8.78,
+  "fps": 30,
+  "frames": 264,
+  "speechStart": 0.0,
+  "speechEnd": 8.32,
+  "text": "Entonces dejó al muchacho debajo de un arbusto y se sentó lejos, a la distancia de un tiro de arco, no quería ver lo que le iba a pasar.",
+  "words": [
+    {
+      "word": "Entonces",
+      "start": 0.0,
+      "end": 0.52,
+      "from": 0,
+      "to": 16
+    },
+    {
+      "word": "dejó",
+      "start": 0.52,
+      "end": 0.92,
+      "from": 16,
+      "to": 28
+    },
+    {
+      "word": "al",
+      "start": 0.92,
+      "end": 0.98,
+      "from": 28,
+      "to": 29
+    },
+    {
+      "word": "muchacho",
+      "start": 0.98,
+      "end": 1.42,
+      "from": 29,
+      "to": 43
+    },
+    {
+      "word": "debajo",
+      "start": 1.42,
+      "end": 1.8,
+      "from": 43,
+      "to": 54
+    },
+    {
+      "word": "de",
+      "start": 1.8,
+      "end": 1.94,
+      "from": 54,
+      "to": 58
+    },
+    {
+      "word": "un",
+      "start": 1.94,
+      "end": 2.04,
+      "from": 58,
+      "to": 61
+    },
+    {
+      "word": "arbusto",
+      "start": 2.04,
+      "end": 2.58,
+      "from": 61,
+      "to": 77
+    },
+    {
+      "word": "y",
+      "start": 2.58,
+      "end": 3.28,
+      "from": 77,
+      "to": 98
+    },
+    {
+      "word": "se",
+      "start": 3.28,
+      "end": 3.36,
+      "from": 98,
+      "to": 101
+    },
+    {
+      "word": "sentó",
+      "start": 3.36,
+      "end": 3.72,
+      "from": 101,
+      "to": 112
+    },
+    {
+      "word": "lejos,",
+      "start": 3.72,
+      "end": 4.04,
+      "from": 112,
+      "to": 121
+    },
+    {
+      "word": "a",
+      "start": 4.38,
+      "end": 4.62,
+      "from": 131,
+      "to": 139
+    },
+    {
+      "word": "la",
+      "start": 4.62,
+      "end": 4.72,
+      "from": 139,
+      "to": 142
+    },
+    {
+      "word": "distancia",
+      "start": 4.72,
+      "end": 5.32,
+      "from": 142,
+      "to": 160
+    },
+    {
+      "word": "de",
+      "start": 5.32,
+      "end": 5.74,
+      "from": 160,
+      "to": 172
+    },
+    {
+      "word": "un",
+      "start": 5.74,
+      "end": 5.86,
+      "from": 172,
+      "to": 176
+    },
+    {
+      "word": "tiro",
+      "start": 5.86,
+      "end": 6.06,
+      "from": 176,
+      "to": 182
+    },
+    {
+      "word": "de",
+      "start": 6.06,
+      "end": 6.26,
+      "from": 182,
+      "to": 188
+    },
+    {
+      "word": "arco,",
+      "start": 6.26,
+      "end": 6.6,
+      "from": 188,
+      "to": 198
+    },
+    {
+      "word": "no",
+      "start": 6.96,
+      "end": 7.12,
+      "from": 209,
+      "to": 214
+    },
+    {
+      "word": "quería",
+      "start": 7.12,
+      "end": 7.34,
+      "from": 214,
+      "to": 220
+    },
+    {
+      "word": "ver",
+      "start": 7.34,
+      "end": 7.58,
+      "from": 220,
+      "to": 227
+    },
+    {
+      "word": "lo",
+      "start": 7.58,
+      "end": 7.74,
+      "from": 227,
+      "to": 232
+    },
+    {
+      "word": "que",
+      "start": 7.74,
+      "end": 7.82,
+      "from": 232,
+      "to": 235
+    },
+    {
+      "word": "le",
+      "start": 7.82,
+      "end": 7.92,
+      "from": 235,
+      "to": 238
+    },
+    {
+      "word": "iba",
+      "start": 7.92,
+      "end": 8.06,
+      "from": 238,
+      "to": 242
+    },
+    {
+      "word": "a",
+      "start": 8.06,
+      "end": 8.12,
+      "from": 242,
+      "to": 244
+    },
+    {
+      "word": "pasar.",
+      "start": 8.12,
+      "end": 8.32,
+      "from": 244,
+      "to": 250
+    }
+  ],
+  "pauses": [
+    {
+      "after": "lejos,",
+      "start": 4.04,
+      "end": 4.38,
+      "dur": 0.34
+    },
+    {
+      "after": "arco,",
+      "start": 6.6,
+      "end": 6.96,
+      "dur": 0.36
+    }
+  ]
+}

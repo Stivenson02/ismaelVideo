@@ -14,6 +14,7 @@ export async function getStories(): Promise<Story[]> {
     .filter((line) => line.startsWith('| `HIST-'))
     .map((line) => {
       const c = line.split('|').slice(1, -1).map((column) => column.trim());
+      while (c.length < 6) c.push('—'); // filas con columnas de menos (HIST-007, HIST-012)
       return {
         code: c[0].replaceAll('`', ''),
         name: c[1],

@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-014/GAB/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 234,
+    "y": 750,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    115,
+    21,
+    353,
+    750
+  ],
+  "base": {
+    "name": "quieto",
+    "file": "s1-quieto.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "abre",
+      "file": "s1-abre.png",
+      "key": "key-chroma",
+      "pinnedTo": "quieto",
+      "changedVsPrev": 0.0987,
+      "changedVsBase": 0.0954,
+      "bbox": [
+        125,
+        12,
+        364,
+        438
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 1.18,
+        "scale": 0.9983,
+        "rotDeg": -0.165,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "extiende",
+      "file": "s1-extiende.png",
+      "key": "key-chroma",
+      "pinnedTo": "abre",
+      "changedVsPrev": 0.2258,
+      "changedVsBase": 0.2197,
+      "bbox": [
+        104,
+        5,
+        413,
+        752
+      ],
+      "align": {
+        "dx": 1.55,
+        "dy": 1.22,
+        "scale": 0.9937,
+        "rotDeg": 1.053,
+        "cc": 0.9936
+      },
+      "warnings": []
+    },
+    {
+      "name": "extiende-blink",
+      "file": "s1-extiende-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "extiende",
+      "changedVsPrev": 0.1122,
+      "changedVsBase": 0.211,
+      "bbox": [
+        103,
+        10,
+        412,
+        703
+      ],
+      "align": {
+        "dx": 3.02,
+        "dy": 1.17,
+        "scale": 0.995,
+        "rotDeg": 0.071,
+        "cc": 0.9956
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "quieto",
+      "abre",
+      "extiende",
+      "extiende-blink"
+    ]
+  }
+}

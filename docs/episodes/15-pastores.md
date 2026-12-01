@@ -1,6 +1,6 @@
 # HIST-015 — Los pastores: la noticia llegó al turno de noche
 
-**Estado:** `script-approved` (2026-11-27, la persona: «Apruebo todo»). **Aprobado por la persona el 2026-11-27 («Apruebo todo»):** historia, guion v1 y las propuestas de recursos tal como están (incluidas las decisiones razonadas de diseño). Antes: `script-draft` — propuesta, pendiente de aprobación de la persona (2026-11-27). La historia también es una propuesta (`story-draft` → guion en borrador): la persona pidió hoy historias y recursos de una vez para generar arte y voz enseguida, así que se saltaron las paradas ✋, pero **nada de este documento está aprobado**.
+**Estado:** `script-approved` (2026-11-27, la persona: «Apruebo todo»). La historia, el guion v1 y los recursos están aprobados. Los artes crudos se aprobaron el 2026-11-27; sus derivados están en revisión de preproducción (ver [`15-pastores-preproduccion.md`](15-pastores-preproduccion.md)).
 **Idea original:** `docs/ideas/ecos-de-diciembre.md` («Calendario definitivo», decisión de la persona del 2026-11-27)
 **Pasaje principal:** Lucas 2:8-20, RVR1960
 **Objetivo de entrega:** Eco (Reel de Instagram y Short de YouTube). **Publicación prevista: viernes 11 de diciembre de 2026, 5:00 p. m.**; listo el domingo 6 de diciembre.

@@ -1,0 +1,147 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L39-le-dio-de-beber.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 6.68,
+  "fps": 30,
+  "frames": 201,
+  "speechStart": 0.0,
+  "speechEnd": 6.18,
+  "text": "Agarche en el odre y le llevo de beber al muchacho y el relato sigue con una frase sencilla",
+  "words": [
+    {
+      "word": "Agarche",
+      "start": 0.0,
+      "end": 0.74,
+      "from": 0,
+      "to": 22
+    },
+    {
+      "word": "en",
+      "start": 0.74,
+      "end": 0.78,
+      "from": 22,
+      "to": 23
+    },
+    {
+      "word": "el",
+      "start": 0.78,
+      "end": 0.88,
+      "from": 23,
+      "to": 26
+    },
+    {
+      "word": "odre",
+      "start": 0.88,
+      "end": 1.26,
+      "from": 26,
+      "to": 38
+    },
+    {
+      "word": "y",
+      "start": 1.26,
+      "end": 2.02,
+      "from": 38,
+      "to": 61
+    },
+    {
+      "word": "le",
+      "start": 2.02,
+      "end": 2.12,
+      "from": 61,
+      "to": 64
+    },
+    {
+      "word": "llevo",
+      "start": 2.12,
+      "end": 2.26,
+      "from": 64,
+      "to": 68
+    },
+    {
+      "word": "de",
+      "start": 2.26,
+      "end": 2.38,
+      "from": 68,
+      "to": 71
+    },
+    {
+      "word": "beber",
+      "start": 2.38,
+      "end": 2.58,
+      "from": 71,
+      "to": 77
+    },
+    {
+      "word": "al",
+      "start": 2.58,
+      "end": 2.74,
+      "from": 77,
+      "to": 82
+    },
+    {
+      "word": "muchacho",
+      "start": 2.74,
+      "end": 3.28,
+      "from": 82,
+      "to": 98
+    },
+    {
+      "word": "y",
+      "start": 3.28,
+      "end": 4.52,
+      "from": 98,
+      "to": 136
+    },
+    {
+      "word": "el",
+      "start": 4.52,
+      "end": 4.6,
+      "from": 136,
+      "to": 138
+    },
+    {
+      "word": "relato",
+      "start": 4.6,
+      "end": 4.84,
+      "from": 138,
+      "to": 145
+    },
+    {
+      "word": "sigue",
+      "start": 4.84,
+      "end": 5.0,
+      "from": 145,
+      "to": 150
+    },
+    {
+      "word": "con",
+      "start": 5.0,
+      "end": 5.24,
+      "from": 150,
+      "to": 157
+    },
+    {
+      "word": "una",
+      "start": 5.24,
+      "end": 5.4,
+      "from": 157,
+      "to": 162
+    },
+    {
+      "word": "frase",
+      "start": 5.4,
+      "end": 5.64,
+      "from": 162,
+      "to": 169
+    },
+    {
+      "word": "sencilla",
+      "start": 5.64,
+      "end": 6.18,
+      "from": 169,
+      "to": 185
+    }
+  ],
+  "pauses": []
+}

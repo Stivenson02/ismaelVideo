@@ -1,0 +1,40 @@
+{
+  "set": "dios-oye-cuarto-iris",
+  "source": "art-inbox/hist-013/FH-v2",
+  "generated": "2026-11-28",
+  "size": {
+    "width": 2400,
+    "height": 1600
+  },
+  "layers": [
+    {
+      "file": "dios-oye-cuarto-iris-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.13,
+        "dy": 1.51,
+        "scale": 0.9992,
+        "rotDeg": -0.046,
+        "cc": 0.8657
+      },
+      "depth": null
+    },
+    {
+      "file": "dios-oye-cuarto-iris-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.461,
+      "align": {
+        "dx": -1.83,
+        "dy": -0.1,
+        "scale": 0.9998,
+        "rotDeg": 0.002,
+        "cc": 0.9938
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.0128
+}

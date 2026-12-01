@@ -1,7 +1,7 @@
 # Dios oye · Cap 1 — Siento que nadie me ve: Agar
 
 **Código de historia:** HIST-013
-**Estado:** `script-approved` (2026-11-27) — enfoque A aprobado («A, las dos veces») y **guion v1 aprobado por la persona usuaria** («Aprobado así», 2026-11-27), con la duración de cerca de 6 min
+**Estado:** `approved` (2026-12-01): `review-02` aprobado y video de publicación listo ([entrega](../deliveries/HIST-013-copy-youtube.md)). Antes: `script-approved` (2026-11-27) — enfoque A aprobado («A, las dos veces») y **guion v1 aprobado por la persona usuaria** («Aprobado así», 2026-11-27), con la duración de cerca de 6 min
 **Programa:** Dios oye (`docs/dios-oye/README.md`), episodio piloto
 **Título en YouTube:** `Siento que nadie me ve | Dios oye - Cap 1`
 **Publicación prevista:** martes 12 de enero de 2027 (si el piloto no está listo, 26 de enero)
@@ -35,9 +35,9 @@ Es el dolor del calendario (README §8): **«Siento que nadie me ve»**. Se elig
 | **Inferencias** (se marcan o se evitan) | Lo que Agar sentía: el texto solo dice que huyó y que lloró. No se dice «se sentía invisible» como hecho. La edad de Ismael en Gn 21 (por la cronología, un adolescente) es una decisión de arte |
 | **Aplicación** (interpretación, se dice como tal) | Si Dios vio a una sierva extranjera que nadie llamaba por su nombre, también ve a quien hoy siente que no cuenta. **Esto no es una promesa de que el dolor se quite**: a Agar no le cambiaron las circunstancias de inmediato, pero no estaba sola en ellas |
 
-## 3. La protagonista del presente: Camila
+## 3. La protagonista del presente: Iris
 
-La serie tiene **dos protagonistas fijos, Camila y Sebastián**, que viven su propio mundo y se turnan por capítulo (decisión de la persona usuaria, 2026-11-27). **El Cap 1 es de Camila.** Sus fichas, sus cuartos y el inventario de lo que ya existe de cada uno están en [`PERSONAJES.md`](PERSONAJES.md).
+La serie tiene **dos protagonistas fijos, Iris y Franco**, que viven su propio mundo y se turnan por capítulo (decisión de la persona usuaria, 2026-11-27). **El Cap 1 es de Iris.** Sus fichas, sus cuartos y el inventario de lo que ya existe de cada uno están en [`PERSONAJES.md`](PERSONAJES.md).
 
 - **En este capítulo:** de noche, en su cuarto, vista de espaldas, con la cara iluminada solo por el celular. En el gancho tiene un chat de grupo lleno de mensajes en el que nadie le responde. Al final, el mismo cuarto con algo de luz: abre la app en el pasaje de Agar.
 - Es ficción y representa a quien mira (README §3): rodeada de gente (su familia, el trabajo, los grupos) y aun así sin que nadie note lo que le pasa.
@@ -78,7 +78,7 @@ Gn 16 como historia 1. Como historia 2, Natanael: «Antes que Felipe te llamara,
 
 | Tramo | Tiempo | Qué pasa |
 |---|---|---|
-| Gancho | 0:00–0:25 | Camila, de noche, con el chat en el que nadie responde. A quien mira se le dice que puede estar rodeado de gente y aun así sentir que nadie lo ve |
+| Gancho | 0:00–0:25 | Iris, de noche, con el chat en el que nadie responde. A quien mira se le dice que puede estar rodeado de gente y aun así sentir que nadie lo ve |
 | El dolor | 0:25–1:15 | Se le pone nombre al dolor, sin juzgar: no es un drama, es cansancio de no contar. Puente: hubo una mujer que vivió eso hace casi cuatro mil años |
 | Historia 1: Gn 16 | 1:15–3:30 | Agar, sierva y extranjera; nadie la llama por su nombre. Huye. La fuente, el ángel y «Agar». La pregunta. «Jehová ha oído tu aflicción». Ella le pone nombre a Dios: «Tú eres Dios que ve» |
 | Historia 2: Gn 21 | 3:30–5:30 | Años después, otra vez el desierto, ahora sin agua. Ella llora lejos del muchacho. «Y oyó Dios la voz del muchacho». «¿Qué tienes, Agar? No temas». Dios le abre los ojos y ve la fuente |
@@ -115,7 +115,7 @@ Gn 16 como historia 1. Como historia 2, Natanael: «Antes que Felipe te llamara,
 
 ## Guion — v1 (`script-approved`, 2026-11-27)
 
-Una sola voz, la del narrador, en segunda persona. Las citas van entre comillas angulares con su referencia (RVR1960) y se muestran en pantalla; el resto es narración o paráfrasis. El narrador le habla a quien mira, no a Camila, así que el texto no marca género («nadie respondió», no «estás solo/sola»).
+Una sola voz, la del narrador, en segunda persona. Las citas van entre comillas angulares con su referencia (RVR1960) y se muestran en pantalla; el resto es narración o paráfrasis. El narrador le habla a quien mira, no a Iris, así que el texto no marca género («nadie respondió», no «estás solo/sola»).
 
 ### Gancho (0:00–0:25)
 
@@ -201,16 +201,16 @@ Aunque nadie responda tu mensaje, hay Alguien que ya te escuchó.
 
 ## Desglose para revisión (16:9)
 
-La acción va en el centro del cuadro, para el corte vertical del Eco.
+La acción va en el centro del cuadro (se pensó para un corte vertical del Eco, que ya no se hace desde el 2026-12-01).
 
 | Tramo | Voz o silencio | Acción visual propuesta | Duración estimada | Puente o transición |
 |---|---|---|---|---|
-| Gancho | «Son las once de la noche…» + título en pantalla | Cuarto de noche, Camila de espaldas en la cama; la luz del celular. Inserto del chat compuesto en Remotion: mensajes que suben, el suyo sin respuesta, «visto» | 0:00–0:25 | Corte a negro con el título |
+| Gancho | «Son las once de la noche…» + título en pantalla | Cuarto de noche, Iris de espaldas en la cama; la luz del celular. Inserto del chat compuesto en Remotion: mensajes que suben, el suyo sin respuesta, «visto» | 0:00–0:25 | Corte a negro con el título |
 | El dolor | «No es un drama…» | Planos lentos del presente: el celular boca abajo, una foto grupal con el personaje en la orilla (compuesta, sin caras reconocibles), la ventana de noche | 0:25–1:15 | «Se llamaba Agar»: fundido del cuarto al desierto |
 | Historia 1 | Gn 16 | La casa de Abram (fondo ancho, Agar al margen del cuadro). La huida por el desierto. La fuente de Shur; primero la sombra, luego la silueta del ángel a contraluz (HIST-001). Primer plano de Agar al oír su nombre (sprite: sorpresa). Cita 16:8 y 16:11 en pantalla. Reacción al nombre de Ismael (sprite: alivio). 16:13 en grande | 1:15–3:30 | «Pasaron los años»: el mismo pozo, con cambio de luz |
 | Historia 2 | Gn 21 | Abraham le pone el odre al hombro, de madrugada. Agar e Ismael adolescente en el desierto de Beerseba; el odre vacío. El arbusto; ella sentada lejos, de espaldas (sprite: llanto, sin mostrar al muchacho sufriendo). Luz desde arriba sin figura para «desde el cielo». Sprite de Agar alzando la vista; la fuente revelada con un paneo. Ismael bebe | 3:30–5:30 | Del agua a una página: la cita 21:20 |
 | Lo que dice el texto | Tres versículos | Tipografía grande sobre el fondo del pozo, uno a uno, con su referencia | 5:30–6:15 | Fundido al cuarto de noche |
-| Para estos días | Invitación a leer | Camila abre la app en Génesis 16 (réplica de lectura): el celular a un lado del cuadro y el pasaje en texto grande al otro | 6:15–6:45 | La luz del cuarto se entibia |
+| Para estos días | Invitación a leer | Iris abre la app en Génesis 16 (réplica de lectura): el celular a un lado del cuadro y el pasaje en texto grande al otro | 6:15–6:45 | La luz del cuarto se entibia |
 | Frase remate y cierre | Silencio breve + frase remate | El celular vuelve al chat; queda quieto. La frase en pantalla. «Dios oye» como firma. Sting de Ismael | 6:45–7:15 | Sting sobre el último plano |
 
 **Eco de este episodio (viernes):** el tramo de Gn 21, desde «Otra vez el desierto» hasta «Ya estaba ahí» (unos 40 s), con el corte vertical de los mismos planos y su propia frase remate. Se arma cuando el largo esté aprobado y recibe su propio `HIST-###`.
@@ -243,14 +243,31 @@ La acción va en el centro del cuadro, para el corte vertical del Eco.
 
 Son **756 palabras habladas**. A 140 palabras por minuto dan unos 5 min 25 s, y con las pausas, los planos sin voz y el cierre, **cerca de 6 min**: es el mínimo del programa. No se rellenó. Si hace falta más, lo natural es abrir con más calma la huida de Gn 16, o sumar el Salmo 56:8 («Mis huidas tú has contado; pon mis lágrimas en tu redoma») a «Lo que dice el texto».
 
-## Citas por confirmar (RVR1960)
+## Citas (RVR1960, confirmadas el 2026-11-30)
 
-Se confirman palabra por palabra contra una RVR1960 antes de grabar la voz: Gn 16:8, 16:11, 16:13; Gn 21:17 (dos citas), 21:19, 21:20. También «mi sierva» y «tu sierva» en 16:2, 16:5 y 16:6.
+Confirmadas palabra por palabra contra la RV1960 de bolls.life: Gn 16:8 (L14 y L17), 16:11 (L19), 16:13 (L22), 21:17 (L33 y L36), 21:19 (solo en pantalla, T1) y 21:20 (L40); «mi sierva» (16:2 y 16:5) y «tu sierva» (16:6). El texto del guion coincide con todas. En la voz grabada, L22 sale de la toma 12 (la de la toma 7 decía «que me ve») y L36 dice «tienes» (confirmado al oído). Queda oír en L14 que se diga el «tú» de «¿de dónde vienes tú…?»: la transcripción no lo captó.
+
+## Preparación para plan (gate `ismv-preparar`, 2026-11-30)
+
+**Resultado: `ready-for-plan` para `animatic`.** No habilita el video final.
+
+- **Código:** HIST-013 · Dios oye · Cap 1 «Siento que nadie me ve» (Agar, Gn 16 y 21). Programa de YouTube, 16:9 (1920 × 1080, 30 fps). **Objetivo:** `animatic`.
+- **Fuentes aprobadas:** enfoque A y guion v1 (`script-approved`, 2026-11-27); artes del lote de Codex aprobados (2026-11-28) y procesados ([preproducción](nadie-me-ve-preproduccion.md)); voz grabada por la persona y aprobada toma por toma (2026-11-30), cortada en L01–L50 con `.words.json`; hoja de animación con tiempos reales (preproducción §3), que es la fuente de los tiempos.
+- **Recursos por estado:**
+  - `animatic`: cuatro fondos con capas l0/l1 (cuarto de Iris, Shur, campamento, Beerseba); Iris (base, S1, S2), AG (base, S1–S4), AG2 (base, S1–S3), IS (base, S1), AB (base, S1), DESP (base, S1), AGIS (base, S1); el ángel de HIST-001 tal cual; PRM, FOTO, APP-1 (`brand/app-screens/lectura-genesis-16.png`); 50 audios de voz propia (−20,7 LUFS); música M15 (alternativa M06) y efectos S06, S13/S14 y S32–S38, todos registrados en `docs/youtube/MUSICA.md`.
+  - `final`: sting corto (`ismael-outro-sting-short.wav`) y símbolo de Ismael.
+  - Pendientes (solo video final): las 13 hojas ampliadas ×2, la revisión de arte final, las portadas (`PORTADAS.md`: miniatura y portada de la app) y la mezcla escuchada.
+- **Límites conocidos:** hojas de 512 × 768 y 418 × 627 que se verán blandas en los primeros planos (B7, B9: encuadre más abierto); poses muy distintas entre cuadros en AG2-S1, DESP-S1, AGIS-S1 y AG-S3, que se sostienen de 1 a 3 s y cambian en un beat o un corte; la l0 de campamento y Beerseba es la imagen original opaca (el recorte comió el cielo); el odre se suena con botellas y vasos (S36) con los agudos bajos; los efectos no se han escuchado.
+- **Decisiones tomadas:** una sola voz (la de la persona), en segunda persona; Jesús no aparece; el ángel es silueta en Gn 16 y solo luz en Gn 21; las citas van con estilo de cita y referencia; «Dios oye» al final solo en pantalla; frase remate dicha y escrita antes del sting; L22 y L33 se reutilizan en T1; sin CTA aparte de la lectura en la app (A1).
+- **Decisión para el plan:** la hoja da **5:29** (9859 cuadros) y la guía del programa es de 6 a 9 min. Se alarga sin texto nuevo, con respiros de música (chat sin voz al abrir H1, título sostenido, B10 y C9 más largos, pausa antes de T1) hasta unos 5:50–6:00. El plan lo propone y la persona lo aprueba.
+- **Comprobaciones:** no existe `src/video/episodes/*/story.ts` de HIST-013, así que no hay discrepancias: crearlo desde el guion aprobado es tarea del plan. El guion define el gancho (Iris y el chat sin respuesta), el puente (la luz de la ventana se vuelve el cielo de Shur), la imagen de enseñanza (T1: los versículos uno a uno; T3: Iris levanta el celular) y la entrada al cierre (R1: la luz cálida y el arcoíris pequeño, frase remate, firma y sting). Citas confirmadas en RVR1960 (sección anterior). Vocabulario sensible: nada problemático. El personaje del presente es ficción.
+- **Tareas pendientes para el plan:** es el **primer episodio horizontal**: hace falta la composición 16:9 (escenario, subtítulos que no tapen caras, cierre de marca y sting sobre lienzo 16:9) sin romper los Reels; crear `story.ts`, los planos y el sonido; registrar las piezas de HIST-013 y de Iris en `docs/ASSET-CATALOG.md` (todavía no están); el corte vertical del Eco queda para después del largo.
+- **La persona, sin bloquear el plan:** oír L14 («vienes tú») y L46 («en él»); si falta alguna palabra, regrabarla en `/grabar/HIST-013`.
 
 ## Siguiente paso
 
-Guion v1 aprobado tal como está (2026-11-27). **Recursos levantados el mismo día:** [checklist](nadie-me-ve-recursos.md), [prompts](nadie-me-ve-prompts.md) (35 imágenes y la pantalla de la app) y [guion de voz](nadie-me-ve-voz.md) (50 audios).
-
-- **La persona:** aprueba las fichas de Camila y Sebastián ([`PERSONAJES.md`](PERSONAJES.md)), confirma las citas en RVR1960, prueba 2 o 3 voces de Fish con L01–L03 y genera los audios.
-- **El agente:** `$ismv-artes HIST-013` genera el lote de corrido y pide una sola aprobación al final.
-- Con los artes aprobados y la voz, sigue `$ismv-preproduccion HIST-013`.
+- **Artes:** el lote de Codex está **aprobado por la persona usuaria (2026-11-28)** y procesado: [preproducción](nadie-me-ve-preproduccion.md).
+- **Voz (2026-11-30):** la grabó la persona con su propia voz en el estudio local (`/grabar/HIST-013`): 14 tomas cortadas en los 50 audios L01–L50, con sus `.words.json` (283,8 s de voz). Registro y diferencias con el guion en el [guion de voz](nadie-me-ve-voz.md#registro-de-la-voz); L36 confirmado; queda por oír L46. Hoja de animación rehecha con los tiempos reales (2026-11-30).
+- **Gate (2026-11-30):** `ready-for-plan` para animatic (brief arriba).
+- **Plan (2026-11-30):** [`docs/plans/HIST-013-plan.md`](../plans/HIST-013-plan.md), `plan-draft`. Previa en `/historias/HIST-013?vista=storyboard`. La persona lo aprueba (con D1, D2 y los bucles de viento) antes de `$ismv-ejecute HIST-013`.
+- **Animatic (2026-11-30):** `public/videos/ismael-013-nadie-me-ve-review-01.mp4` (16:9, 5:55), con la composición `DiosOyeNadieMeVe`. Registro en el plan. Sigue la revisión de la persona.

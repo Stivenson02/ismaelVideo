@@ -1,0 +1,110 @@
+{
+  "set": "s4",
+  "source": "art-inbox/hist-013/AG/sprite-s4.png",
+  "generated": "2026-11-28",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 757,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    5,
+    20,
+    506,
+    757
+  ],
+  "base": {
+    "name": "alivio",
+    "file": "s4-alivio.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "s4-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "alivio",
+      "changedVsPrev": 0.0103,
+      "changedVsBase": 0.0101,
+      "bbox": [
+        263,
+        87,
+        358,
+        148
+      ],
+      "align": {
+        "dx": -0.19,
+        "dy": 0.02,
+        "scale": 0.9998,
+        "rotDeg": 0.02,
+        "cc": 0.9994
+      },
+      "warnings": []
+    },
+    {
+      "name": "mira-arriba",
+      "file": "s4-mira-arriba.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.2527,
+      "changedVsBase": 0.2488,
+      "bbox": [
+        6,
+        7,
+        446,
+        552
+      ],
+      "align": {
+        "dx": 4.87,
+        "dy": 0.32,
+        "scale": 0.9994,
+        "rotDeg": -0.055,
+        "cc": 0.9988
+      },
+      "warnings": []
+    },
+    {
+      "name": "serena",
+      "file": "s4-serena.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira-arriba",
+      "changedVsPrev": 0.5343,
+      "changedVsBase": 0.5599,
+      "bbox": [
+        0,
+        5,
+        460,
+        721
+      ],
+      "align": {
+        "dx": -0.6,
+        "dy": 4.07,
+        "scale": 0.9967,
+        "rotDeg": -0.009,
+        "cc": 0.9986
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s4.png",
+    "grid": "2x2",
+    "frames": [
+      "alivio",
+      "parpadeo",
+      "mira-arriba",
+      "serena"
+    ]
+  }
+}

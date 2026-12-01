@@ -1,0 +1,250 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L49-para-estos-dias.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 11.68,
+  "fps": 30,
+  "frames": 351,
+  "speechStart": 0.0,
+  "speechEnd": 11.24,
+  "text": "Para estos días te dejo una lectura. Génesis 16 y Génesis 21 en la app de Ismael. Le de los despacio y cuando llegues a la fuente, quédate un momento ahí.",
+  "words": [
+    {
+      "word": "Para",
+      "start": 0.0,
+      "end": 0.9,
+      "from": 0,
+      "to": 27
+    },
+    {
+      "word": "estos",
+      "start": 0.9,
+      "end": 1.06,
+      "from": 27,
+      "to": 32
+    },
+    {
+      "word": "días",
+      "start": 1.06,
+      "end": 1.34,
+      "from": 32,
+      "to": 40
+    },
+    {
+      "word": "te",
+      "start": 1.34,
+      "end": 1.84,
+      "from": 40,
+      "to": 55
+    },
+    {
+      "word": "dejo",
+      "start": 1.84,
+      "end": 1.96,
+      "from": 55,
+      "to": 59
+    },
+    {
+      "word": "una",
+      "start": 1.96,
+      "end": 2.1,
+      "from": 59,
+      "to": 63
+    },
+    {
+      "word": "lectura.",
+      "start": 2.1,
+      "end": 2.52,
+      "from": 63,
+      "to": 76
+    },
+    {
+      "word": "Génesis",
+      "start": 3.24,
+      "end": 3.56,
+      "from": 97,
+      "to": 107
+    },
+    {
+      "word": "16",
+      "start": 3.56,
+      "end": 4.08,
+      "from": 107,
+      "to": 122
+    },
+    {
+      "word": "y",
+      "start": 4.08,
+      "end": 4.56,
+      "from": 122,
+      "to": 137
+    },
+    {
+      "word": "Génesis",
+      "start": 4.56,
+      "end": 4.88,
+      "from": 137,
+      "to": 146
+    },
+    {
+      "word": "21",
+      "start": 4.88,
+      "end": 5.4,
+      "from": 146,
+      "to": 162
+    },
+    {
+      "word": "en",
+      "start": 5.4,
+      "end": 6.12,
+      "from": 162,
+      "to": 184
+    },
+    {
+      "word": "la",
+      "start": 6.12,
+      "end": 6.26,
+      "from": 184,
+      "to": 188
+    },
+    {
+      "word": "app",
+      "start": 6.26,
+      "end": 6.44,
+      "from": 188,
+      "to": 193
+    },
+    {
+      "word": "de",
+      "start": 6.44,
+      "end": 6.58,
+      "from": 193,
+      "to": 197
+    },
+    {
+      "word": "Ismael.",
+      "start": 6.58,
+      "end": 6.96,
+      "from": 197,
+      "to": 209
+    },
+    {
+      "word": "Le",
+      "start": 7.5,
+      "end": 7.52,
+      "from": 225,
+      "to": 226
+    },
+    {
+      "word": "de",
+      "start": 7.52,
+      "end": 7.58,
+      "from": 226,
+      "to": 227
+    },
+    {
+      "word": "los",
+      "start": 7.58,
+      "end": 7.7,
+      "from": 227,
+      "to": 231
+    },
+    {
+      "word": "despacio",
+      "start": 7.7,
+      "end": 8.18,
+      "from": 231,
+      "to": 245
+    },
+    {
+      "word": "y",
+      "start": 8.18,
+      "end": 8.84,
+      "from": 245,
+      "to": 265
+    },
+    {
+      "word": "cuando",
+      "start": 8.84,
+      "end": 9.0,
+      "from": 265,
+      "to": 270
+    },
+    {
+      "word": "llegues",
+      "start": 9.0,
+      "end": 9.34,
+      "from": 270,
+      "to": 280
+    },
+    {
+      "word": "a",
+      "start": 9.34,
+      "end": 9.44,
+      "from": 280,
+      "to": 283
+    },
+    {
+      "word": "la",
+      "start": 9.44,
+      "end": 9.52,
+      "from": 283,
+      "to": 286
+    },
+    {
+      "word": "fuente,",
+      "start": 9.52,
+      "end": 9.9,
+      "from": 286,
+      "to": 297
+    },
+    {
+      "word": "quédate",
+      "start": 10.22,
+      "end": 10.6,
+      "from": 307,
+      "to": 318
+    },
+    {
+      "word": "un",
+      "start": 10.6,
+      "end": 10.7,
+      "from": 318,
+      "to": 321
+    },
+    {
+      "word": "momento",
+      "start": 10.7,
+      "end": 11.04,
+      "from": 321,
+      "to": 331
+    },
+    {
+      "word": "ahí.",
+      "start": 11.04,
+      "end": 11.24,
+      "from": 331,
+      "to": 337
+    }
+  ],
+  "pauses": [
+    {
+      "after": "lectura.",
+      "start": 2.52,
+      "end": 3.24,
+      "dur": 0.72
+    },
+    {
+      "after": "Ismael.",
+      "start": 6.96,
+      "end": 7.5,
+      "dur": 0.54
+    },
+    {
+      "after": "fuente,",
+      "start": 9.9,
+      "end": 10.22,
+      "dur": 0.32
+    }
+  ]
+}

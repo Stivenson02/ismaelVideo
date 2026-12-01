@@ -1,0 +1,63 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L33-cita-gn21-17.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.52,
+  "fps": 30,
+  "frames": 136,
+  "speechStart": 0.0,
+  "speechEnd": 2.88,
+  "text": "Y hoy odioos la voz del muchacho.",
+  "words": [
+    {
+      "word": "Y",
+      "start": 0.0,
+      "end": 1.14,
+      "from": 0,
+      "to": 34
+    },
+    {
+      "word": "hoy",
+      "start": 1.14,
+      "end": 1.26,
+      "from": 34,
+      "to": 38
+    },
+    {
+      "word": "odioos",
+      "start": 1.26,
+      "end": 1.78,
+      "from": 38,
+      "to": 53
+    },
+    {
+      "word": "la",
+      "start": 1.78,
+      "end": 1.98,
+      "from": 53,
+      "to": 59
+    },
+    {
+      "word": "voz",
+      "start": 1.98,
+      "end": 2.2,
+      "from": 59,
+      "to": 66
+    },
+    {
+      "word": "del",
+      "start": 2.2,
+      "end": 2.36,
+      "from": 66,
+      "to": 71
+    },
+    {
+      "word": "muchacho.",
+      "start": 2.36,
+      "end": 2.88,
+      "from": 71,
+      "to": 86
+    }
+  ],
+  "pauses": []
+}

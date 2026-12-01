@@ -23,6 +23,7 @@ Guarda `docs/plans/<HIST-###>-plan.md`. Incluye:
 - desglose temporal y visual de gancho, puente, historia, enseñanza, remate y placa, con recursos y transición de cada tramo; reserva una escena animada para el gancho y la imagen final acordada, sin fijar los 3–4 s como regla rígida;
 - cuando un plano aprobado use variantes de expresión o boca animada, secuencia de poses/formas, sincronía con la voz, archivos registrados, técnica de transición y revisión de saltos visuales; distingue diálogo del personaje de narración externa;
 - si hay preproducción, toma la hoja de animación de `<slug>-preproduccion.md` y los manifiestos `*.set.json`/`*.layers.json` como fuente: cortes de sprite a 12 fps, parches de cara con fundido corto, parpadeos y capas con su profundidad (`docs/technical/ANIMACION-POR-CAPAS.md` §6). No cambies tiempos ni piezas aprobadas sin registrarlo;
+- por plano, los tres movimientos (cámara, figura y ambiente) con los campos de `LayeredShot` que los hacen (`particles`, `haze`, `handheld`, `blur`, `lights`, `sway`) según `docs/technical/EFECTOS-DE-AMBIENTE.md`, y los ciclos con `loopCuts`/`strideKeys` (`docs/technical/ANIMACION-POR-CAPAS.md` §8); `FilmGrain` una vez en la composición;
 - tareas en orden, agrupadas con etiquetas `HISTORY`, `ART`, `AUDIO`, `CODE`, `RENDER` o `REVIEW` cuando apliquen;
 - archivos/rutas concretos a crear o modificar, dependencias y decisiones técnicas;
 - criterios observables de aceptación y cómo se revisará el resultado;

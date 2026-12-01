@@ -1,0 +1,106 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-015/JMP/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 1254,
+    "height": 1254
+  },
+  "scale": 2.0,
+  "anchor": {
+    "x": 564,
+    "y": 1232,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    124,
+    30,
+    1004,
+    1232
+  ],
+  "base": {
+    "name": "miran",
+    "file": "s1-miran.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "maria-levanta",
+      "file": "s1-maria-levanta.png",
+      "key": "key-chroma",
+      "pinnedTo": "miran",
+      "changedVsPrev": 0.0633,
+      "changedVsBase": 0.063,
+      "bbox": [
+        498,
+        204,
+        874,
+        654
+      ],
+      "align": {
+        "dx": 0.22,
+        "dy": 0.01,
+        "scale": 0.9999,
+        "rotDeg": -0.005,
+        "cc": 0.9993
+      },
+      "warnings": []
+    },
+    {
+      "name": "maria-guarda",
+      "file": "s1-maria-guarda.png",
+      "key": "key-chroma",
+      "pinnedTo": "maria-levanta",
+      "changedVsPrev": 0.1025,
+      "changedVsBase": 0.0844,
+      "bbox": [
+        458,
+        145,
+        948,
+        1017
+      ],
+      "align": {
+        "dx": 0.11,
+        "dy": -0.61,
+        "scale": 0.9996,
+        "rotDeg": 0.087,
+        "cc": 0.9994
+      },
+      "warnings": []
+    },
+    {
+      "name": "maria-guarda-blink",
+      "file": "s1-maria-guarda-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "maria-guarda",
+      "changedVsPrev": 0.0152,
+      "changedVsBase": 0.0893,
+      "bbox": [
+        457,
+        145,
+        948,
+        1017
+      ],
+      "align": {
+        "dx": 0.36,
+        "dy": -0.39,
+        "scale": 0.9992,
+        "rotDeg": 0.078,
+        "cc": 0.9993
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "miran",
+      "maria-levanta",
+      "maria-guarda",
+      "maria-guarda-blink"
+    ]
+  }
+}

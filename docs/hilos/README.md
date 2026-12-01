@@ -13,7 +13,7 @@ Nació de los testimonios: al contarlos, las historias empezaron a unirse (la fu
 | Fidelidad | No se añaden hechos | Se pueden añadir cruces entre historias |
 | En pantalla | «Testimonio real» | «Inspirado en historias reales» |
 
-**Cada historia es un testimonio o una historia de Hilos, nunca las dos** (decisión de la persona usuaria, 2026-11-26): contarla en los dos programas sería repetir lo mismo. La persona usuaria decide a cuál va con quien la da. De los dos programas nacen **Ecos** (Reels y Shorts).
+**Cada historia es un testimonio o una historia de Hilos, nunca las dos** (decisión de la persona usuaria, 2026-11-26): contarla en los dos programas sería repetir lo mismo. La persona usuaria decide a cuál va con quien la da. **De Hilos no se hacen Ecos** (decisión de la persona, 2026-12-01): cada capítulo se lleva a Instagram con un carrusel ([`../redes/CARRUSELES.md`](../redes/CARRUSELES.md)).
 
 ## Ritmo de publicación
 
@@ -40,7 +40,7 @@ Nació de los testimonios: al contarlos, las historias empezaron a unirse (la fu
 
 ## Qué se hereda de los testimonios
 
-Todo lo que no dice esta página sigue las reglas de [`../testimonios/README.md`](../testimonios/README.md): anonimato y privacidad del original, permiso sin trabas, **una sola voz** (la del protagonista, en primera persona), personas con cara, la app de Ismael solo en el presente de quien narra, el narrador a cámara con la boca sincronizada, versión larga primero y Ecos después.
+Todo lo que no dice esta página sigue las reglas de [`../testimonios/README.md`](../testimonios/README.md): anonimato y privacidad del original, permiso sin trabas, **una sola voz** (la del protagonista, en primera persona), personas con cara, la app de Ismael solo en el presente de quien narra, el narrador a cámara con la boca sincronizada, y versión larga primero. A diferencia de los testimonios, **Hilos no tiene Ecos**: se anuncia con un carrusel.
 
 ## Lo que cambia
 
@@ -52,6 +52,7 @@ Todo lo que no dice esta página sigue las reglas de [`../testimonios/README.md`
 
 ## Carpetas
 
-- Documentos: esta carpeta (`docs/hilos/<slug>.md` y sus `-recursos`, `-prompts`, `-voz`, `-preproduccion`, `-ecos`).
+- Documentos: esta carpeta (`docs/hilos/<slug>.md` y sus `-recursos`, `-prompts`, `-voz`, `-preproduccion`, `-redes`).
 - Código: por ahora las composiciones siguen en `src/video/testimonios/` para no romper los renders ni el estudio; se moverán cuando convenga.
 - Entregas: `docs/deliveries/HIST-###-copy-youtube.md`.
+- Redes (aprobado el 2026-12-01): cada capítulo se anuncia en Instagram con un **carrusel de 8 láminas** con el estilo «el hilo dorado». La última invita a seguir la cuenta y a descargar la app, con un personaje distinto cada vez. Además, cada capítulo tiene una **portada propia para la app de Ismael**. Formato en [`../redes/CARRUSELES.md`](../redes/CARRUSELES.md) y prompts en [`../redes/PLANTILLAS-CODEX.md`](../redes/PLANTILLAS-CODEX.md). `$ismv-cerrar` lo entrega en `docs/hilos/<slug>-redes.md`.

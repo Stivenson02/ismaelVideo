@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-009/MANOS/sprite-s1.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 768,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    0,
+    98,
+    512,
+    768
+  ],
+  "base": {
+    "name": "reposo",
+    "file": "s1-reposo.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "toca-esquina",
+      "file": "s1-toca-esquina.png",
+      "key": "key-chroma",
+      "pinnedTo": "reposo",
+      "changedVsPrev": 0.1331,
+      "changedVsBase": 0.1209,
+      "bbox": [
+        255,
+        86,
+        507,
+        670
+      ],
+      "align": {
+        "dx": -0.83,
+        "dy": 0.96,
+        "scale": 1.0013,
+        "rotDeg": 0.155,
+        "cc": 0.9993
+      },
+      "warnings": []
+    },
+    {
+      "name": "arrastra",
+      "file": "s1-arrastra.png",
+      "key": "key-chroma",
+      "pinnedTo": "toca-esquina",
+      "changedVsPrev": 0.1554,
+      "changedVsBase": 0.1758,
+      "bbox": [
+        116,
+        82,
+        508,
+        659
+      ],
+      "align": {
+        "dx": -0.87,
+        "dy": 3.61,
+        "scale": 0.996,
+        "rotDeg": 0.309,
+        "cc": 0.9988
+      },
+      "warnings": []
+    },
+    {
+      "name": "pulgar-arriba",
+      "file": "s1-pulgar-arriba.png",
+      "key": "key-chroma",
+      "pinnedTo": "arrastra",
+      "changedVsPrev": 0.1113,
+      "changedVsBase": 0.132,
+      "bbox": [
+        116,
+        82,
+        512,
+        665
+      ],
+      "align": {
+        "dx": -0.54,
+        "dy": 3.23,
+        "scale": 0.9977,
+        "rotDeg": 0.288,
+        "cc": 0.999
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "reposo",
+      "toca-esquina",
+      "arrastra",
+      "pulgar-arriba"
+    ]
+  }
+}

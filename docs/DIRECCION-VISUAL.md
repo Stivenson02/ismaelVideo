@@ -29,6 +29,8 @@ Todo prompt para generar un personaje, prop, fondo, frame guía o portada debe i
 - Diseñar personajes como recortes reutilizables. Separar solo las piezas que la acción necesite; empezar con poses claras y movimientos suaves.
 - Mantener pocos detalles, siluetas legibles y composición con espacio para subtítulos y textos.
 - Reservar cambios de luz, sombra y movimiento para los momentos narrativos importantes.
+- **Regla de los tres movimientos (desde 2026-11-30, todos los programas):** en cada plano se mueven a la vez la cámara, la figura y el ambiente (polvo, arena, aire que ondula, destellos, luz que titila, cámara en mano, cambio de foco, grano). El ambiente es código, no arte: catálogo y recetas en [`technical/EFECTOS-DE-AMBIENTE.md`](technical/EFECTOS-DE-AMBIENTE.md). Acompaña sin tapar la emoción.
+- **Movimientos continuos** (correr, caminar, pelo o manto al viento, giros, fuego, agua, bandera): se piden a Codex como **hojas de ciclo** con las plantillas de [`technical/ANIMACION-POR-CAPAS.md`](technical/ANIMACION-POR-CAPAS.md) §8 y Remotion las repite. Correr y caminar van de perfil y en el sitio; el avance lo hacen la cámara y el código.
 
 ### Animación por capas desde una base (método vigente desde 2026-11-19)
 

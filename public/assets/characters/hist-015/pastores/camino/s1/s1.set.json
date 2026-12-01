@@ -1,0 +1,112 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-015/PASTL/sprite-s1-v2.png",
+  "generated": "2026-11-27",
+  "canvas": {
+    "width": 1254,
+    "height": 1254
+  },
+  "scale": 2.0,
+  "anchor": {
+    "x": 634,
+    "y": 1114,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    14,
+    169,
+    1254,
+    1114
+  ],
+  "base": {
+    "name": "paso1",
+    "file": "s1-paso1.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "alto1",
+      "file": "s1-alto1.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso1",
+      "changedVsPrev": 0.5284,
+      "changedVsBase": 0.5276,
+      "bbox": [
+        4,
+        157,
+        1254,
+        1125
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "paso2",
+      "file": "s1-paso2.png",
+      "key": "key-chroma",
+      "pinnedTo": "alto1",
+      "changedVsPrev": 0.5068,
+      "changedVsBase": 0.4018,
+      "bbox": [
+        9,
+        157,
+        1254,
+        1125
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "alto2",
+      "file": "s1-alto2.png",
+      "key": "key-chroma",
+      "pinnedTo": "paso2",
+      "changedVsPrev": 0.5086,
+      "changedVsBase": 0.5281,
+      "bbox": [
+        4,
+        156,
+        1254,
+        1125
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": 1.0
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [],
+  "sheet": {
+    "file": "sprite-s1-v2.png",
+    "grid": "2x2",
+    "frames": [
+      "paso1",
+      "alto1",
+      "paso2",
+      "alto2"
+    ]
+  }
+}

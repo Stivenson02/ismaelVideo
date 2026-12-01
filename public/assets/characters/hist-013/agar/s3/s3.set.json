@@ -1,0 +1,162 @@
+{
+  "set": "s3",
+  "source": "art-inbox/hist-013/AG/sprite-s3.png",
+  "generated": "2026-11-28",
+  "canvas": {
+    "width": 418,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 208,
+    "y": 627,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    4,
+    14,
+    411,
+    627
+  ],
+  "base": {
+    "name": "rendida",
+    "file": "s3-rendida.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "s3-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "rendida",
+      "changedVsPrev": 0.0069,
+      "changedVsBase": 0.0068,
+      "bbox": [
+        0,
+        125,
+        284,
+        529
+      ],
+      "align": {
+        "dx": -0.08,
+        "dy": 0.03,
+        "scale": 0.9999,
+        "rotDeg": 0.003,
+        "cc": 0.999
+      },
+      "warnings": []
+    },
+    {
+      "name": "levanta",
+      "file": "s3-levanta.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.4734,
+      "changedVsBase": 0.4708,
+      "bbox": [
+        0,
+        4,
+        346,
+        537
+      ],
+      "align": {
+        "dx": -0.76,
+        "dy": 0.48,
+        "scale": 1.0002,
+        "rotDeg": -0.055,
+        "cc": 0.9985
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sorpresa",
+      "file": "s3-sorpresa.png",
+      "key": "key-chroma",
+      "pinnedTo": "levanta",
+      "changedVsPrev": 0.522,
+      "changedVsBase": 0.6056,
+      "bbox": [
+        0,
+        4,
+        363,
+        612
+      ],
+      "align": {
+        "dx": -0.3,
+        "dy": 0.81,
+        "scale": 0.999,
+        "rotDeg": 0.024,
+        "cc": 0.9993
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "escucha",
+      "file": "s3-escucha.png",
+      "key": "key-chroma",
+      "pinnedTo": "sorpresa",
+      "changedVsPrev": 0.4785,
+      "changedVsBase": 0.6065,
+      "bbox": [
+        0,
+        4,
+        363,
+        612
+      ],
+      "align": {
+        "dx": -1.9,
+        "dy": 0.79,
+        "scale": 0.9991,
+        "rotDeg": 0.044,
+        "cc": 0.9959
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "responde",
+      "file": "s3-responde.png",
+      "key": "key-chroma",
+      "pinnedTo": "escucha",
+      "changedVsPrev": 0.7071,
+      "changedVsBase": 0.6983,
+      "bbox": [
+        0,
+        1,
+        418,
+        627
+      ],
+      "align": {
+        "dx": -11.18,
+        "dy": 2.65,
+        "scale": 1.0088,
+        "rotDeg": -0.063,
+        "cc": 0.8411
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 418x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s3.png",
+    "grid": "3x2",
+    "frames": [
+      "rendida",
+      "parpadeo",
+      "levanta",
+      "sorpresa",
+      "escucha",
+      "responde"
+    ]
+  }
+}

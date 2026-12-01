@@ -1,0 +1,138 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L06-dolor-dios-tampoco.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 7.02,
+  "fps": 30,
+  "frames": 211,
+  "speechStart": 0.0,
+  "speechEnd": 6.42,
+  "text": "Y con el tiempo, una idea se queda. Si nadie me ve, quizás, Dios tampoco.",
+  "words": [
+    {
+      "word": "Y",
+      "start": 0.0,
+      "end": 0.34,
+      "from": 0,
+      "to": 10
+    },
+    {
+      "word": "con",
+      "start": 0.34,
+      "end": 0.48,
+      "from": 10,
+      "to": 14
+    },
+    {
+      "word": "el",
+      "start": 0.48,
+      "end": 0.62,
+      "from": 14,
+      "to": 19
+    },
+    {
+      "word": "tiempo,",
+      "start": 0.62,
+      "end": 0.98,
+      "from": 19,
+      "to": 29
+    },
+    {
+      "word": "una",
+      "start": 1.32,
+      "end": 1.6,
+      "from": 40,
+      "to": 48
+    },
+    {
+      "word": "idea",
+      "start": 1.6,
+      "end": 1.82,
+      "from": 48,
+      "to": 55
+    },
+    {
+      "word": "se",
+      "start": 1.82,
+      "end": 2.06,
+      "from": 55,
+      "to": 62
+    },
+    {
+      "word": "queda.",
+      "start": 2.06,
+      "end": 2.4,
+      "from": 62,
+      "to": 72
+    },
+    {
+      "word": "Si",
+      "start": 3.18,
+      "end": 3.66,
+      "from": 95,
+      "to": 110
+    },
+    {
+      "word": "nadie",
+      "start": 3.66,
+      "end": 3.94,
+      "from": 110,
+      "to": 118
+    },
+    {
+      "word": "me",
+      "start": 3.94,
+      "end": 4.12,
+      "from": 118,
+      "to": 124
+    },
+    {
+      "word": "ve,",
+      "start": 4.12,
+      "end": 4.34,
+      "from": 124,
+      "to": 130
+    },
+    {
+      "word": "quizás,",
+      "start": 4.94,
+      "end": 5.8,
+      "from": 148,
+      "to": 174
+    },
+    {
+      "word": "Dios",
+      "start": 5.8,
+      "end": 6.08,
+      "from": 174,
+      "to": 182
+    },
+    {
+      "word": "tampoco.",
+      "start": 6.08,
+      "end": 6.42,
+      "from": 182,
+      "to": 193
+    }
+  ],
+  "pauses": [
+    {
+      "after": "tiempo,",
+      "start": 0.98,
+      "end": 1.32,
+      "dur": 0.34
+    },
+    {
+      "after": "queda.",
+      "start": 2.4,
+      "end": 3.18,
+      "dur": 0.78
+    },
+    {
+      "after": "ve,",
+      "start": 4.34,
+      "end": 4.94,
+      "dur": 0.6
+    }
+  ]
+}

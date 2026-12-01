@@ -1,0 +1,98 @@
+{
+  "audio": "public/assets/audio/narration/13-nadie-me-ve-L37-abrio-los-ojos.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.28,
+  "fps": 30,
+  "frames": 129,
+  "speechStart": 0.0,
+  "speechEnd": 3.8,
+  "text": "Entonces Dios le arrió los ojos y vio una fuente de agua.",
+  "words": [
+    {
+      "word": "Entonces",
+      "start": 0.0,
+      "end": 0.76,
+      "from": 0,
+      "to": 23
+    },
+    {
+      "word": "Dios",
+      "start": 0.76,
+      "end": 1.18,
+      "from": 23,
+      "to": 35
+    },
+    {
+      "word": "le",
+      "start": 1.18,
+      "end": 1.4,
+      "from": 35,
+      "to": 42
+    },
+    {
+      "word": "arrió",
+      "start": 1.4,
+      "end": 1.58,
+      "from": 42,
+      "to": 47
+    },
+    {
+      "word": "los",
+      "start": 1.58,
+      "end": 1.74,
+      "from": 47,
+      "to": 52
+    },
+    {
+      "word": "ojos",
+      "start": 1.74,
+      "end": 2.1,
+      "from": 52,
+      "to": 63
+    },
+    {
+      "word": "y",
+      "start": 2.1,
+      "end": 2.76,
+      "from": 63,
+      "to": 83
+    },
+    {
+      "word": "vio",
+      "start": 2.76,
+      "end": 2.86,
+      "from": 83,
+      "to": 86
+    },
+    {
+      "word": "una",
+      "start": 2.86,
+      "end": 3.02,
+      "from": 86,
+      "to": 91
+    },
+    {
+      "word": "fuente",
+      "start": 3.02,
+      "end": 3.42,
+      "from": 91,
+      "to": 103
+    },
+    {
+      "word": "de",
+      "start": 3.42,
+      "end": 3.58,
+      "from": 103,
+      "to": 107
+    },
+    {
+      "word": "agua.",
+      "start": 3.58,
+      "end": 3.8,
+      "from": 107,
+      "to": 114
+    }
+  ],
+  "pauses": []
+}

@@ -1,6 +1,6 @@
 ---
 name: ismv-cerrar
-description: Crea el documento de entrega de un video Ismael con el copy listo para Instagram (Reels) y YouTube (Shorts) —título y descripción de cada red—, el MP4 de publicación sin etiqueta de revisión, la portada y el estado de publicación. Usar después de que la persona apruebe la revisión; no publica ni sube archivos.
+description: Crea el documento de entrega de un video Ismael con el copy listo para Instagram (Reels) y YouTube (Shorts) —título y descripción de cada red—, el MP4 de publicación sin etiqueta de revisión, la portada y el estado de publicación. En los capítulos largos de Los Hilos de Dios y Dios oye entrega además el documento de redes (`<slug>-redes.md`): las láminas del carrusel de Instagram, el pie de foto, el primer comentario y los prompts de Codex para el carrusel y la portada de la app. Usar después de que la persona apruebe la revisión; no publica ni sube archivos.
 ---
 
 # ISMV Cerrar
@@ -55,15 +55,33 @@ Crea `docs/deliveries/<HIST-###>-copy-redes.md` con:
 - Conserva el guion aprobado. Usa solo citas textuales con su referencia; no conviertas paráfrasis en citas.
 - Evita las palabras que el guion quitó por sensibles en redes (por ejemplo, "morir" o "quemar").
 - Si la narración es una voz de IA (Fish), los dos textos terminan con una línea breve que lo declara, por ejemplo "Narración con voz generada por IA.", porque los términos de Fish lo piden.
-- No anuncies la descarga de Ismael mientras la app no esté publicada. No añadas afirmaciones teológicas nuevas ni textos que contradigan el episodio.
+- No anuncies la descarga de Ismael en el copy de Reels, Shorts ni YouTube. La excepción son los **carruseles de Hilos y Dios oye**: la lámina 8 y su pie de foto invitan a buscar «Ismael» en Google Play (decisión de la persona usuaria, 2026-12-01). No añadas afirmaciones teológicas nuevas ni textos que contradigan el episodio.
 
 ## Testimonios
 
 - El copy cuenta la historia con el alias (o el nombre, si está autorizado), fiel a lo que la persona escribió. Sin promesas ni consejos médicos, y sin datos que la identifiquen a ella ni a terceros.
 - Indica "Testimonio real" y, si aplica, "nombre cambiado para proteger su identidad" y "voz recreada", en Instagram y en YouTube.
-- **Duración de la versión larga (lección de HIST-006, 2026-11-27):** YouTube clasifica como Short todo video vertical o cuadrado de **hasta 3:00**, y un Short ya subido no se puede pasar a video normal. Antes de entregar, mide la duración real del MP4 de publicación (por ejemplo con `imageio_ffmpeg`): **si dura menos de 3:03, no lo des por cerrado**; avisa a la persona y añade una pantalla final (`HilosEndScreen`, `docs/hilos/README.md` § Duración) en vez de dejar que se suba como Short. Escribe la duración en la entrega y di que supera los 3:00. Confirmado el 2026-11-27: Lucía, con 3:03,94, quedó como video normal. **Dios oye** (16:9) no corre este riesgo; en su entrega anota el tamaño del lienzo, la duración y cómo lo tratará YouTube (episodio: video normal; Eco vertical: Short a propósito), y recuerda a quien publica confirmar en YouTube Studio que cada uno quedó como se espera.
+- **Duración de la versión larga (lección de HIST-006, 2026-11-27):** YouTube clasifica como Short todo video vertical o cuadrado de **hasta 3:00**, y un Short ya subido no se puede pasar a video normal. Antes de entregar, mide la duración real del MP4 de publicación (por ejemplo con `imageio_ffmpeg`): **si dura menos de 3:03, no lo des por cerrado**; avisa a la persona y añade una pantalla final (`HilosEndScreen`, `docs/hilos/README.md` § Duración) en vez de dejar que se suba como Short. Escribe la duración en la entrega y di que supera los 3:00. Confirmado el 2026-11-27: Lucía, con 3:03,94, quedó como video normal. **Dios oye** (16:9) no corre este riesgo; en su entrega anota el tamaño del lienzo, la duración y cómo lo tratará YouTube (video normal), y recuerda a quien publica confirmar en YouTube Studio que quedó así. **De Hilos y Dios oye no se cierra ningún Eco** (decisión de la persona usuaria, 2026-12-01): su pieza de Instagram es el carrusel.
+- **Portadas de Dios oye** (`docs/dios-oye/PORTADAS.md`): compón con la plantilla fija la miniatura de YouTube (`youtube-miniatura.png`, 1280 × 720) y la portada de la app (`app-portada.png`, 1920 × 1080, con lo importante en la zona segura central 3:4 porque la app la muestra como tarjeta vertical en el inicio y como banner 16:9 en News), las dos en `public/assets/social/hist-###/`. Usa las composiciones `DiosOyeMiniatura` y `DiosOyePortadaApp` de `src/video/dios-oye/brand/` (se crean con el Cap 1 y se reutilizan). Muestra las dos opciones de arte si las hay y deja que la persona elija.
 - **Versión larga (YouTube, desde 2026-11-20):** se entrega como video normal, no como Short: MP4 largo de publicación (9:16), **título y descripción de YouTube** para video normal (la historia, "Testimonio real", el alias y la aclaración de voz y nombre) y portada; sin caption de Instagram. Los **Ecos** que se saquen de ella se cierran aparte, con el copy de siempre (Instagram y Shorts).
 - **El permiso no bloquea la publicación** (decisión de la persona usuaria, 2026-11-24): si la persona mandó su testimonio, acepta que se publique, en la versión larga y en los Ecos. La persona usuaria está en contacto con ella. No pidas autorización escrita ni constancia, y no pongas un estado «pendiente: autorización».
+
+## Hilos y Dios oye: recursos finales de redes (carrusel de Instagram y portada de la app)
+
+Formato y estilos aprobados por la persona usuaria el 2026-12-01, en `docs/redes/CARRUSELES.md`. La portada de la app con arte vertical (AP) sigue en propuesta: inclúyela, pero márcala como opcional mientras `CARRUSELES.md` §9 diga «pendiente». Tú no generas artes: los genera `$ismv-artes`.
+
+Cuando se cierra un capítulo largo de **Los Hilos de Dios** o de **Dios oye**, además de la entrega de YouTube (`docs/deliveries/HIST-###-copy-youtube.md`), crea **`docs/<hilos|dios-oye>/<slug>-redes.md`** (modelo: `docs/dios-oye/nadie-me-ve-redes.md`) con:
+
+1. **Las 8 láminas** (1080 × 1350, 4:5). Las 7 de contenido, en el orden fijo de `CARRUSELES.md` §3: gancho, lo que se siente, la historia, el giro, la cita, la enseñanza y ver el capítulo. La 8 es **la invitación final fija** de §4: seguir la cuenta y la app en Google Play, con un personaje **de hoy** distinto o en una pose nueva (revisa la tabla de §10 para no repetir) y una pantalla real de la app en el celular, tomada de `public/assets/brand/app-screens/`. Cada una con su antetítulo, frase principal y cuerpo, condensados del **guion aprobado** (25 palabras como máximo; 12 en la portada) y con **una frase resaltada** marcada `==así==`. La cuenta de Instagram (`@soy_ismael_ai`) va en todas. Las cuentas y los enlaces de Ismael salen solo de `CARRUSELES.md` §2. La página web no se menciona hasta que la persona usuaria avise que existe. La cita va literal en RVR1960, con su referencia, y la enseñanza sin comillas. En Hilos, primera persona e «Inspirado en historias reales» en el pie de cada lámina; en Dios oye, segunda persona y sin marcar género.
+2. **El texto alternativo** de cada lámina.
+3. **El pie de foto** con la plantilla de `CARRUSELES.md` §6.1 y **el primer comentario** genérico de §6.2, copiado tal cual (solo queda `XXXXXXXXXXX` en la URL para que la persona la cambie).
+4. **La lista de generación y los 6 prompts para Codex** (R1–R4 para las láminas 1, 3, 4 y 6; R5 para el personaje de la lámina 8; y AP para la portada de la app), rellenando las plantillas de `docs/redes/PLANTILLAS-CODEX.md`:
+   - la Dirección común del programa, copiada literal (testimonios para Hilos, bíblica para Dios oye);
+   - las fichas literales del documento de prompts del capítulo (o de `docs/dios-oye/PERSONAJES.md` para Iris y Franco);
+   - como adjunto, solo las **bases aprobadas** de `public/assets/characters/`. Escenas nuevas: no se reutilizan las del video.
+5. Los pasos después de aprobar los artes (`CARRUSELES.md` §9): `$ismv-artes` con este documento, y después componer en Remotion las láminas (`HilosCarrusel` / `DiosOyeCarrusel`, en `src/video/redes/`) y la portada de la app (`HilosPortadaApp` / `DiosOyePortadaApp`, 1920 × 1080 con zona segura 3:4), en `public/assets/social/hist-###/`.
+
+En la entrega de YouTube, enlaza el `<slug>-redes.md` y recuerda: el carrusel se publica el mismo martes, después del video; el primer comentario se fija arriba y el enlace del capítulo va en la bio. El carrusel no bloquea la publicación del video.
 
 ## Gate de publicación
 
@@ -76,4 +94,4 @@ Crea `docs/deliveries/<HIST-###>-copy-redes.md` con:
 
 ## Resultado
 
-Entrega el enlace al Markdown local, los dos copys listos para copiar, el título de YouTube y las rutas del MP4 y de la portada. Resume cualquier condición pendiente. No arranques servidores, no ejecutes pruebas y no hagas commits.
+Entrega el enlace al Markdown local (y, en Hilos y Dios oye, al `<slug>-redes.md`), los dos copys listos para copiar, el título de YouTube y las rutas del MP4 y de la portada. Resume cualquier condición pendiente. No arranques servidores, no ejecutes pruebas y no hagas commits.

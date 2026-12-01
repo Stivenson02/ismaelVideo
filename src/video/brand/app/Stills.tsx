@@ -1,5 +1,5 @@
 import type React from 'react';
-import { EZEQUIEL_36_25_27, GUIA_SANTIAGO_1_5, SANTIAGO_1_5_8 } from './content';
+import { EZEQUIEL_36_25_27, GENESIS_16, GUIA_SANTIAGO_1_5, SANTIAGO_1_5_8 } from './content';
 import { AppStill, GuideScreen, ReadingScreen } from './IsmaelApp';
 
 /**
@@ -25,5 +25,12 @@ export const AppGuiaSantiago1: React.FC = () => (
 export const AppLecturaEzequiel36: React.FC = () => (
   <AppStill hora="7:05">
     <ReadingScreen fecha="Lunes, 23 de noviembre" passage={EZEQUIEL_36_25_27} />
+  </AppStill>
+);
+
+/** HIST-013 · «Nadie me ve»: Génesis 16 completo, con los versículos 11 y 13 resaltados. */
+export const AppLecturaGenesis16: React.FC = () => (
+  <AppStill hora="23:47" scrollY={1150}>
+    <ReadingScreen fecha="Martes, 12 de enero" passage={GENESIS_16} />
   </AppStill>
 );
