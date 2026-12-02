@@ -1,0 +1,126 @@
+{
+  "audio": "public/assets/audio/narration/16-simeon-y-ana-L04-templo.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.224,
+  "fps": 30,
+  "frames": 157,
+  "speechStart": 0.0,
+  "speechEnd": 4.94,
+  "text": "Movido por el espíritu fue al templo, justo cuando José y María llegaban con el niño.",
+  "words": [
+    {
+      "word": "Movido",
+      "start": 0.0,
+      "end": 0.4,
+      "from": 0,
+      "to": 12
+    },
+    {
+      "word": "por",
+      "start": 0.4,
+      "end": 0.6,
+      "from": 12,
+      "to": 18
+    },
+    {
+      "word": "el",
+      "start": 0.6,
+      "end": 0.7,
+      "from": 18,
+      "to": 21
+    },
+    {
+      "word": "espíritu",
+      "start": 0.7,
+      "end": 1.3,
+      "from": 21,
+      "to": 39
+    },
+    {
+      "word": "fue",
+      "start": 1.3,
+      "end": 1.6,
+      "from": 39,
+      "to": 48
+    },
+    {
+      "word": "al",
+      "start": 1.6,
+      "end": 1.74,
+      "from": 48,
+      "to": 52
+    },
+    {
+      "word": "templo,",
+      "start": 1.74,
+      "end": 2.6,
+      "from": 52,
+      "to": 78
+    },
+    {
+      "word": "justo",
+      "start": 2.6,
+      "end": 2.84,
+      "from": 78,
+      "to": 85
+    },
+    {
+      "word": "cuando",
+      "start": 2.84,
+      "end": 3.2,
+      "from": 85,
+      "to": 96
+    },
+    {
+      "word": "José",
+      "start": 3.2,
+      "end": 3.52,
+      "from": 96,
+      "to": 106
+    },
+    {
+      "word": "y",
+      "start": 3.52,
+      "end": 3.66,
+      "from": 106,
+      "to": 110
+    },
+    {
+      "word": "María",
+      "start": 3.66,
+      "end": 3.86,
+      "from": 110,
+      "to": 116
+    },
+    {
+      "word": "llegaban",
+      "start": 3.86,
+      "end": 4.42,
+      "from": 116,
+      "to": 133
+    },
+    {
+      "word": "con",
+      "start": 4.42,
+      "end": 4.58,
+      "from": 133,
+      "to": 137
+    },
+    {
+      "word": "el",
+      "start": 4.58,
+      "end": 4.74,
+      "from": 137,
+      "to": 142
+    },
+    {
+      "word": "niño.",
+      "start": 4.74,
+      "end": 4.94,
+      "from": 142,
+      "to": 148
+    }
+  ],
+  "pauses": []
+}

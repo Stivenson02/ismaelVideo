@@ -1,0 +1,166 @@
+{
+  "audio": "public/assets/audio/narration/16-simeon-y-ana-L06-cita-lc-2-29-30.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 6.792,
+  "fps": 30,
+  "frames": 204,
+  "speechStart": 0.0,
+  "speechEnd": 6.5,
+  "text": "Ahora, Señor, despides a tu siervo en paz, conforme a tu palabra, porque han visto mis ojos tu salvación.",
+  "words": [
+    {
+      "word": "Ahora,",
+      "start": 0.0,
+      "end": 0.34,
+      "from": 0,
+      "to": 10
+    },
+    {
+      "word": "Señor,",
+      "start": 0.42,
+      "end": 0.62,
+      "from": 13,
+      "to": 19
+    },
+    {
+      "word": "despides",
+      "start": 1.22,
+      "end": 1.62,
+      "from": 37,
+      "to": 49
+    },
+    {
+      "word": "a",
+      "start": 1.62,
+      "end": 1.8,
+      "from": 49,
+      "to": 54
+    },
+    {
+      "word": "tu",
+      "start": 1.8,
+      "end": 1.88,
+      "from": 54,
+      "to": 56
+    },
+    {
+      "word": "siervo",
+      "start": 1.88,
+      "end": 2.22,
+      "from": 56,
+      "to": 67
+    },
+    {
+      "word": "en",
+      "start": 2.22,
+      "end": 2.3,
+      "from": 67,
+      "to": 69
+    },
+    {
+      "word": "paz,",
+      "start": 2.3,
+      "end": 2.58,
+      "from": 69,
+      "to": 77
+    },
+    {
+      "word": "conforme",
+      "start": 3.06,
+      "end": 3.56,
+      "from": 92,
+      "to": 107
+    },
+    {
+      "word": "a",
+      "start": 3.56,
+      "end": 3.6,
+      "from": 107,
+      "to": 108
+    },
+    {
+      "word": "tu",
+      "start": 3.6,
+      "end": 3.68,
+      "from": 108,
+      "to": 110
+    },
+    {
+      "word": "palabra,",
+      "start": 3.68,
+      "end": 4.04,
+      "from": 110,
+      "to": 121
+    },
+    {
+      "word": "porque",
+      "start": 4.7,
+      "end": 4.84,
+      "from": 141,
+      "to": 145
+    },
+    {
+      "word": "han",
+      "start": 4.84,
+      "end": 5.04,
+      "from": 145,
+      "to": 151
+    },
+    {
+      "word": "visto",
+      "start": 5.04,
+      "end": 5.26,
+      "from": 151,
+      "to": 158
+    },
+    {
+      "word": "mis",
+      "start": 5.26,
+      "end": 5.46,
+      "from": 158,
+      "to": 164
+    },
+    {
+      "word": "ojos",
+      "start": 5.46,
+      "end": 5.74,
+      "from": 164,
+      "to": 172
+    },
+    {
+      "word": "tu",
+      "start": 5.74,
+      "end": 5.96,
+      "from": 172,
+      "to": 179
+    },
+    {
+      "word": "salvación.",
+      "start": 5.96,
+      "end": 6.5,
+      "from": 179,
+      "to": 195
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Señor,",
+      "start": 0.62,
+      "end": 1.22,
+      "dur": 0.6
+    },
+    {
+      "after": "paz,",
+      "start": 2.58,
+      "end": 3.06,
+      "dur": 0.48
+    },
+    {
+      "after": "palabra,",
+      "start": 4.04,
+      "end": 4.7,
+      "dur": 0.66
+    }
+  ]
+}

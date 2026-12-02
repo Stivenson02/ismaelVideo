@@ -1,0 +1,114 @@
+{
+  "set": "s2",
+  "source": "art-inbox/hist-016/SIM/sprite-s2.png",
+  "generated": "2026-12-01",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 254,
+    "y": 752,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    12,
+    20,
+    495,
+    752
+  ],
+  "base": {
+    "name": "frente",
+    "file": "s2-frente.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "ve",
+      "file": "s2-ve.png",
+      "key": "key-chroma",
+      "pinnedTo": "frente",
+      "changedVsPrev": 0.2702,
+      "changedVsBase": 0.2635,
+      "bbox": [
+        0,
+        10,
+        487,
+        760
+      ],
+      "align": {
+        "dx": 6.51,
+        "dy": -0.41,
+        "scale": 0.9954,
+        "rotDeg": 0.009,
+        "cc": 0.9983
+      },
+      "warnings": []
+    },
+    {
+      "name": "reconoce",
+      "file": "s2-reconoce.png",
+      "key": "key-chroma",
+      "pinnedTo": "ve",
+      "changedVsPrev": 0.6703,
+      "changedVsBase": 0.6848,
+      "bbox": [
+        1,
+        5,
+        510,
+        763
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "extiende",
+      "file": "s2-extiende.png",
+      "key": "key-chroma",
+      "pinnedTo": "reconoce",
+      "changedVsPrev": 0.7215,
+      "changedVsBase": 0.744,
+      "bbox": [
+        1,
+        6,
+        512,
+        763
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "frente",
+      "ve",
+      "reconoce",
+      "extiende"
+    ]
+  }
+}

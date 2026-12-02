@@ -1,0 +1,77 @@
+{
+  "audio": "public/assets/audio/narration/15-pastores-L11-volvieron.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.605,
+  "fps": 30,
+  "frames": 109,
+  "speechStart": 0.0,
+  "speechEnd": 3.14,
+  "text": "lo contaron a todos y volvieron glorificando a Dios.",
+  "words": [
+    {
+      "word": "lo",
+      "start": 0.0,
+      "end": 0.2,
+      "from": 0,
+      "to": 6
+    },
+    {
+      "word": "contaron",
+      "start": 0.2,
+      "end": 0.62,
+      "from": 6,
+      "to": 19
+    },
+    {
+      "word": "a",
+      "start": 0.62,
+      "end": 0.74,
+      "from": 19,
+      "to": 22
+    },
+    {
+      "word": "todos",
+      "start": 0.74,
+      "end": 1.02,
+      "from": 22,
+      "to": 31
+    },
+    {
+      "word": "y",
+      "start": 1.02,
+      "end": 1.58,
+      "from": 31,
+      "to": 47
+    },
+    {
+      "word": "volvieron",
+      "start": 1.58,
+      "end": 2.02,
+      "from": 47,
+      "to": 61
+    },
+    {
+      "word": "glorificando",
+      "start": 2.02,
+      "end": 2.86,
+      "from": 61,
+      "to": 86
+    },
+    {
+      "word": "a",
+      "start": 2.86,
+      "end": 2.98,
+      "from": 86,
+      "to": 89
+    },
+    {
+      "word": "Dios.",
+      "start": 2.98,
+      "end": 3.14,
+      "from": 89,
+      "to": 94
+    }
+  ],
+  "pauses": []
+}

@@ -1,0 +1,133 @@
+{
+  "audio": "public/assets/audio/narration/14-maria-L01-gancho.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.303,
+  "fps": 30,
+  "frames": 160,
+  "speechStart": 0.0,
+  "speechEnd": 5.12,
+  "text": "Le escribes a Dios una pregunta y enseguida te da culpa, como si preguntar fuera dudar.",
+  "words": [
+    {
+      "word": "Le",
+      "start": 0.0,
+      "end": 0.22,
+      "from": 0,
+      "to": 7
+    },
+    {
+      "word": "escribes",
+      "start": 0.22,
+      "end": 0.6,
+      "from": 7,
+      "to": 18
+    },
+    {
+      "word": "a",
+      "start": 0.6,
+      "end": 0.72,
+      "from": 18,
+      "to": 22
+    },
+    {
+      "word": "Dios",
+      "start": 0.72,
+      "end": 0.86,
+      "from": 22,
+      "to": 26
+    },
+    {
+      "word": "una",
+      "start": 0.86,
+      "end": 1.04,
+      "from": 26,
+      "to": 31
+    },
+    {
+      "word": "pregunta",
+      "start": 1.04,
+      "end": 1.5,
+      "from": 31,
+      "to": 45
+    },
+    {
+      "word": "y",
+      "start": 1.5,
+      "end": 2.1,
+      "from": 45,
+      "to": 63
+    },
+    {
+      "word": "enseguida",
+      "start": 2.1,
+      "end": 2.58,
+      "from": 63,
+      "to": 77
+    },
+    {
+      "word": "te",
+      "start": 2.58,
+      "end": 2.7,
+      "from": 77,
+      "to": 81
+    },
+    {
+      "word": "da",
+      "start": 2.7,
+      "end": 2.84,
+      "from": 81,
+      "to": 85
+    },
+    {
+      "word": "culpa,",
+      "start": 2.84,
+      "end": 3.16,
+      "from": 85,
+      "to": 95
+    },
+    {
+      "word": "como",
+      "start": 3.64,
+      "end": 3.84,
+      "from": 109,
+      "to": 115
+    },
+    {
+      "word": "si",
+      "start": 3.84,
+      "end": 3.96,
+      "from": 115,
+      "to": 119
+    },
+    {
+      "word": "preguntar",
+      "start": 3.96,
+      "end": 4.5,
+      "from": 119,
+      "to": 135
+    },
+    {
+      "word": "fuera",
+      "start": 4.5,
+      "end": 4.68,
+      "from": 135,
+      "to": 140
+    },
+    {
+      "word": "dudar.",
+      "start": 4.68,
+      "end": 5.12,
+      "from": 140,
+      "to": 154
+    }
+  ],
+  "pauses": [
+    {
+      "after": "culpa,",
+      "start": 3.16,
+      "end": 3.64,
+      "dur": 0.48
+    }
+  ]
+}

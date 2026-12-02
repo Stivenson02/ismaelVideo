@@ -125,9 +125,9 @@ No se recortan las citas ni la frase remate.
 
 | Dato | Valor |
 |---|---|
-| Voz de Fish (nombre y enlace o ID) | (por completar; propuesta: Joss, la de HIST-004 y HIST-008) |
+| Voz de Fish (nombre y enlace o ID) | Joss (la misma de HIST-004 y 008 a 011), en los 11 audios |
 | Modelo / ajustes | (por completar) |
-| Fecha de generación | (por completar) |
+| Fecha de generación | 2026-12-01 (15:23–15:26), movidos a `public/assets/audio/narration/14-maria-L01…L11`. **Medida: 38,1 s de voz** (`.words.json` junto a cada audio). Los 11 dicen su frase, revisados por transcripción. L06 «¿Cómo será esto?» sale rápida (0,76 s): se le da aire en el montaje; si al oírla se siente apurada, se regenera |
 | Plan / cuenta (gratis o pago) | (por completar) |
 | ¿Permite uso comercial? | La persona da por resuelto el permiso de las voces públicas de Fish que usa (decisión del 2026-11-20, HIST-004). Se registra igual el plan, y el riesgo queda anotado en `public/assets/audio/README.md`. El copy declara que el contenido se hizo con IA |
 

@@ -30,5 +30,7 @@ npx remotion still src/video/index.ts AppLecturaSantiago1 art-inbox/hist-007/APP
 | `lectura-santiago-1.png` | Lectura de Santiago 1:5-8, versículo 5 resaltado | HIST-007 |
 | `guia-santiago-1.png` | Guía de Ismael para Santiago 1:5-8 (contenido de ejemplo) | HIST-007 |
 | `lectura-ezequiel-36.png` | Lectura de Ezequiel 36:25-27, versículo 26 resaltado | HIST-006 |
+| `lectura-juan-21.png` | Lectura de Juan 21, versículos 15–17 resaltados | HIST-017 (aprobada 2026-12-01) |
 
 Las imágenes de cada historia quedan primero en `art-inbox/<hist>/APP/` para revisarlas y, ya aprobadas, se copian aquí con el nombre `<pantalla>-<pasaje>.png` (por ejemplo, `lectura-santiago-1.png`). En el video conviene usar los componentes en vivo, que se pueden animar.
+

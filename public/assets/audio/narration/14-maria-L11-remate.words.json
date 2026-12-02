@@ -1,0 +1,91 @@
+{
+  "audio": "public/assets/audio/narration/14-maria-L11-remate.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.631,
+  "fps": 30,
+  "frames": 109,
+  "speechStart": 0.0,
+  "speechEnd": 3.44,
+  "text": "Puedes preguntarle a Dios cómo y aún así decirle que sí.",
+  "words": [
+    {
+      "word": "Puedes",
+      "start": 0.0,
+      "end": 0.34,
+      "from": 0,
+      "to": 10
+    },
+    {
+      "word": "preguntarle",
+      "start": 0.34,
+      "end": 0.86,
+      "from": 10,
+      "to": 26
+    },
+    {
+      "word": "a",
+      "start": 0.86,
+      "end": 0.98,
+      "from": 26,
+      "to": 29
+    },
+    {
+      "word": "Dios",
+      "start": 0.98,
+      "end": 1.12,
+      "from": 29,
+      "to": 34
+    },
+    {
+      "word": "cómo",
+      "start": 1.12,
+      "end": 1.58,
+      "from": 34,
+      "to": 47
+    },
+    {
+      "word": "y",
+      "start": 1.58,
+      "end": 2.2,
+      "from": 47,
+      "to": 66
+    },
+    {
+      "word": "aún",
+      "start": 2.2,
+      "end": 2.34,
+      "from": 66,
+      "to": 70
+    },
+    {
+      "word": "así",
+      "start": 2.34,
+      "end": 2.64,
+      "from": 70,
+      "to": 79
+    },
+    {
+      "word": "decirle",
+      "start": 2.64,
+      "end": 3.14,
+      "from": 79,
+      "to": 94
+    },
+    {
+      "word": "que",
+      "start": 3.14,
+      "end": 3.26,
+      "from": 94,
+      "to": 98
+    },
+    {
+      "word": "sí.",
+      "start": 3.26,
+      "end": 3.44,
+      "from": 98,
+      "to": 103
+    }
+  ],
+  "pauses": []
+}

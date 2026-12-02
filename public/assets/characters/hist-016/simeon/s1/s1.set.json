@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-016/SIM/sprite-s1.png",
+  "generated": "2026-12-01",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 258,
+    "y": 751,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    13,
+    18,
+    502,
+    751
+  ],
+  "base": {
+    "name": "mira",
+    "file": "s1-mira.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "mira-blink",
+      "file": "s1-mira-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.0387,
+      "changedVsBase": 0.0369,
+      "bbox": [
+        12,
+        88,
+        512,
+        600
+      ],
+      "align": {
+        "dx": 0.16,
+        "dy": 1.04,
+        "scale": 0.998,
+        "rotDeg": -0.073,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "escucha",
+      "file": "s1-escucha.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira-blink",
+      "changedVsPrev": 0.2621,
+      "changedVsBase": 0.234,
+      "bbox": [
+        36,
+        7,
+        491,
+        766
+      ],
+      "align": {
+        "dx": 0.65,
+        "dy": -2.47,
+        "scale": 1.0021,
+        "rotDeg": -0.01,
+        "cc": 0.9991
+      },
+      "warnings": []
+    },
+    {
+      "name": "esperanza",
+      "file": "s1-esperanza.png",
+      "key": "key-chroma",
+      "pinnedTo": "escucha",
+      "changedVsPrev": 0.2186,
+      "changedVsBase": 0.1328,
+      "bbox": [
+        36,
+        8,
+        512,
+        766
+      ],
+      "align": {
+        "dx": -1.03,
+        "dy": -1.79,
+        "scale": 1.0002,
+        "rotDeg": -0.142,
+        "cc": 0.9988
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "mira",
+      "mira-blink",
+      "escucha",
+      "esperanza"
+    ]
+  }
+}

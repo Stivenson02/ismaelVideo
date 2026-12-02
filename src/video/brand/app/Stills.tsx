@@ -1,5 +1,5 @@
 import type React from 'react';
-import { EZEQUIEL_36_25_27, GENESIS_16, GUIA_SANTIAGO_1_5, SANTIAGO_1_5_8 } from './content';
+import { EZEQUIEL_36_25_27, GENESIS_16, GUIA_SANTIAGO_1_5, JUAN_21, SANTIAGO_1_5_8 } from './content';
 import { AppStill, GuideScreen, ReadingScreen } from './IsmaelApp';
 
 /**
@@ -32,5 +32,12 @@ export const AppLecturaEzequiel36: React.FC = () => (
 export const AppLecturaGenesis16: React.FC = () => (
   <AppStill hora="23:47" scrollY={1150}>
     <ReadingScreen fecha="Martes, 12 de enero" passage={GENESIS_16} />
+  </AppStill>
+);
+
+/** HIST-017 · «Vuelvo a caer en lo mismo»: Juan 21 completo, con los versículos 15 a 17 resaltados. */
+export const AppLecturaJuan21: React.FC = () => (
+  <AppStill hora="6:10" scrollY={1500}>
+    <ReadingScreen fecha="Martes, 5 de enero" passage={JUAN_21} />
   </AppStill>
 );

@@ -141,16 +141,16 @@ Se turnan: Iris en los impares y Franco en los pares. Se actualiza al aprobar ca
 | Cap | Dolor | Protagonista | Aparece también | Código |
 |---|---|---|---|---|
 | 1 | Siento que nadie me ve | **Iris** | — | HIST-013 |
-| 2 | Vuelvo a caer en lo mismo | **Franco** | | |
-| 3 | Me siento la segunda opción | **Iris** | | |
-| 4 | Tengo miedo del futuro | **Franco** | | |
-| 5 | No merezco que Dios me busque | **Iris** | | |
-| 6 | No puedo perdonar a quien me hirió | **Franco** | | |
-| 7 | Mi pasado me persigue | **Iris** | | |
-| 8 | Estoy agotado y quiero rendirme | **Franco** | | |
-| 9 | Le pido a Dios y no responde | **Iris** | | |
-| 10 | No sé para qué estoy aquí | **Franco** | | |
-| 11 | Estoy enfermo y tengo miedo | **Iris** | | |
+| 2 | Vuelvo a caer en lo mismo | **Franco** | | HIST-017 |
+| 3 | Tengo miedo del futuro | **Iris** | | |
+| 4 | No merezco que Dios me busque | **Franco** | | |
+| 5 | Me siento la segunda opción | **Iris** | | |
+| 6 | Estoy agotado y quiero rendirme | **Franco** | | |
+| 7 | No puedo perdonar a quien me hirió | **Iris** | | |
+| 8 | Mi pasado me persigue | **Franco** | | |
+| 9 | No sé para qué estoy aquí | **Iris** | | |
+| 10 | Estoy enfermo y tengo miedo | **Franco** | | |
+| 11 | Le pido a Dios y no responde | **Iris** | | |
 | 12 | Estoy enojado con Dios | **Franco** | | |
 
 ## Lo que ya tenemos de cada uno

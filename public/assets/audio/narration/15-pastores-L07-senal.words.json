@@ -1,0 +1,77 @@
+{
+  "audio": "public/assets/audio/narration/15-pastores-L07-senal.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.612,
+  "fps": 30,
+  "frames": 79,
+  "speechStart": 0.0,
+  "speechEnd": 2.38,
+  "text": "La señal, un niño acostado en un pesebre.",
+  "words": [
+    {
+      "word": "La",
+      "start": 0.0,
+      "end": 0.14,
+      "from": 0,
+      "to": 4
+    },
+    {
+      "word": "señal,",
+      "start": 0.14,
+      "end": 0.6,
+      "from": 4,
+      "to": 18
+    },
+    {
+      "word": "un",
+      "start": 1.0,
+      "end": 1.16,
+      "from": 30,
+      "to": 35
+    },
+    {
+      "word": "niño",
+      "start": 1.16,
+      "end": 1.36,
+      "from": 35,
+      "to": 41
+    },
+    {
+      "word": "acostado",
+      "start": 1.36,
+      "end": 1.82,
+      "from": 41,
+      "to": 55
+    },
+    {
+      "word": "en",
+      "start": 1.82,
+      "end": 1.9,
+      "from": 55,
+      "to": 57
+    },
+    {
+      "word": "un",
+      "start": 1.9,
+      "end": 2.0,
+      "from": 57,
+      "to": 60
+    },
+    {
+      "word": "pesebre.",
+      "start": 2.0,
+      "end": 2.38,
+      "from": 60,
+      "to": 71
+    }
+  ],
+  "pauses": [
+    {
+      "after": "señal,",
+      "start": 0.6,
+      "end": 1.0,
+      "dur": 0.4
+    }
+  ]
+}

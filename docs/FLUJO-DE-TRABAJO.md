@@ -24,6 +24,19 @@ YouTube tiene entonces cuatro programas: Testimonios, Los Hilos de Dios, Dios oy
 | **Viernes** | **Ecos**: Reel de Instagram y Short de YouTube, a las **5:00 p. m.** (decisión de la persona, 2026-11-27) | Uno por semana |
 | **Domingo** | No se publica: es el **día de producción** (audios en Fish y contenido en tanda) | Se trabaja con varios videos de adelanto, en local y programados |
 
+**Martes de diciembre 2026 y arranque de 2027 (decisión de la persona, 2026-12-01):**
+
+| Martes | Video largo |
+|---|---|
+| 1 dic | Hilos: Lucía (sale ese día) |
+| 8 dic | **Dios oye Cap 1** («Siento que nadie me ve», Agar) |
+| 15 dic | Hilos (la historia se arma el fin de semana del 5-6 dic; si no llega, se salta ese martes) |
+| 22 y 29 dic | Pausa de largos (semanas de Navidad y Año Nuevo); solo Ecos el viernes y producción adelantada |
+| 5 ene | **Dios oye Cap 2** («Vuelvo a caer en lo mismo», Pedro) |
+| 12 ene | Hilos |
+
+Desde el 5 de enero se retoma la alternancia normal: Dios oye el 5 y 19 de enero, 2 y 16 de febrero, 2, 16 y 30 de marzo…; Hilos el 12 y 26 de enero, 9 y 23 de febrero, 9 y 23 de marzo…. El calendario de 12 capítulos está realineado en [`dios-oye/README.md`](dios-oye/README.md) §8.
+
 - Fecha límite de cada entrega: el domingo anterior a su día de publicación.
 - No se suben varios Ecos el mismo día: cada uno necesita su propio empujón (los tres Shorts del 20 de noviembre de 2026 se repartieron uno solo).
 - La hora se fija cuando YouTube Studio muestre las horas de actividad del público (el 2026-11-26 todavía no había datos).

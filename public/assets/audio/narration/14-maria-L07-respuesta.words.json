@@ -1,0 +1,139 @@
+{
+  "audio": "public/assets/audio/narration/14-maria-L07-respuesta.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.59,
+  "fps": 30,
+  "frames": 168,
+  "speechStart": 0.0,
+  "speechEnd": 5.26,
+  "text": "El ángel no la regañó, le explicó que el Espíritu Santo vendría sobre ella, y dijo.",
+  "words": [
+    {
+      "word": "El",
+      "start": 0.0,
+      "end": 0.2,
+      "from": 0,
+      "to": 6
+    },
+    {
+      "word": "ángel",
+      "start": 0.2,
+      "end": 0.54,
+      "from": 6,
+      "to": 16
+    },
+    {
+      "word": "no",
+      "start": 0.54,
+      "end": 0.7,
+      "from": 16,
+      "to": 21
+    },
+    {
+      "word": "la",
+      "start": 0.7,
+      "end": 0.8,
+      "from": 21,
+      "to": 24
+    },
+    {
+      "word": "regañó,",
+      "start": 0.8,
+      "end": 1.28,
+      "from": 24,
+      "to": 38
+    },
+    {
+      "word": "le",
+      "start": 1.7,
+      "end": 1.88,
+      "from": 51,
+      "to": 56
+    },
+    {
+      "word": "explicó",
+      "start": 1.88,
+      "end": 2.34,
+      "from": 56,
+      "to": 70
+    },
+    {
+      "word": "que",
+      "start": 2.34,
+      "end": 2.48,
+      "from": 70,
+      "to": 74
+    },
+    {
+      "word": "el",
+      "start": 2.48,
+      "end": 2.6,
+      "from": 74,
+      "to": 78
+    },
+    {
+      "word": "Espíritu",
+      "start": 2.6,
+      "end": 3.1,
+      "from": 78,
+      "to": 93
+    },
+    {
+      "word": "Santo",
+      "start": 3.1,
+      "end": 3.32,
+      "from": 93,
+      "to": 100
+    },
+    {
+      "word": "vendría",
+      "start": 3.32,
+      "end": 3.86,
+      "from": 100,
+      "to": 116
+    },
+    {
+      "word": "sobre",
+      "start": 3.86,
+      "end": 4.12,
+      "from": 116,
+      "to": 124
+    },
+    {
+      "word": "ella,",
+      "start": 4.12,
+      "end": 4.44,
+      "from": 124,
+      "to": 133
+    },
+    {
+      "word": "y",
+      "start": 4.9,
+      "end": 5.02,
+      "from": 147,
+      "to": 151
+    },
+    {
+      "word": "dijo.",
+      "start": 5.02,
+      "end": 5.26,
+      "from": 151,
+      "to": 158
+    }
+  ],
+  "pauses": [
+    {
+      "after": "regañó,",
+      "start": 1.28,
+      "end": 1.7,
+      "dur": 0.42
+    },
+    {
+      "after": "ella,",
+      "start": 4.44,
+      "end": 4.9,
+      "dur": 0.46
+    }
+  ]
+}

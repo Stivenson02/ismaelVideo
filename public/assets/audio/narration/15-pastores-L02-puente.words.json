@@ -1,0 +1,84 @@
+{
+  "audio": "public/assets/audio/narration/15-pastores-L02-puente.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.717,
+  "fps": 30,
+  "frames": 82,
+  "speechStart": 0.0,
+  "speechEnd": 2.38,
+  "text": "La primera navidad se anunció en un turno de noche.",
+  "words": [
+    {
+      "word": "La",
+      "start": 0.0,
+      "end": 0.18,
+      "from": 0,
+      "to": 5
+    },
+    {
+      "word": "primera",
+      "start": 0.18,
+      "end": 0.44,
+      "from": 5,
+      "to": 13
+    },
+    {
+      "word": "navidad",
+      "start": 0.44,
+      "end": 0.94,
+      "from": 13,
+      "to": 28
+    },
+    {
+      "word": "se",
+      "start": 0.94,
+      "end": 1.12,
+      "from": 28,
+      "to": 34
+    },
+    {
+      "word": "anunció",
+      "start": 1.12,
+      "end": 1.56,
+      "from": 34,
+      "to": 47
+    },
+    {
+      "word": "en",
+      "start": 1.56,
+      "end": 1.64,
+      "from": 47,
+      "to": 49
+    },
+    {
+      "word": "un",
+      "start": 1.64,
+      "end": 1.72,
+      "from": 49,
+      "to": 52
+    },
+    {
+      "word": "turno",
+      "start": 1.72,
+      "end": 2.1,
+      "from": 52,
+      "to": 63
+    },
+    {
+      "word": "de",
+      "start": 2.1,
+      "end": 2.16,
+      "from": 63,
+      "to": 65
+    },
+    {
+      "word": "noche.",
+      "start": 2.16,
+      "end": 2.38,
+      "from": 65,
+      "to": 71
+    }
+  ],
+  "pauses": []
+}

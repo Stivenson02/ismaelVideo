@@ -1,0 +1,113 @@
+{
+  "set": "s2",
+  "source": "art-inbox/hist-016/ANA/sprite-s2.png",
+  "generated": "2026-12-01",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 246,
+    "y": 748,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    17,
+    17,
+    475,
+    748
+  ],
+  "base": {
+    "name": "vuelve",
+    "file": "s2-vuelve.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "senala",
+      "file": "s2-senala.png",
+      "key": "key-chroma",
+      "pinnedTo": "vuelve",
+      "changedVsPrev": 0.7455,
+      "changedVsBase": 0.7449,
+      "bbox": [
+        0,
+        7,
+        507,
+        759
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sonrie",
+      "file": "s2-sonrie.png",
+      "key": "key-chroma",
+      "pinnedTo": "senala",
+      "changedVsPrev": 0.7592,
+      "changedVsBase": 0.5594,
+      "bbox": [
+        0,
+        7,
+        485,
+        760
+      ],
+      "align": {
+        "dx": 3.12,
+        "dy": -3.1,
+        "scale": 1.0167,
+        "rotDeg": 0.495,
+        "cc": 0.8144
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sonrie-blink",
+      "file": "s2-sonrie-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "sonrie",
+      "changedVsPrev": 0.0417,
+      "changedVsBase": 0.5614,
+      "bbox": [
+        0,
+        7,
+        485,
+        760
+      ],
+      "align": {
+        "dx": 4.81,
+        "dy": -3.92,
+        "scale": 1.0176,
+        "rotDeg": 0.727,
+        "cc": 0.8001
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "vuelve",
+      "senala",
+      "sonrie",
+      "sonrie-blink"
+    ]
+  }
+}

@@ -106,10 +106,10 @@ No recortar la cita (L06) ni la frase remate (L09).
 
 | Dato | Valor |
 |---|---|
-| Voz de Fish (nombre y enlace o ID) | (por completar; propuesta: Joss, como HIST-004 y HIST-008) |
+| Voz de Fish (nombre y enlace o ID) | Joss (la misma de HIST-004, 008 a 011, 014 y 015), en los 9 audios |
 | Voz para la cita | La misma voz narradora (modo narrador) |
 | Modelo / ajustes | (por completar) |
-| Fecha de generación | (por completar) |
+| Fecha de generación | 2026-12-01 (15:38–15:40), movidos a `public/assets/audio/narration/16-simeon-y-ana-L01…L09`. **Medida: 35,1 s de voz** (`.words.json` junto a cada audio). Los 9 dicen su frase, revisados por transcripción (cita Lc 2:29-30 exacta, con sus pausas). En L02 la transcripción partió «Simeón» en dos palabras sin pausa entre ellas: confirmar al oído que suena seguido |
 | Plan / cuenta (gratis o pago) | (por completar) |
 | ¿Permite uso comercial? | Decisión de la persona (2026-11-20): da por resuelto el permiso de las voces públicas de Fish que usa. Queda anotado el riesgo (ver `public/assets/audio/README.md`), sin bloquear la entrega. El copy declara que el contenido se hizo con IA. |
 

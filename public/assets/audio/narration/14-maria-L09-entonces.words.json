@@ -1,0 +1,35 @@
+{
+  "audio": "public/assets/audio/narration/14-maria-L09-entonces.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 1.358,
+  "fps": 30,
+  "frames": 41,
+  "speechStart": 0.0,
+  "speechEnd": 1.0,
+  "text": "Entonces María dijo.",
+  "words": [
+    {
+      "word": "Entonces",
+      "start": 0.0,
+      "end": 0.36,
+      "from": 0,
+      "to": 11
+    },
+    {
+      "word": "María",
+      "start": 0.36,
+      "end": 0.68,
+      "from": 11,
+      "to": 20
+    },
+    {
+      "word": "dijo.",
+      "start": 0.68,
+      "end": 1.0,
+      "from": 20,
+      "to": 30
+    }
+  ],
+  "pauses": []
+}

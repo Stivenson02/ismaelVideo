@@ -1,0 +1,115 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-016/ANA/sprite-s1.png",
+  "generated": "2026-12-01",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 252,
+    "y": 760,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    18,
+    20,
+    486,
+    760
+  ],
+  "base": {
+    "name": "llega",
+    "file": "s1-llega.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "asombro",
+      "file": "s1-asombro.png",
+      "key": "key-chroma",
+      "pinnedTo": "llega",
+      "changedVsPrev": 0.5313,
+      "changedVsBase": 0.5258,
+      "bbox": [
+        12,
+        6,
+        499,
+        768
+      ],
+      "align": {
+        "dx": -1.13,
+        "dy": 6.39,
+        "scale": 0.9977,
+        "rotDeg": -0.647,
+        "cc": 0.9884
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "gracias",
+      "file": "s1-gracias.png",
+      "key": "key-chroma",
+      "pinnedTo": "asombro",
+      "changedVsPrev": 0.7038,
+      "changedVsBase": 0.7095,
+      "bbox": [
+        8,
+        5,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sonrie",
+      "file": "s1-sonrie.png",
+      "key": "key-chroma",
+      "pinnedTo": "gracias",
+      "changedVsPrev": 0.7046,
+      "changedVsBase": 0.1749,
+      "bbox": [
+        10,
+        10,
+        496,
+        768
+      ],
+      "align": {
+        "dx": 1.93,
+        "dy": -3.13,
+        "scale": 1.0024,
+        "rotDeg": -0.001,
+        "cc": 0.9985
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "llega",
+      "asombro",
+      "gracias",
+      "sonrie"
+    ]
+  }
+}

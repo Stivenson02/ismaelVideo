@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-016/SIMB/sprite-s1.png",
+  "generated": "2026-12-01",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 262,
+    "y": 757,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    12,
+    17,
+    511,
+    757
+  ],
+  "base": {
+    "name": "mira",
+    "file": "s1-mira.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "alza",
+      "file": "s1-alza.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.2176,
+      "changedVsBase": 0.2167,
+      "bbox": [
+        11,
+        6,
+        372,
+        367
+      ],
+      "align": {
+        "dx": -0.43,
+        "dy": 0.3,
+        "scale": 1.0,
+        "rotDeg": -0.024,
+        "cc": 0.9996
+      },
+      "warnings": []
+    },
+    {
+      "name": "paz",
+      "file": "s1-paz.png",
+      "key": "key-chroma",
+      "pinnedTo": "alza",
+      "changedVsPrev": 0.0162,
+      "changedVsBase": 0.2167,
+      "bbox": [
+        11,
+        6,
+        372,
+        367
+      ],
+      "align": {
+        "dx": -0.44,
+        "dy": -0.22,
+        "scale": 1.0004,
+        "rotDeg": -0.015,
+        "cc": 0.9996
+      },
+      "warnings": []
+    },
+    {
+      "name": "vuelve",
+      "file": "s1-vuelve.png",
+      "key": "key-chroma",
+      "pinnedTo": "paz",
+      "changedVsPrev": 0.2176,
+      "changedVsBase": 0.0567,
+      "bbox": [
+        49,
+        40,
+        358,
+        261
+      ],
+      "align": {
+        "dx": -0.46,
+        "dy": 0.18,
+        "scale": 0.9997,
+        "rotDeg": -0.007,
+        "cc": 0.9988
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "mira",
+      "alza",
+      "paz",
+      "vuelve"
+    ]
+  }
+}

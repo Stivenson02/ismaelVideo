@@ -1,6 +1,6 @@
 # HIST-014 — María: «He aquí la sierva del Señor»
 
-**Estado:** `script-approved` (2026-11-27, la persona: «Apruebo todo»). La historia, el guion v1 y las propuestas de recursos quedaron aprobados el 2026-11-27, incluidas las decisiones razonadas de diseño. Los artes crudos se aprobaron el 2026-11-27; los derivados procesados están en revisión según el registro de [`14-maria-preproduccion.md`](14-maria-preproduccion.md). La voz aún falta generarla y medirla; se ajustarán los tiempos de planos con esos datos reales.
+**Estado:** `script-approved` (2026-11-27, la persona: «Apruebo todo»). La historia, el guion v1 y las propuestas de recursos quedaron aprobados el 2026-11-27, incluidas las decisiones razonadas de diseño. Los artes crudos se aprobaron el 2026-11-27; los derivados procesados están en `review` según [`14-maria-preproduccion.md`](14-maria-preproduccion.md). **Voz Fish (Joss) generada y medida el 2026-12-01**; hoja de animación completa (45,0 s, 1350 cuadros) con opciones por defecto pendientes de la persona (§4 de la preproducción). Gate `ready-for-plan` para el animatic (abajo) y plan `plan-draft`: [`../plans/HIST-014-plan.md`](../plans/HIST-014-plan.md).
 **Idea original:** `docs/ideas/ecos-de-diciembre.md` («Calendario definitivo», decisión de la persona del 2026-11-27)
 **Pasaje principal:** Lucas 1:26-38, RVR1960 (contraste con Lucas 1:18-20)
 **Objetivo de entrega:** Eco (Reel de Instagram y Short de YouTube). **Se publica el viernes 4 de diciembre de 2026, 5:00 p. m.**; listo el domingo 29 de noviembre.
@@ -131,3 +131,21 @@ Enfoque propuesto el 2026-11-27 y **aprobado por la persona** el mismo día.
 - Checklist, lienzos, transiciones, sonido y bloqueos: [`14-maria-recursos.md`](14-maria-recursos.md).
 - Prompts para `$ismv-artes` (17 imágenes: 10 A, 6 B, 1 C; reutiliza la base de María y la calle de Nazaret de `HIST-010`): [`14-maria-prompts.md`](14-maria-prompts.md).
 - Guion de voz para Fish (11 audios, una sola voz): [`14-maria-voz.md`](14-maria-voz.md).
+
+## Preparación para plan (gate `ismv-preparar`, 2026-12-01)
+
+**Resultado: `ready-for-plan` para `animatic`, condicionado a §4 de la preproducción.** No habilita el video final. Las piezas siguen en `review`: la persona aprueba a la vez las opciones por defecto de [`14-maria-preproduccion.md`](14-maria-preproduccion.md) §4 y el plan; si cambia una opción, se ajusta el plan antes de ejecutar.
+
+- **Código:** HIST-014 · Eco «María: He aquí la sierva del Señor» (Reel + Short), publicación el viernes 4 de diciembre de 2026, 5:00 p. m. **Objetivo:** `animatic`.
+- **Fuentes aprobadas:** historia, enfoque y guion v1 (2026-11-27, «Apruebo todo»), con las citas Lc 1:34 y 1:37 (fragmentos) y Lc 1:38 (hasta «palabra») en RVR1960 y las dos inferencias marcadas («no entendía cómo», «el ángel no la regañó»); artes crudos (2026-11-27); voz medida (11 `*.words.json`, Joss, 2026-12-01) y hoja de animación por cuadro (preproducción §6–§7), que es la fuente de los tiempos.
+- **Recursos por estado:**
+  - `review` → `animatic` al aprobar §4: FH (placa), FC en tres capas (`l0` 0,4 · `l1` 1 · `l2` 1,3) y su `full` desenfocado; la calle de HIST-010 (placa); GAB base (no sale), GABE, GAB-S1; MARIAC-S1 y S2; MARIA-S1 (tres cuadros); MARIA-S2 (`mira`, `paz`, `paz-blink`); MANO-S1; MANO-S2 (`mano-s2.png`); LUZ.
+  - `animatic` (ya aprobados en HIST-010): la calle `nazaret-taller-jose-l0.png`.
+  - `final`: sting corto (`ismael-outro-sting-short.wav`) y símbolo claro de Ismael.
+  - Música y efectos registrados (`docs/youtube/MUSICA.md` §10–§11): M15, M18, S06, S12, S18. Faltan «lápiz sobre papel» (se omite) y «brillo» (S18 como sustituto).
+  - No se usan: la base MARIAC (de reserva), la base de María de HIST-010, `mano-s2-v2.png`, `inquieta-blink` de MARIA-S1 y `pecho` de MARIA-S2.
+  - Pendientes (solo video final): hojas y fondos ampliados ×2; portada (C, solo guía).
+- **Límites conocidos:** celdas de 512 × 768 y fondos ampliados ×1,5 (blandos); MARIA-S1 `inquieta` (43 %) y MARIAC-S2 `levanta` (46 %) aceptados como cortes en su palabra; MANO-S1 y MANO-S2 sin registro (gesto de la mano) y con el puño cortado en la celda, que se saca del cuadro girando la mano; `l0` de FC sin registro (solo se ve por la puerta; parallax sin huecos); L06 de 0,76 s, con aire en el montaje; efectos sin escuchar.
+- **Decisiones tomadas:** 45,0 s (1350 cuadros) sin recortes de texto; una sola voz (Joss); nadie habla en cuadro; Gabriel con rostro, sin alas ni halo, y la luz (LUZ) detrás; frase remate dicha y escrita antes del sting; sin CTA; título, «Lucas 1», referencias y letra manuscrita del cuaderno («Dios, ¿cómo va a salir esto?» y «Sí.») en Remotion; M18 solo en el escritorio y M15 en el relato (sin M06).
+- **Comprobaciones:** no existe `src/video/episodes/maria/`, así que no hay discrepancias con el guion: crear `story.ts` desde el guion aprobado es tarea del plan. El guion define el gancho (la mano escribe una pregunta a Dios y duda), el puente («María también preguntó»), la imagen de enseñanza (el sí de María, P7) y la entrada al cierre (la mano escribe «Sí.» debajo de la pregunta, bucle). Vocabulario sensible: «no conozco varón» se omite (cita de Lc 1:34 como fragmento). No falta ninguna decisión editorial.
+- **Tareas pendientes para el plan:** crear `story.ts`, `shots.ts`, `sound.ts`, la letra manuscrita y la composición; registrar en `docs/ASSET-CATALOG.md` el estado `animatic` (hoy la fila de HIST-014 está **duplicada**: se deja una); completar el registro de Fish (modelo y plan), que no bloquea el animatic.

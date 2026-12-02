@@ -1,0 +1,56 @@
+{
+  "audio": "public/assets/audio/narration/15-pastores-L09-cita-lc-2-14.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 1.933,
+  "fps": 30,
+  "frames": 58,
+  "speechStart": 0.0,
+  "speechEnd": 1.52,
+  "text": "¡Gloria a Dios en las alturas!",
+  "words": [
+    {
+      "word": "¡Gloria",
+      "start": 0.0,
+      "end": 0.44,
+      "from": 0,
+      "to": 13
+    },
+    {
+      "word": "a",
+      "start": 0.44,
+      "end": 0.56,
+      "from": 13,
+      "to": 17
+    },
+    {
+      "word": "Dios",
+      "start": 0.56,
+      "end": 0.72,
+      "from": 17,
+      "to": 22
+    },
+    {
+      "word": "en",
+      "start": 0.72,
+      "end": 0.92,
+      "from": 22,
+      "to": 28
+    },
+    {
+      "word": "las",
+      "start": 0.92,
+      "end": 1.02,
+      "from": 28,
+      "to": 31
+    },
+    {
+      "word": "alturas!",
+      "start": 1.02,
+      "end": 1.52,
+      "from": 31,
+      "to": 46
+    }
+  ],
+  "pauses": []
+}

@@ -1,6 +1,6 @@
 # HIST-015 — Los pastores: la noticia llegó al turno de noche
 
-**Estado:** `script-approved` (2026-11-27, la persona: «Apruebo todo»). La historia, el guion v1 y los recursos están aprobados. Los artes crudos se aprobaron el 2026-11-27; sus derivados están en revisión de preproducción (ver [`15-pastores-preproduccion.md`](15-pastores-preproduccion.md)).
+**Estado:** `script-approved` (2026-11-27, la persona: «Apruebo todo»). La historia, el guion v1 y los recursos están aprobados. Los artes crudos se aprobaron el 2026-11-27; sus derivados están en `review` según [`15-pastores-preproduccion.md`](15-pastores-preproduccion.md). **Voz Fish (Joss) generada y medida el 2026-12-01**; hoja de animación completa (44,9 s, 1348 cuadros) con opciones por defecto pendientes de la persona (§4 de la preproducción). Gate `ready-for-plan` para el animatic (abajo) y plan `plan-draft`: [`../plans/HIST-015-plan.md`](../plans/HIST-015-plan.md).
 **Idea original:** `docs/ideas/ecos-de-diciembre.md` («Calendario definitivo», decisión de la persona del 2026-11-27)
 **Pasaje principal:** Lucas 2:8-20, RVR1960
 **Objetivo de entrega:** Eco (Reel de Instagram y Short de YouTube). **Publicación prevista: viernes 11 de diciembre de 2026, 5:00 p. m.**; listo el domingo 6 de diciembre.
@@ -131,3 +131,21 @@ No recortar las citas ni la frase remate.
 - Prompts para `$ismv-artes` (24 imágenes: 16 A, 7 B, 1 C; reutiliza las bases de José, María y el niño de HIST-010, el interior de Belén de HIST-009, la calle de HIST-010 y a los vecinos de HIST-010): [`15-pastores-prompts.md`](15-pastores-prompts.md).
 - Guion de voz para Fish (12 audios, una sola voz): [`15-pastores-voz.md`](15-pastores-voz.md).
 - Si la persona cambia el guion, se ajustan estos tres documentos antes de generar.
+
+## Preparación para plan (gate `ismv-preparar`, 2026-12-01)
+
+**Resultado: `ready-for-plan` para `animatic`, condicionado a §4 de la preproducción.** No habilita el video final. Las piezas siguen en `review`: la persona aprueba a la vez las opciones por defecto de [`15-pastores-preproduccion.md`](15-pastores-preproduccion.md) §4 y el plan; si cambia una opción, se ajusta el plan antes de ejecutar.
+
+- **Código:** HIST-015 · Eco «Los pastores: la noticia llegó al turno de noche» (Reel + Short), publicación el viernes 11 de diciembre de 2026, 5:00 p. m. **Objetivo:** `animatic`.
+- **Fuentes aprobadas:** historia, enfoque A y guion v1 (2026-11-27, «Apruebo todo»), con las citas Lc 2:10-11 (fragmento con dos elipsis, «CRISTO» como en la RVR1960) y Lc 2:14 (fragmento), las paráfrasis sin comillas y la inferencia marcada («No lo dejaron para mañana»); artes crudos (24 imágenes, 2026-11-27, con siete variantes `-v2`); voz medida (12 `*.words.json`, Joss, 2026-12-01) y hoja de animación por cuadro (preproducción §6–§7), que es la fuente de los tiempos.
+- **Recursos por estado:**
+  - `review` → `animatic` al aprobar §4: FV en tres capas (`l0` 0,4 · `l1` 0,95 · `l2` 1,0); FC en dos capas (`l0` 0,3 · `l1` 1,0); BELEN-N (placa); VIG-S1 y VIG-S2; PAST-S1 (cuatro cuadros), PAST-S2 (cuatro), PAST-S3 (`alegres`, `alzan`); PASTL-S1; PASTA; JMP-S1; PUEBLO-M (`escuchan`, `maravillan`); ANG; HUESTES.
+  - `animatic` (ya aprobados en HIST-010): la calle (`backgrounds/hist-015-calle-amanecer/`, copia de la de HIST-010) y el pastorcito `props/hist-010/figuras/figuras-pastor.png`.
+  - `final`: sting corto (`ismael-outro-sting-short.wav`) y símbolo claro de Ismael.
+  - Música y efectos registrados (`docs/youtube/MUSICA.md` §6, §10–§11): M15, M18, S07, S08, S18, S24, S26, S32, S34, S37. Faltan ovejas, fogata y grillos (se omiten) y «brillo» (S18 como sustituto).
+  - No se usan: las bases PAST, PASTL, VIG y JMP (de reserva; se usan sus hojas), `alaban` y `alaban-blink` de PAST-S3, `se-miran` y su parpadeo de PUEBLO-M, M06 (IA).
+  - Pendientes (solo video final): hojas y fondos con más resolución; portada (C, solo guía).
+- **Límites conocidos:** celdas originales de 627 × 627 y 512 × 768 ampliadas ×2 (blandas); bustos cortados en recto (pastores y vecinos) que obligan a anclar los grupos bajo el borde del lienzo, así que los pastores tapan la fogata y el redil; PAST-S1 `temor` (75 %) y PAST-S3 `alzan` (76 %) con registro fallido, aceptados como cortes en su palabra; VIG-S1 `afuera` (37 %) como corte; `l0`/`l1` de FV y `l0` de FC sin registro (pilas 0,024 y 0,023); match cut por punto y no por escala; L09 de 1,52 s, con aire en el montaje; efectos sin escuchar; fuegos pintados en la ventana también en la madrugada de M2.
+- **Decisiones tomadas:** 44,9 s (1348 cuadros) sin recortes de texto (no hace falta el recorte de L10); una sola voz (Joss); nadie habla en cuadro; el ángel y las huestes solo como luz (sin alas ni halo, ficha aprobada en el recursos); sin estrella; frase remate dicha y escrita antes del sting; sin CTA; título, «Lucas 2», referencias y frase remate en Remotion; M18 solo en la portería (M1) y con las huestes (P7), M15 en el resto (sin M06).
+- **Comprobaciones:** no existe `src/video/episodes/pastores/`, así que no hay discrepancias con el guion: crear `story.ts` desde el guion aprobado es tarea del plan. El guion define el gancho (el vigilante de turno en Nochebuena y el pastorcito de su escritorio), el puente («La primera Navidad se anunció en un turno de noche», con el match cut del pastorcito al pastor), la imagen de enseñanza (los pastores que vuelven glorificando, P11) y la entrada al cierre (la portería al amanecer y la frase remate, en bucle con M1). Sin vocabulario sensible (la fogata se ve, no se nombra). No falta ninguna decisión editorial: P5 partido en dos y P2 sin «pastores pequeños» son decisiones de montaje, en §4.
+- **Tareas pendientes para el plan:** crear `story.ts`, `shots.ts`, `sound.ts`, `Luz.tsx` (ANG y HUESTES) y la composición; agregar a `docs/ASSET-CATALOG.md` la fila de HIST-015 (hoy no existe) con el estado `animatic`; completar el registro de Fish (modelo y plan), que no bloquea el animatic.

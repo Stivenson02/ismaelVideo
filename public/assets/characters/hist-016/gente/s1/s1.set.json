@@ -1,0 +1,112 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-016/GENTE/sprite-s1.png",
+  "generated": "2026-12-01",
+  "canvas": {
+    "width": 627,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 314,
+    "y": 615,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    12,
+    107,
+    617,
+    615
+  ],
+  "base": {
+    "name": "escuchan",
+    "file": "s1-escuchan.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "se-miran",
+      "file": "s1-se-miran.png",
+      "key": "key-chroma",
+      "pinnedTo": "escuchan",
+      "changedVsPrev": 0.3253,
+      "changedVsBase": 0.3231,
+      "bbox": [
+        22,
+        92,
+        609,
+        478
+      ],
+      "align": {
+        "dx": -0.06,
+        "dy": -0.14,
+        "scale": 0.9997,
+        "rotDeg": 0.0,
+        "cc": 0.9983
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sonrien",
+      "file": "s1-sonrien.png",
+      "key": "key-chroma",
+      "pinnedTo": "se-miran",
+      "changedVsPrev": 0.3202,
+      "changedVsBase": 0.0082,
+      "bbox": [
+        51,
+        198,
+        143,
+        261
+      ],
+      "align": {
+        "dx": 0.12,
+        "dy": 0.61,
+        "scale": 0.9988,
+        "rotDeg": -0.028,
+        "cc": 0.9984
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sonrien-blink",
+      "file": "s1-sonrien-blink.png",
+      "key": "key-chroma",
+      "pinnedTo": "sonrien",
+      "changedVsPrev": 0.0371,
+      "changedVsBase": 0.0467,
+      "bbox": [
+        51,
+        155,
+        553,
+        296
+      ],
+      "align": {
+        "dx": 0.44,
+        "dy": 0.16,
+        "scale": 0.9992,
+        "rotDeg": -0.022,
+        "cc": 0.9981
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 627x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "escuchan",
+      "se-miran",
+      "sonrien",
+      "sonrien-blink"
+    ]
+  }
+}

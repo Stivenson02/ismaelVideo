@@ -1,0 +1,84 @@
+{
+  "audio": "public/assets/audio/narration/15-pastores-L12-remate.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.717,
+  "fps": 30,
+  "frames": 82,
+  "speechStart": 0.0,
+  "speechEnd": 2.54,
+  "text": "La mejor noticia no esperó a que terminara tu turno.",
+  "words": [
+    {
+      "word": "La",
+      "start": 0.0,
+      "end": 0.18,
+      "from": 0,
+      "to": 5
+    },
+    {
+      "word": "mejor",
+      "start": 0.18,
+      "end": 0.4,
+      "from": 5,
+      "to": 12
+    },
+    {
+      "word": "noticia",
+      "start": 0.4,
+      "end": 0.88,
+      "from": 12,
+      "to": 26
+    },
+    {
+      "word": "no",
+      "start": 0.88,
+      "end": 1.06,
+      "from": 26,
+      "to": 32
+    },
+    {
+      "word": "esperó",
+      "start": 1.06,
+      "end": 1.4,
+      "from": 32,
+      "to": 42
+    },
+    {
+      "word": "a",
+      "start": 1.4,
+      "end": 1.48,
+      "from": 42,
+      "to": 44
+    },
+    {
+      "word": "que",
+      "start": 1.48,
+      "end": 1.56,
+      "from": 44,
+      "to": 47
+    },
+    {
+      "word": "terminara",
+      "start": 1.56,
+      "end": 2.0,
+      "from": 47,
+      "to": 60
+    },
+    {
+      "word": "tu",
+      "start": 2.0,
+      "end": 2.16,
+      "from": 60,
+      "to": 65
+    },
+    {
+      "word": "turno.",
+      "start": 2.16,
+      "end": 2.54,
+      "from": 65,
+      "to": 76
+    }
+  ],
+  "pauses": []
+}

@@ -91,3 +91,37 @@ export const GENESIS_16: Passage = {
     { v: 16, t: 'Era Abram de edad de ochenta y seis años, cuando Agar dio a luz a Ismael.' },
   ],
 };
+
+/** HIST-017 (Dios oye): capítulo de Juan 21 con los versículos 15, 16 y 17 resaltados (bolls.life, RV1960, 2026-12-01). */
+export const JUAN_21: Passage = {
+  ref: 'Juan 21',
+  version: 'RV1960',
+  highlight: [15, 16, 17],
+  verses: [
+    { v: 1, t: 'Después de esto, Jesús se manifestó otra vez a sus discípulos junto al mar de Tiberias; y se manifestó de esta manera:' },
+    { v: 2, t: 'Estaban juntos Simón Pedro, Tomás llamado el Dídimo, Natanael el de Caná de Galilea, los hijos de Zebedeo, y otros dos de sus discípulos.' },
+    { v: 3, t: 'Simón Pedro les dijo: Voy a pescar. Ellos le dijeron: Vamos nosotros también contigo. Fueron, y entraron en una barca; y aquella noche no pescaron nada.' },
+    { v: 4, t: 'Cuando ya iba amaneciendo, se presentó Jesús en la playa; mas los discípulos no sabían que era Jesús.' },
+    { v: 5, t: 'Y les dijo: Hijitos, ¿tenéis algo de comer? Le respondieron: No.' },
+    { v: 6, t: 'El les dijo: Echad la red a la derecha de la barca, y hallaréis. Entonces la echaron, y ya no la podían sacar, por la gran cantidad de peces.' },
+    { v: 7, t: 'Entonces aquel discípulo a quien Jesús amaba dijo a Pedro: ¡Es el Señor! Simón Pedro, cuando oyó que era el Señor, se ciñó la ropa (porque se había despojado de ella), y se echó al mar.' },
+    { v: 8, t: 'Y los otros discípulos vinieron con la barca, arrastrando la red de peces, pues no distaban de tierra sino como doscientos codos.' },
+    { v: 9, t: 'Al descender a tierra, vieron brasas puestas, y un pez encima de ellas, y pan.' },
+    { v: 10, t: 'Jesús les dijo: Traed de los peces que acabáis de pescar.' },
+    { v: 11, t: 'Subió Simón Pedro, y sacó la red a tierra, llena de grandes peces, ciento cincuenta y tres; y aun siendo tantos, la red no se rompió.' },
+    { v: 12, t: 'Les dijo Jesús: Venid, comed. Y ninguno de los discípulos se atrevía a preguntarle: ¿Tú, quién eres? sabiendo que era el Señor.' },
+    { v: 13, t: 'Vino, pues, Jesús, y tomó el pan y les dio, y asimismo del pescado.' },
+    { v: 14, t: 'Esta era ya la tercera vez que Jesús se manifestaba a sus discípulos, después de haber resucitado de los muertos.' },
+    { v: 15, t: 'Cuando hubieron comido, Jesús dijo a Simón Pedro: Simón, hijo de Jonás, ¿me amas más que éstos? Le respondió: Sí, Señor; tú sabes que te amo. El le dijo: Apacienta mis corderos.' },
+    { v: 16, t: 'Volvió a decirle la segunda vez: Simón, hijo de Jonás, ¿me amas? Pedro le respondió: Sí, Señor; tú sabes que te amo. Le dijo: Pastorea mis ovejas.' },
+    { v: 17, t: 'Le dijo la tercera vez: Simón, hijo de Jonás, ¿me amas? Pedro se entristeció de que le dijese la tercera vez: ¿Me amas? y le respondió: Señor, tú lo sabes todo; tú sabes que te amo. Jesús le dijo: Apacienta mis ovejas.' },
+    { v: 18, t: 'De cierto, de cierto te digo: Cuando eras más joven, te ceñías, e ibas a donde querías; mas cuando ya seas viejo, extenderás tus manos, y te ceñirá otro, y te llevará a donde no quieras.' },
+    { v: 19, t: 'Esto dijo, dando a entender con qué muerte había de glorificar a Dios. Y dicho esto, añadió: Sígueme.' },
+    { v: 20, t: 'Volviéndose Pedro, vio que les seguía el discípulo a quien amaba Jesús, el mismo que en la cena se había recostado al lado de él, y le había dicho: Señor, ¿quién es el que te ha de entregar?' },
+    { v: 21, t: 'Cuando Pedro le vio, dijo a Jesús: Señor, ¿y qué de éste?' },
+    { v: 22, t: 'Jesús le dijo: Si quiero que él quede hasta que yo venga, ¿qué a ti? Sígueme tú.' },
+    { v: 23, t: 'Este dicho se extendió entonces entre los hermanos, que aquel discípulo no moriría. Pero Jesús no le dijo que no moriría, sino: Si quiero que él quede hasta que yo venga, ¿qué a ti?' },
+    { v: 24, t: 'Este es el discípulo que da testimonio de estas cosas, y escribió estas cosas; y sabemos que su testimonio es verdadero.' },
+    { v: 25, t: 'Y hay también otras muchas cosas que hizo Jesús, las cuales si se escribieran una por una, pienso que ni aun en el mundo cabrían los libros que se habrían de escribir. Amén.' },
+  ],
+};

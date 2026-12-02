@@ -1,0 +1,56 @@
+{
+  "audio": "public/assets/audio/narration/15-pastores-L08-multitud.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.299,
+  "fps": 30,
+  "frames": 69,
+  "speechStart": 0.0,
+  "speechEnd": 2.0,
+  "text": "y una multitud del cielo alababa.",
+  "words": [
+    {
+      "word": "y",
+      "start": 0.0,
+      "end": 0.18,
+      "from": 0,
+      "to": 5
+    },
+    {
+      "word": "una",
+      "start": 0.18,
+      "end": 0.32,
+      "from": 5,
+      "to": 10
+    },
+    {
+      "word": "multitud",
+      "start": 0.32,
+      "end": 0.92,
+      "from": 10,
+      "to": 28
+    },
+    {
+      "word": "del",
+      "start": 0.92,
+      "end": 1.1,
+      "from": 28,
+      "to": 33
+    },
+    {
+      "word": "cielo",
+      "start": 1.1,
+      "end": 1.48,
+      "from": 33,
+      "to": 44
+    },
+    {
+      "word": "alababa.",
+      "start": 1.48,
+      "end": 2.0,
+      "from": 44,
+      "to": 60
+    }
+  ],
+  "pauses": []
+}

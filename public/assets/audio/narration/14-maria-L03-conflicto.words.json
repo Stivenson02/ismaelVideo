@@ -1,0 +1,125 @@
+{
+  "audio": "public/assets/audio/narration/14-maria-L03-conflicto.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.486,
+  "fps": 30,
+  "frames": 165,
+  "speechStart": 0.0,
+  "speechEnd": 5.08,
+  "text": "En Nazaret, Dios envió al Ángel Gabriel a una virgen comprometida con José, María.",
+  "words": [
+    {
+      "word": "En",
+      "start": 0.0,
+      "end": 0.2,
+      "from": 0,
+      "to": 6
+    },
+    {
+      "word": "Nazaret,",
+      "start": 0.2,
+      "end": 0.62,
+      "from": 6,
+      "to": 19
+    },
+    {
+      "word": "Dios",
+      "start": 0.96,
+      "end": 1.18,
+      "from": 29,
+      "to": 35
+    },
+    {
+      "word": "envió",
+      "start": 1.18,
+      "end": 1.54,
+      "from": 35,
+      "to": 46
+    },
+    {
+      "word": "al",
+      "start": 1.54,
+      "end": 1.68,
+      "from": 46,
+      "to": 50
+    },
+    {
+      "word": "Ángel",
+      "start": 1.68,
+      "end": 1.98,
+      "from": 50,
+      "to": 59
+    },
+    {
+      "word": "Gabriel",
+      "start": 1.98,
+      "end": 2.32,
+      "from": 59,
+      "to": 70
+    },
+    {
+      "word": "a",
+      "start": 2.32,
+      "end": 2.64,
+      "from": 70,
+      "to": 79
+    },
+    {
+      "word": "una",
+      "start": 2.64,
+      "end": 2.78,
+      "from": 79,
+      "to": 83
+    },
+    {
+      "word": "virgen",
+      "start": 2.78,
+      "end": 3.16,
+      "from": 83,
+      "to": 95
+    },
+    {
+      "word": "comprometida",
+      "start": 3.16,
+      "end": 3.88,
+      "from": 95,
+      "to": 116
+    },
+    {
+      "word": "con",
+      "start": 3.88,
+      "end": 4.06,
+      "from": 116,
+      "to": 122
+    },
+    {
+      "word": "José,",
+      "start": 4.06,
+      "end": 4.34,
+      "from": 122,
+      "to": 130
+    },
+    {
+      "word": "María.",
+      "start": 4.82,
+      "end": 5.08,
+      "from": 145,
+      "to": 152
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Nazaret,",
+      "start": 0.62,
+      "end": 0.96,
+      "dur": 0.34
+    },
+    {
+      "after": "José,",
+      "start": 4.34,
+      "end": 4.82,
+      "dur": 0.48
+    }
+  ]
+}

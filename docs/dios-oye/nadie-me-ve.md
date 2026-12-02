@@ -4,7 +4,7 @@
 **Estado:** `approved` (2026-12-01): `review-02` aprobado y video de publicación listo ([entrega](../deliveries/HIST-013-copy-youtube.md)). Antes: `script-approved` (2026-11-27) — enfoque A aprobado («A, las dos veces») y **guion v1 aprobado por la persona usuaria** («Aprobado así», 2026-11-27), con la duración de cerca de 6 min
 **Programa:** Dios oye (`docs/dios-oye/README.md`), episodio piloto
 **Título en YouTube:** `Siento que nadie me ve | Dios oye - Cap 1`
-**Publicación prevista:** martes 12 de enero de 2027 (si el piloto no está listo, 26 de enero)
+**Publicación prevista:** martes 8 de diciembre de 2026 (decisión de la persona, 2026-12-01; antes estaba el 12 de enero de 2027)
 **Formato:** 1920 × 1080, 30 fps, de 6 a 9 min (guía: unos 7 min, de 900 a 1.000 palabras)
 **Pasajes:** Génesis 16:1–16; Génesis 21:8–21 (RVR1960). Apoyo opcional: Salmo 56:8
 

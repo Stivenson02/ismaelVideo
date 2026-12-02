@@ -1,0 +1,105 @@
+{
+  "audio": "public/assets/audio/narration/16-simeon-y-ana-L08-gracias.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 3.396,
+  "fps": 30,
+  "frames": 102,
+  "speechStart": 0.0,
+  "speechEnd": 3.14,
+  "text": "Daba gracias a Dios y hablaba del niño a todos los que esperaban.",
+  "words": [
+    {
+      "word": "Daba",
+      "start": 0.0,
+      "end": 0.28,
+      "from": 0,
+      "to": 8
+    },
+    {
+      "word": "gracias",
+      "start": 0.28,
+      "end": 0.56,
+      "from": 8,
+      "to": 17
+    },
+    {
+      "word": "a",
+      "start": 0.56,
+      "end": 0.76,
+      "from": 17,
+      "to": 23
+    },
+    {
+      "word": "Dios",
+      "start": 0.76,
+      "end": 0.94,
+      "from": 23,
+      "to": 28
+    },
+    {
+      "word": "y",
+      "start": 0.94,
+      "end": 1.24,
+      "from": 28,
+      "to": 37
+    },
+    {
+      "word": "hablaba",
+      "start": 1.24,
+      "end": 1.54,
+      "from": 37,
+      "to": 46
+    },
+    {
+      "word": "del",
+      "start": 1.54,
+      "end": 1.7,
+      "from": 46,
+      "to": 51
+    },
+    {
+      "word": "niño",
+      "start": 1.7,
+      "end": 1.96,
+      "from": 51,
+      "to": 59
+    },
+    {
+      "word": "a",
+      "start": 1.96,
+      "end": 2.12,
+      "from": 59,
+      "to": 64
+    },
+    {
+      "word": "todos",
+      "start": 2.12,
+      "end": 2.32,
+      "from": 64,
+      "to": 70
+    },
+    {
+      "word": "los",
+      "start": 2.32,
+      "end": 2.52,
+      "from": 70,
+      "to": 76
+    },
+    {
+      "word": "que",
+      "start": 2.52,
+      "end": 2.68,
+      "from": 76,
+      "to": 80
+    },
+    {
+      "word": "esperaban.",
+      "start": 2.68,
+      "end": 3.14,
+      "from": 80,
+      "to": 94
+    }
+  ],
+  "pauses": []
+}

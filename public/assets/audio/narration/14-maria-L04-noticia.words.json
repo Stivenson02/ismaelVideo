@@ -1,0 +1,146 @@
+{
+  "audio": "public/assets/audio/narration/14-maria-L04-noticia.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 5.878,
+  "fps": 30,
+  "frames": 177,
+  "speechStart": 0.0,
+  "speechEnd": 5.4,
+  "text": "Ella se inquietó. El ángel le dijo que no temiera, tendría un hijo y lo llamaría Jesús.",
+  "words": [
+    {
+      "word": "Ella",
+      "start": 0.0,
+      "end": 0.24,
+      "from": 0,
+      "to": 7
+    },
+    {
+      "word": "se",
+      "start": 0.24,
+      "end": 0.42,
+      "from": 7,
+      "to": 13
+    },
+    {
+      "word": "inquietó.",
+      "start": 0.42,
+      "end": 0.88,
+      "from": 13,
+      "to": 26
+    },
+    {
+      "word": "El",
+      "start": 1.36,
+      "end": 1.5,
+      "from": 41,
+      "to": 45
+    },
+    {
+      "word": "ángel",
+      "start": 1.5,
+      "end": 1.82,
+      "from": 45,
+      "to": 55
+    },
+    {
+      "word": "le",
+      "start": 1.82,
+      "end": 1.92,
+      "from": 55,
+      "to": 58
+    },
+    {
+      "word": "dijo",
+      "start": 1.92,
+      "end": 2.14,
+      "from": 58,
+      "to": 64
+    },
+    {
+      "word": "que",
+      "start": 2.14,
+      "end": 2.3,
+      "from": 64,
+      "to": 69
+    },
+    {
+      "word": "no",
+      "start": 2.3,
+      "end": 2.44,
+      "from": 69,
+      "to": 73
+    },
+    {
+      "word": "temiera,",
+      "start": 2.44,
+      "end": 2.84,
+      "from": 73,
+      "to": 85
+    },
+    {
+      "word": "tendría",
+      "start": 3.24,
+      "end": 3.66,
+      "from": 97,
+      "to": 110
+    },
+    {
+      "word": "un",
+      "start": 3.66,
+      "end": 3.84,
+      "from": 110,
+      "to": 115
+    },
+    {
+      "word": "hijo",
+      "start": 3.84,
+      "end": 4.1,
+      "from": 115,
+      "to": 123
+    },
+    {
+      "word": "y",
+      "start": 4.1,
+      "end": 4.52,
+      "from": 123,
+      "to": 136
+    },
+    {
+      "word": "lo",
+      "start": 4.52,
+      "end": 4.66,
+      "from": 136,
+      "to": 140
+    },
+    {
+      "word": "llamaría",
+      "start": 4.66,
+      "end": 5.08,
+      "from": 140,
+      "to": 152
+    },
+    {
+      "word": "Jesús.",
+      "start": 5.08,
+      "end": 5.4,
+      "from": 152,
+      "to": 162
+    }
+  ],
+  "pauses": [
+    {
+      "after": "inquietó.",
+      "start": 0.88,
+      "end": 1.36,
+      "dur": 0.48
+    },
+    {
+      "after": "temiera,",
+      "start": 2.84,
+      "end": 3.24,
+      "dur": 0.4
+    }
+  ]
+}

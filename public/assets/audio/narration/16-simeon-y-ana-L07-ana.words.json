@@ -1,0 +1,126 @@
+{
+  "audio": "public/assets/audio/narration/16-simeon-y-ana-L07-ana.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.571,
+  "fps": 30,
+  "frames": 138,
+  "speechStart": 0.0,
+  "speechEnd": 4.38,
+  "text": "En ese momento llegó Ana, una viuda muy anciana que no se apartaba del templo.",
+  "words": [
+    {
+      "word": "En",
+      "start": 0.0,
+      "end": 0.16,
+      "from": 0,
+      "to": 5
+    },
+    {
+      "word": "ese",
+      "start": 0.16,
+      "end": 0.3,
+      "from": 5,
+      "to": 9
+    },
+    {
+      "word": "momento",
+      "start": 0.3,
+      "end": 0.62,
+      "from": 9,
+      "to": 19
+    },
+    {
+      "word": "llegó",
+      "start": 0.62,
+      "end": 0.88,
+      "from": 19,
+      "to": 26
+    },
+    {
+      "word": "Ana,",
+      "start": 0.88,
+      "end": 1.22,
+      "from": 26,
+      "to": 37
+    },
+    {
+      "word": "una",
+      "start": 1.66,
+      "end": 1.78,
+      "from": 50,
+      "to": 53
+    },
+    {
+      "word": "viuda",
+      "start": 1.78,
+      "end": 2.1,
+      "from": 53,
+      "to": 63
+    },
+    {
+      "word": "muy",
+      "start": 2.1,
+      "end": 2.34,
+      "from": 63,
+      "to": 70
+    },
+    {
+      "word": "anciana",
+      "start": 2.34,
+      "end": 2.86,
+      "from": 70,
+      "to": 86
+    },
+    {
+      "word": "que",
+      "start": 2.86,
+      "end": 3.04,
+      "from": 86,
+      "to": 91
+    },
+    {
+      "word": "no",
+      "start": 3.04,
+      "end": 3.18,
+      "from": 91,
+      "to": 95
+    },
+    {
+      "word": "se",
+      "start": 3.18,
+      "end": 3.32,
+      "from": 95,
+      "to": 100
+    },
+    {
+      "word": "apartaba",
+      "start": 3.32,
+      "end": 3.76,
+      "from": 100,
+      "to": 113
+    },
+    {
+      "word": "del",
+      "start": 3.76,
+      "end": 3.94,
+      "from": 113,
+      "to": 118
+    },
+    {
+      "word": "templo.",
+      "start": 3.94,
+      "end": 4.38,
+      "from": 118,
+      "to": 131
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Ana,",
+      "start": 1.22,
+      "end": 1.66,
+      "dur": 0.44
+    }
+  ]
+}

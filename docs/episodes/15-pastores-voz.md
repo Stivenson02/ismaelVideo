@@ -126,10 +126,10 @@ No recortar las citas (L06, L09) ni la frase remate (L12).
 
 | Dato | Valor |
 |---|---|
-| Voz de Fish (nombre y enlace o ID) | (por completar; propuesta: Joss, como HIST-004 y HIST-008) |
+| Voz de Fish (nombre y enlace o ID) | Joss (la misma de HIST-004 y 008 a 011, y de HIST-014), en los 12 audios |
 | Voz para las citas | La misma voz narradora (modo narrador) |
 | Modelo / ajustes | (por completar) |
-| Fecha de generación | (por completar) |
+| Fecha de generación | 2026-12-01 (15:34–15:37), movidos a `public/assets/audio/narration/15-pastores-L01…L12`. **Medida: 38,5 s de voz** (`.words.json` junto a cada audio). Los 12 dicen su frase, revisados por transcripción (citas Lc 2:10-11 y 2:14 exactas, con las pausas pedidas) |
 | Plan / cuenta (gratis o pago) | (por completar) |
 | ¿Permite uso comercial? | Decisión de la persona (2026-11-20): da por resuelto el permiso de las voces públicas de Fish que usa. Queda anotado el riesgo (ver `public/assets/audio/README.md`), sin bloquear la entrega. El copy declara que el contenido se hizo con IA. |
 

@@ -1,0 +1,105 @@
+{
+  "audio": "public/assets/audio/narration/14-maria-L10-cita-lc1-38.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 4.154,
+  "fps": 30,
+  "frames": 125,
+  "speechStart": 0.0,
+  "speechEnd": 3.78,
+  "text": "He aquí la sierva del Señor. Hágase conmigo conforme a tu palabra.",
+  "words": [
+    {
+      "word": "He",
+      "start": 0.0,
+      "end": 0.2,
+      "from": 0,
+      "to": 6
+    },
+    {
+      "word": "aquí",
+      "start": 0.2,
+      "end": 0.44,
+      "from": 6,
+      "to": 13
+    },
+    {
+      "word": "la",
+      "start": 0.44,
+      "end": 0.58,
+      "from": 13,
+      "to": 17
+    },
+    {
+      "word": "sierva",
+      "start": 0.58,
+      "end": 0.9,
+      "from": 17,
+      "to": 27
+    },
+    {
+      "word": "del",
+      "start": 0.9,
+      "end": 1.04,
+      "from": 27,
+      "to": 31
+    },
+    {
+      "word": "Señor.",
+      "start": 1.04,
+      "end": 1.3,
+      "from": 31,
+      "to": 39
+    },
+    {
+      "word": "Hágase",
+      "start": 1.94,
+      "end": 2.3,
+      "from": 58,
+      "to": 69
+    },
+    {
+      "word": "conmigo",
+      "start": 2.3,
+      "end": 2.76,
+      "from": 69,
+      "to": 83
+    },
+    {
+      "word": "conforme",
+      "start": 2.76,
+      "end": 3.36,
+      "from": 83,
+      "to": 101
+    },
+    {
+      "word": "a",
+      "start": 3.36,
+      "end": 3.4,
+      "from": 101,
+      "to": 102
+    },
+    {
+      "word": "tu",
+      "start": 3.4,
+      "end": 3.48,
+      "from": 102,
+      "to": 104
+    },
+    {
+      "word": "palabra.",
+      "start": 3.48,
+      "end": 3.78,
+      "from": 104,
+      "to": 113
+    }
+  ],
+  "pauses": [
+    {
+      "after": "Señor.",
+      "start": 1.3,
+      "end": 1.94,
+      "dur": 0.64
+    }
+  ]
+}

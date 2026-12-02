@@ -33,7 +33,7 @@ Señal del canal propio: el Short que más vistas tuvo es el de Agar, que parte 
 | Voz | Una sola, la del narrador, en segunda persona (§4) |
 | Duración | De 6 a 9 min |
 | Código | `HIST-###`, para usar el flujo y las skills de siempre |
-| Calendario | Los 12 episodios de §7, desde el 12 de enero de 2027 |
+| Calendario | Los 12 episodios de §8, desde el 8 de diciembre de 2026 (Cap 2 el 5 de enero de 2027) |
 | Producción | Los domingos, en tanda, con videos de adelanto en local y programados |
 | Protagonistas | **Dos personajes fijos del presente, Iris y Franco**, que viven su propio mundo y se turnan por capítulo (2026-11-27). Fichas, prompts e inventario en [`PERSONAJES.md`](PERSONAJES.md); el porqué de los nombres en [`NOMBRES.md`](NOMBRES.md) |
 | Portadas | Plantilla fija para YouTube y para la app (2026-11-27), en [`PORTADAS.md`](PORTADAS.md) |
@@ -107,29 +107,29 @@ Lienzo de **1920 × 1080**, 30 fps, MP4 H.264. Es el único programa horizontal;
 
 ## 8. Calendario de la primera temporada
 
-Cada 15 días, en **martes**, empezando el **12 de enero de 2027**. Los Hilos van en los martes de en medio (19 de enero, 2 y 16 de febrero, 2, 16 y 30 de marzo…). Son 12 episodios, unos 6 meses, hasta junio de 2027.
+Cada 15 días, en **martes**. El piloto (Cap 1) sale el **8 de diciembre de 2026**; los martes 15, 22 y 29 de diciembre no hay largo de Dios oye (el 15 es de Hilos si hay historia; el 22 y el 29 son pausa de Navidad y Año Nuevo). El Cap 2 sale el **5 de enero de 2027** y de ahí sigue cada 15 días (decisión de la persona, 2026-12-01). Los Hilos van en los martes de en medio (12 y 26 de enero, 9 y 23 de febrero, 9 y 23 de marzo, 6 y 20 de abril, 4 y 18 de mayo). Son 12 episodios, hasta el 25 de mayo de 2027.
 
 El protagonista del presente de cada capítulo está en [`PERSONAJES.md`](PERSONAJES.md).
 
 | Cap | Fecha | El dolor (título) | Respuesta bíblica | Por qué en este orden | Reutiliza |
 |---|---|---|---|---|---|
-| 1 | 12 ene 2027 | Siento que nadie me ve | Agar en el desierto: «Tú eres Dios que ve» y «Jehová ha oído tu aflicción» (Gn 16; 21:8–21) | Es la historia del nombre: presenta el programa. La soledad pega después de las fiestas. Es el tema del Short que más vistas tuvo | Artes de HIST-001 (origen de Ismael) |
-| 2 | 26 ene | Vuelvo a caer en lo mismo | Pedro: negación y restauración (Lc 22:54–62; Jn 21:15–19) | El tema con más demanda en la competencia: se pone pronto para crecer | — |
-| 3 | 9 feb | Me siento la segunda opción | Lea (Gn 29:16–35) | La semana de San Valentín | Artes de HIST-003 (Jacob y Labán) |
-| 4 | 23 feb | Tengo miedo del futuro | Abraham sale sin saber a dónde (Gn 12:1–4; Heb 11:8); Mt 6:25–34 | Comienzo de año: llegan los planes y los miedos | Artes de Abraham de HIST-002, si sirven |
-| 5 | 9 mar | No merezco que Dios me busque | Zaqueo (Lc 19:1–10) | Prepara el camino a la Semana Santa | Artes de HIST-008 (Zaqueo, Ecos de diciembre) |
-| 6 | 23 mar | No puedo perdonar a quien me hirió | José y sus hermanos (Gn 45; 50:15–21); «Padre, perdónalos» (Lc 23:34) | Martes de Semana Santa: el perdón de la cruz | — |
-| 7 | 6 abr | Mi pasado me persigue | La mujer sorprendida en adulterio (Jn 8:1–11) | Después de Pascua (28 de marzo): la vida nueva | — (mencionar con sobriedad que el pasaje falta en manuscritos antiguos) |
-| 8 | 20 abr | Estoy agotado y quiero rendirme | Elías bajo el enebro (1 R 19:1–18) | | — (línea de ayuda en la descripción) |
-| 9 | 4 may | Le pido a Dios y no responde | Ana en Silo (1 S 1) | Antes del Día de la Madre (9 de mayo en Colombia). Se dice siempre «Ana, la madre de Samuel», para no confundirla con la abuela Ana | — |
-| 10 | 18 may | No sé para qué estoy aquí | Gedeón (Jue 6:11–16) | | — |
-| 11 | 1 jun | Estoy enfermo y tengo miedo | La mujer que tocó el manto (Mc 5:25–34) | | — (sin promesas de sanidad) |
-| 12 | 15 jun | Estoy enojado con Dios | Habacuc (Hab 1:1–4; 3:17–19) | Cierra la primera temporada con la pregunta más dura (línea de ayuda en la descripción) | — |
+| 1 | 8 dic 2026 | Siento que nadie me ve | Agar en el desierto: «Tú eres Dios que ve» y «Jehová ha oído tu aflicción» (Gn 16; 21:8–21) | Es la historia del nombre: presenta el programa. La soledad pega en las fiestas (8 de diciembre es festivo en Colombia). Es el tema del Short que más vistas tuvo | Artes de HIST-001 (origen de Ismael) |
+| 2 | 5 ene 2027 | Vuelvo a caer en lo mismo | Pedro: negación y restauración (Lc 22:54–62; Jn 21:15–19) | El tema con más demanda en la competencia: se pone pronto para crecer | — |
+| 3 | 19 ene | Tengo miedo del futuro | Abraham sale sin saber a dónde (Gn 12:1–4; Heb 11:8); Mt 6:25–34 | Comienzo de año: llegan los planes y los miedos | Artes de Abraham de HIST-002, si sirven |
+| 4 | 2 feb | No merezco que Dios me busque | Zaqueo (Lc 19:1–10) | Tema de fondo del año: se pone antes de la Cuaresma | Artes de HIST-008 (Zaqueo, Ecos de diciembre) |
+| 5 | 16 feb | Me siento la segunda opción | Lea (Gn 29:16–35) | Dos días después de San Valentín (14 de febrero): para quien se sintió fuera | Artes de HIST-003 (Jacob y Labán) |
+| 6 | 2 mar | Estoy agotado y quiero rendirme | Elías bajo el enebro (1 R 19:1–18) | Antes de la Semana Santa, un respiro. Es también el capítulo de la medición (§ abajo) | — (línea de ayuda en la descripción) |
+| 7 | 16 mar | No puedo perdonar a quien me hirió | José y sus hermanos (Gn 45; 50:15–21); «Padre, perdónalos» (Lc 23:34) | La semana antes de la Semana Santa (22 al 28 de marzo): el perdón de la cruz | — |
+| 8 | 30 mar | Mi pasado me persigue | La mujer sorprendida en adulterio (Jn 8:1–11) | Martes después de Pascua (28 de marzo): la vida nueva | — (mencionar con sobriedad que el pasaje falta en manuscritos antiguos) |
+| 9 | 13 abr | No sé para qué estoy aquí | Gedeón (Jue 6:11–16) | | — |
+| 10 | 27 abr | Estoy enfermo y tengo miedo | La mujer que tocó el manto (Mc 5:25–34) | | — (sin promesas de sanidad) |
+| 11 | 11 may | Le pido a Dios y no responde | Ana en Silo (1 S 1) | Dos días después del Día de la Madre (9 de mayo en Colombia): para quien esperó un hijo. Se dice siempre «Ana, la madre de Samuel», para no confundirla con la abuela Ana | — |
+| 12 | 25 may | Estoy enojado con Dios | Habacuc (Hab 1:1–4; 3:17–19) | Cierra la primera temporada con la pregunta más dura (línea de ayuda en la descripción) | — |
 
-- **Producción:** cada episodio queda programado, como mínimo, el domingo anterior a su martes. El piloto (Cap 1) se produce en diciembre, junto a los Ecos de diciembre. Si no alcanza, el programa arranca el 26 de enero y todo se corre 15 días.
-- **Choque con Hilos:** Rosa Parte 1 sale «a finales de marzo» con campaña pagada. Debe caer en un martes de Hilos (16 o 30 de marzo) y no el 23, que es de Dios oye.
+- **Producción:** cada episodio queda programado, como mínimo, el domingo anterior a su martes. El piloto (Cap 1) sale el 8 de diciembre; el Cap 2, el 5 de enero.
+- **Choque con Hilos:** Rosa Parte 1 sale «a finales de marzo» con campaña pagada. Debe caer en un martes de Hilos: el 23 de marzo (martes de Semana Santa), no el 16 ni el 30, que son de Dios oye.
 - **Códigos:** cada episodio recibe su `HIST-###` cuando entra al flujo con `$ismv-historia`, no antes.
-- **Medición:** después del Cap 6 (23 de marzo) se revisan retención, vistas, clics en la miniatura y suscriptores, y se decide si sigue igual, cambia o para.
+- **Medición:** después del Cap 6 (2 de marzo) se revisan retención, vistas, clics en la miniatura y suscriptores, y se decide si sigue igual, cambia o para.
 
 ## 9. Diferencias con los otros programas
 

@@ -1,0 +1,70 @@
+{
+  "audio": "public/assets/audio/narration/16-simeon-y-ana-L09-remate.mp3",
+  "model": "small",
+  "language": "es",
+  "duration": 2.847,
+  "fps": 30,
+  "frames": 86,
+  "speechStart": 0.0,
+  "speechEnd": 2.6,
+  "text": "Esperar cerca de Dios nunca es tiempo perdido.",
+  "words": [
+    {
+      "word": "Esperar",
+      "start": 0.0,
+      "end": 0.5,
+      "from": 0,
+      "to": 15
+    },
+    {
+      "word": "cerca",
+      "start": 0.5,
+      "end": 0.7,
+      "from": 15,
+      "to": 21
+    },
+    {
+      "word": "de",
+      "start": 0.7,
+      "end": 0.92,
+      "from": 21,
+      "to": 28
+    },
+    {
+      "word": "Dios",
+      "start": 0.92,
+      "end": 1.14,
+      "from": 28,
+      "to": 34
+    },
+    {
+      "word": "nunca",
+      "start": 1.14,
+      "end": 1.62,
+      "from": 34,
+      "to": 49
+    },
+    {
+      "word": "es",
+      "start": 1.62,
+      "end": 1.86,
+      "from": 49,
+      "to": 56
+    },
+    {
+      "word": "tiempo",
+      "start": 1.86,
+      "end": 2.12,
+      "from": 56,
+      "to": 64
+    },
+    {
+      "word": "perdido.",
+      "start": 2.12,
+      "end": 2.6,
+      "from": 64,
+      "to": 78
+    }
+  ],
+  "pauses": []
+}

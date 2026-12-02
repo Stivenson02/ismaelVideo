@@ -1,0 +1,40 @@
+{
+  "set": "hist-016-casa-enero",
+  "source": "art-inbox/hist-016/FM",
+  "generated": "2026-12-01",
+  "size": {
+    "width": 1440,
+    "height": 2560
+  },
+  "layers": [
+    {
+      "file": "hist-016-casa-enero-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.89,
+        "dy": 1.71,
+        "scale": 0.9994,
+        "rotDeg": -0.128,
+        "cc": 0.8941
+      },
+      "depth": null
+    },
+    {
+      "file": "hist-016-casa-enero-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.366,
+      "align": {
+        "dx": -0.03,
+        "dy": 2.54,
+        "scale": 0.9987,
+        "rotDeg": 0.003,
+        "cc": 0.9983
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.0268
+}
