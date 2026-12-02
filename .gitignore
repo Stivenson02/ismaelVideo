@@ -45,10 +45,35 @@ next-env.d.ts
 __pycache__/
 *.pyc
 
-# Remotion
+# Audio y video: solo locales. Las imágenes se conservan en Git.
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.aiff
+*.aif
+*.wma
+*.opus
+*.mka
+*.mid
+*.midi
 *.mp4
 *.mov
 *.webm
+*.m4v
+*.mkv
+*.avi
+*.mpeg
+*.mpg
+*.wmv
+*.3gp
+*.ogv
+*.mts
+*.m2ts
+
+# Remotion
 public/videos/*
 !public/videos/.gitkeep
 
@@ -56,3 +81,4 @@ public/videos/*
 # Viven solo en local; registro y pruebas de licencia en docs/youtube/MUSICA.md y art-inbox/youtube/musica-licencias/.
 /public/assets/audio/music/
 /public/assets/audio/sfx/terceros/
+
