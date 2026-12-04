@@ -3,7 +3,7 @@
 **Estado:** `script-approved` (2026-11-27, la persona: «Apruebo todo»). **Aprobado por la persona el 2026-11-27 («Apruebo todo»):** historia, guion v1 y las propuestas de recursos tal como están (incluidas las decisiones razonadas de diseño). Antes: `script-draft` — propuesta, pendiente de aprobación de la persona (2026-11-27). La historia (enfoque) también es una **propuesta** (`story-draft`): nada de este documento está aprobado. Se adelantaron recursos, prompts y voz a pedido de la persona, para poder generar arte y voz enseguida; si cambia el enfoque o el guion, se ajustan.
 **Idea original:** `docs/ideas/ecos-de-diciembre.md` («En reserva» y «Calendario definitivo», 2026-11-27)
 **Pasaje principal:** Lucas 2:25-38, RVR1960 (contexto: Lucas 2:21-24 y Levítico 12:2-8)
-**Objetivo de entrega:** Eco (Reel de Instagram y Short de YouTube), **viernes 8 de enero de 2027, 5:00 p. m.**; listo el domingo 3 de enero. Primer Eco del año y cierre de la serie de diciembre (anuncio → nacimiento → presentación en el templo).
+**Objetivo de entrega:** Eco (Reel de Instagram y Short de YouTube), **viernes 15 de enero de 2027, 5:00 p. m.** (movido el 2026-12-01 por la persona: pausa de Ecos del 1 al 14 de enero); listo el domingo 10 de enero. Primer Eco del año y cierre de la serie de diciembre (anuncio → nacimiento → presentación en el templo).
 **Ángulo de temporada:** el año empieza y hay oraciones que siguen esperando. Mira hacia adelante, con una espera abierta; no repite el «mirar atrás» de HIST-011 (Ebenezer, 1 de enero).
 
 ## Contexto del pasaje

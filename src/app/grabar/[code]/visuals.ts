@@ -15,9 +15,17 @@ const CUARTO = bg('dios-oye-cuarto-iris');
 const SHUR = bg('hist-013-shur');
 const CAMPAMENTO = bg('hist-013-campamento');
 const BEERSEBA = bg('hist-013-beerseba');
+const FRANCO_CUARTO = bg('dios-oye-cuarto-franco');
+const CENA = bg('hist-017-cena');
+const PATIO = bg('hist-017-patio');
+const LAGO = bg('hist-017-lago');
+const ORILLA = bg('hist-017-orilla');
 const c = (path: string) => `${a}characters/${path}.png`;
 const iris = (pose: string) => c(`dios-oye/iris/${pose}`);
 const agar = (pose: string) => c(`hist-013/agar/${pose}`);
+const franco = (pose: string) => c(`dios-oye/franco/${pose}`);
+const pedro = (pose: string) => c(`hist-017/pedro/${pose}`);
+const criada = (pose: string) => c(`hist-017/criada/${pose}`);
 const agar21 = (pose: string) => c(`hist-013/agar-21/${pose}`);
 
 const one = (label: string, background: string, src: string, x = 50, height = 96): Shot => ({ label, background, figures: [{ src, x, height }] });
@@ -38,5 +46,21 @@ export const visuals: Record<string, Record<number, Shot[]>> = {
     12: [{ label: 'La fuente de Shur, vacía', background: SHUR }, one('Agar e Ismael, juntos', BEERSEBA, c('hist-013/agar-ismael/base'), 50, 80), one('Iris levanta el celular', CUARTO, iris('s2/s2-levanta'), 50, 100)],
     13: [{ label: 'La app en Génesis 16', background: CUARTO, insert: `${a}brand/app-screens/lectura-genesis-16.png` }],
     14: [one('Iris, quieta', CUARTO, iris('s2/s2-relaja'), 50, 100), one('Mira hacia adelante', CUARTO, iris('s2/s2-mira'), 50, 100), { label: 'Cierre', background: `${a}concepts/dios-oye/nadie-me-ve/iris.png` }],
+  },
+  'HIST-017': {
+    1: [one('Franco con el celular', FRANCO_CUARTO, franco('s1/s1-mira'), 50, 100), { label: 'Sus manos y el celular', background: FRANCO_CUARTO, figures: [{ src: `${a}props/dios-oye/franco-manos-celular.png`, x: 50, height: 110, y: 112 }] }, one('Cabeza baja', FRANCO_CUARTO, franco('s1/s1-cabeza-baja'), 50, 100)],
+    2: [{ label: 'El cuarto, la maleta y las botas', background: FRANCO_CUARTO }, one('Mira la ventana', FRANCO_CUARTO, franco('s1/s1-ventana'), 50, 100)],
+    3: [one('Franco, el celular en el regazo', FRANCO_CUARTO, franco('s1/s1-regazo'), 50, 100), one('Pedro, firme', CENA, pedro('s1/s1-firme'), 50, 100)],
+    4: [one('Pedro, firme en la cena', CENA, pedro('s1/s1-firme'), 50, 100), one('Mira la luz', CENA, pedro('s1/s1-mira-luz'), 50, 100), one('Incrédulo', CENA, pedro('s1/s1-incredulo'), 50, 100), one('Pensativo', CENA, pedro('s1/s1-pensativo'), 50, 100)],
+    5: [one('Rígido junto al fuego', PATIO, pedro('s2/s2-rigido'), 50, 100), one('La criada lo mira', PATIO, criada('s1/s1-mira'), 50, 100), one('La criada lo reconoce', PATIO, criada('s1/s1-reconoce'), 50, 100)],
+    6: [one('Niega', PATIO, pedro('s2/s2-niega'), 50, 100), one('Miedo', PATIO, pedro('s2/s2-miedo'), 50, 100), one('El gallo', PATIO, pedro('s2/s2-atras'), 50, 100), one('Helado', PATIO, pedro('s2/s2-helado'), 50, 100)],
+    7: [one('Quieto', PATIO, pedro('s3/s3-quieto'), 50, 100), one('Baja la mirada', PATIO, pedro('s3/s3-baja'), 50, 100), one('Llora', PATIO, pedro('s3/s3-llora'), 50, 100), one('Se va de espaldas', PATIO, pedro('s3/s3-espaldas'), 50, 100)],
+    8: [one('Pedro cansado en la barca', LAGO, pedro('s4/s4-cansado'), 50, 100), one('Mira', LAGO, pedro('s4/s4-mira'), 50, 100), one('Reconoce', LAGO, pedro('s4/s4-reconoce'), 50, 100)],
+    9: [{ label: 'La orilla y el fuego', background: ORILLA }, one('Vergüenza', ORILLA, pedro('s5/s5-verguenza'), 50, 100)],
+    10: [one('Escucha', ORILLA, pedro('s5/s5-escucha'), 50, 100), one('Se entristece', ORILLA, pedro('s5/s5-entristece'), 50, 100), one('Responde', ORILLA, pedro('s5/s5-responde'), 50, 100), one('Sereno', ORILLA, pedro('s5/s5-sereno'), 50, 100), one('Va adelante', ORILLA, pedro('s5/s5-adelante'), 50, 100)],
+    11: [{ label: 'El fuego del patio', background: PATIO }, { label: 'El fuego de la orilla', background: ORILLA }],
+    12: [{ label: 'La orilla al amanecer', background: ORILLA }, one('Pedro se aleja', ORILLA, pedro('s3/s3-espaldas'), 50, 50), one('Franco levanta el celular', FRANCO_CUARTO, franco('s2/s2-levanta'), 50, 100)],
+    13: [{ label: 'La app en Juan 21', background: FRANCO_CUARTO, insert: `${a}brand/app-screens/lectura-juan-21.png` }],
+    14: [one('Franco, quieto', FRANCO_CUARTO, franco('s2/s2-relaja'), 50, 100), one('Mira hacia adelante', FRANCO_CUARTO, franco('s2/s2-mira'), 50, 100), { label: 'Cierre', background: `${a}concepts/dios-oye/vuelvo-a-caer/portada-franco.png` }],
   },
 };

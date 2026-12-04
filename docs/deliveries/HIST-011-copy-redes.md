@@ -1,7 +1,7 @@
 # HIST-011 — Ebenezer: hasta aquí nos ayudó Jehová
 
 **Revisión creativa:** aprobada por la persona el 29 de noviembre de 2026, después de ver el animatic `review-02` («Apruebo, sigue»), con el avaro v3, CANT y FOTOS. Se publica con el arte del animatic.
-**Estado de publicación:** **listo para subir.** La persona aprobó la portada y el copy el 2026-11-30 («Apruebo los tres»). No está publicado. Fecha prevista: **viernes 1 de enero de 2027, 5:00 p. m.**, en Instagram Reels y YouTube Shorts.
+**Estado de publicación:** **listo para subir.** La persona aprobó la portada y el copy el 2026-11-30 («Apruebo los tres»). No está publicado. Fecha prevista: **jueves 31 de diciembre de 2026, 9:00 a. m. (decisión de la persona, 2026-12-01)**, en Instagram Reels y YouTube Shorts.
 
 - **Voz:** Joss, de Fish Audio, generada el 2026-11-27 (14 audios, `11-ebenezer-L01…L14`). No bloquea la publicación: la persona dio por resuelto el permiso de las voces públicas de Fish (2026-11-20). El modelo y el plan de la cuenta siguen sin anotar en `docs/episodes/11-ebenezer-voz.md`.
 - **Música y efectos:** M15 y los efectos de `src/video/episodes/ebenezer/sound.ts` (S06 viento de ambiente y ráfagas, S08, S11, S12, S13, S16, S24, S25, S26, S27 «Explosion #3», S28) son de Pixabay, con licencia comercial registrada en `docs/youtube/MUSICA.md` §10–§11. **Ninguno de los archivos usados está hecho con IA:** de S27 se usa `s27-explosion-3-386885.mp3`, no la toma con IA (`s27-explosion-eco-590449.mp3`); de S06 no se usa `vento-na-vela`; S30 no se usa. No hace falta declarar música ni efectos.

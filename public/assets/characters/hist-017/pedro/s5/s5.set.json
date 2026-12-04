@@ -1,0 +1,165 @@
+{
+  "set": "s5",
+  "source": "art-inbox/hist-017/PE/sprite-s5.png",
+  "generated": "2026-12-02",
+  "canvas": {
+    "width": 418,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 210,
+    "y": 621,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    7,
+    27,
+    413,
+    621
+  ],
+  "base": {
+    "name": "verguenza",
+    "file": "s5-verguenza.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "escucha",
+      "file": "s5-escucha.png",
+      "key": "key-chroma",
+      "pinnedTo": "verguenza",
+      "changedVsPrev": 0.3443,
+      "changedVsBase": 0.3353,
+      "bbox": [
+        4,
+        13,
+        370,
+        473
+      ],
+      "align": {
+        "dx": 3.34,
+        "dy": -0.04,
+        "scale": 0.9993,
+        "rotDeg": -0.01,
+        "cc": 0.995
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "entristece",
+      "file": "s5-entristece.png",
+      "key": "key-chroma",
+      "pinnedTo": "escucha",
+      "changedVsPrev": 0.1544,
+      "changedVsBase": 0.3534,
+      "bbox": [
+        4,
+        12,
+        412,
+        524
+      ],
+      "align": {
+        "dx": 5.49,
+        "dy": 0.52,
+        "scale": 0.999,
+        "rotDeg": 0.052,
+        "cc": 0.9961
+      },
+      "warnings": []
+    },
+    {
+      "name": "responde",
+      "file": "s5-responde.png",
+      "key": "key-chroma",
+      "pinnedTo": "entristece",
+      "changedVsPrev": 0.7333,
+      "changedVsBase": 0.7508,
+      "bbox": [
+        0,
+        9,
+        418,
+        627
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "sereno",
+      "file": "s5-sereno.png",
+      "key": "key-chroma",
+      "pinnedTo": "responde",
+      "changedVsPrev": 0.4388,
+      "changedVsBase": 0.7512,
+      "bbox": [
+        0,
+        10,
+        418,
+        627
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "adelante",
+      "file": "s5-adelante.png",
+      "key": "key-chroma",
+      "pinnedTo": "sereno",
+      "changedVsPrev": 0.4508,
+      "changedVsBase": 0.763,
+      "bbox": [
+        0,
+        3,
+        418,
+        627
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 418x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s5.png",
+    "grid": "3x2",
+    "frames": [
+      "verguenza",
+      "escucha",
+      "entristece",
+      "responde",
+      "sereno",
+      "adelante"
+    ]
+  }
+}

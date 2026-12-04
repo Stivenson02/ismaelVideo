@@ -1,0 +1,111 @@
+{
+  "set": "s4",
+  "source": "art-inbox/hist-017/PE/sprite-s4.png",
+  "generated": "2026-12-02",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 758,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    9,
+    41,
+    504,
+    758
+  ],
+  "base": {
+    "name": "cansado",
+    "file": "s4-cansado.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "s4-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "cansado",
+      "changedVsPrev": 0.0505,
+      "changedVsBase": 0.0294,
+      "bbox": [
+        170,
+        37,
+        411,
+        768
+      ],
+      "align": {
+        "dx": -0.27,
+        "dy": -0.12,
+        "scale": 1.0005,
+        "rotDeg": 0.026,
+        "cc": 0.9954
+      },
+      "warnings": []
+    },
+    {
+      "name": "mira",
+      "file": "s4-mira.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.2142,
+      "changedVsBase": 0.2104,
+      "bbox": [
+        22,
+        15,
+        421,
+        768
+      ],
+      "align": {
+        "dx": 0.38,
+        "dy": 0.88,
+        "scale": 0.9996,
+        "rotDeg": -0.027,
+        "cc": 0.9934
+      },
+      "warnings": []
+    },
+    {
+      "name": "reconoce",
+      "file": "s4-reconoce.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.6244,
+      "changedVsBase": 0.6401,
+      "bbox": [
+        0,
+        12,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s4.png",
+    "grid": "2x2",
+    "frames": [
+      "cansado",
+      "parpadeo",
+      "mira",
+      "reconoce"
+    ]
+  }
+}

@@ -56,6 +56,8 @@ Franco: hombre joven de unos 26 años, de complexión media y hombros anchos; ca
 El cuarto de Franco: un cuarto alquilado pequeño y casi vacío en una casa de ciudad latinoamericana de hoy, de noche, con la luz apagada. Una cama sencilla con una cobija gris y una sola almohada, contra una pared blanca algo manchada; a la izquierda, una maleta abierta en el suelo con ropa doblada y unas botas de trabajo; a la derecha, una ventana pequeña que da a un patio interior, por la que entra la luz naranja de un farol. No hay cuadros ni adornos. Todo está en silencio. El borde de la cama queda en el centro, libre para colocar a una persona sentada de espaldas.
 ```
 
+**Piezas procesadas de Franco (2026-12-02, HIST-017, `review`):** `characters/dios-oye/franco/{base.png,s1/,s2/}`, `props/dios-oye/franco-manos-celular.png` y `backgrounds/dios-oye-cuarto-franco/`. El cuarto se reprocesó el 2026-12-03 con `l0-v2` (opaca, con piso); ver `vuelvo-a-caer-preproduccion.md` §2.
+
 ## Prompts de creación
 
 Plantillas para los documentos de prompts de cada capítulo. Se copian completas, con la ficha del personaje en el lugar marcado. La «Dirección común» es la «Base común para prompts de diseño» de [`../DIRECCION-VISUAL.md`](../DIRECCION-VISUAL.md), copiada literalmente.

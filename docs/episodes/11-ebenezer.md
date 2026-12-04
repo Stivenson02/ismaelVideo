@@ -3,7 +3,7 @@
 **Estado:** `script-approved` (2026-11-25) — enfoque y guion v1 aprobados por la persona («Sí, apruebo los 4»); siguiente paso `$ismv-recursos`
 **Idea original:** `docs/ideas/ecos-de-diciembre.md`
 **Pasaje principal:** 1 Samuel 7:2-13, RVR1960; contexto en 1 Samuel 4:1-11
-**Objetivo de entrega:** Eco (Reel y Short) para publicar el **viernes 1 de enero de 2027, 5:00 p. m.** (calendario del 2026-11-27)
+**Objetivo de entrega:** Eco (Reel y Short) para publicar el **jueves 31 de diciembre de 2026, 9:00 a. m. (decisión de la persona, 2026-12-01: cierre de año, antes del mediodía)** (calendario del 2026-11-27)
 **Ángulo de temporada:** cerrar el año mirando atrás; el nombre de Scrooge, sin fantasmas
 
 ## Contexto del pasaje

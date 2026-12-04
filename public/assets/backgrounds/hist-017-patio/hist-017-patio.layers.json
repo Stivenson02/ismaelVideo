@@ -1,0 +1,41 @@
+{
+  "set": "hist-017-patio",
+  "source": "art-inbox/hist-017/FP",
+  "generated": "2026-12-02",
+  "size": {
+    "width": 3072,
+    "height": 2048
+  },
+  "layers": [
+    {
+      "file": "hist-017-patio-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-017-patio-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.594,
+      "align": {
+        "dx": -0.42,
+        "dy": -0.45,
+        "scale": 1.0003,
+        "rotDeg": 0.004,
+        "cc": 0.9278
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.019
+}

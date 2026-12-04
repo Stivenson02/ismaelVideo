@@ -1,0 +1,112 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-017/FR/sprite-s1.png",
+  "generated": "2026-12-02",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 257,
+    "y": 759,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    12,
+    55,
+    502,
+    759
+  ],
+  "base": {
+    "name": "mira",
+    "file": "s1-mira.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "regazo",
+      "file": "s1-regazo.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.1398,
+      "changedVsBase": 0.1371,
+      "bbox": [
+        19,
+        60,
+        464,
+        652
+      ],
+      "align": {
+        "dx": 0.15,
+        "dy": 1.03,
+        "scale": 1.0008,
+        "rotDeg": -0.063,
+        "cc": 0.9762
+      },
+      "warnings": []
+    },
+    {
+      "name": "cabeza-baja",
+      "file": "s1-cabeza-baja.png",
+      "key": "key-chroma",
+      "pinnedTo": "regazo",
+      "changedVsPrev": 0.3145,
+      "changedVsBase": 0.3598,
+      "bbox": [
+        1,
+        44,
+        512,
+        768
+      ],
+      "align": {
+        "dx": -28.28,
+        "dy": 29.4,
+        "scale": 1.0243,
+        "rotDeg": -0.989,
+        "cc": 0.8079
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "ventana",
+      "file": "s1-ventana.png",
+      "key": "key-chroma",
+      "pinnedTo": "cabeza-baja",
+      "changedVsPrev": 0.3173,
+      "changedVsBase": 0.2133,
+      "bbox": [
+        33,
+        34,
+        512,
+        634
+      ],
+      "align": {
+        "dx": 13.67,
+        "dy": 3.48,
+        "scale": 0.9963,
+        "rotDeg": -0.032,
+        "cc": 0.9716
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "mira",
+      "regazo",
+      "cabeza-baja",
+      "ventana"
+    ]
+  }
+}

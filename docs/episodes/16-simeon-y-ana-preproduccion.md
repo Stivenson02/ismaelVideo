@@ -1,10 +1,12 @@
 # HIST-016 · Preproducción
 
-> **Pendiente de aprobación de la persona:** las opciones por defecto de §4. Hasta entonces todas las piezas siguen en `review`.
+> **Opciones por defecto de §4 y piezas para el animatic aprobadas por la persona el 2026-12-02 («Apruebo las 12»).**
 
 **Historia:** [`16-simeon-y-ana.md`](16-simeon-y-ana.md) · **Checklist:** [`16-simeon-y-ana-recursos.md`](16-simeon-y-ana-recursos.md) · **Prompts:** [`16-simeon-y-ana-prompts.md`](16-simeon-y-ana-prompts.md) · **Voz:** [`16-simeon-y-ana-voz.md`](16-simeon-y-ana-voz.md) · **Método:** [`../technical/ANIMACION-POR-CAPAS.md`](../technical/ANIMACION-POR-CAPAS.md) · **Ambiente:** [`../technical/EFECTOS-DE-AMBIENTE.md`](../technical/EFECTOS-DE-AMBIENTE.md)
 
 **Estado (2026-12-01):** los 22 artes del lote (14 A, 7 B, 1 C) están procesados con `tools/ismv_prep.py` y los 9 audios de Fish (Joss, 2026-12-01) ya tienen su `.words.json`. Revisé las hojas de QA, generé un video corto por gesto y armé la hoja de animación (§7), anclada a la voz medida: el Reel dura **40,0 s (1200 cuadros)**, con la frase remate y el sting. Se usan también las piezas B, porque sirven (SIMN-S1, ANA-S2, GENTE-S1 y las capas de FT y FM). Las piezas siguen en **`review`** hasta que la persona apruebe las opciones por defecto de §4; con esa aprobación pasan a `animatic`. No hay nada en `final`. **Gate `ready-for-plan` para el animatic, condicionado a §4.** No hay plan escrito todavía.
+
+**Aprobación (2026-12-02):** la persona aprobó las 12 opciones por defecto de §4 tal como están («Apruebo las 12»). Las piezas que usa la hoja de §7 pasan de `review` a **`animatic`** (no a `final`: siguen blandas por resolución, §3). **Gate `ready-for-plan` para el animatic, efectivo** (no habilita el video final). Plan en borrador, pendiente de aprobación: [`../plans/HIST-016-plan.md`](../plans/HIST-016-plan.md).
 
 ---
 
@@ -101,7 +103,7 @@ Cada hoja dejó su `*.set.json` y cada fondo su `*.layers.json` (con `depth: nul
 
 ## 4. Decisiones para la persona
 
-**Pendiente de aprobación de la persona.** Las piezas siguen en `review`. Mis opciones por defecto (las de la hoja de §7); cada una se cambia sin rehacer arte:
+**Aprobadas por la persona el 2026-12-02 («Apruebo las 12»), las doce tal como están.** Las piezas pasan a `animatic`. Mis opciones por defecto (las de la hoja de §7); cada una se cambia sin rehacer arte:
 
 1. **MANO-S1 reflejada en horizontal:** la mano entra por la izquierda y cuelga el calendario en el clavo pintado de FM, con el clavo de la hoja encima del pintado; así el puño cortado queda fuera del cuadro. Se usan `sostiene` → `engancha` → `suelta` (sin `sale`, casi igual). El anillo pasa a la otra mano (no se nota en un plano de 2 s). Alternativa: sin reflejar, con un clavo nuevo a la derecha y un push-in mayor; el clavo pintado quedaría vacío en la pared.
 2. **FM: placa en M1 y capas en M2.** M1 solo hace push-in (la parallax casi no se vería); M2 hace un tilt de la pared a la mesa con `l0` 0,6 · `l1` 1,0, y el calendario va pegado a `l0` (misma profundidad). Si el plan no puede dar profundidad a un prop, M2 también usa la placa. M1 con **tinte frío** de enero; M2 con la luz cálida pintada.
@@ -290,7 +292,7 @@ Pausas buscadas entre audios: el **barrido de luz** de la casa al templo (152–
 
 ## 8. Pendientes y riesgos
 
-- **Aprobación de §4:** todo en `review`. La persona ve las hojas de QA y los videos de §3 y decide lo de §4; con eso las piezas pasan a `animatic` y el gate `ready-for-plan` queda libre para el animatic.
+- **Aprobación de §4:** hecha el 2026-12-02 («Apruebo las 12»). Las piezas están en `animatic` y el gate `ready-for-plan` es efectivo para el animatic.
 - **«Si Meón» en L02:** sin hueco en los tiempos, pero falta confirmarlo de oído; si suena partido, se regenera solo L02.
 - **P4a sin figura animada:** el plano de 2,8 s solo tiene la gente pintada. Cumple con el tilt, la parallax y el ambiente; si se quiere figura, se puede adelantar la entrada de JMN al final del tilt (sin arte nuevo).
 - **La pareja pintada en la puerta de FT** podría leerse como José y María antes de tiempo en P4a; JMN la tapa en P4b. Si molesta, `blur` local o un encuadre que la deje fuera.

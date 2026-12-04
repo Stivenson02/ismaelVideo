@@ -1,0 +1,41 @@
+{
+  "set": "dios-oye-cuarto-franco",
+  "source": "art-inbox/hist-013/backgrounds/dios-oye-cuarto-franco-v2",
+  "generated": "2026-12-03",
+  "size": {
+    "width": 2400,
+    "height": 1600
+  },
+  "layers": [
+    {
+      "file": "dios-oye-cuarto-franco-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "dios-oye-cuarto-franco-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.165,
+      "align": {
+        "dx": -0.49,
+        "dy": 3.22,
+        "scale": 0.9979,
+        "rotDeg": -0.011,
+        "cc": 0.974
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.0284
+}

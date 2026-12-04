@@ -1,0 +1,165 @@
+{
+  "set": "s3",
+  "source": "art-inbox/hist-017/PE/sprite-s3.png",
+  "generated": "2026-12-02",
+  "canvas": {
+    "width": 418,
+    "height": 627
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 206,
+    "y": 618,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    5,
+    15,
+    407,
+    618
+  ],
+  "base": {
+    "name": "quieto",
+    "file": "s3-quieto.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "parpadeo",
+      "file": "s3-parpadeo.png",
+      "key": "key-chroma",
+      "pinnedTo": "quieto",
+      "changedVsPrev": 0.0136,
+      "changedVsBase": 0.0135,
+      "bbox": [
+        197,
+        62,
+        288,
+        113
+      ],
+      "align": {
+        "dx": -0.1,
+        "dy": 0.07,
+        "scale": 1.0002,
+        "rotDeg": 0.003,
+        "cc": 0.9986
+      },
+      "warnings": []
+    },
+    {
+      "name": "baja",
+      "file": "s3-baja.png",
+      "key": "key-chroma",
+      "pinnedTo": "parpadeo",
+      "changedVsPrev": 0.896,
+      "changedVsBase": 0.8959,
+      "bbox": [
+        0,
+        0,
+        418,
+        627
+      ],
+      "align": {
+        "dx": 5.77,
+        "dy": 24.2,
+        "scale": 0.9707,
+        "rotDeg": 1.123,
+        "cc": 0.8139
+      },
+      "warnings": [
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "boca",
+      "file": "s3-boca.png",
+      "key": "key-chroma",
+      "pinnedTo": "baja",
+      "changedVsPrev": 0.8936,
+      "changedVsBase": 0.74,
+      "bbox": [
+        0,
+        4,
+        418,
+        627
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "llora",
+      "file": "s3-llora.png",
+      "key": "key-chroma",
+      "pinnedTo": "boca",
+      "changedVsPrev": 0.7516,
+      "changedVsBase": 0.7812,
+      "bbox": [
+        0,
+        4,
+        418,
+        627
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    },
+    {
+      "name": "espaldas",
+      "file": "s3-espaldas.png",
+      "key": "key-chroma",
+      "pinnedTo": "llora",
+      "changedVsPrev": 0.7494,
+      "changedVsBase": 0.7567,
+      "bbox": [
+        0,
+        4,
+        418,
+        627
+      ],
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "warnings": [
+        "registro fallido: se usó la imagen sin alinear",
+        "cambia más del 30 % respecto del cuadro anterior: el salto se verá brusco o el generador redibujó la figura (revisar)"
+      ]
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 418x627: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s3.png",
+    "grid": "3x2",
+    "frames": [
+      "quieto",
+      "parpadeo",
+      "baja",
+      "boca",
+      "llora",
+      "espaldas"
+    ]
+  }
+}

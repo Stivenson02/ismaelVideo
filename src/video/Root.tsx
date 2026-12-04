@@ -24,6 +24,9 @@ import { TOTAL_FRAMES as MARIA_FRAMES } from './episodes/maria/story';
 import { Pastores } from './episodes/pastores/Composition';
 import { PastoresCover } from './episodes/pastores/Cover';
 import { TOTAL_FRAMES as PASTORES_FRAMES } from './episodes/pastores/story';
+import { SimeonYAna } from './episodes/simeon-y-ana/Composition';
+import { SimeonYAnaCover } from './episodes/simeon-y-ana/Cover';
+import { TOTAL_FRAMES as SIMEON_Y_ANA_FRAMES } from './episodes/simeon-y-ana/story';
 import { AppGuiaSantiago1, AppLecturaEzequiel36, AppLecturaGenesis16, AppLecturaJuan21, AppLecturaSantiago1 } from './brand/app/Stills';
 import { EstebanDejeDeSenalar } from './testimonios/esteban-dejar-de-senalar/Composition';
 import { EstebanMiniatura } from './testimonios/esteban-dejar-de-senalar/Cover';
@@ -142,6 +145,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Pastores" component={Pastores} defaultProps={{ review: true }} durationInFrames={PASTORES_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="PastoresPublicacion" component={Pastores} defaultProps={{ review: false }} durationInFrames={PASTORES_FRAMES} fps={30} width={1080} height={1920} />
     <Still id="PastoresCover" component={PastoresCover} width={1080} height={1920} />
+    {/* HIST-016 · Eco «Simeón y Ana: la espera que valió la pena» (animatic de revisión y versión sin etiqueta). */}
+    <Composition id="SimeonYAna" component={SimeonYAna} defaultProps={{ review: true }} durationInFrames={SIMEON_Y_ANA_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="SimeonYAnaPublicacion" component={SimeonYAna} defaultProps={{ review: false }} durationInFrames={SIMEON_Y_ANA_FRAMES} fps={30} width={1080} height={1920} />
+    <Still id="SimeonYAnaCover" component={SimeonYAnaCover} width={1080} height={1920} />
   </Folder>
   {/* Testimonios y Los Hilos de Dios (docs/testimonios/, docs/hilos/; el código sigue en src/video/testimonios/): versión larga para YouTube; los Ecos se sacan después de ella. */}
   <Folder name="Testimonios">

@@ -1,0 +1,108 @@
+{
+  "set": "s1",
+  "source": "art-inbox/hist-017/PE/sprite-s1.png",
+  "generated": "2026-12-02",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 254,
+    "y": 745,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    10,
+    23,
+    499,
+    745
+  ],
+  "base": {
+    "name": "firme",
+    "file": "s1-firme.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "mira-luz",
+      "file": "s1-mira-luz.png",
+      "key": "key-chroma",
+      "pinnedTo": "firme",
+      "changedVsPrev": 0.1239,
+      "changedVsBase": 0.1236,
+      "bbox": [
+        110,
+        13,
+        352,
+        297
+      ],
+      "align": {
+        "dx": -0.61,
+        "dy": 0.7,
+        "scale": 0.9987,
+        "rotDeg": 0.071,
+        "cc": 0.9983
+      },
+      "warnings": []
+    },
+    {
+      "name": "incredulo",
+      "file": "s1-incredulo.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira-luz",
+      "changedVsPrev": 0.1129,
+      "changedVsBase": 0.1166,
+      "bbox": [
+        108,
+        11,
+        352,
+        275
+      ],
+      "align": {
+        "dx": -0.07,
+        "dy": 0.28,
+        "scale": 0.9994,
+        "rotDeg": 0.026,
+        "cc": 0.9985
+      },
+      "warnings": []
+    },
+    {
+      "name": "pensativo",
+      "file": "s1-pensativo.png",
+      "key": "key-chroma",
+      "pinnedTo": "incredulo",
+      "changedVsPrev": 0.1464,
+      "changedVsBase": 0.136,
+      "bbox": [
+        127,
+        13,
+        394,
+        303
+      ],
+      "align": {
+        "dx": -0.35,
+        "dy": -0.11,
+        "scale": 0.9992,
+        "rotDeg": 0.062,
+        "cc": 0.9979
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s1.png",
+    "grid": "2x2",
+    "frames": [
+      "firme",
+      "mira-luz",
+      "incredulo",
+      "pensativo"
+    ]
+  }
+}

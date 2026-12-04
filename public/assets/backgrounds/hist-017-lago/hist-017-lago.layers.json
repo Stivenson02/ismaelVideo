@@ -1,0 +1,41 @@
+{
+  "set": "hist-017-lago",
+  "source": "art-inbox/hist-017/FL",
+  "generated": "2026-12-02",
+  "size": {
+    "width": 2880,
+    "height": 1920
+  },
+  "layers": [
+    {
+      "file": "hist-017-lago-l0.png",
+      "key": "opaque",
+      "opaque": true,
+      "coverage": 1.0,
+      "align": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "scale": 1.0,
+        "rotDeg": 0.0,
+        "cc": null
+      },
+      "depth": null,
+      "warning": "no se pudo registrar contra full (¿no es una edición de la escena?): se usó sin mover"
+    },
+    {
+      "file": "hist-017-lago-l1.png",
+      "key": "key-chroma",
+      "opaque": false,
+      "coverage": 0.535,
+      "align": {
+        "dx": -0.8,
+        "dy": -0.53,
+        "scale": 1.0,
+        "rotDeg": 0.012,
+        "cc": 0.9877
+      },
+      "depth": null
+    }
+  ],
+  "stackVsFull": 0.0154
+}

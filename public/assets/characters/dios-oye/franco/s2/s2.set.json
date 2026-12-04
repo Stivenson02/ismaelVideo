@@ -1,0 +1,108 @@
+{
+  "set": "s2",
+  "source": "art-inbox/hist-017/FR/sprite-s2.png",
+  "generated": "2026-12-02",
+  "canvas": {
+    "width": 512,
+    "height": 768
+  },
+  "scale": 1.0,
+  "anchor": {
+    "x": 256,
+    "y": 761,
+    "note": "centro inferior de la figura"
+  },
+  "bbox": [
+    8,
+    80,
+    505,
+    761
+  ],
+  "base": {
+    "name": "regazo",
+    "file": "s2-regazo.png",
+    "key": "key-chroma"
+  },
+  "poses": [
+    {
+      "name": "levanta",
+      "file": "s2-levanta.png",
+      "key": "key-chroma",
+      "pinnedTo": "regazo",
+      "changedVsPrev": 0.274,
+      "changedVsBase": 0.2643,
+      "bbox": [
+        0,
+        61,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 8.15,
+        "dy": -8.9,
+        "scale": 1.0019,
+        "rotDeg": 0.245,
+        "cc": 0.9896
+      },
+      "warnings": []
+    },
+    {
+      "name": "mira",
+      "file": "s2-mira.png",
+      "key": "key-chroma",
+      "pinnedTo": "levanta",
+      "changedVsPrev": 0.1913,
+      "changedVsBase": 0.2585,
+      "bbox": [
+        0,
+        43,
+        512,
+        768
+      ],
+      "align": {
+        "dx": 0.41,
+        "dy": -2.98,
+        "scale": 0.9997,
+        "rotDeg": 0.1,
+        "cc": 0.9915
+      },
+      "warnings": []
+    },
+    {
+      "name": "relaja",
+      "file": "s2-relaja.png",
+      "key": "key-chroma",
+      "pinnedTo": "mira",
+      "changedVsPrev": 0.2938,
+      "changedVsBase": 0.3277,
+      "bbox": [
+        0,
+        14,
+        512,
+        717
+      ],
+      "align": {
+        "dx": -12.68,
+        "dy": 5.29,
+        "scale": 0.995,
+        "rotDeg": -0.009,
+        "cc": 0.9898
+      },
+      "warnings": []
+    }
+  ],
+  "patches": [],
+  "warnings": [
+    "cada cuadro mide 512x768: se verá blando a pantalla completa; amplía la hoja ×2 en el generador antes de entregarla o usa --scale 2 (más blando)"
+  ],
+  "sheet": {
+    "file": "sprite-s2.png",
+    "grid": "2x2",
+    "frames": [
+      "regazo",
+      "levanta",
+      "mira",
+      "relaja"
+    ]
+  }
+}

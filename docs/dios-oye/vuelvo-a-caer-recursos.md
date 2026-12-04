@@ -77,18 +77,18 @@ Auditoría de `public/assets/` y `art-inbox/` del 2026-12-01.
 
 | ID | Recurso | Ruta propuesta | Existe | Estado | Nota |
 |---|---|---|---|---|---|
-| FR | Franco: base aprobada | `characters/dios-oye/franco/base.png` | Arte fuente en `art-inbox/hist-013/characters/dios-oye/franco/base.png` | `idea` → procesar | A. **Sin prompt**: falta procesarla con `ismv_prep.py` |
-| FF | El cuarto de Franco: escena y dos capas | `backgrounds/dios-oye-cuarto-franco/` | Arte fuente en `art-inbox/hist-013/backgrounds/dios-oye-cuarto-franco/` (`full.png`, `l0.png`, `l1.png`) | `idea` → procesar | A (full) y B (capas). **Sin prompt**: procesar |
-| FRM | Manos de Franco con el celular (pantalla negra lisa) | `props/dios-oye/franco-manos-celular.png` | Arte fuente en `art-inbox/hist-013/props/dios-oye/franco-manos-celular.png` | `idea` → procesar | A. **Sin prompt**: procesar; Remotion pone el chat y la app sobre la pantalla |
-| FR-S1 | Franco, hoja S1: mira el celular → lo baja → cabeza baja → mira a la ventana | `characters/dios-oye/franco/s1/` | No | `approved` (2026-12-01), pendiente procesar | A. De la serie |
-| FR-S2 | Franco, hoja S2: celular en el regazo → lo levanta → lo mira → hombros relajados | `characters/dios-oye/franco/s2/` | No | `approved` (2026-12-01), pendiente procesar | A. De la serie |
-| PE | Pedro: base | `characters/hist-017/pedro/` | No | `approved` (2026-12-01), pendiente procesar | A |
-| PE-S1…S5 | Pedro: cena (S1), patio (S2), mirada y llanto (S3), barca (S4), orilla (S5) | `characters/hist-017/pedro/s1/` … `s5/` | No | `approved` (2026-12-01), pendiente procesar | A |
-| CR | La criada: base + hoja S1 | `characters/hist-017/criada/` | No | `approved` (2026-12-01), pendiente procesar | A |
-| FP | El patio del sumo sacerdote: escena + 2 capas | `backgrounds/hist-017-patio/` | No | `approved` (2026-12-01), pendiente procesar | A (full) y B (capas); se aceptó el desvío de 5 personas en fondo |
-| FC | La sala de la cena: escena + 2 capas | `backgrounds/hist-017-cena/` | No | `approved` (2026-12-01), pendiente procesar | A (full) y B (capas) |
-| FL | El lago de Galilea antes del amanecer: escena + 2 capas | `backgrounds/hist-017-lago/` | No | `approved` (2026-12-01), pendiente procesar | A (full) y B (capas) |
-| FO | La orilla con el fuego de brasas: escena + 2 capas | `backgrounds/hist-017-orilla/` | No | `approved` (2026-12-01), pendiente procesar | A (full) y B (capas) |
+| FR | Franco: base aprobada | `characters/dios-oye/franco/base.png` | Sí (procesado 2026-12-02)| `review`| A. **Sin prompt**: falta procesarla con `ismv_prep.py` |
+| FF | El cuarto de Franco: escena y dos capas | `backgrounds/dios-oye-cuarto-franco/` | Sí (procesado 2026-12-02)| `review`| A (full) y B (capas). **Sin prompt**: procesar |
+| FRM | Manos de Franco con el celular (pantalla negra lisa) | `props/dios-oye/franco-manos-celular.png` | Sí (procesado 2026-12-02)| `review`| A. **Sin prompt**: procesar; Remotion pone el chat y la app sobre la pantalla |
+| FR-S1 | Franco, hoja S1: mira el celular → lo baja → cabeza baja → mira a la ventana | `characters/dios-oye/franco/s1/` | Sí (procesado 2026-12-02)| `review`| A. De la serie |
+| FR-S2 | Franco, hoja S2: celular en el regazo → lo levanta → lo mira → hombros relajados | `characters/dios-oye/franco/s2/` | Sí (procesado 2026-12-02)| `review`| A. De la serie |
+| PE | Pedro: base | `characters/hist-017/pedro/` | Sí (procesado 2026-12-02)| `review`| A |
+| PE-S1…S5 | Pedro: cena (S1), patio (S2), mirada y llanto (S3), barca (S4), orilla (S5) | `characters/hist-017/pedro/s1/` … `s5/` | Sí (procesado 2026-12-02)| `review`| A |
+| CR | La criada: base + hoja S1 | `characters/hist-017/criada/` | Sí (procesado 2026-12-02)| `review`| A |
+| FP | El patio del sumo sacerdote: escena + 2 capas | `backgrounds/hist-017-patio/` | Sí (procesado 2026-12-02)| `review`| A (full) y B (capas); se aceptó el desvío de 5 personas en fondo |
+| FC | La sala de la cena: escena + 2 capas | `backgrounds/hist-017-cena/` | Sí (procesado 2026-12-02)| `review`| A (full) y B (capas) |
+| FL | El lago de Galilea antes del amanecer: escena + 2 capas | `backgrounds/hist-017-lago/` | Sí (procesado 2026-12-02)| `review`| A (full) y B (capas) |
+| FO | La orilla con el fuego de brasas: escena + 2 capas | `backgrounds/hist-017-orilla/` | Sí (procesado 2026-12-02)| `review`| A (full) y B (capas) |
 | CHAT | Mensaje que escribe y borra; chat con su mamá | Composición en Remotion | — | `no requerido` como arte | Reutilizar el componente `Bubbles` de HIST-004, adaptado a la pantalla de FRM. Sin nombres reales ni fotos de perfil |
 | APP-1 | Lectura de Juan 21 en la app | Réplica `src/video/brand/app/` → `brand/app-screens/lectura-juan-21.png` | Sí | `approved` (2026-12-01) | Arte en `art-inbox/hist-017/APP/` y copia aprobada en `public/assets/brand/app-screens/lectura-juan-21.png` |
 | VOZ | Narración de la persona, 62 audios en 14 tomas | `audio/narration/17-vuelvo-a-caer-L01-…` a `-L62-remate.mp3` | No | `idea` | Guion de voz en [`vuelvo-a-caer-voz.md`](vuelvo-a-caer-voz.md) |
@@ -195,7 +195,7 @@ La música y los efectos los elige y baja la persona; todo lo nuevo se registra 
 
 ## 9. Bloqueos, decisiones y siguiente paso
 
-1. **Franco:** base, cuarto y manos ya aprobados; hay que **procesarlos** (`$ismv-preproduccion`), pues siguen como arte fuente en `art-inbox/hist-013/`.
+1. **Franco:** base, cuarto, manos y hojas **procesados el 2026-12-02** (`review`). La `l0` sin piso se reemplazó por `l0-v2` (opaca) el 2026-12-03; detalle en [`vuelvo-a-caer-preproduccion.md`](vuelvo-a-caer-preproduccion.md) §2.
 2. **Artes:** lote de 24 imágenes + APP-1 aprobado por la persona (2026-12-01). Registro e intentos en `art-inbox/hist-017/_artes-log.md`. Se acepta FPa en su tercer intento con cinco personas pequeñas al fondo (el prompt pedía tres o cuatro). APP-1 se copió a `public/assets/brand/app-screens/lectura-juan-21.png`.
 3. **Voz (la persona):** grabar las 14 tomas en `/grabar/HIST-017` con la misma voz y el mismo micrófono que el Cap 1; empezar por las tomas 1, 7 y 10.
 4. **Citas:** confirmar en una RVR1960 las citas marcadas en el documento del episodio antes de grabar.
@@ -211,7 +211,7 @@ La música y los efectos los elige y baja la persona; todo lo nuevo se registra 
 
 Lote de 24 artes aprobados: PE, CR, FPa, FCa, FLa, FOa, FR-S1/S2, PE-S1…S5, CR-S1, FPb/c, FCb/c, FLb/c, FOb/c y PORTADA-PE/FR. APP-1 aprobada y copiada a public/assets/brand/app-screens/lectura-juan-21.png. Registro por ID, rutas e intentos en `art-inbox/hist-017/_artes-log.md`. Para FPa se eligió el tercer intento y se conservó en las rutas estándar junto a sus capas; se acepta el desvío de cinco personas pequeñas en el fondo (el prompt pedía tres o cuatro). Los intentos previos se conservaron como `-v1` y `-v2`.
 
-**Siguiente paso:** $ismv-preproduccion HIST-017. La voz sigue pendiente de grabación y entrega por la persona; preproducción puede procesar los artes y dejar anotado el trabajo de sincronización que depende de los audios.
+**Preproducción hecha (2026-12-02):** artes procesados en `public/assets/` y en `review`; registro, QA y hoja de animación estimada en [`vuelvo-a-caer-preproduccion.md`](vuelvo-a-caer-preproduccion.md). **Siguiente paso:** recibir la voz y reanclar la hoja. La voz sigue pendiente de grabación y entrega por la persona; preproducción puede procesar los artes y dejar anotado el trabajo de sincronización que depende de los audios.
 
 
 
